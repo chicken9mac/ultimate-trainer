@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+<title>Ultimate Trainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand" id="homeBtn" style="cursor:pointer" title="Back to Start">
+    <span class="brand-dot"></span><span>Ultimate Trainer</span>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn hidden" id="undoBtn" title="Undo last rating (Z)">↩</button>
+    <button class="icon-btn" id="quickShareBtn" title="Copy / Share Sync Link">↗</button>
+    <button class="icon-btn" id="menuBtn" title="Menu (M)">☰</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ULTRA-MINIMAL START SCREEN -->
+  <section id="startView">
+    <div class="day-pill" id="startDayPill">Day 1 · Dec 1</div>
+    <h1 class="start-title">Ready?</h1>
+    <button class="tactile-primary start-btn" id="startBtn">Start</button>
+  </section>
+
+  <!-- ZERO-SCROLL STUDY SCREEN (Fixed Bottom Dock) -->
+  <section id="studyView" class="hidden">
+    <div class="hud-wrap">
+      <div class="hud">
+        <div class="hud-left">
+          <span class="chip" id="hudDay">Day 1</span>
+          <span class="chip" id="hudDone">0 / 0</span>
+        </div>
+        <div class="hud-right">
+          <span class="chip streak" id="hudStreak" title="Consecutive days studied">🔥 0d</span>
+          <span class="chip combo" id="hudCombo" title="In-session combo">×0</span>
+          <span class="chip" id="hudRound">R1</span>
+        </div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </div>
+
+    <div class="card" id="cardEl">
+      <div class="card-meta">
+        <div class="meta-left">
+          <span class="subj-tag" id="cardSubj">Subject</span>
+          <span class="trap-tag hidden" id="cardTrap">TRAP</span>
+        </div>
+        <span class="sf-badge" id="cardSF"><span class="ok">✓ 0</span><span class="no">✗ 0</span></span>
+      </div>
+
+      <div class="card-body">
+        <div class="card-main">
+          <div class="card-text-col">
+            <div class="prompt" id="cardPrompt"></div>
+            <div id="answerWrap" class="answer-wrap hidden">
+              <div class="answer-box" id="cardAnswer"></div>
+              <div class="why-box hidden" id="cardWhy"></div>
+            </div>
+          </div>
+          <div id="cardMediaWrap" class="hidden"></div>
+        </div>
+        <div id="mcqWrap" class="options hidden"></div>
+      </div>
+    </div>
+
+    <!-- FIXED-HEIGHT BOTTOM DOCK: buttons NEVER jump! -->
+    <div class="dock" id="controlsWrap"></div>
+  </section>
+
+  <!-- DONE SCREEN -->
+  <section id="doneView" class="hidden">
+    <div class="done-card">
+      <h2 style="margin:0;font-size:24px;font-weight:800;" id="doneTitle">Session Locked In</h2>
+      <p style="margin:0;color:var(--muted);font-size:13.5px;" id="doneSub">All active cards hit target lock.</p>
+      <div class="done-stats">
+        <div class="stat-box"><strong id="dsReps">0</strong><span>Reps</span></div>
+        <div class="stat-box"><strong id="dsAcc">100%</strong><span>Accuracy</span></div>
+        <div class="stat-box"><strong id="dsXP">+0</strong><span>XP Today</span></div>
+        <div class="stat-box"><strong id="dsLvl">Lv 1</strong><span>Rank</span></div>
+      </div>
+      <div class="done-actions">
+        <button class="tactile-primary btn-primary" style="height:50px;border-radius:13px;" id="loadMoreBtn">+ Load 15 More New Concepts</button>
+        <div class="done-row">
+          <button class="btn-soft" id="nextRoundBtn">Tighter Round</button>
+          <button class="btn-soft" id="trapReviewBtn">Drill Past-Paper Traps</button>
+        </div>
+        <div class="done-row">
+          <button class="btn-soft" id="weakReviewBtn">Drill Weakest 10</button>
+          <button class="btn-soft" id="doneShareBtn">Copy Sync Link</button>
+        </div>
+        <button class="btn-soft" id="doneStopBtn">Done for Today</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- MENU MODAL -->
+<div class="backdrop hidden" id="menuBackdrop">
+  <div class="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-head">
+      <h2>Menu</h2>
+      <button class="icon-btn" id="closeMenuBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="tabs">
+      <button class="tab active" data-tab="sync">Sync</button>
+      <button class="tab" data-tab="topics">Topics</button>
+      <button class="tab" data-tab="progress">Progress</button>
+      <button class="tab" data-tab="plan">Plan</button>
+      <button class="tab" data-tab="data">Data</button>
+    </div>
+
+    <!-- TAB: SYNC -->
+    <div class="panel" id="tab-sync">
+      <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.45;">
+        Copies one compact link holding your full FSRS memory, mid-session position, XP, day streak, and activity heatmap. Opening it on any browser syncs automatically.
+      </p>
+      <button class="tactile-primary" style="height:48px;border-radius:12px;font-size:15px;" id="shareLinkBtn">Share Sync Link</button>
+      <button class="btn-soft" id="copyLinkBtn">Copy Sync Link</button>
+      <input class="field" id="syncLinkOut" readonly placeholder="Tap Share or Copy to generate link..." onclick="this.select()" />
+      <div style="display:flex;gap:8px;">
+        <button class="btn-soft" id="exportJsonBtn" style="flex:1;">Download Backup</button>
+        <button class="btn-soft" id="importBackupBtn" style="flex:1;">Restore Backup</button>
+      </div>
+      <input type="file" id="backupFileInput" accept=".json" class="hidden" />
+    </div>
+
+    <!-- TAB: TOPICS (Add, Pace, Pause/Archive forever) -->
+    <div class="panel hidden" id="tab-topics">
+      <div>
+        <div style="font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px;">Daily New-Concept Pace</div>
+        <div class="pace-row" id="paceRow">
+          <button class="pace-pill" data-pace="15">15/day</button>
+          <button class="pace-pill" data-pace="25">25/day</button>
+          <button class="pace-pill" data-pace="30">30/day</button>
+          <button class="pace-pill" data-pace="45">45/day</button>
+          <button class="pace-pill" data-pace="60">60/day</button>
+          <button class="pace-pill" data-pace="9999">All Due</button>
+        </div>
+      </div>
+      <div class="preset-grid" id="presetGrid">
+        <button class="preset-btn selected" data-preset="brand_new">Brand New<small>Learn from scratch</small></button>
+        <button class="preset-btn" data-preset="in_class">In Class<small>Freshly taught</small></button>
+        <button class="preset-btn" data-preset="shaky">Shaky<small>High repetition</small></button>
+        <button class="preset-btn" data-preset="refresh">Refresh<small>Light check</small></button>
+      </div>
+      <input class="field" id="subtopicSearch" placeholder="Filter subject or chapter (e.g. Chem, Ch 12, KQ4, Arabic, CS)..." />
+      <div class="sub-list" id="subtopicList"></div>
+    </div>
+
+    <!-- TAB: PROGRESS (Synced XP, Rank, Heatmap, Mastery) -->
+    <div class="panel hidden" id="tab-progress">
+      <div class="xp-banner">
+        <div style="flex:1;">
+          <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:800;">
+            <span id="xpRankLabel">Level 1 · Apprentice</span>
+            <span id="xpTotalLabel" style="color:var(--muted)">0 XP</span>
+          </div>
+          <div class="xp-bar"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
+        </div>
+        <div style="text-align:right;font-size:12px;font-weight:800;color:#B45309;">
+          <div id="progDayStreak">🔥 0d</div>
+          <div style="font-size:10.5px;color:var(--muted)" id="progBestStreak">Best 0d</div>
+        </div>
+      </div>
+      <div style="font-size:11.5px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;">Last 28 Days Activity</div>
+      <div class="heatmap" id="heatmapGrid"></div>
+      <div style="font-size:11.5px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:0.04em;">Full Syllabus Mastery</div>
+      <div id="masteryList" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+
+    <!-- TAB: PLAN (14-Day Rollout + Perpetual Mode) -->
+    <div class="panel hidden" id="tab-plan">
+      <div id="scheduleList" style="display:flex;flex-direction:column;gap:6px;"></div>
+    </div>
+
+    <!-- TAB: DATA & SHORTCUTS -->
+    <div class="panel hidden" id="tab-data">
+      <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.45;">
+        Import extra <b>Card_Bank</b> JSON files anytime for future subjects or new chapters.
+      </p>
+      <button class="tactile-primary" style="height:46px;border-radius:12px;font-size:14.5px;" id="importCardsBtn">Import Card_Bank JSON(s)</button>
+      <input type="file" id="cardsFileInput" accept=".json" multiple class="hidden" />
+      <div id="deckStatsNote" style="font-size:12px;color:var(--muted);font-weight:700;"></div>
+      <div style="font-size:12px;color:var(--muted);line-height:1.55;background:var(--bg);padding:10px 12px;border-radius:11px;">
+        <b>Muscle-Memory Controls:</b><br/>
+        • Flip / Next: <code>Space</code>, <code>Enter</code>, <code>↑</code>, <code>W</code><br/>
+        • Rate Flashcard: <code>1–4</code> or <code>A / S / D / F</code> or <code>← / ↓ / →</code><br/>
+        • Pick MCQ: <code>1–4</code> or <code>A–D</code> · Undo: <code>Z</code> · Menu: <code>M</code> / <code>Esc</code>
+      </div>
+      <button class="btn-soft" id="resetTodayBtn" style="color:var(--red);">Reset All Local Progress</button>
+    </div>
+  </div>
+</div>
+
+<!-- ZOOM LIGHTBOX -->
+<div id="lightbox" class="hidden">
+  <div id="lightbox-inner"></div>
+</div>
+
+<div id="toast"></div>
+
+<script src="data/deck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

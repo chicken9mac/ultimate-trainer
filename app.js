@@ -1,0 +1,1384 @@
+(() => {
+  'use strict';
+
+  const STORAGE_KEY = 'ut_v5_state';
+  const START_DATE = { y: 2026, m: 12, d: 1 }; // Anchor Day 0 = Dec 1, 2026 (runs perpetually past Day 13!)
+
+  const PRESETS = {
+    brand_new: { m: 0.10, s: 0.08, d: 0.60, u: 0.95, lr: 1 },
+    in_class:  { m: 0.35, s: 0.22, d: 0.50, u: 0.75, lr: 2 },
+    shaky:     { m: 0.45, s: 0.18, d: 0.65, u: 0.90, lr: 1 },
+    refresh:   { m: 0.72, s: 0.52, d: 0.30, u: 0.40, lr: 3 }
+  };
+
+  const RANKS = [
+    [0, 'Starter'], [250, 'Builder'], [700, 'Locked In'], [1500, 'Scholar'],
+    [2800, 'Distinction'], [4800, 'A* Contender'], [7500, 'Master'], [12000, 'Grandmaster']
+  ];
+
+  // Publication-grade cartographic vector map of Cold War Europe (1949–1955)
+  const IRON_CURTAIN_SVG = `<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+    <rect width="800" height="450" fill="#DDEFF9"/>
+    <rect width="800" height="50" fill="#FFFFFF"/>
+    <line x1="0" y1="50" x2="800" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
+    <text x="24" y="33" font-family="Outfit,-apple-system,Segoe UI,sans-serif" font-size="21" font-weight="800" fill="#1E293B">Cold War Europe: The Iron Curtain (1949–1955)</text>
+    <g fill="#E2E8F0" stroke="#64748B" stroke-width="1.4" stroke-linejoin="round">
+      <path d="M98,214 L124,208 L130,234 L106,248 L92,236 Z"/>
+      <path d="M112,340 L214,344 L224,382 L182,422 L116,416 L104,376 Z"/>
+      <path d="M358,72 L408,68 L422,126 L388,186 L356,178 L348,128 Z"/>
+      <path d="M416,66 L466,70 L476,144 L430,164 L414,126 Z"/>
+      <path d="M294,296 L332,294 L336,316 L296,318 Z"/>
+      <path d="M334,292 L392,286 L396,310 L338,314 Z"/>
+      <path d="M386,314 L446,316 L456,368 L412,374 L378,340 Z"/>
+    </g>
+    <g fill="#7DD3FC" stroke="#0369A1" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M138,162 L176,158 L194,202 L208,244 L154,254 L132,232 L144,198 Z"/>
+      <path d="M292,158 L332,74 L362,72 L352,130 L342,170 L306,182 Z"/>
+      <path d="M168,266 L248,256 L294,274 L292,324 L256,348 L212,344 L172,318 Z"/>
+      <path d="M250,236 L292,226 L298,266 L252,258 Z"/>
+      <path d="M312,188 L338,186 L342,216 L314,218 Z"/>
+      <path d="M292,220 L344,216 L356,288 L294,294 L290,260 Z"/>
+      <path d="M298,320 L356,316 L388,364 L418,410 L398,426 L362,388 L322,354 Z"/>
+      <path d="M432,376 L478,376 L468,424 L436,416 Z"/>
+      <path d="M492,366 L618,360 L626,412 L494,414 Z"/>
+    </g>
+    <g fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M346,214 L394,212 L396,262 L354,264 Z"/>
+      <path d="M394,206 L474,198 L482,258 L398,262 Z"/>
+      <path d="M358,264 L468,258 L472,286 L364,290 Z"/>
+      <path d="M394,288 L466,286 L468,316 L392,314 Z"/>
+      <path d="M466,288 L544,294 L536,340 L454,336 Z"/>
+      <path d="M454,338 L534,340 L526,374 L452,372 Z"/>
+      <path d="M468,66 L784,66 L784,362 L614,352 L546,318 L544,290 L482,258 L474,196 L432,164 L476,144 Z"/>
+    </g>
+    <path d="M345,204 L350,262 L358,292 L392,314 L448,318 L452,374 L484,376" fill="none" stroke="#0F172A" stroke-width="5.5" stroke-dasharray="11 7" stroke-linecap="round"/>
+    <circle cx="372" cy="233" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="372" y="224" font-family="Outfit,-apple-system,sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#0F172A">Berlin</text>
+    <g font-family="Outfit,-apple-system,sans-serif" font-weight="800" text-anchor="middle">
+      <text x="168" y="218" font-size="15" fill="#0C4A6E">UK</text>
+      <text x="232" y="304" font-size="15" fill="#0C4A6E">France</text>
+      <text x="322" y="262" font-size="12" fill="#0C4A6E">W. Ger.</text>
+      <text x="371" y="250" font-size="11.5" fill="#7F1D1D">E. Ger.</text>
+      <text x="436" y="236" font-size="14" fill="#7F1D1D">Poland</text>
+      <text x="628" y="218" font-size="24" fill="#7F1D1D">USSR</text>
+      <text x="628" y="242" font-size="13" fill="#991B1B">(Soviet Buffer Zone)</text>
+      <text x="348" y="356" font-size="13" fill="#0C4A6E">Italy</text>
+      <text x="415" y="346" font-size="11" fill="#475569">Yugo.</text>
+      <text x="164" y="388" font-size="13" fill="#475569">Spain</text>
+    </g>
+    <rect x="234" y="394" width="124" height="28" rx="8" fill="#0F172A"/>
+    <text x="296" y="413" font-family="Outfit,-apple-system,sans-serif" font-size="13" font-weight="800" text-anchor="middle" fill="#FFFFFF">IRON CURTAIN</text>
+    <path d="M358,406 L396,356" stroke="#0F172A" stroke-width="2" stroke-dasharray="4 3"/>
+    <rect x="16" y="66" width="232" height="104" rx="11" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="30" y="82" width="16" height="16" rx="4" fill="#7DD3FC" stroke="#0369A1" stroke-width="1.4"/>
+    <text x="54" y="95" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Western Bloc · NATO (1949)</text>
+    <rect x="30" y="108" width="16" height="16" rx="4" fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.4"/>
+    <text x="54" y="121" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Eastern Bloc · Warsaw (1955)</text>
+    <line x1="30" y1="143" x2="48" y2="143" stroke="#0F172A" stroke-width="4" stroke-dasharray="6 4"/>
+    <text x="54" y="147" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Iron Curtain Divide</text>
+    <rect x="30" y="157" width="16" height="8" rx="2" fill="#E2E8F0" stroke="#64748B" stroke-width="1"/>
+    <text x="54" y="165" font-family="Outfit,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#64748B">Neutral / Non-aligned</text>
+  </svg>`;
+
+  const MEDIA_META = {
+    flower:         { src: 'assets/flower.jpg',         cap: 'Insect-pollinated flower anatomy' },
+    placenta:       { src: 'assets/placenta.jpg',       cap: 'Placental exchange (mother ↔ fetus)' },
+    meiosis:        { src: 'assets/meiosis.jpg',        cap: 'Meiosis: diploid (2n) → 4 haploid (n) gametes' },
+    distillation:   { src: 'assets/distillation.jpg',   cap: 'Fractional distillation of petroleum' },
+    chromatography: { src: 'assets/chromatography.jpg', cap: 'Paper chromatography & Rf value' },
+    motor:          { src: 'assets/motor.jpg',          cap: 'Simple DC motor with split-ring commutator' },
+    transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-up transformer & turns ratio' },
+    fleming:        { src: 'assets/fleming.jpg',        cap: "Fleming's Left-Hand Rule (all at 90°)" },
+    iron_curtain:   { svg: IRON_CURTAIN_SVG,            cap: 'Cold War Europe: NATO vs Warsaw Pact' },
+    cuba_map:       { src: 'assets/cuba_map.jpg',       cap: 'Cuban Missile Crisis (Oct 1962) ranges & blockade' }
+  };
+
+  // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Day-by-Day Mastery Sprint)
+  const SCHEDULE_DAYS = [
+    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 (low S) + Hist KQ1 + Arabic (1–9) + Eng #1' },
+    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6 + Bio Ch 1–2 + CS Ch 1, 7–8 + Hist KQ2 + Arabic (10–17)' },
+    { day: 2,  date: 'Dec 3',  label: 'Chem 7.1–7.2 + Bio Ch 3–4 + Hist KQ3 + Arabic (18–25) + Eng #2 + Reviews' },
+    { day: 3,  date: 'Dec 4',  label: 'Chem 7.3 Salts + Phys Ch 1 & 2.1 + Hist KQ4 Pt 1 + Arabic (26–34) + Day+3 Revision' },
+    { day: 4,  date: 'Dec 5',  label: 'Chem 12.5 Cations + Bio Ch 5–6 + Hist KQ4 Pt 2 + Arabic (35–42) + Eng #3' },
+    { day: 5,  date: 'Dec 6',  label: 'Chem 12.5 Anions/Gases + Bio Ch 7–8 + Hist KQ4 Lock + Arabic (43–51)' },
+    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Phys Ch 2 Pt 2 + Hist KQ5 Korea + Arabic (52–60) + Eng #4' },
+    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Bio Ch 9–10 + Hist KQ5 Cuba 1959–61 + Arabic (61–68) + Day+7 Revision' },
+    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 1–2 + CS Ch 2–3 + Hist KQ5 Missile Crisis + Arabic (69–77) + Eng #5' },
+    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + Bio Ch 11–13 + Hist KQ5 Vietnam + Arabic (78–85)' },
+    { day: 10, date: 'Dec 11', label: 'Chem Ch 3 Stoichiometry + Phys Ch 3 Waves + Hist KQ5 Tet/Exit + Arabic (86–94) + Eng #6' },
+    { day: 11, date: 'Dec 12', label: 'Chem Ch 5 Energetics + CS Ch 4, 9–10 + Hist KQ5 Eval + Arabic (95–102)' },
+    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + Hist KQ6 (1948–89) + Arabic (103–111) + Eng #7' },
+    { day: 13, date: 'Dec 14', label: 'Bio Ch 17–18 + Red-Zone Revision Sweep + Arabic (112–120 — Full 0544 Core!)' },
+    { day: 14, date: 'Dec 15+', label: 'Perpetual Mode: Real FSRS multi-day spaced reviews + ongoing English vocab + any new/imported chapters forever.' }
+  ];
+
+  // Dynamic Computational Generators (randomized numbers every rep)
+  const PROCEDURAL_GENS = [
+    () => {
+      const vp = [12, 24, 50, 100, 120, 240][randInt(0, 5)];
+      const np = [50, 100, 200, 400][randInt(0, 3)];
+      const mult = [2, 3, 4, 5, 0.5][randInt(0, 4)];
+      const ns = Math.round(np * mult);
+      const vs = +(vp * ns / np).toFixed(1);
+      const wrongs = [+(vp * np / ns).toFixed(1), +(vs * 2).toFixed(1), +(vs / 2).toFixed(1)].filter(x => x !== vs);
+      return makeProc('Phys 0625 · Calc', '4.5', `A transformer has Vp = ${vp} V, Np = ${np} turns, and Ns = ${ns} turns. Calculate Vs.`, `${vs} V`, wrongs.map(x => `${x} V`), `Vs = Vp × (Ns / Np) = ${vp} × (${ns} / ${np}) = ${vs} V.`);
+    },
+    () => {
+      const r = [4, 5, 6, 8, 10, 12][randInt(0, 5)];
+      const i = [0.5, 1.5, 2, 2.5, 3][randInt(0, 4)];
+      const p = +(i * i * r).toFixed(1);
+      return makeProc('Phys 0625 · Calc', '4.2', `A ${r} Ω resistor carries a current of ${i} A. Calculate the power dissipated (P = I²R).`, `${p} W`, [`${+(i * r).toFixed(1)} W`, `${+(r / i).toFixed(1)} W`, `${+(p * 2).toFixed(1)} W`], `P = I²R = (${i})² × ${r} = ${p} W.`);
+    },
+    () => {
+      const i = [0.5, 1.5, 2, 3, 4][randInt(0, 4)];
+      const t = [20, 30, 45, 60, 120][randInt(0, 4)];
+      const q = +(i * t).toFixed(1);
+      return makeProc('Phys 0625 · Calc', '4.2', `A current of ${i} A flows for ${t} s. Calculate the total charge passed (Q = I × t).`, `${q} C`, [`${+(t / i).toFixed(1)} C`, `${+(q / 2).toFixed(1)} C`, `${+(q * 2).toFixed(1)} C`], `Q = I × t = ${i} × ${t} = ${q} C.`);
+    },
+    () => {
+      const y = [8, 10, 12, 16][randInt(0, 3)];
+      const x = +(y * [0.25, 0.4, 0.5, 0.75][randInt(0, 3)]).toFixed(1);
+      const rf = +(x / y).toFixed(2);
+      return makeProc('Chem 0620 · Calc', '12.3', `In chromatography, a spot moves ${x} cm and the solvent front moves ${y} cm. Calculate Rf.`, `${rf}`, [`${+(y / x).toFixed(2)}`, `${+(rf / 2).toFixed(2)}`, `${+((y - x) / y).toFixed(2)}`], `Rf = spot distance ÷ solvent front = ${x} ÷ ${y} = ${rf}.`);
+    },
+    () => {
+      const mr = [40, 56, 100, 44][randInt(0, 3)];
+      const n = [0.25, 0.5, 1.5, 2][randInt(0, 3)];
+      const m = +(n * mr).toFixed(1);
+      return makeProc('Chem 0620 · Calc', '3.3', `Calculate the moles in ${m} g of a substance with Mr = ${mr}.`, `${n} mol`, [`${+(m * mr).toFixed(1)} mol`, `${+(mr / m).toFixed(2)} mol`, `${+(n * 2).toFixed(2)} mol`], `n = mass ÷ Mr = ${m} ÷ ${mr} = ${n} mol.`);
+    },
+    () => {
+      const dec = randInt(19, 240);
+      const hex = dec.toString(16).toUpperCase().padStart(2, '0');
+      const w1 = ((dec + 16) & 0xFF).toString(16).toUpperCase().padStart(2, '0');
+      const w2 = Math.max(1, dec - 1).toString(16).toUpperCase().padStart(2, '0');
+      const w3 = (dec ^ 0x0F).toString(16).toUpperCase().padStart(2, '0');
+      return makeProc('CS 0478 · Calc', '1.1', `Convert denary ${dec} to 2-digit hexadecimal.`, hex, [w1, w2, w3], `${dec} ÷ 16 = ${Math.floor(dec / 16)} remainder ${dec % 16} → ${hex}.`);
+    },
+    () => {
+      const kib = [2, 3, 4, 5, 8][randInt(0, 4)];
+      const bytes = kib * 1024;
+      return makeProc('CS 0478 · Calc', '1.3', `Using CIE IEC binary units, how many bytes are in ${kib} KiB?`, `${bytes} bytes`, [`${kib * 1000} bytes`, `${kib * 512} bytes`, `${kib * 2048} bytes`], `1 KiB = 1024 bytes, so ${kib} × 1024 = ${bytes} bytes.`);
+    }
+  ];
+
+  function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+  function shuffleArray(arr) {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function makeProc(subj, sub, q, ans, wrongs, why) {
+    const opts = [ans];
+    for (const w of wrongs) if (!opts.includes(w)) opts.push(w);
+    while (opts.length < 4) opts.push(`${randInt(1, 99)}`);
+    const shuffled = shuffleArray(opts.slice(0, 4));
+    return {
+      id: '__proc_' + Date.now() + '_' + randInt(10, 99),
+      isProc: true, subj, tag: 'proc', sub,
+      mcq: { q, opts: shuffled, ans: shuffled.indexOf(ans), why }
+    };
+  }
+
+  // === STATE & STORAGE ===
+  function defaultState() {
+    return {
+      v: 5,
+      dayKey: '',
+      activeDay: 0,      // Uncapped! Dec 1 = 0, Dec 14 = 13, Dec 15 = 14, Jan 1 = 31...
+      doneRound: 1,
+      dailyPace: 30,     // Manageable default new-concepts/day (adjustable 15..All)
+      extraNewToday: 0,  // Incremented by "+ Load 15 More"
+      todayQueueIds: [], // Stable locked list of concept IDs for today's manageable session
+      drillIds: null,    // Temporary drill subset (Weakest 10 / Past-Paper Traps)
+      drillLabel: '',
+      combo: 0,
+      bestCombo: 0,
+      repsToday: 0,
+      okToday: 0,
+      xpTotal: 0,
+      xpToday: 0,
+      dayStreak: 0,
+      bestDayStreak: 0,
+      lastStudiedKey: '',
+      activityLog: {},   // { "2026-12-01": 42, ... } — synced heatmap!
+      currentCardId: null,
+      addedSubs: {},     // { "Chem 0620|Ch 12: ...": "brand_new" }
+      pausedSubs: {},    // { "Bio 0610|Ch 1: ...": true } — archive/pause finished exams forever!
+      dayCompleted: {},
+      cards: {},         // { [id]: { su, fa, r, lr, s, d, m, u, dn, dd, t } } (dd = next dueDay index!)
+      customCards: [],
+      updatedAt: Date.now()
+    };
+  }
+
+  let state = defaultState();
+  let allCards = [];
+  let cardById = new Map();
+  let currentCard = null;
+  let currentMode = 'fc';
+  let revealed = false;
+  let cardShownAt = 0;
+  let mcqOrder = [0, 1, 2, 3];
+  let selectedPreset = 'brand_new';
+  let undoSnapshot = null;
+
+  function safeLoad() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('ut_v4_state');
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state = Object.assign(defaultState(), parsed);
+          state.cards = state.cards || {};
+          state.addedSubs = state.addedSubs || {};
+          state.pausedSubs = state.pausedSubs || {};
+          state.activityLog = state.activityLog || {};
+          state.dayCompleted = state.dayCompleted || {};
+          state.customCards = Array.isArray(state.customCards) ? state.customCards : [];
+          state.todayQueueIds = Array.isArray(state.todayQueueIds) ? state.todayQueueIds : [];
+        }
+      }
+    } catch (e) { console.warn('Load skipped:', e); }
+  }
+
+  function safeSave() {
+    state.updatedAt = Date.now();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); }
+    catch (e) { console.warn('Save failed:', e); }
+  }
+
+  function rebuildDeck() {
+    const map = new Map();
+    for (const c of (window.TRAINER_DECK || [])) map.set(c.id, c);
+    for (const c of (state.customCards || [])) map.set(c.id, c);
+    allCards = Array.from(map.values());
+    cardById = map;
+  }
+
+  // === PERPETUAL DATE & 8:30 AM / 1:00 AM ROLLOVER (NO FINALS CAP!) ===
+  function getCalendarDayIndex(dateObj) {
+    const start = new Date(START_DATE.y, START_DATE.m - 1, START_DATE.d);
+    const cur = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate());
+    return Math.max(0, Math.floor((cur - start) / 86400000)); // Uncapped forever!
+  }
+
+  function formatDateKey(dateObj) {
+    return `${dateObj.getFullYear()}-${String(dateObj.getMonth() + 1).padStart(2, '0')}-${String(dateObj.getDate()).padStart(2, '0')}`;
+  }
+
+  function formatShortDate(dateObj) {
+    return dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  }
+
+  function parseDateKey(key) {
+    const [y, m, d] = (key || '').split('-').map(Number);
+    return (y && m && d) ? new Date(y, m - 1, d) : new Date();
+  }
+
+  function resolveTodaySchedule() {
+    const now = new Date();
+    const mins = now.getHours() * 60 + now.getMinutes();
+    const yest = new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1);
+    const yestKey = formatDateKey(yest);
+    const hasProgress = Object.keys(state.cards).length > 0;
+    const prevDone = !!state.dayCompleted[yestKey] || !hasProgress;
+
+    let effectiveDate = now;
+    if (mins < 60) effectiveDate = yest;
+    else if (mins < 510) effectiveDate = prevDone ? now : yest;
+
+    const effKey = formatDateKey(effectiveDate);
+    const effIdx = getCalendarDayIndex(effectiveDate);
+
+    if (state.dayKey !== effKey) {
+      const prevIdx = state.activeDay || 0;
+      const daysElapsed = Math.max(1, effIdx - prevIdx);
+      state.dayKey = effKey;
+      state.activeDay = effIdx;
+      state.doneRound = 1;
+      state.repsToday = 0;
+      state.okToday = 0;
+      state.xpToday = 0;
+      state.extraNewToday = 0;
+      state.combo = 0;
+      state.currentCardId = null;
+      state.drillIds = null;
+      state.drillLabel = '';
+      state.todayQueueIds = [];
+
+      // Real multi-day FSRS decay: reopen cards whose dueDay <= today
+      for (const id of Object.keys(state.cards)) {
+        const cs = state.cards[id];
+        const due = typeof cs.dd === 'number' ? cs.dd : effIdx;
+        if (due <= effIdx) {
+          cs.dn = false;
+          cs.r = (cs.r || 0) + Math.min(12, daysElapsed * 3);
+        }
+      }
+      safeSave();
+    } else {
+      state.activeDay = effIdx;
+    }
+
+    ensureTodayQueue();
+  }
+
+  function chapterKey(card) {
+    return `${card.subj}|${card.ch || card.sub}`;
+  }
+
+  function isPaused(card) {
+    return !!state.pausedSubs[chapterKey(card)] || !!state.pausedSubs[`${card.subj}|ALL`];
+  }
+
+  function ensureCardState(card) {
+    if (!state.cards[card.id]) {
+      const presetKey = state.addedSubs[chapterKey(card)];
+      const p = presetKey ? PRESETS[presetKey] : null;
+      const init = card.init || {};
+      state.cards[card.id] = {
+        su: 0, fa: 0, r: 6,
+        lr: p ? p.lr : (init.lr ?? 2),
+        s:  p ? p.s  : (init.s  ?? 0.25),
+        d:  p ? p.d  : (init.d  ?? 0.45),
+        m:  p ? p.m  : (init.m  ?? 0.25),
+        u:  p ? p.u  : (init.u  ?? 0.70),
+        dn: false,
+        dd: state.activeDay,
+        t: 0
+      };
+    }
+    return state.cards[card.id];
+  }
+
+  // Build today's manageable queue: ALL due FSRS reviews + balanced daily new concepts (prioritizing traps & weak topics!)
+  function ensureTodayQueue(forceTopUp) {
+    if (state.todayQueueIds.length && !forceTopUp) return;
+
+    const existingSet = new Set(state.todayQueueIds);
+    const eligible = allCards.filter(c => {
+      if (isPaused(c)) return false;
+      if (state.addedSubs[chapterKey(c)]) return true;
+      return (c.day ?? 0) <= state.activeDay;
+    });
+
+    // 1) Due previously-seen cards (reviews always come first!)
+    const dueReviews = [];
+    const unseenBySubj = new Map();
+
+    for (const c of eligible) {
+      if (existingSet.has(c.id)) continue;
+      const cs = state.cards[c.id];
+      const seen = cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0);
+      if (seen) {
+        const due = typeof cs.dd === 'number' ? cs.dd : state.activeDay;
+        if (!cs.dn && due <= state.activeDay) dueReviews.push(c);
+      } else {
+        if (!unseenBySubj.has(c.subj)) unseenBySubj.set(c.subj, []);
+        unseenBySubj.get(c.subj).push(c);
+      }
+    }
+
+    // Add due reviews (up to 45 so revision never snowballs into overwhelm)
+    dueReviews.sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    for (const c of dueReviews.slice(0, 45)) {
+      if (!existingSet.has(c.id)) { state.todayQueueIds.push(c.id); existingSet.add(c.id); }
+    }
+
+    // 2) Interleave fresh unseen concepts across today's active subjects up to dailyPace + extraNewToday
+    const budget = (state.dailyPace || 30) + (state.extraNewToday || 0);
+    const alreadyNew = state.todayQueueIds.filter(id => {
+      const cs = state.cards[id];
+      return !cs || (cs.su === 0 && cs.fa === 0 && !cs.t);
+    }).length;
+    let remainingBudget = Math.max(0, budget - alreadyNew);
+
+    // Within each subject, prioritize: today's exact rollout day first -> TRAP cards -> earlier chapters
+    for (const [subj, list] of unseenBySubj.entries()) {
+      list.sort((a, b) => {
+        const aToday = (a.day === state.activeDay) ? 0 : 1;
+        const bToday = (b.day === state.activeDay) ? 0 : 1;
+        if (aToday !== bToday) return aToday - bToday;
+        const aTrap = a.trap ? 0 : 1;
+        const bTrap = b.trap ? 0 : 1;
+        if (aTrap !== bTrap) return aTrap - bTrap;
+        return (a.day ?? 0) - (b.day ?? 0);
+      });
+    }
+
+    // Round-robin pick across subjects so every active subject gets fair daily coverage!
+    const subjQueues = Array.from(unseenBySubj.values());
+    let added = 0;
+    while (remainingBudget > 0 && subjQueues.some(q => q.length > 0)) {
+      for (const q of subjQueues) {
+        if (remainingBudget <= 0) break;
+        if (q.length > 0) {
+          const pick = q.shift();
+          if (!existingSet.has(pick.id)) {
+            state.todayQueueIds.push(pick.id);
+            existingSet.add(pick.id);
+            remainingBudget--;
+            added++;
+          }
+        }
+      }
+    }
+    if (added > 0 || dueReviews.length > 0) safeSave();
+  }
+
+  function getActiveCards() {
+    if (Array.isArray(state.drillIds) && state.drillIds.length) {
+      return state.drillIds.map(id => cardById.get(id)).filter(Boolean);
+    }
+    ensureTodayQueue();
+    return state.todayQueueIds.map(id => cardById.get(id)).filter(c => c && !isPaused(c));
+  }
+
+  // === FSRS SCORE_AND_CHANCE ENGINE ===
+  function scoreCard(cs, round) {
+    const score = Math.max(0, Math.min(3,
+      (1 - cs.m) * 1.3 + (1 - cs.s) * 1.1 + cs.d * 0.6 + cs.u * 0.45 + (cs.fa * 0.35) - (cs.su * 0.22)
+    ));
+    const spacingMult = Math.pow(1.1, Math.min(20, cs.r || 0));
+    const chance = Math.max(0.05, score * spacingMult * (cs.lr === 1 ? 1.55 : cs.lr === 2 ? 1.15 : 0.85));
+
+    const roundTight = Math.max(0.55, 1 - (round - 1) * 0.16);
+    const minSu = 2.0 + (round - 1) * 1.2;
+    const isDone = cs.dn || (
+      cs.su >= minSu && (
+        chance < (0.36 * roundTight) ||
+        (cs.su > 4.8 && score < 1) ||
+        (cs.su / Math.max(score, 0.1) > (4.8 / roundTight)) ||
+        (cs.su / Math.max(chance, 0.05) > (2.8 / roundTight)) ||
+        (cs.su >= 4.2 && cs.lr >= 3 && cs.s >= 0.52)
+      )
+    );
+    return { score, chance, isDone };
+  }
+
+  function computeNextIntervalDays(cs) {
+    // Sweet-spot FSRS spacing intervals: 1d → 3d → 7d → 16d → 35d
+    if (cs.s < 0.35) return 1;
+    if (cs.s < 0.55) return 3;
+    if (cs.s < 0.72) return 7;
+    if (cs.s < 0.86) return 16;
+    return 35;
+  }
+
+  function previewRatingHint(card, rating) {
+    if (card.isProc) return rating >= 3 ? 'Done' : 'Retry';
+    const cur = ensureCardState(card);
+    const sim = Object.assign({}, cur, { dn: false });
+    const spacingBonus = 1 + Math.min(1.5, (sim.r || 0) / 3);
+    if (rating >= 3) {
+      sim.su = +(sim.su + spacingBonus * (rating === 4 ? 1.25 : 1)).toFixed(2);
+      sim.s  = +Math.min(0.99, sim.s + (rating === 4 ? 0.22 : 0.14) * (1 - sim.s * 0.4)).toFixed(3);
+      sim.m  = +Math.min(0.99, sim.m + (rating === 4 ? 0.20 : 0.12)).toFixed(3);
+      sim.d  = +Math.max(0.10, sim.d - (rating === 4 ? 0.08 : 0.04)).toFixed(3);
+    } else {
+      sim.fa = (sim.fa || 0) + 1;
+      sim.su = +Math.max(0, sim.su * (rating === 1 ? 0.35 : 0.7)).toFixed(2);
+      sim.s  = +Math.max(0.08, sim.s * (rating === 1 ? 0.5 : 0.78)).toFixed(3);
+      sim.m  = +Math.max(0.10, sim.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
+      sim.d  = +Math.min(0.95, sim.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
+    }
+    sim.lr = rating; sim.r = 0;
+    if (scoreCard(sim, state.doneRound).isDone) return `Lock +${computeNextIntervalDays(sim)}d`;
+    if (rating === 1) return 'Reset';
+    if (rating === 2) return 'Soon';
+    return rating === 4 ? 'Fast +' : '+Lock';
+  }
+
+  function recordDailyActivity(xpGain) {
+    state.xpTotal = (state.xpTotal || 0) + xpGain;
+    state.xpToday = (state.xpToday || 0) + xpGain;
+    state.activityLog[state.dayKey] = (state.activityLog[state.dayKey] || 0) + 1;
+
+    if (state.lastStudiedKey !== state.dayKey) {
+      const todayD = parseDateKey(state.dayKey);
+      const yestD = new Date(todayD.getFullYear(), todayD.getMonth(), todayD.getDate() - 1);
+      const yestKey = formatDateKey(yestD);
+      state.dayStreak = (state.lastStudiedKey === yestKey) ? (state.dayStreak || 0) + 1 : 1;
+      state.bestDayStreak = Math.max(state.bestDayStreak || 0, state.dayStreak);
+      state.lastStudiedKey = state.dayKey;
+    }
+  }
+
+  function saveUndoSnapshot(card) {
+    undoSnapshot = {
+      cardId: card.isProc ? null : card.id,
+      cardObj: card.isProc ? card : null,
+      mode: currentMode,
+      prevCardState: card.isProc ? null : JSON.parse(JSON.stringify(state.cards[card.id] || null)),
+      meta: {
+        combo: state.combo, bestCombo: state.bestCombo,
+        repsToday: state.repsToday, okToday: state.okToday,
+        xpTotal: state.xpTotal, xpToday: state.xpToday,
+        dayStreak: state.dayStreak, bestDayStreak: state.bestDayStreak,
+        lastStudiedKey: state.lastStudiedKey,
+        actToday: state.activityLog[state.dayKey] || 0,
+        currentCardId: state.currentCardId
+      }
+    };
+    document.getElementById('undoBtn').classList.remove('hidden');
+  }
+
+  function performUndo() {
+    if (!undoSnapshot) return;
+    const snap = undoSnapshot;
+    undoSnapshot = null;
+    if (snap.cardId) {
+      if (snap.prevCardState) state.cards[snap.cardId] = snap.prevCardState;
+      else delete state.cards[snap.cardId];
+    }
+    state.combo = snap.meta.combo;
+    state.bestCombo = snap.meta.bestCombo;
+    state.repsToday = snap.meta.repsToday;
+    state.okToday = snap.meta.okToday;
+    state.xpTotal = snap.meta.xpTotal;
+    state.xpToday = snap.meta.xpToday;
+    state.dayStreak = snap.meta.dayStreak;
+    state.bestDayStreak = snap.meta.bestDayStreak;
+    state.lastStudiedKey = snap.meta.lastStudiedKey;
+    state.activityLog[state.dayKey] = snap.meta.actToday;
+    state.currentCardId = snap.cardId;
+    safeSave();
+    document.getElementById('undoBtn').classList.add('hidden');
+    toast('Undone');
+    renderStudy(snap.cardId, snap.cardObj, snap.mode);
+  }
+
+  function applyRating(card, rating) {
+    saveUndoSnapshot(card);
+
+    // Silent 25s Easy latency gate (prevents overconfidence inflation)
+    const elapsedSec = (Date.now() - cardShownAt) / 1000;
+    if (rating === 4 && elapsedSec > 25) rating = 3;
+
+    if (card.isProc) {
+      state.repsToday++;
+      if (rating >= 3) { state.okToday++; state.combo++; state.bestCombo = Math.max(state.bestCombo, state.combo); recordDailyActivity(15); }
+      else { state.combo = 0; recordDailyActivity(3); }
+      safeSave();
+      return;
+    }
+
+    const cs = ensureCardState(card);
+    for (const c of getActiveCards()) {
+      if (c.id !== card.id && state.cards[c.id]) {
+        state.cards[c.id].r = (state.cards[c.id].r || 0) + 1;
+      }
+    }
+    const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
+    if (rating >= 3) {
+      cs.su = +(cs.su + spacingBonus * (rating === 4 ? 1.25 : 1)).toFixed(2);
+      cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.22 : 0.14) * (1 - cs.s * 0.4)).toFixed(3);
+      cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.20 : 0.12)).toFixed(3);
+      cs.d  = +Math.max(0.10, cs.d - (rating === 4 ? 0.08 : 0.04)).toFixed(3);
+      state.okToday++;
+      state.combo++;
+      state.bestCombo = Math.max(state.bestCombo, state.combo);
+    } else {
+      cs.fa = (cs.fa || 0) + 1;
+      cs.su = +Math.max(0, cs.su * (rating === 1 ? 0.35 : 0.7)).toFixed(2);
+      cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.5 : 0.78)).toFixed(3);
+      cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
+      cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
+      state.combo = 0;
+    }
+    cs.lr = rating;
+    cs.r = 0;
+    cs.t = Date.now();
+    const wasDone = cs.dn;
+    cs.dn = scoreCard(cs, state.doneRound).isDone;
+    if (cs.dn) cs.dd = state.activeDay + computeNextIntervalDays(cs);
+    else cs.dd = state.activeDay;
+
+    const xp = (!wasDone && cs.dn) ? 25 : (rating === 4 ? 15 : rating === 3 ? 10 : 3);
+    recordDailyActivity(xp);
+    state.repsToday++;
+    state.currentCardId = null;
+    safeSave();
+  }
+
+  function seededRand(seed) {
+    let t = (seed + 0x6D2B79F5) >>> 0;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  }
+
+  function pickNextCard() {
+    const active = getActiveCards();
+    const pending = active.filter(c => !scoreCard(ensureCardState(c), state.doneRound).isDone);
+    if (!pending.length) return null;
+
+    if (state.repsToday > 0 && state.repsToday % 8 === 0 && !state.drillIds) {
+      const gen = PROCEDURAL_GENS[Math.floor(seededRand(state.repsToday * 97 + state.activeDay) * PROCEDURAL_GENS.length)];
+      return gen();
+    }
+
+    const pool = pending.length > 1 && currentCard ? pending.filter(c => c.id !== currentCard.id) : pending;
+    const weights = pool.map(c => scoreCard(ensureCardState(c), state.doneRound).chance);
+    const total = weights.reduce((a, b) => a + b, 0);
+    let r = seededRand(state.repsToday * 31337 + state.activeDay * 101 + state.doneRound * 17) * total;
+    for (let i = 0; i < pool.length; i++) {
+      r -= weights[i];
+      if (r <= 0) return pool[i];
+    }
+    return pool[pool.length - 1];
+  }
+
+  // === CROSS-DEVICE SYNC (FSRS Memory + Mid-Session + Gamification + Heatmap!) ===
+  function toBase64Url(bytes) {
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  }
+  function fromBase64Url(str) {
+    const pad = str.length % 4 === 0 ? '' : '='.repeat(4 - (str.length % 4));
+    const bin = atob(str.replace(/-/g, '+').replace(/_/g, '/') + pad);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+
+  async function encodeSyncPayload() {
+    const compactCards = {};
+    for (const [id, cs] of Object.entries(state.cards)) {
+      if (cs.su > 0 || cs.fa > 0 || cs.dn || cs.t > 0) {
+        compactCards[id] = [cs.su, cs.fa, cs.r, cs.lr, cs.s, cs.d, cs.m, cs.u, cs.dn ? 1 : 0, cs.dd ?? state.activeDay, cs.t || 0];
+      }
+    }
+    // Keep last 60 days of activity heatmap so URL stays super compact
+    const recentAct = {};
+    const keys = Object.keys(state.activityLog || {}).sort().slice(-60);
+    for (const k of keys) recentAct[k] = state.activityLog[k];
+
+    const payload = {
+      v: 5, dk: state.dayKey, ad: state.activeDay, dr: state.doneRound,
+      dp: state.dailyPace, en: state.extraNewToday, tq: state.todayQueueIds,
+      co: state.combo, bc: state.bestCombo, rt: state.repsToday, ot: state.okToday,
+      xp: state.xpTotal, xt: state.xpToday, ds: state.dayStreak, bds: state.bestDayStreak,
+      ls: state.lastStudiedKey, al: recentAct, cc: state.currentCardId,
+      as: state.addedSubs, ps: state.pausedSubs, dc: state.dayCompleted,
+      c: compactCards, u: Date.now()
+    };
+    const rawBytes = new TextEncoder().encode(JSON.stringify(payload));
+    if (typeof CompressionStream !== 'undefined') {
+      try {
+        const cs = new CompressionStream('deflate-raw');
+        const writer = cs.writable.getWriter();
+        writer.write(rawBytes); writer.close();
+        const buf = await new Response(cs.readable).arrayBuffer();
+        return 'UT2.' + toBase64Url(new Uint8Array(buf));
+      } catch {}
+    }
+    return 'UT1.' + toBase64Url(rawBytes);
+  }
+
+  async function decodeSyncPayload(token) {
+    if (!token) return null;
+    const isComp = token.startsWith('UT2.');
+    const isRaw = token.startsWith('UT1.');
+    if (!isComp && !isRaw) return null;
+    const bytes = fromBase64Url(token.slice(4));
+    let jsonStr;
+    if (isComp) {
+      if (typeof DecompressionStream === 'undefined') throw new Error('No DecompressionStream');
+      const ds = new DecompressionStream('deflate-raw');
+      const writer = ds.writable.getWriter();
+      writer.write(bytes); writer.close();
+      const buf = await new Response(ds.readable).arrayBuffer();
+      jsonStr = new TextDecoder().decode(buf);
+    } else {
+      jsonStr = new TextDecoder().decode(bytes);
+    }
+    return JSON.parse(jsonStr);
+  }
+
+  async function checkIncomingSyncUrl() {
+    let token = '';
+    const hash = location.hash || '';
+    const q = new URLSearchParams(location.search);
+    if (hash.includes('sync=')) token = decodeURIComponent(hash.split('sync=')[1].split('&')[0]);
+    else if (q.has('sync')) token = q.get('sync');
+    if (!token) return false;
+
+    try {
+      const p = await decodeSyncPayload(token);
+      if (!p || !p.c) return false;
+      for (const [id, arr] of Object.entries(p.c)) {
+        const incoming = {
+          su: arr[0], fa: arr[1], r: arr[2], lr: arr[3],
+          s: arr[4], d: arr[5], m: arr[6], u: arr[7], dn: !!arr[8],
+          dd: arr.length >= 11 ? arr[9] : (p.ad ?? state.activeDay),
+          t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now())
+        };
+        const cur = state.cards[id];
+        if (!cur || incoming.t >= (cur.t || 0)) state.cards[id] = incoming;
+      }
+      if (p.dk) state.dayKey = p.dk;
+      if (typeof p.ad === 'number') state.activeDay = p.ad;
+      if (typeof p.dr === 'number') state.doneRound = p.dr;
+      if (typeof p.dp === 'number') state.dailyPace = p.dp;
+      if (typeof p.en === 'number') state.extraNewToday = p.en;
+      if (Array.isArray(p.tq) && p.tq.length) state.todayQueueIds = p.tq;
+      if (typeof p.co === 'number') state.combo = p.co;
+      if (typeof p.bc === 'number') state.bestCombo = Math.max(state.bestCombo || 0, p.bc);
+      if (typeof p.rt === 'number') state.repsToday = Math.max(state.repsToday || 0, p.rt);
+      if (typeof p.ot === 'number') state.okToday = Math.max(state.okToday || 0, p.ot);
+      if (typeof p.xp === 'number') state.xpTotal = Math.max(state.xpTotal || 0, p.xp);
+      if (typeof p.xt === 'number') state.xpToday = Math.max(state.xpToday || 0, p.xt);
+      if (typeof p.ds === 'number') state.dayStreak = Math.max(state.dayStreak || 0, p.ds);
+      if (typeof p.bds === 'number') state.bestDayStreak = Math.max(state.bestDayStreak || 0, p.bds);
+      if (p.ls) state.lastStudiedKey = p.ls;
+      if (p.al) {
+        for (const [k, v] of Object.entries(p.al)) {
+          state.activityLog[k] = Math.max(state.activityLog[k] || 0, v);
+        }
+      }
+      if (p.cc) state.currentCardId = p.cc;
+      if (p.as) state.addedSubs = Object.assign({}, state.addedSubs, p.as);
+      if (p.ps) state.pausedSubs = Object.assign({}, state.pausedSubs, p.ps);
+      if (p.dc) state.dayCompleted = Object.assign({}, state.dayCompleted, p.dc);
+
+      safeSave();
+      try { history.replaceState(null, '', location.pathname + (q.has('sync') ? '' : location.search)); } catch {}
+      toast('Synced & saved to this browser!');
+      return true;
+    } catch (e) {
+      console.error('Sync decode failed:', e);
+      toast('Sync link could not be read.');
+      return false;
+    }
+  }
+
+  async function buildShareUrl() {
+    const token = await encodeSyncPayload();
+    const base = location.origin === 'null' ? location.href.split('#')[0].split('?')[0] : `${location.origin}${location.pathname}`;
+    return `${base}#sync=${token}`;
+  }
+
+  async function shareSyncLink(useNativeShare) {
+    const url = await buildShareUrl();
+    const out = document.getElementById('syncLinkOut');
+    if (out) out.value = url;
+    if (useNativeShare && navigator.share) {
+      try { await navigator.share({ title: 'Ultimate Trainer Sync', url }); toast('Sync link shared!'); return; }
+      catch (e) { if (e.name === 'AbortError') return; }
+    }
+    try { await navigator.clipboard.writeText(url); toast('Sync link copied!'); }
+    catch { if (out) { out.focus(); out.select(); } toast('Link ready in box — tap Copy'); }
+  }
+
+  // === RANK HELPER ===
+  function getRankInfo(xp) {
+    let lvl = 1, name = RANKS[0][1], curFloor = 0, nextReq = RANKS[1][0];
+    for (let i = 0; i < RANKS.length; i++) {
+      if (xp >= RANKS[i][0]) {
+        lvl = i + 1; name = RANKS[i][1]; curFloor = RANKS[i][0];
+        nextReq = RANKS[i + 1] ? RANKS[i + 1][0] : RANKS[i][0] + 5000;
+      }
+    }
+    const pct = Math.min(100, Math.round(((xp - curFloor) / Math.max(1, nextReq - curFloor)) * 100));
+    return { lvl, name, pct };
+  }
+
+  // === UI RENDERING ===
+  const views = {
+    start: document.getElementById('startView'),
+    study: document.getElementById('studyView'),
+    done:  document.getElementById('doneView')
+  };
+
+  function showView(name) {
+    for (const [k, el] of Object.entries(views)) el.classList.toggle('hidden', k !== name);
+  }
+
+  function renderStart() {
+    const dObj = parseDateKey(state.dayKey);
+    const pill = document.getElementById('startDayPill');
+    pill.innerHTML = `<b>Day ${state.activeDay + 1}</b> · ${formatShortDate(dObj)}${state.dayStreak ? ` · 🔥 ${state.dayStreak}d` : ''}`;
+    document.getElementById('startBtn').textContent = state.repsToday > 0 ? 'Continue' : 'Start';
+    showView('start');
+  }
+
+  function renderMedia(mediaKey) {
+    const wrap = document.getElementById('cardMediaWrap');
+    const cardEl = document.getElementById('cardEl');
+    wrap.innerHTML = '';
+    if (!mediaKey || !MEDIA_META[mediaKey]) {
+      wrap.classList.add('hidden');
+      cardEl.classList.remove('has-media');
+      return;
+    }
+    const m = MEDIA_META[mediaKey];
+    const box = document.createElement('div');
+    box.className = 'media-box';
+
+    if (m.src) {
+      const img = document.createElement('img');
+      img.src = m.src;
+      img.alt = m.cap || 'Diagram';
+      box.appendChild(img);
+    } else if (m.svg) {
+      box.innerHTML = m.svg;
+    }
+    if (m.cap) {
+      const cap = document.createElement('div');
+      cap.className = 'media-cap';
+      cap.textContent = m.cap + ' · tap to zoom';
+      box.appendChild(cap);
+    }
+    box.onclick = () => openLightbox(box.innerHTML);
+    wrap.appendChild(box);
+    wrap.classList.remove('hidden');
+    cardEl.classList.add('has-media');
+  }
+
+  function renderStudy(resumeId, forceCardObj, forceMode) {
+    const active = getActiveCards();
+    const doneCount = active.filter(c => scoreCard(ensureCardState(c), state.doneRound).isDone).length;
+    const total = active.length;
+
+    const dObj = parseDateKey(state.dayKey);
+    document.getElementById('hudDay').textContent = state.drillLabel || `Day ${state.activeDay + 1} · ${formatShortDate(dObj)}`;
+    document.getElementById('hudDone').textContent = `${doneCount} / ${total}`;
+    document.getElementById('hudStreak').textContent = `🔥 ${state.dayStreak || 0}d`;
+    document.getElementById('hudCombo').textContent = `×${state.combo || 0}`;
+    document.getElementById('hudRound').textContent = `R${state.doneRound}`;
+    document.getElementById('progressFill').style.width = total ? `${Math.round((doneCount / total) * 100)}%` : '0%';
+
+    if (!forceCardObj && doneCount >= total) { renderDone(); return; }
+
+    if (forceCardObj) currentCard = forceCardObj;
+    else if (resumeId) {
+      const found = active.find(c => c.id === resumeId && !scoreCard(ensureCardState(c), state.doneRound).isDone);
+      currentCard = found || pickNextCard();
+    } else {
+      currentCard = pickNextCard();
+    }
+    if (!currentCard) { renderDone(); return; }
+
+    if (!currentCard.isProc) { state.currentCardId = currentCard.id; safeSave(); }
+
+    const cs = currentCard.isProc ? { su: 0, fa: 0 } : ensureCardState(currentCard);
+    if (forceMode) currentMode = forceMode;
+    else if (currentCard.isProc || !currentCard.fc) currentMode = 'mcq';
+    else if (!currentCard.mcq) currentMode = 'fc';
+    else currentMode = ((state.repsToday + Math.floor(cs.su)) % 2 === 0) ? 'mcq' : 'fc';
+
+    revealed = false;
+    cardShownAt = Date.now();
+
+    const cardEl = document.getElementById('cardEl');
+    cardEl.classList.remove('flash-ok', 'flash-bad', 'is-revealed');
+
+    const subjEl = document.getElementById('cardSubj');
+    subjEl.className = 'subj-tag ' + (currentCard.tag || '');
+    subjEl.textContent = `${currentCard.subj} · ${currentCard.sub}`;
+    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
+
+    const sfEl = document.getElementById('cardSF');
+    sfEl.innerHTML = currentCard.isProc
+      ? `<span style="color:var(--orange)">Calc</span>`
+      : `<span class="ok">✓ ${cs.su.toFixed(1).replace(/\.0$/, '')}</span><span class="no">✗ ${cs.fa}</span>`;
+
+    document.getElementById('cardPrompt').innerHTML = currentMode === 'mcq' ? currentCard.mcq.q : currentCard.fc.q;
+    renderMedia(currentCard.media);
+
+    const mcqWrap = document.getElementById('mcqWrap');
+    const ansWrap = document.getElementById('answerWrap');
+    const ansEl = document.getElementById('cardAnswer');
+    const whyEl = document.getElementById('cardWhy');
+    const dock = document.getElementById('controlsWrap');
+
+    ansWrap.classList.add('hidden');
+    ansEl.classList.remove('hidden');
+    whyEl.classList.add('hidden');
+    mcqWrap.innerHTML = '';
+    dock.innerHTML = '';
+    dock.className = 'dock';
+
+    if (currentMode === 'mcq') {
+      mcqWrap.classList.remove('hidden');
+      const opts = currentCard.mcq.opts;
+      mcqOrder = shuffleArray(opts.map((_, i) => i));
+      mcqOrder.forEach((origIdx, pos) => {
+        const btn = document.createElement('button');
+        btn.className = 'opt-btn';
+        btn.dataset.pos = pos;
+        btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span>${opts[origIdx]}</span>`;
+        btn.onclick = () => handleMcqPick(pos);
+        mcqWrap.appendChild(btn);
+      });
+      // Keep bottom dock height rock-steady even before MCQ pick!
+      dock.innerHTML = `<div class="dock-placeholder">Pick 1–4 or tap an option</div>`;
+    } else {
+      mcqWrap.classList.add('hidden');
+      const revBtn = document.createElement('button');
+      revBtn.className = 'tactile-primary btn-primary';
+      revBtn.id = 'revealBtn';
+      revBtn.textContent = 'Show Answer';
+      revBtn.onclick = revealFlashcard;
+      dock.appendChild(revBtn);
+    }
+
+    showView('study');
+  }
+
+  function revealFlashcard() {
+    if (revealed || currentMode !== 'fc') return;
+    revealed = true;
+    document.getElementById('cardEl').classList.add('is-revealed');
+    document.getElementById('cardAnswer').innerHTML = currentCard.fc.a;
+    document.getElementById('cardAnswer').classList.remove('hidden');
+    const whyEl = document.getElementById('cardWhy');
+    if (currentCard.fc.why) {
+      whyEl.innerHTML = `<b>Note:</b> ${currentCard.fc.why}`;
+      whyEl.classList.remove('hidden');
+    } else {
+      whyEl.classList.add('hidden');
+    }
+    document.getElementById('answerWrap').classList.remove('hidden');
+
+    const h1 = previewRatingHint(currentCard, 1);
+    const h2 = previewRatingHint(currentCard, 2);
+    const h3 = previewRatingHint(currentCard, 3);
+    const h4 = previewRatingHint(currentCard, 4);
+
+    const dock = document.getElementById('controlsWrap');
+    dock.className = 'dock rate-grid';
+    dock.innerHTML = `
+      <button class="rate-btn r1" data-r="1">Again<span class="r-sub">${h1}</span></button>
+      <button class="rate-btn r2" data-r="2">Hard<span class="r-sub">${h2}</span></button>
+      <button class="rate-btn r3" data-r="3">Good<span class="r-sub">${h3}</span></button>
+      <button class="rate-btn r4" data-r="4">Easy<span class="r-sub">${h4}</span></button>
+    `;
+    dock.querySelectorAll('.rate-btn').forEach(b => {
+      b.onclick = () => {
+        applyRating(currentCard, Number(b.dataset.r));
+        renderStudy();
+      };
+    });
+  }
+
+  function handleMcqPick(pos) {
+    if (revealed || currentMode !== 'mcq') return;
+    revealed = true;
+    const pickedOrig = mcqOrder[pos];
+    const correctOrig = currentCard.mcq.ans;
+    const isCorrect = pickedOrig === correctOrig;
+
+    document.querySelectorAll('#mcqWrap .opt-btn').forEach((b, i) => {
+      b.disabled = true;
+      if (mcqOrder[i] === correctOrig) b.classList.add('correct');
+      else if (i === pos && !isCorrect) b.classList.add('wrong');
+    });
+
+    const cardEl = document.getElementById('cardEl');
+    cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
+
+    const whyEl = document.getElementById('cardWhy');
+    if (currentCard.mcq.why) {
+      whyEl.innerHTML = `<b>${isCorrect ? 'Why:' : 'Trap:'}</b> ${currentCard.mcq.why}`;
+      whyEl.classList.remove('hidden');
+      document.getElementById('answerWrap').classList.remove('hidden');
+      document.getElementById('cardAnswer').classList.add('hidden');
+    }
+
+    applyRating(currentCard, isCorrect ? 3 : 1);
+
+    const dock = document.getElementById('controlsWrap');
+    dock.className = 'dock';
+    const nextBtn = document.createElement('button');
+    nextBtn.className = 'tactile-primary btn-primary';
+    nextBtn.id = 'nextBtn';
+    nextBtn.textContent = 'Next';
+    nextBtn.onclick = () => renderStudy();
+    dock.innerHTML = '';
+    dock.appendChild(nextBtn);
+  }
+
+  function renderDone() {
+    if (!state.drillIds) {
+      if (!state.dayCompleted[state.dayKey]) {
+        state.dayCompleted[state.dayKey] = true;
+        recordDailyActivity(50); // Round completion bonus XP
+      }
+      safeSave();
+    }
+    const acc = state.repsToday ? Math.round((state.okToday / state.repsToday) * 100) : 100;
+    const rank = getRankInfo(state.xpTotal || 0);
+    document.getElementById('doneTitle').textContent = state.drillLabel
+      ? `${state.drillLabel} Complete`
+      : `Day ${state.activeDay + 1} · Round ${state.doneRound} Locked`;
+    document.getElementById('doneSub').textContent = 'All active cards hit target lock.';
+    document.getElementById('dsReps').textContent = state.repsToday;
+    document.getElementById('dsAcc').textContent = `${acc}%`;
+    document.getElementById('dsXP').textContent = `+${state.xpToday || 0}`;
+    document.getElementById('dsLvl').textContent = `Lv ${rank.lvl}`;
+    showView('done');
+  }
+
+  // === MENU TABS ===
+  function openMenu(tabName) {
+    document.getElementById('menuBackdrop').classList.remove('hidden');
+    switchTab(tabName || 'sync');
+  }
+  function closeMenu() { document.getElementById('menuBackdrop').classList.add('hidden'); }
+
+  function switchTab(name) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
+    ['sync', 'topics', 'progress', 'plan', 'data'].forEach(id => {
+      document.getElementById('tab-' + id).classList.toggle('hidden', id !== name);
+    });
+    if (name === 'topics') renderTopicsPanel();
+    if (name === 'progress') renderProgressPanel();
+    if (name === 'plan') renderScheduleList();
+    if (name === 'data') {
+      const traps = allCards.filter(c => c.trap).length;
+      document.getElementById('deckStatsNote').textContent =
+        `Full Bank: ${allCards.length} atomic concepts (${traps} past-paper traps · ${(state.customCards || []).length} imported).`;
+    }
+  }
+
+  function renderTopicsPanel() {
+    document.querySelectorAll('.pace-pill').forEach(p => {
+      p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 30));
+    });
+    const q = (document.getElementById('subtopicSearch').value || '').trim().toLowerCase();
+    const groups = new Map();
+    for (const c of allCards) {
+      const key = chapterKey(c);
+      if (!groups.has(key)) groups.set(key, { subj: c.subj, ch: c.ch || c.sub, count: 0, locked: 0 });
+      const g = groups.get(key);
+      g.count++;
+      if (state.cards[c.id] && state.cards[c.id].dn) g.locked++;
+    }
+    const list = document.getElementById('subtopicList');
+    list.innerHTML = '';
+    for (const [key, g] of groups.entries()) {
+      const text = `${g.subj} ${g.ch}`.toLowerCase();
+      if (q && !text.includes(q)) continue;
+      const paused = !!state.pausedSubs[key];
+      const added = !!state.addedSubs[key];
+      const row = document.createElement('div');
+      row.className = 'sub-row';
+      row.innerHTML = `<span style="min-width:0;overflow:hidden;text-overflow:ellipsis;">${g.subj} · <b>${g.ch}</b> <small style="color:var(--muted)">(${g.locked}/${g.count})</small></span>`;
+
+      const actions = document.createElement('div');
+      actions.className = 'sub-actions';
+
+      const addBtn = document.createElement('button');
+      addBtn.className = 'mini-btn';
+      addBtn.textContent = added ? 'Active' : '+ Today';
+      if (added) addBtn.style.background = 'var(--green)';
+      addBtn.onclick = () => {
+        delete state.pausedSubs[key];
+        state.addedSubs[key] = selectedPreset;
+        const p = PRESETS[selectedPreset];
+        const qSet = new Set(state.todayQueueIds);
+        for (const c of allCards) {
+          if (chapterKey(c) === key) {
+            const cs = ensureCardState(c);
+            cs.m = p.m; cs.s = p.s; cs.d = p.d; cs.u = p.u; cs.lr = p.lr; cs.dn = false; cs.dd = state.activeDay;
+            if (!qSet.has(c.id)) { state.todayQueueIds.push(c.id); qSet.add(c.id); }
+          }
+        }
+        state.drillIds = null; state.drillLabel = '';
+        safeSave();
+        toast(`Loaded ${g.ch} into today!`);
+        renderTopicsPanel();
+      };
+
+      const pauseBtn = document.createElement('button');
+      pauseBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
+      pauseBtn.textContent = paused ? 'Paused' : 'Pause';
+      pauseBtn.onclick = () => {
+        if (paused) delete state.pausedSubs[key];
+        else state.pausedSubs[key] = true;
+        safeSave();
+        renderTopicsPanel();
+      };
+
+      actions.appendChild(addBtn);
+      actions.appendChild(pauseBtn);
+      row.appendChild(actions);
+      list.appendChild(row);
+    }
+  }
+
+  function renderProgressPanel() {
+    const rank = getRankInfo(state.xpTotal || 0);
+    document.getElementById('xpRankLabel').textContent = `Level ${rank.lvl} · ${rank.name}`;
+    document.getElementById('xpTotalLabel').textContent = `${state.xpTotal || 0} XP`;
+    document.getElementById('xpFill').style.width = `${rank.pct}%`;
+    document.getElementById('progDayStreak').textContent = `🔥 ${state.dayStreak || 0}d`;
+    document.getElementById('progBestStreak').textContent = `Best ${state.bestDayStreak || 0}d`;
+
+    // 28-day activity heatmap (2 rows × 14 cols)
+    const hm = document.getElementById('heatmapGrid');
+    const base = parseDateKey(state.dayKey);
+    const cells = [];
+    for (let i = 27; i >= 0; i--) {
+      const d = new Date(base.getFullYear(), base.getMonth(), base.getDate() - i);
+      const k = formatDateKey(d);
+      const n = (state.activityLog || {})[k] || 0;
+      const lvl = n === 0 ? '' : n < 15 ? 'l1' : n < 40 ? 'l2' : n < 80 ? 'l3' : 'l4';
+      cells.push(`<div class="hm-cell ${lvl}" title="${formatShortDate(d)}: ${n} reps"></div>`);
+    }
+    hm.innerHTML = cells.join('');
+
+    // Full-syllabus mastery per subject across all 1,879 concepts
+    const bySubj = new Map();
+    for (const c of allCards) {
+      if (!bySubj.has(c.subj)) bySubj.set(c.subj, { total: 0, locked: 0, seen: 0 });
+      const b = bySubj.get(c.subj);
+      b.total++;
+      const cs = state.cards[c.id];
+      if (cs && cs.dn) b.locked++;
+      else if (cs && (cs.su > 0 || cs.fa > 0)) b.seen++;
+    }
+    document.getElementById('masteryList').innerHTML = Array.from(bySubj.entries()).map(([subj, b]) => {
+      const pDone = Math.round((b.locked / b.total) * 100);
+      const pLearn = Math.round((b.seen / b.total) * 100);
+      return `<div class="mastery-row">
+        <div class="mastery-head"><span>${subj}</span><span style="color:var(--muted)">${b.locked} / ${b.total} mastered (${pDone}%)</span></div>
+        <div class="mastery-bar"><div class="mb-done" style="width:${pDone}%"></div><div class="mb-learn" style="width:${pLearn}%"></div></div>
+      </div>`;
+    }).join('');
+  }
+
+  function renderScheduleList() {
+    document.getElementById('scheduleList').innerHTML = SCHEDULE_DAYS.map(s => {
+      const isToday = (s.day === state.activeDay) || (s.day === 14 && state.activeDay >= 14);
+      return `<div class="sched-row ${isToday ? 'today' : ''}">
+        <b>${s.day < 14 ? `Day ${s.day + 1} (${s.date})` : 'Day 15+ (Perpetual Mode)'}${isToday ? ' · ACTIVE' : ''}</b><br/>
+        <span style="color:var(--muted)">${s.label}</span>
+      </div>`;
+    }).join('');
+  }
+
+  // === IMPORT CARD_BANK JSONS ===
+  function normalizeExternalCard(raw) {
+    if (!raw || !raw.id) return null;
+    const sc = String(raw.subject || '');
+    const subj = sc.includes('0470') ? 'History 0470'
+      : sc.includes('0508') || sc.includes('0544') ? 'Arabic 0544'
+      : sc.includes('0500') ? 'English 0500'
+      : sc.includes('0620') ? 'Chem 0620'
+      : sc.includes('0625') ? 'Phys 0625'
+      : sc.includes('0478') ? 'CS 0478'
+      : sc.includes('0610') ? 'Bio 0610' : (raw.subjectName || sc || 'Imported');
+    const tag = sc.includes('0470') ? 'hist' : sc.includes('0508') ? 'arab' : sc.includes('0500') ? 'eng'
+      : sc.includes('0620') ? 'chem' : sc.includes('0625') ? 'phys' : sc.includes('0478') ? 'cs' : 'bio';
+    return {
+      id: raw.id, subj, tag,
+      ch: `Imported · ${raw.subtopic || raw.chapter || 'General'}`,
+      sub: String(raw.subtopic || raw.chapter || 'General'),
+      trap: !!raw.trap,
+      day: state.activeDay,
+      fc: raw.type === 'flashcard' ? { q: raw.prompt, a: raw.answer, why: raw.why || '' } : null,
+      mcq: raw.type === 'multiple-choice' ? { q: raw.prompt, opts: raw.options || [], ans: Number(raw.answer) || 0, why: raw.why || '' } : null
+    };
+  }
+
+  // === LIGHTBOX & TOAST ===
+  function openLightbox(html) {
+    document.getElementById('lightbox-inner').innerHTML = html;
+    document.getElementById('lightbox').classList.remove('hidden');
+  }
+  function closeLightbox() { document.getElementById('lightbox').classList.add('hidden'); }
+
+  let toastTimer = null;
+  function toast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
+  }
+
+  // === EVENT WIRING ===
+  document.getElementById('startBtn').onclick = () => renderStudy(state.currentCardId);
+  document.getElementById('homeBtn').onclick = () => renderStart();
+  document.getElementById('menuBtn').onclick = () => openMenu('sync');
+  document.getElementById('quickShareBtn').onclick = () => shareSyncLink(true);
+  document.getElementById('closeMenuBtn').onclick = closeMenu;
+  document.getElementById('menuBackdrop').onclick = (e) => { if (e.target.id === 'menuBackdrop') closeMenu(); };
+  document.getElementById('lightbox').onclick = closeLightbox;
+  document.getElementById('undoBtn').onclick = performUndo;
+
+  document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.tab));
+  document.querySelectorAll('.preset-btn').forEach(b => {
+    b.onclick = () => {
+      selectedPreset = b.dataset.preset;
+      document.querySelectorAll('.preset-btn').forEach(x => x.classList.toggle('selected', x === b));
+    };
+  });
+  document.querySelectorAll('.pace-pill').forEach(p => {
+    p.onclick = () => {
+      state.dailyPace = Number(p.dataset.pace);
+      ensureTodayQueue(true);
+      safeSave();
+      renderTopicsPanel();
+      toast(`Daily pace set to ${state.dailyPace > 999 ? 'All Due' : state.dailyPace + '/day'}`);
+    };
+  });
+  document.getElementById('subtopicSearch').oninput = renderTopicsPanel;
+  document.getElementById('shareLinkBtn').onclick = () => shareSyncLink(true);
+  document.getElementById('copyLinkBtn').onclick = () => shareSyncLink(false);
+
+  document.getElementById('exportJsonBtn').onclick = () => {
+    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `ultimate-trainer-backup-${state.dayKey || 'export'}.json`;
+    a.click();
+    toast('Backup downloaded');
+  };
+  document.getElementById('importBackupBtn').onclick = () => document.getElementById('backupFileInput').click();
+  document.getElementById('backupFileInput').onchange = async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try {
+      state = Object.assign(defaultState(), JSON.parse(await file.text()));
+      safeSave(); rebuildDeck(); renderStart(); closeMenu();
+      toast('Backup restored');
+    } catch { toast('Invalid backup JSON'); }
+    e.target.value = '';
+  };
+
+  document.getElementById('importCardsBtn').onclick = () => document.getElementById('cardsFileInput').click();
+  document.getElementById('cardsFileInput').onchange = async (e) => {
+    const files = Array.from(e.target.files || []);
+    if (!files.length) return;
+    const merged = new Map((state.customCards || []).map(c => [c.id, c]));
+    let added = 0;
+    for (const f of files) {
+      try {
+        const data = JSON.parse(await f.text());
+        const arr = Array.isArray(data) ? data : (data.cards || []);
+        for (const raw of arr) {
+          const norm = normalizeExternalCard(raw);
+          if (!norm) continue;
+          const prev = merged.get(norm.id);
+          if (prev) { if (norm.fc) prev.fc = norm.fc; if (norm.mcq) prev.mcq = norm.mcq; }
+          else { merged.set(norm.id, norm); added++; }
+        }
+      } catch {}
+    }
+    state.customCards = Array.from(merged.values());
+    safeSave(); rebuildDeck(); ensureTodayQueue(true);
+    toast(`Imported ${added} concepts`);
+    e.target.value = '';
+  };
+
+  document.getElementById('resetTodayBtn').onclick = () => {
+    if (!confirm('Reset all local progress on this device?')) return;
+    localStorage.removeItem(STORAGE_KEY);
+    state = defaultState();
+    undoSnapshot = null;
+    rebuildDeck();
+    resolveTodaySchedule();
+    closeMenu();
+    renderStart();
+    toast('Progress reset');
+  };
+
+  // Done Screen Actions
+  document.getElementById('loadMoreBtn').onclick = () => {
+    state.drillIds = null; state.drillLabel = '';
+    state.extraNewToday = (state.extraNewToday || 0) + 15;
+    ensureTodayQueue(true);
+    safeSave();
+    renderStudy();
+  };
+  document.getElementById('nextRoundBtn').onclick = () => {
+    state.drillIds = null; state.drillLabel = '';
+    state.doneRound++;
+    for (const c of getActiveCards()) ensureCardState(c).dn = false;
+    safeSave();
+    renderStudy();
+  };
+  document.getElementById('trapReviewBtn').onclick = () => {
+    const traps = allCards.filter(c => c.trap && !isPaused(c) && (c.day ?? 0) <= state.activeDay);
+    if (!traps.length) { toast('No traps due yet'); return; }
+    traps.sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    state.drillIds = traps.slice(0, 15).map(c => c.id);
+    state.drillLabel = 'Past-Paper Traps';
+    for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
+    safeSave();
+    renderStudy();
+  };
+  document.getElementById('weakReviewBtn').onclick = () => {
+    const active = getActiveCards();
+    const ranked = active.slice().sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    state.drillIds = ranked.slice(0, 10).map(c => c.id);
+    state.drillLabel = 'Weakest 10';
+    for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
+    safeSave();
+    renderStudy();
+  };
+  document.getElementById('doneShareBtn').onclick = () => shareSyncLink(true);
+  document.getElementById('doneStopBtn').onclick = () => { state.drillIds = null; state.drillLabel = ''; safeSave(); renderStart(); };
+
+  // === KEYBOARD SHORTCUTS ===
+  document.addEventListener('keydown', (e) => {
+    const tag = (e.target && e.target.tagName) || '';
+    if (tag === 'INPUT' || tag === 'TEXTAREA') {
+      if (e.key === 'Escape') closeMenu();
+      return;
+    }
+    if (!document.getElementById('lightbox').classList.contains('hidden')) {
+      if (e.key === 'Escape' || e.key === ' ') { e.preventDefault(); closeLightbox(); }
+      return;
+    }
+    if (!document.getElementById('menuBackdrop').classList.contains('hidden')) {
+      if (e.key === 'Escape') closeMenu();
+      return;
+    }
+    const k = e.key.toLowerCase();
+    if (k === 'm') { e.preventDefault(); openMenu('sync'); return; }
+    if (k === 'z' && undoSnapshot && !views.study.classList.contains('hidden')) {
+      e.preventDefault(); performUndo(); return;
+    }
+    if (!views.start.classList.contains('hidden')) {
+      if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); renderStudy(state.currentCardId); }
+      return;
+    }
+    if (!views.study.classList.contains('hidden')) {
+      if (currentMode === 'fc') {
+        if (!revealed && (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowUp' || k === 'w')) {
+          e.preventDefault(); revealFlashcard();
+        } else if (revealed) {
+          const map = { '1': 1, 'a': 1, 'arrowleft': 1, '2': 2, 's': 2, 'arrowdown': 2, '3': 3, 'd': 3, 'arrowright': 3, '4': 4, 'f': 4 };
+          if (map[k]) { e.preventDefault(); applyRating(currentCard, map[k]); renderStudy(); }
+        }
+      } else if (currentMode === 'mcq') {
+        if (!revealed) {
+          const map = { '1': 0, 'a': 0, '2': 1, 'b': 1, '3': 2, 'c': 2, '4': 3, 'd': 3 };
+          if (map[k] !== undefined && map[k] < mcqOrder.length) { e.preventDefault(); handleMcqPick(map[k]); }
+        } else if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') {
+          e.preventDefault(); renderStudy();
+        }
+      }
+    }
+  });
+
+  // === BOOT ===
+  (async function boot() {
+    safeLoad();
+    rebuildDeck();
+    const synced = await checkIncomingSyncUrl();
+    resolveTodaySchedule();
+    if (synced && state.currentCardId) renderStudy(state.currentCardId);
+    else renderStart();
+  })();
+})();
