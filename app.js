@@ -1204,7 +1204,8 @@
     const subjEl = document.getElementById('cardSubj');
     subjEl.className = 'subj-tag ' + (currentCard.tag || '');
     subjEl.textContent = `${currentCard.subj} · ${currentCard.sub}`;
-    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
+    // Never show TRAP tag before answering (avoids giving an exam-unrealistic hint!)
+    document.getElementById('cardTrap').classList.add('hidden');
 
     const isRedeem = !currentCard.isProc && (state.redemptionQueue || []).some(item => item.id === currentCard.id);
     const redeemEl = document.getElementById('cardRedeem');
@@ -1283,6 +1284,7 @@
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed');
     cardEl.dataset.clickable = 'false';
+    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
 
     const ansEl = document.getElementById('cardAnswer');
     ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
@@ -1335,6 +1337,7 @@
 
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
+    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
 
     // Keep all 4 options IN PLACE (spatial memory + Metcalfe Hypercorrection contrast!)
     const mcqDock = document.getElementById('mcqDock');
