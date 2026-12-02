@@ -3,17 +3,14 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
-<title>Ultimate Trainer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<title>Mastery Trainer</title>
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
 <header class="topbar">
   <div class="brand" id="homeBtn" style="cursor:pointer" title="Back to Start">
-    <span class="brand-dot"></span><span>Ultimate Trainer</span>
+    <span>Mastery Trainer</span>
   </div>
   <div class="top-actions">
     <button class="icon-btn hidden" id="undoBtn" title="Undo last rating (Z)">↩</button>
@@ -23,14 +20,14 @@
 </header>
 
 <main class="wrap">
-  <!-- ULTRA-MINIMAL START SCREEN -->
+  <!-- MALEK'S ICONIC START SCREEN -->
   <section id="startView">
-    <div class="day-pill" id="startDayPill">Day 1 · Dec 1</div>
-    <h1 class="start-title">Ready?</h1>
-    <button class="tactile-primary start-btn" id="startBtn">Start</button>
+    <h1 class="start-title">Mastery Trainer</h1>
+    <div class="day-pill" id="startDayPill"><b>Day 1</b> · Dec 1</div>
+    <button class="start-btn" id="startBtn">Start</button>
   </section>
 
-  <!-- ZERO-SCROLL STUDY SCREEN (Fixed Bottom Dock) -->
+  <!-- ZERO-SCROLL OPEN-CANVAS STUDY SCREEN (Fixed Bottom Dock) -->
   <section id="studyView" class="hidden">
     <div class="hud-wrap">
       <div class="hud">
@@ -47,7 +44,7 @@
       <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
     </div>
 
-    <div class="card" id="cardEl">
+    <div class="stage" id="cardEl">
       <div class="card-meta">
         <div class="meta-left">
           <span class="subj-tag" id="cardSubj">Subject</span>
@@ -71,14 +68,14 @@
       </div>
     </div>
 
-    <!-- FIXED-HEIGHT BOTTOM DOCK: buttons NEVER jump! -->
+    <!-- FIXED-HEIGHT BOTTOM MUSCLE-MEMORY DOCK -->
     <div class="dock" id="controlsWrap"></div>
   </section>
 
   <!-- DONE SCREEN -->
   <section id="doneView" class="hidden">
     <div class="done-card">
-      <h2 style="margin:0;font-size:24px;font-weight:800;" id="doneTitle">Session Locked In</h2>
+      <h2 style="margin:0;font-size:26px;font-weight:800;color:var(--orange);" id="doneTitle">Done</h2>
       <p style="margin:0;color:var(--muted);font-size:13.5px;" id="doneSub">All active cards hit target lock.</p>
       <div class="done-stats">
         <div class="stat-box"><strong id="dsReps">0</strong><span>Reps</span></div>
@@ -87,7 +84,7 @@
         <div class="stat-box"><strong id="dsLvl">Lv 1</strong><span>Rank</span></div>
       </div>
       <div class="done-actions">
-        <button class="tactile-primary btn-primary" style="height:50px;border-radius:13px;" id="loadMoreBtn">+ Load 15 More New Concepts</button>
+        <button class="dock-btn primary-blue" style="height:52px;" id="loadMoreBtn">+ Load 15 More New Concepts</button>
         <div class="done-row">
           <button class="btn-soft" id="nextRoundBtn">Tighter Round</button>
           <button class="btn-soft" id="trapReviewBtn">Drill Past-Paper Traps</button>
@@ -96,7 +93,7 @@
           <button class="btn-soft" id="weakReviewBtn">Drill Weakest 10</button>
           <button class="btn-soft" id="doneShareBtn">Copy Sync Link</button>
         </div>
-        <button class="btn-soft" id="doneStopBtn">Done for Today</button>
+        <button class="btn-soft" id="doneStopBtn">Back to Start</button>
       </div>
     </div>
   </section>
@@ -120,9 +117,9 @@
     <!-- TAB: SYNC -->
     <div class="panel" id="tab-sync">
       <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.45;">
-        Copies one compact link holding your full FSRS memory, mid-session position, XP, day streak, and activity heatmap. Opening it on any browser syncs automatically.
+        Copies one link holding your full memory state, mid-session card, XP, day streak, and heatmap. Opening it in another browser syncs automatically.
       </p>
-      <button class="tactile-primary" style="height:48px;border-radius:12px;font-size:15px;" id="shareLinkBtn">Share Sync Link</button>
+      <button class="dock-btn primary-blue" style="height:48px;" id="shareLinkBtn">Share Sync Link</button>
       <button class="btn-soft" id="copyLinkBtn">Copy Sync Link</button>
       <input class="field" id="syncLinkOut" readonly placeholder="Tap Share or Copy to generate link..." onclick="this.select()" />
       <div style="display:flex;gap:8px;">
@@ -132,7 +129,7 @@
       <input type="file" id="backupFileInput" accept=".json" class="hidden" />
     </div>
 
-    <!-- TAB: TOPICS (Add, Pace, Pause/Archive forever) -->
+    <!-- TAB: TOPICS -->
     <div class="panel hidden" id="tab-topics">
       <div>
         <div style="font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px;">Daily New-Concept Pace</div>
@@ -155,17 +152,17 @@
       <div class="sub-list" id="subtopicList"></div>
     </div>
 
-    <!-- TAB: PROGRESS (Synced XP, Rank, Heatmap, Mastery) -->
+    <!-- TAB: PROGRESS -->
     <div class="panel hidden" id="tab-progress">
       <div class="xp-banner">
         <div style="flex:1;">
           <div style="display:flex;justify-content:space-between;font-size:13.5px;font-weight:800;">
-            <span id="xpRankLabel">Level 1 · Apprentice</span>
+            <span id="xpRankLabel">Level 1 · Starter</span>
             <span id="xpTotalLabel" style="color:var(--muted)">0 XP</span>
           </div>
           <div class="xp-bar"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
         </div>
-        <div style="text-align:right;font-size:12px;font-weight:800;color:#B45309;">
+        <div style="text-align:right;font-size:12px;font-weight:800;color:var(--orange);">
           <div id="progDayStreak">🔥 0d</div>
           <div style="font-size:10.5px;color:var(--muted)" id="progBestStreak">Best 0d</div>
         </div>
@@ -176,24 +173,24 @@
       <div id="masteryList" style="display:flex;flex-direction:column;gap:6px;"></div>
     </div>
 
-    <!-- TAB: PLAN (14-Day Rollout + Perpetual Mode) -->
+    <!-- TAB: PLAN -->
     <div class="panel hidden" id="tab-plan">
       <div id="scheduleList" style="display:flex;flex-direction:column;gap:6px;"></div>
     </div>
 
-    <!-- TAB: DATA & SHORTCUTS -->
+    <!-- TAB: DATA -->
     <div class="panel hidden" id="tab-data">
       <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.45;">
         Import extra <b>Card_Bank</b> JSON files anytime for future subjects or new chapters.
       </p>
-      <button class="tactile-primary" style="height:46px;border-radius:12px;font-size:14.5px;" id="importCardsBtn">Import Card_Bank JSON(s)</button>
+      <button class="dock-btn primary-blue" style="height:46px;" id="importCardsBtn">Import Card_Bank JSON(s)</button>
       <input type="file" id="cardsFileInput" accept=".json" multiple class="hidden" />
       <div id="deckStatsNote" style="font-size:12px;color:var(--muted);font-weight:700;"></div>
-      <div style="font-size:12px;color:var(--muted);line-height:1.55;background:var(--bg);padding:10px 12px;border-radius:11px;">
-        <b>Muscle-Memory Controls:</b><br/>
+      <div style="font-size:12px;color:var(--muted);line-height:1.55;background:#FAF6EC;border:1.5px solid var(--sand);padding:10px 12px;border-radius:11px;">
+        <b>Controls:</b><br/>
         • Flip / Next: <code>Space</code>, <code>Enter</code>, <code>↑</code>, <code>W</code><br/>
-        • Rate Flashcard: <code>1–4</code> or <code>A / S / D / F</code> or <code>← / ↓ / →</code><br/>
-        • Pick MCQ: <code>1–4</code> or <code>A–D</code> · Undo: <code>Z</code> · Menu: <code>M</code> / <code>Esc</code>
+        • Rate: <code>1–4</code> or <code>A / S / D / F</code> or <code>← / ↓ / →</code><br/>
+        • MCQ: <code>1–4</code> or <code>A–D</code> · Undo: <code>Z</code> · Menu: <code>M</code> · Start: <code>Esc</code>
       </div>
       <button class="btn-soft" id="resetTodayBtn" style="color:var(--red);">Reset All Local Progress</button>
     </div>

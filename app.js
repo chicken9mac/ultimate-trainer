@@ -438,23 +438,63 @@
     return state.todayQueueIds.map(id => cardById.get(id)).filter(c => c && !isPaused(c));
   }
 
-  // === FSRS SCORE_AND_CHANCE ENGINE ===
-  function scoreCard(cs, round) {
-    const score = Math.max(0, Math.min(3,
-      (1 - cs.m) * 1.3 + (1 - cs.s) * 1.1 + cs.d * 0.6 + cs.u * 0.45 + (cs.fa * 0.35) - (cs.su * 0.22)
-    ));
-    const spacingMult = Math.pow(1.1, Math.min(20, cs.r || 0));
-    const chance = Math.max(0.05, score * spacingMult * (cs.lr === 1 ? 1.55 : cs.lr === 2 ? 1.15 : 0.85));
+  // === MALEK'S HANDMADE SCORE_AND_CHANCE ENGINE (from Mastery trainer/basic.js) ===
+  function clamp(x, a, b) { return Math.min(b, Math.max(a, x)); }
 
+  function Score_and_Chance(subjectCode, mastery, difficulty, stability, urgency, examUrgency, examTime, success, failures, repsSinceLast, lastRating) {
+    // Malek's rating scale inside Score_and_Chance: 4 = Again (hardest), 3 = Hard, 2 = Good, 1 = Easy (easiest)
+    const invRating = clamp(5 - (lastRating || 2), 1, 4);
+    const TotalRating = Math.pow(invRating / 2, 1.25);
+    const HistoryBonusWeight = 2;
+
+    let HoursRemaining = -1;
+    if (examTime != null) {
+      const Exam_ms = new Date(examTime).getTime();
+      HoursRemaining = Math.ceil((Exam_ms - Date.now()) / 3600000);
+    }
+    const AddedExamUrgency = (HoursRemaining >= 0 && HoursRemaining < 24)
+      ? Math.max(Math.pow(1.25, 24 - HoursRemaining), 5) + Math.pow(1.05, 24 - HoursRemaining)
+      : 1;
+
+    const MasteryRating = clamp(Math.pow(1.01 - mastery, 1.25), 0.05, 2);
+    const StabilityRating = clamp(Math.pow(1.1 - stability, 2), 0.05, 2);
+    let TotalUrgency = Math.max(0.15, urgency * 3) * Math.max(0.5, (examUrgency || 2) / 3) * MasteryRating + Math.pow(StabilityRating, 4);
+
+    // Malek's Weekend History (0470) Bonus (Fri, Sat, Thu >= 2PM, Sun <= 8AM)
+    if (subjectCode === 'hist') {
+      const Now = new Date();
+      const Day = Now.getDay();
+      const Hour = Now.getHours();
+      if ((Day === 5 || Day === 6) || (Day === 4 && Hour >= 14) || (Day === 0 && Hour <= 8)) {
+        TotalUrgency *= HistoryBonusWeight;
+      }
+    }
+
+    const Struggle = failures;
+    const Importance = clamp((urgency * 3) * MasteryRating * StabilityRating * (1 - difficulty) * TotalRating, 0.5, 2);
+    const Solid = (Math.pow(StabilityRating, 1.5) + Math.min(success / 3, 3)) / (Math.max(1, failures) * TotalRating);
+    const HighestFactor = Math.max(MasteryRating, StabilityRating, TotalUrgency, examUrgency || 2, AddedExamUrgency, urgency * 3, Importance, Solid, repsSinceLast / 5);
+    const Score = clamp(Importance * TotalUrgency + (MasteryRating * Struggle / 3) * Math.pow(HighestFactor, 2), 0, 3);
+    let Chance = Score * ((repsSinceLast + 1) * Math.max(Math.min(failures, 2), 0.2)) / (Solid + Math.min(success, 3)) * Math.pow(1.1, Math.min(20, repsSinceLast));
+    Chance = Math.pow(Math.max(0.0001, Chance), 1 / 3.5) - 0.1;
+    Chance += AddedExamUrgency / 5;
+    return { score: Score, chance: Math.max(0.05, Chance) };
+  }
+
+  function scoreCard(cs, round, card) {
+    const tag = card ? card.tag : '';
+    const { score, chance } = Score_and_Chance(tag, cs.m, cs.d, cs.s, cs.u, 2, null, cs.su, cs.fa, cs.r || 0, cs.lr || 2);
     const roundTight = Math.max(0.55, 1 - (round - 1) * 0.16);
     const minSu = 2.0 + (round - 1) * 1.2;
+
+    // Malek's exact retirement gate from ScoreCardObject (scaled by doneRound for tighter rounds)
     const isDone = cs.dn || (
       cs.su >= minSu && (
-        chance < (0.36 * roundTight) ||
-        (cs.su > 4.8 && score < 1) ||
-        (cs.su / Math.max(score, 0.1) > (4.8 / roundTight)) ||
-        (cs.su / Math.max(chance, 0.05) > (2.8 / roundTight)) ||
-        (cs.su >= 4.2 && cs.lr >= 3 && cs.s >= 0.52)
+        chance < (0.30 * roundTight) ||
+        (cs.su > 5 && score < 1) ||
+        (cs.su * (1 / Math.max(score, 0.1)) > (5 / roundTight)) ||
+        (cs.su * (1 / Math.max(chance, 0.05)) > (3 / roundTight)) ||
+        (cs.su > 5 && cs.lr === 4)
       )
     );
     return { score, chance, isDone };
@@ -487,7 +527,7 @@
       sim.d  = +Math.min(0.95, sim.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
     }
     sim.lr = rating; sim.r = 0;
-    if (scoreCard(sim, state.doneRound).isDone) return `Lock +${computeNextIntervalDays(sim)}d`;
+    if (scoreCard(sim, state.doneRound, card).isDone) return `Lock +${computeNextIntervalDays(sim)}d`;
     if (rating === 1) return 'Reset';
     if (rating === 2) return 'Soon';
     return rating === 4 ? 'Fast +' : '+Lock';
@@ -575,7 +615,9 @@
     }
     const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
     if (rating >= 3) {
+      // Malek's handmade Answered() success/failure math + smooth FSRS DSR update
       cs.su = +(cs.su + spacingBonus * (rating === 4 ? 1.25 : 1)).toFixed(2);
+      cs.fa = Math.floor((cs.fa || 0) / 2);
       cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.22 : 0.14) * (1 - cs.s * 0.4)).toFixed(3);
       cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.20 : 0.12)).toFixed(3);
       cs.d  = +Math.max(0.10, cs.d - (rating === 4 ? 0.08 : 0.04)).toFixed(3);
@@ -584,7 +626,7 @@
       state.bestCombo = Math.max(state.bestCombo, state.combo);
     } else {
       cs.fa = (cs.fa || 0) + 1;
-      cs.su = +Math.max(0, cs.su * (rating === 1 ? 0.35 : 0.7)).toFixed(2);
+      cs.su = rating === 1 ? Math.floor(cs.su / 2) : +Math.max(0, cs.su * 0.7).toFixed(2);
       cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.5 : 0.78)).toFixed(3);
       cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
       cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
@@ -594,7 +636,7 @@
     cs.r = 0;
     cs.t = Date.now();
     const wasDone = cs.dn;
-    cs.dn = scoreCard(cs, state.doneRound).isDone;
+    cs.dn = scoreCard(cs, state.doneRound, card).isDone;
     if (cs.dn) cs.dd = state.activeDay + computeNextIntervalDays(cs);
     else cs.dd = state.activeDay;
 
@@ -614,7 +656,7 @@
 
   function pickNextCard() {
     const active = getActiveCards();
-    const pending = active.filter(c => !scoreCard(ensureCardState(c), state.doneRound).isDone);
+    const pending = active.filter(c => !scoreCard(ensureCardState(c), state.doneRound, c).isDone);
     if (!pending.length) return null;
 
     if (state.repsToday > 0 && state.repsToday % 8 === 0 && !state.drillIds) {
@@ -623,7 +665,7 @@
     }
 
     const pool = pending.length > 1 && currentCard ? pending.filter(c => c.id !== currentCard.id) : pending;
-    const weights = pool.map(c => scoreCard(ensureCardState(c), state.doneRound).chance);
+    const weights = pool.map(c => scoreCard(ensureCardState(c), state.doneRound, c).chance);
     const total = weights.reduce((a, b) => a + b, 0);
     let r = seededRand(state.repsToday * 31337 + state.activeDay * 101 + state.doneRound * 17) * total;
     for (let i = 0; i < pool.length; i++) {
@@ -922,9 +964,9 @@
     } else {
       mcqWrap.classList.add('hidden');
       const revBtn = document.createElement('button');
-      revBtn.className = 'tactile-primary btn-primary';
+      revBtn.className = 'dock-btn';
       revBtn.id = 'revealBtn';
-      revBtn.textContent = 'Show Answer';
+      revBtn.textContent = 'Reveal Answer';
       revBtn.onclick = revealFlashcard;
       dock.appendChild(revBtn);
     }
@@ -997,7 +1039,7 @@
     const dock = document.getElementById('controlsWrap');
     dock.className = 'dock';
     const nextBtn = document.createElement('button');
-    nextBtn.className = 'tactile-primary btn-primary';
+    nextBtn.className = 'dock-btn primary-blue';
     nextBtn.id = 'nextBtn';
     nextBtn.textContent = 'Next';
     nextBtn.onclick = () => renderStudy();
@@ -1354,6 +1396,7 @@
       return;
     }
     if (!views.study.classList.contains('hidden')) {
+      if (e.key === 'Escape') { e.preventDefault(); renderStart(); return; }
       if (currentMode === 'fc') {
         if (!revealed && (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowUp' || k === 'w')) {
           e.preventDefault(); revealFlashcard();
