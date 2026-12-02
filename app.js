@@ -183,6 +183,8 @@
       bestCombo: 0,
       repsToday: 0,
       okToday: 0,
+      totalRecallMs: 0,  // Intrinsic speed tracking (median/avg recall speed)
+      recallSamples: 0,
       xpTotal: 0,
       xpToday: 0,
       dayStreak: 0,
@@ -193,6 +195,8 @@
       addedSubs: {},     // { "Chem 0620|Ch 12: ...": "brand_new" }
       pausedSubs: {},    // { "Bio 0610|Ch 1: ...": true } — archive/pause finished exams forever!
       dayCompleted: {},
+      redemptionQueue: [], // Metcalfe Hypercorrection 3–5 card lag re-queue: [{ id, at }]
+      soundOn: true,       // Optional synthesized tactile micro-audio (Web Audio API)
       cards: {},         // { [id]: { su, fa, r, lr, s, d, m, u, dn, dd, t } } (dd = next dueDay index!)
       customCards: [],
       updatedAt: Date.now()
@@ -203,12 +207,93 @@
   let allCards = [];
   let cardById = new Map();
   let currentCard = null;
+  let lastShownCard = null;
   let currentMode = 'fc';
   let revealed = false;
   let cardShownAt = 0;
+  let lastRecallMs = 0;
   let mcqOrder = [0, 1, 2, 3];
   let selectedPreset = 'brand_new';
-  let undoSnapshot = null;
+  let undoStack = [];
+  const MAX_UNDO = 25;
+
+  // === SUBTLE TACTILE MICRO-AUDIO & HAPTICS (0 KB external files, 1-tap mutable) ===
+  let audioCtx = null;
+  function getAudioCtx() {
+    if (!state.soundOn) return null;
+    const AC = typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext);
+    if (!AC) return null;
+    try {
+      if (!audioCtx) audioCtx = new AC();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    } catch { return null; }
+  }
+
+  function playTone(freq, dur, vol, type, endFreq, delay) {
+    const ctx = getAudioCtx();
+    if (!ctx) return;
+    try {
+      const now = ctx.currentTime + (delay || 0);
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = type || 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+      if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, now + dur);
+      gain.gain.setValueAtTime(0.0001, now);
+      gain.gain.linearRampToValueAtTime(vol || 0.045, now + 0.008);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + dur + 0.01);
+    } catch {}
+  }
+
+  const SoundFX = {
+    flip() { playTone(430, 0.045, 0.03, 'triangle', 290, 0); },
+    good(combo) {
+      const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
+      const f = scale[Math.min(scale.length - 1, Math.max(0, (combo || 1) - 1))];
+      playTone(f, 0.11, 0.045, 'sine', f * 1.02, 0);
+    },
+    lock() {
+      playTone(659.25, 0.11, 0.045, 'sine', null, 0);
+      playTone(987.77, 0.16, 0.048, 'sine', null, 0.075);
+    },
+    miss() { playTone(185, 0.085, 0.038, 'triangle', 132, 0); },
+    undo() { playTone(350, 0.06, 0.032, 'sine', 470, 0); },
+    done() {
+      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.16, 0.045, 'sine', null, i * 0.07));
+    }
+  };
+
+  function haptic(pattern) {
+    try { if (typeof navigator !== 'undefined' && navigator.vibrate) navigator.vibrate(pattern); } catch {}
+  }
+
+  function stripHtmlLen(html) {
+    return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().length;
+  }
+
+  // Sweller's Chunking: format dense numbered points ("1) ... 2) ... 3) ...") into clean scannable rows
+  function formatAnswerHtml(html) {
+    const s = String(html || '');
+    if (stripHtmlLen(s) < 170) return s;
+    const parts = s.split(/(?=(?:^|\s)\d+\)\s)/).map(p => p.trim()).filter(Boolean);
+    if (parts.length >= 2) {
+      return `<div class="ans-points">${parts.map(p => `<div class="ans-pt">${p}</div>`).join('')}</div>`;
+    }
+    return s;
+  }
+
+  function updateSoundBtn() {
+    const btn = document.getElementById('soundBtn');
+    if (!btn) return;
+    btn.textContent = state.soundOn ? '🔊' : '🔇';
+    btn.classList.toggle('is-muted', !state.soundOn);
+    btn.title = state.soundOn ? 'Sound on (V to mute)' : 'Sound muted (V to unmute)';
+  }
 
   function safeLoad() {
     try {
@@ -224,6 +309,8 @@
           state.dayCompleted = state.dayCompleted || {};
           state.customCards = Array.isArray(state.customCards) ? state.customCards : [];
           state.todayQueueIds = Array.isArray(state.todayQueueIds) ? state.todayQueueIds : [];
+          state.redemptionQueue = Array.isArray(state.redemptionQueue) ? state.redemptionQueue : [];
+          if (typeof state.soundOn !== 'boolean') state.soundOn = true;
         }
       }
     } catch (e) { console.warn('Load skipped:', e); }
@@ -286,6 +373,8 @@
       state.doneRound = 1;
       state.repsToday = 0;
       state.okToday = 0;
+      state.totalRecallMs = 0;
+      state.recallSamples = 0;
       state.xpToday = 0;
       state.extraNewToday = 0;
       state.combo = 0;
@@ -293,6 +382,7 @@
       state.drillIds = null;
       state.drillLabel = '';
       state.todayQueueIds = [];
+      state.redemptionQueue = [];
 
       // Real multi-day FSRS decay: reopen cards whose dueDay <= today
       for (const id of Object.keys(state.cards)) {
@@ -532,71 +622,142 @@
     }
   }
 
-  function saveUndoSnapshot(card) {
-    undoSnapshot = {
+  let whisperTimer = null;
+  function showWhisper(text, cls) {
+    const el = document.getElementById('hudWhisper');
+    if (!el) return;
+    el.textContent = text;
+    el.className = 'whisper show' + (cls ? ' ' + cls : '');
+    clearTimeout(whisperTimer);
+    whisperTimer = setTimeout(() => { el.classList.remove('show'); }, 950);
+  }
+
+  function updateUndoUI() {
+    const n = undoStack.length;
+    const btn = document.getElementById('undoBtn');
+    const lbl = document.getElementById('undoLabel');
+    if (btn) btn.disabled = n === 0;
+    if (lbl) lbl.textContent = n > 1 ? `Undo (${n})` : 'Undo';
+    const doneUndo = document.getElementById('doneUndoBtn');
+    if (doneUndo) doneUndo.disabled = n === 0;
+  }
+
+  function saveUndoSnapshot(card, restoreRevealed, incrementedIds) {
+    undoStack.push({
       cardId: card.isProc ? null : card.id,
       cardObj: card.isProc ? card : null,
       mode: currentMode,
+      restoreRevealed: !!restoreRevealed,
+      mcqOrder: mcqOrder.slice(),
+      incrementedIds: incrementedIds || [],
       prevCardState: card.isProc ? null : JSON.parse(JSON.stringify(state.cards[card.id] || null)),
+      prevRedeem: JSON.parse(JSON.stringify(state.redemptionQueue || [])),
       meta: {
         combo: state.combo, bestCombo: state.bestCombo,
         repsToday: state.repsToday, okToday: state.okToday,
+        totalRecallMs: state.totalRecallMs || 0, recallSamples: state.recallSamples || 0,
         xpTotal: state.xpTotal, xpToday: state.xpToday,
         dayStreak: state.dayStreak, bestDayStreak: state.bestDayStreak,
         lastStudiedKey: state.lastStudiedKey,
         actToday: state.activityLog[state.dayKey] || 0,
+        dayCompletedToday: !!state.dayCompleted[state.dayKey],
         currentCardId: state.currentCardId
       }
-    };
-    document.getElementById('undoBtn').classList.remove('hidden');
+    });
+    if (undoStack.length > MAX_UNDO) undoStack.shift();
+    updateUndoUI();
   }
 
   function performUndo() {
-    if (!undoSnapshot) return;
-    const snap = undoSnapshot;
-    undoSnapshot = null;
+    if (!undoStack.length) return;
+    const snap = undoStack.pop();
+    if (snap.incrementedIds && snap.incrementedIds.length) {
+      for (const id of snap.incrementedIds) {
+        if (state.cards[id]) state.cards[id].r = Math.max(0, (state.cards[id].r || 0) - 1);
+      }
+    }
     if (snap.cardId) {
       if (snap.prevCardState) state.cards[snap.cardId] = snap.prevCardState;
       else delete state.cards[snap.cardId];
     }
+    state.redemptionQueue = snap.prevRedeem || [];
     state.combo = snap.meta.combo;
     state.bestCombo = snap.meta.bestCombo;
     state.repsToday = snap.meta.repsToday;
     state.okToday = snap.meta.okToday;
+    state.totalRecallMs = snap.meta.totalRecallMs;
+    state.recallSamples = snap.meta.recallSamples;
     state.xpTotal = snap.meta.xpTotal;
     state.xpToday = snap.meta.xpToday;
     state.dayStreak = snap.meta.dayStreak;
     state.bestDayStreak = snap.meta.bestDayStreak;
     state.lastStudiedKey = snap.meta.lastStudiedKey;
     state.activityLog[state.dayKey] = snap.meta.actToday;
+    if (snap.meta.dayCompletedToday) state.dayCompleted[state.dayKey] = true;
+    else delete state.dayCompleted[state.dayKey];
     state.currentCardId = snap.cardId;
     safeSave();
-    document.getElementById('undoBtn').classList.add('hidden');
-    toast('Undone');
-    renderStudy(snap.cardId, snap.cardObj, snap.mode);
+    updateUndoUI();
+    SoundFX.undo();
+    haptic(6);
+    showWhisper('Undone', 'is-miss');
+    renderStudy(snap.cardId, snap.cardObj, snap.mode, {
+      restoreRevealed: snap.restoreRevealed,
+      savedMcqOrder: snap.mcqOrder
+    });
   }
 
-  function applyRating(card, rating) {
-    saveUndoSnapshot(card);
+  function applyRating(card, rating, opts) {
+    const restoreRevealed = opts && typeof opts.restoreRevealed === 'boolean'
+      ? opts.restoreRevealed
+      : (currentMode === 'fc');
+
+    const incrementedIds = [];
+    if (!card.isProc) {
+      for (const c of getActiveCards()) {
+        if (c.id !== card.id && state.cards[c.id]) incrementedIds.push(c.id);
+      }
+    }
+    saveUndoSnapshot(card, restoreRevealed, incrementedIds);
+
+    // Track intrinsic recall speed (clamped to 30s to ignore AFK breaks)
+    const elapsedMs = lastRecallMs > 0 ? lastRecallMs : Math.min(30000, Math.max(250, Date.now() - cardShownAt));
+    const elapsedSec = elapsedMs / 1000;
+    state.totalRecallMs = (state.totalRecallMs || 0) + Math.min(30000, elapsedMs);
+    state.recallSamples = (state.recallSamples || 0) + 1;
 
     // Silent 25s Easy latency gate (prevents overconfidence inflation)
-    const elapsedSec = (Date.now() - cardShownAt) / 1000;
     if (rating === 4 && elapsedSec > 25) rating = 3;
 
     if (card.isProc) {
       state.repsToday++;
-      if (rating >= 3) { state.okToday++; state.combo++; state.bestCombo = Math.max(state.bestCombo, state.combo); recordDailyActivity(15); }
-      else { state.combo = 0; recordDailyActivity(3); }
+      if (rating >= 3) {
+        state.okToday++; state.combo++; state.bestCombo = Math.max(state.bestCombo, state.combo);
+        recordDailyActivity(15);
+        SoundFX.good(state.combo); haptic(10);
+        showWhisper('+15 XP');
+      } else {
+        state.combo = 0; recordDailyActivity(3);
+        SoundFX.miss(); haptic([16, 22, 16]);
+        showWhisper('Retry soon', 'is-miss');
+      }
+      lastShownCard = card;
       safeSave();
       return;
     }
 
     const cs = ensureCardState(card);
-    for (const c of getActiveCards()) {
-      if (c.id !== card.id && state.cards[c.id]) {
-        state.cards[c.id].r = (state.cards[c.id].r || 0) + 1;
-      }
+    for (const id of incrementedIds) {
+      state.cards[id].r = (state.cards[id].r || 0) + 1;
     }
+
+    // Check Metcalfe Hypercorrection redemption status
+    state.redemptionQueue = state.redemptionQueue || [];
+    const wasRedeem = state.redemptionQueue.some(item => item.id === card.id);
+    if (wasRedeem) {
+      state.redemptionQueue = state.redemptionQueue.filter(item => item.id !== card.id);
+    }
+
     const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
     if (rating >= 3) {
       // Malek's handmade Answered() success/failure math + smooth FSRS DSR update
@@ -615,19 +776,43 @@
       cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
       cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
       state.combo = 0;
+      // Schedule short-lag redemption 3–5 cards later (Metcalfe Hypercorrection Effect)
+      if (rating === 1) {
+        const lag = 3 + (state.repsToday % 3);
+        state.redemptionQueue.push({ id: card.id, at: state.repsToday + 1 + lag });
+      }
     }
     cs.lr = rating;
     cs.r = 0;
     cs.t = Date.now();
     const wasDone = cs.dn;
     cs.dn = scoreCard(cs, state.doneRound, card).isDone;
-    if (cs.dn) cs.dd = state.activeDay + computeNextIntervalDays(cs);
+    const nextDays = computeNextIntervalDays(cs);
+    if (cs.dn) cs.dd = state.activeDay + nextDays;
     else cs.dd = state.activeDay;
 
-    const xp = (!wasDone && cs.dn) ? 25 : (rating === 4 ? 15 : rating === 3 ? 10 : 3);
+    const redeemBonus = (wasRedeem && rating >= 3) ? 5 : 0;
+    const xp = ((!wasDone && cs.dn) ? 25 : (rating === 4 ? 15 : rating === 3 ? 10 : 3)) + redeemBonus;
     recordDailyActivity(xp);
     state.repsToday++;
     state.currentCardId = null;
+    lastShownCard = card;
+
+    // Crisp, clutter-free audiovisual + haptic game-feel feedback
+    if (!wasDone && cs.dn) {
+      SoundFX.lock(); haptic([10, 26, 14]);
+      showWhisper(`Locked +${nextDays}d ✓`, 'is-lock');
+    } else if (wasRedeem && rating >= 3) {
+      SoundFX.good(state.combo + 1); haptic(12);
+      showWhisper('Redeemed ✓');
+    } else if (rating >= 3) {
+      SoundFX.good(state.combo); haptic(8);
+      showWhisper(`+${xp} XP`);
+    } else {
+      SoundFX.miss(); haptic([16, 22, 16]);
+      showWhisper(rating === 1 ? 'Redeem in 3–5' : 'Back soon', 'is-miss');
+    }
+
     safeSave();
   }
 
@@ -643,13 +828,48 @@
     const pending = active.filter(c => !scoreCard(ensureCardState(c), state.doneRound, c).isDone);
     if (!pending.length) return null;
 
+    const pendingById = new Map(pending.map(c => [c.id, c]));
+
+    // 1) Metcalfe Hypercorrection Redemption: bring back missed card after 3–5 reps lag
+    if (Array.isArray(state.redemptionQueue) && state.redemptionQueue.length) {
+      const dueRedeem = state.redemptionQueue.find(item =>
+        item.at <= state.repsToday && pendingById.has(item.id) && (!currentCard || item.id !== currentCard.id)
+      );
+      if (dueRedeem) return pendingById.get(dueRedeem.id);
+    }
+
+    // 2) Procedural calculation every 8 reps
     if (state.repsToday > 0 && state.repsToday % 8 === 0 && !state.drillIds) {
       const gen = PROCEDURAL_GENS[Math.floor(seededRand(state.repsToday * 97 + state.activeDay) * PROCEDURAL_GENS.length)];
       return gen();
     }
 
+    // 3) Nunes & Drèze Endowed Progress Warmup: crisp high-clarity opener on fresh day
+    if (state.repsToday === 0 && !state.drillIds) {
+      const crisp = pending.filter(c => {
+        const q = (c.mcq ? c.mcq.q : (c.fc ? c.fc.q : ''));
+        return stripHtmlLen(q) <= 115;
+      });
+      if (crisp.length) {
+        const idx = Math.floor(seededRand(state.activeDay * 131 + 7) * Math.min(crisp.length, 6));
+        return crisp[idx];
+      }
+    }
+
     const pool = pending.length > 1 && currentCard ? pending.filter(c => c.id !== currentCard.id) : pending;
-    const weights = pool.map(c => scoreCard(ensureCardState(c), state.doneRound, c).chance);
+    const prev = lastShownCard || currentCard;
+    const hasOtherSubj = prev && pool.some(c => c.subj !== prev.subj);
+    const hasOtherCh = prev && pool.some(c => (c.ch || c.sub) !== (prev.ch || prev.sub));
+
+    // 4) Score_and_Chance + Bjork Interleaving (down-weight consecutive same chapter/subject)
+    const weights = pool.map(c => {
+      let w = scoreCard(ensureCardState(c), state.doneRound, c).chance;
+      if (prev) {
+        if (hasOtherCh && (c.ch || c.sub) === (prev.ch || prev.sub)) w *= 0.35;
+        else if (hasOtherSubj && c.subj === prev.subj) w *= 0.65;
+      }
+      return Math.max(0.01, w);
+    });
     const total = weights.reduce((a, b) => a + b, 0);
     let r = seededRand(state.repsToday * 31337 + state.activeDay * 101 + state.doneRound * 17) * total;
     for (let i = 0; i < pool.length; i++) {
@@ -827,10 +1047,28 @@
   }
 
   function renderStart() {
+    document.body.classList.remove('wide-media');
     const dObj = parseDateKey(state.dayKey);
     const pill = document.getElementById('startDayPill');
     pill.innerHTML = `<b>Day ${state.activeDay + 1}</b> · ${formatShortDate(dObj)}${state.dayStreak ? ` · 🔥 ${state.dayStreak}d` : ''}`;
     document.getElementById('startBtn').textContent = state.repsToday > 0 ? 'Continue' : 'Start';
+
+    // Zeigarnik Effect: calm closure pull when mid-session
+    const hint = document.getElementById('startHint');
+    if (hint) {
+      const active = getActiveCards();
+      const doneCount = active.filter(c => scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
+      const left = Math.max(0, active.length - doneCount);
+      if (state.repsToday > 0 && left > 0) {
+        hint.textContent = `${left} card${left === 1 ? '' : 's'} left to lock today's round`;
+        hint.classList.remove('hidden');
+      } else if (active.length > 0 && left === 0) {
+        hint.textContent = `Today's round locked · tap to drill more`;
+        hint.classList.remove('hidden');
+      } else {
+        hint.classList.add('hidden');
+      }
+    }
     showView('start');
   }
 
@@ -841,6 +1079,7 @@
     if (!mediaKey || !MEDIA_META[mediaKey]) {
       wrap.classList.add('hidden');
       cardEl.classList.remove('has-media');
+      document.body.classList.remove('wide-media');
       return;
     }
     const m = MEDIA_META[mediaKey];
@@ -861,30 +1100,72 @@
       cap.textContent = m.cap + ' · tap to zoom';
       box.appendChild(cap);
     }
-    box.onclick = () => openLightbox(box.innerHTML);
+    box.onclick = (e) => {
+      if (e && e.stopPropagation) e.stopPropagation();
+      openLightbox(box.innerHTML);
+    };
     wrap.appendChild(box);
     wrap.classList.remove('hidden');
     cardEl.classList.add('has-media');
+    document.body.classList.add('wide-media');
   }
 
-  function renderStudy(resumeId, forceCardObj, forceMode) {
-    const active = getActiveCards();
-    const doneCount = active.filter(c => scoreCard(ensureCardState(c), state.doneRound).isDone).length;
-    const total = active.length;
+  function updateHudProgress(active) {
+    const list = active || getActiveCards();
+    const doneCount = list.filter(c => scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
+    const total = list.length;
+    const pct = total ? Math.round((doneCount / total) * 100) : 0;
 
     const dObj = parseDateKey(state.dayKey);
     document.getElementById('hudDay').textContent = state.drillLabel || `Day ${state.activeDay + 1} · ${formatShortDate(dObj)}`;
     document.getElementById('hudDone').textContent = `${doneCount} / ${total}`;
-    document.getElementById('hudStreak').textContent = `🔥 ${state.dayStreak || 0}d`;
-    document.getElementById('hudCombo').textContent = `×${state.combo || 0}`;
-    document.getElementById('hudRound').textContent = `R${state.doneRound}`;
-    document.getElementById('progressFill').style.width = total ? `${Math.round((doneCount / total) * 100)}%` : '0%';
 
-    if (!forceCardObj && doneCount >= total) { renderDone(); return; }
+    // Quiet HUD: only display streak/combo/round pills when meaningful (zero clutter!)
+    const streakEl = document.getElementById('hudStreak');
+    streakEl.textContent = `🔥 ${state.dayStreak || 0}d`;
+    streakEl.classList.toggle('hidden', !(state.dayStreak > 0));
+
+    const comboEl = document.getElementById('hudCombo');
+    comboEl.textContent = `×${state.combo || 0}`;
+    comboEl.classList.toggle('hidden', (state.combo || 0) < 2);
+    if ((state.combo || 0) >= 2) {
+      comboEl.classList.remove('pop');
+      if (comboEl.offsetWidth !== undefined) void comboEl.offsetWidth;
+      comboEl.classList.add('pop');
+    }
+
+    const roundEl = document.getElementById('hudRound');
+    roundEl.textContent = `R${state.doneRound}`;
+    roundEl.classList.toggle('hidden', state.doneRound <= 1);
+
+    // Clark Hull Goal Gradient progress fill
+    const fill = document.getElementById('progressFill');
+    fill.style.width = `${pct}%`;
+    fill.classList.toggle('near', pct >= 65 && pct < 82);
+    fill.classList.toggle('sprint', pct >= 82);
+
+    return { doneCount, total };
+  }
+
+  function computeCardDensity(promptHtml, answerHtml) {
+    const pLen = stripHtmlLen(promptHtml);
+    const aLen = stripHtmlLen(answerHtml);
+    if (pLen > 135 || aLen > 260) return 'long';
+    if (pLen <= 68 && aLen <= 140) return 'short';
+    return 'med';
+  }
+
+  function renderStudy(resumeId, forceCardObj, forceMode, restoreOpts) {
+    const active = getActiveCards();
+    const { doneCount, total } = updateHudProgress(active);
+
+    if (!forceCardObj && !(restoreOpts && resumeId) && doneCount >= total) { renderDone(); return; }
 
     if (forceCardObj) currentCard = forceCardObj;
     else if (resumeId) {
-      const found = active.find(c => c.id === resumeId && !scoreCard(ensureCardState(c), state.doneRound).isDone);
+      const found = restoreOpts
+        ? (active.find(c => c.id === resumeId) || cardById.get(resumeId))
+        : active.find(c => c.id === resumeId && !scoreCard(ensureCardState(c), state.doneRound, c).isDone);
       currentCard = found || pickNextCard();
     } else {
       currentCard = pickNextCard();
@@ -900,67 +1181,112 @@
     else currentMode = ((state.repsToday + Math.floor(cs.su)) % 2 === 0) ? 'mcq' : 'fc';
 
     revealed = false;
+    lastRecallMs = 0;
     cardShownAt = Date.now();
 
     const cardEl = document.getElementById('cardEl');
+    const cardFlow = document.getElementById('cardFlow');
+    const cardScroll = document.getElementById('cardScroll');
     cardEl.classList.remove('flash-ok', 'flash-bad', 'is-revealed');
+
+    const promptHtml = currentMode === 'mcq' ? currentCard.mcq.q : currentCard.fc.q;
+    const previewAns = currentMode === 'fc' ? (currentCard.fc.a || '') : '';
+    cardEl.dataset.len = computeCardDensity(promptHtml, previewAns);
+    cardEl.dataset.clickable = currentMode === 'fc' ? 'true' : 'false';
+
+    if (cardFlow) {
+      cardFlow.classList.remove('enter');
+      if (cardFlow.offsetWidth !== undefined) void cardFlow.offsetWidth;
+      cardFlow.classList.add('enter');
+    }
+    if (cardScroll) cardScroll.scrollTop = 0;
 
     const subjEl = document.getElementById('cardSubj');
     subjEl.className = 'subj-tag ' + (currentCard.tag || '');
     subjEl.textContent = `${currentCard.subj} · ${currentCard.sub}`;
     document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
 
+    const isRedeem = !currentCard.isProc && (state.redemptionQueue || []).some(item => item.id === currentCard.id);
+    const redeemEl = document.getElementById('cardRedeem');
+    if (redeemEl) redeemEl.classList.toggle('hidden', !isRedeem);
+
     const sfEl = document.getElementById('cardSF');
     sfEl.innerHTML = currentCard.isProc
       ? `<span style="color:var(--orange)">Calc</span>`
       : `<span class="ok">✓ ${cs.su.toFixed(1).replace(/\.0$/, '')}</span><span class="no">✗ ${cs.fa}</span>`;
 
-    document.getElementById('cardPrompt').innerHTML = currentMode === 'mcq' ? currentCard.mcq.q : currentCard.fc.q;
+    document.getElementById('cardPrompt').innerHTML = promptHtml;
     renderMedia(currentCard.media);
 
     const ansWrap = document.getElementById('answerWrap');
     const ansEl = document.getElementById('cardAnswer');
     const whyEl = document.getElementById('cardWhy');
+    const mcqDock = document.getElementById('mcqDock');
     const dock = document.getElementById('controlsWrap');
+    const railHint = document.getElementById('railHint');
 
     ansWrap.classList.add('hidden');
     ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
     whyEl.classList.add('hidden');
     dock.innerHTML = '';
+    mcqDock.innerHTML = '';
 
     if (currentMode === 'mcq') {
-      dock.className = 'dock';
+      mcqDock.classList.remove('hidden');
+      dock.className = 'dock hidden';
       const opts = currentCard.mcq.opts;
-      mcqOrder = shuffleArray(opts.map((_, i) => i));
+      const savedOrder = restoreOpts && Array.isArray(restoreOpts.savedMcqOrder) && restoreOpts.savedMcqOrder.length === opts.length
+        ? restoreOpts.savedMcqOrder.slice()
+        : null;
+      mcqOrder = savedOrder || shuffleArray(opts.map((_, i) => i));
+
+      // Adaptive layout: 2x2 equal grid ONLY when all 4 options are compact (<=50 chars), otherwise full-width equal-spaced rows (ZERO truncation!)
+      const maxOptLen = Math.max(...opts.map(stripHtmlLen));
+      mcqDock.classList.toggle('grid-2x2', maxOptLen <= 50);
+
       mcqOrder.forEach((origIdx, pos) => {
         const btn = document.createElement('button');
         btn.className = 'opt-btn';
         btn.dataset.pos = pos;
         btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span class="opt-txt">${opts[origIdx]}</span>`;
-        btn.title = opts[origIdx];
         btn.onclick = () => handleMcqPick(pos);
-        dock.appendChild(btn);
+        mcqDock.appendChild(btn);
       });
+      if (railHint) railHint.textContent = 'Pick 1–4';
     } else {
+      mcqDock.classList.add('hidden');
       dock.className = 'dock single-action';
       const revBtn = document.createElement('button');
       revBtn.className = 'dock-btn';
       revBtn.id = 'revealBtn';
       revBtn.textContent = 'Reveal Answer';
-      revBtn.onclick = revealFlashcard;
+      revBtn.onclick = () => revealFlashcard(false);
       dock.appendChild(revBtn);
+      if (railHint) railHint.textContent = 'Tap card or Space';
     }
 
+    updateUndoUI();
     showView('study');
+
+    // Smart context-aware Undo: if undoing a flashcard rating, open already revealed for 1-tap re-rate!
+    if (restoreOpts && restoreOpts.restoreRevealed && currentMode === 'fc') {
+      revealFlashcard(true);
+    }
   }
 
-  function revealFlashcard() {
+  function revealFlashcard(silent) {
     if (revealed || currentMode !== 'fc') return;
     revealed = true;
-    document.getElementById('cardEl').classList.add('is-revealed');
+    lastRecallMs = Math.min(30000, Math.max(250, Date.now() - cardShownAt));
+    if (!silent) { SoundFX.flip(); haptic(6); }
+
+    const cardEl = document.getElementById('cardEl');
+    cardEl.classList.add('is-revealed');
+    cardEl.dataset.clickable = 'false';
+
     const ansEl = document.getElementById('cardAnswer');
     ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
-    ansEl.innerHTML = currentCard.fc.a;
+    ansEl.innerHTML = formatAnswerHtml(currentCard.fc.a);
     const whyEl = document.getElementById('cardWhy');
     if (currentCard.fc.why) {
       whyEl.innerHTML = `<b>Note:</b> ${currentCard.fc.why}`;
@@ -970,23 +1296,29 @@
     }
     document.getElementById('answerWrap').classList.remove('hidden');
 
+    const railHint = document.getElementById('railHint');
+    if (railHint) {
+      const secStr = (lastRecallMs / 1000).toFixed(1) + 's';
+      railHint.textContent = silent ? 'Re-rate (1–4)' : `${secStr} · Rate 1–4`;
+    }
+
     const h1 = previewRatingHint(currentCard, 1);
     const h2 = previewRatingHint(currentCard, 2);
     const h3 = previewRatingHint(currentCard, 3);
     const h4 = previewRatingHint(currentCard, 4);
 
-    // Exact same 2x2 equal-spaced grid as MCQ options!
+    // Ergonomic 4-across equal-spaced horizontal thumb strip (L→R: Again · Hard · Good · Easy)
     const dock = document.getElementById('controlsWrap');
     dock.className = 'dock';
     dock.innerHTML = `
-      <button class="rate-btn r1" data-r="1">Again <span class="r-sub">${h1}</span></button>
-      <button class="rate-btn r2" data-r="2">Hard <span class="r-sub">${h2}</span></button>
-      <button class="rate-btn r3" data-r="3">Good <span class="r-sub">${h3}</span></button>
-      <button class="rate-btn r4" data-r="4">Easy <span class="r-sub">${h4}</span></button>
+      <button class="rate-btn r1" data-r="1"><span>Again</span><span class="r-sub">${h1}</span></button>
+      <button class="rate-btn r2" data-r="2"><span>Hard</span><span class="r-sub">${h2}</span></button>
+      <button class="rate-btn r3" data-r="3"><span>Good</span><span class="r-sub">${h3}</span></button>
+      <button class="rate-btn r4" data-r="4"><span>Easy</span><span class="r-sub">${h4}</span></button>
     `;
     dock.querySelectorAll('.rate-btn').forEach(b => {
       b.onclick = () => {
-        applyRating(currentCard, Number(b.dataset.r));
+        applyRating(currentCard, Number(b.dataset.r), { restoreRevealed: true });
         renderStudy();
       };
     });
@@ -995,47 +1327,67 @@
   function handleMcqPick(pos) {
     if (revealed || currentMode !== 'mcq') return;
     revealed = true;
+    lastRecallMs = Math.min(30000, Math.max(250, Date.now() - cardShownAt));
+
     const pickedOrig = mcqOrder[pos];
     const correctOrig = currentCard.mcq.ans;
     const isCorrect = pickedOrig === correctOrig;
-    const pickedText = currentCard.mcq.opts[pickedOrig];
-    const correctText = currentCard.mcq.opts[correctOrig];
 
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
 
-    // Display clear verdict + correct answer + Why inside the adjusting content box
-    const ansEl = document.getElementById('cardAnswer');
-    ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
-    ansEl.classList.add(isCorrect ? 'ok-verdict' : 'bad-verdict');
-    ansEl.innerHTML = isCorrect
-      ? `✓ Correct: ${correctText}`
-      : `✗ You picked: ${pickedText}<br/>✓ Answer: ${correctText}`;
+    // Keep all 4 options IN PLACE (spatial memory + Metcalfe Hypercorrection contrast!)
+    const mcqDock = document.getElementById('mcqDock');
+    mcqDock.querySelectorAll('.opt-btn').forEach((btn, idx) => {
+      const orig = mcqOrder[idx];
+      btn.disabled = true;
+      const keyEl = btn.querySelector('.opt-key');
+      if (orig === correctOrig) {
+        btn.classList.add('is-correct');
+        if (keyEl) keyEl.textContent = '✓';
+      } else if (idx === pos && !isCorrect) {
+        btn.classList.add('is-wrong');
+        if (keyEl) keyEl.textContent = '✗';
+      } else {
+        btn.classList.add('is-dim');
+      }
+    });
 
+    // Show crisp Why/Trap explanation inside card (only if present — zero duplicate wall of text!)
+    const ansWrap = document.getElementById('answerWrap');
+    const ansEl = document.getElementById('cardAnswer');
     const whyEl = document.getElementById('cardWhy');
+    ansEl.classList.add('hidden');
     if (currentCard.mcq.why) {
       whyEl.innerHTML = `<b>${isCorrect ? 'Why:' : 'Trap:'}</b> ${currentCard.mcq.why}`;
       whyEl.classList.remove('hidden');
+      ansWrap.classList.remove('hidden');
     } else {
       whyEl.classList.add('hidden');
+      ansWrap.classList.add('hidden');
     }
-    document.getElementById('answerWrap').classList.remove('hidden');
 
-    applyRating(currentCard, isCorrect ? 3 : 1);
+    // Undo for MCQ restores unanswered MCQ with the exact same option order!
+    applyRating(currentCard, isCorrect ? 3 : 1, { restoreRevealed: false });
+    updateHudProgress();
 
-    // Full-box fixed-position Next button (exact same footprint as Reveal Answer!)
+    const railHint = document.getElementById('railHint');
+    if (railHint) railHint.textContent = `${(lastRecallMs / 1000).toFixed(1)}s · Space for Next`;
+
+    // Locked 58px ergonomic Next button right below the utility rail
     const dock = document.getElementById('controlsWrap');
     dock.className = 'dock single-action';
     const nextBtn = document.createElement('button');
     nextBtn.className = 'dock-btn primary-blue';
     nextBtn.id = 'nextBtn';
-    nextBtn.textContent = 'Next';
+    nextBtn.textContent = 'Next →';
     nextBtn.onclick = () => renderStudy();
     dock.innerHTML = '';
     dock.appendChild(nextBtn);
   }
 
   function renderDone() {
+    document.body.classList.remove('wide-media');
     if (!state.drillIds) {
       if (!state.dayCompleted[state.dayKey]) {
         state.dayCompleted[state.dayKey] = true;
@@ -1044,15 +1396,21 @@
       safeSave();
     }
     const acc = state.repsToday ? Math.round((state.okToday / state.repsToday) * 100) : 100;
+    const avgSec = state.recallSamples ? `${(state.totalRecallMs / state.recallSamples / 1000).toFixed(1)}s` : '—';
     const rank = getRankInfo(state.xpTotal || 0);
     document.getElementById('doneTitle').textContent = state.drillLabel
       ? `${state.drillLabel} Complete`
       : `Day ${state.activeDay + 1} · Round ${state.doneRound} Locked`;
-    document.getElementById('doneSub').textContent = 'All active cards hit target lock.';
+    document.getElementById('doneSub').textContent = 'Every active concept locked into spaced review.';
     document.getElementById('dsReps').textContent = state.repsToday;
     document.getElementById('dsAcc').textContent = `${acc}%`;
-    document.getElementById('dsXP').textContent = `+${state.xpToday || 0}`;
-    document.getElementById('dsLvl').textContent = `Lv ${rank.lvl}`;
+    document.getElementById('dsSpeed').textContent = avgSec;
+    document.getElementById('dsCombo').textContent = `×${state.bestCombo || 0}`;
+    const xpLine = document.getElementById('doneXpLine');
+    if (xpLine) xpLine.textContent = `+${state.xpToday || 0} XP today · Level ${rank.lvl} ${rank.name}${state.dayStreak ? ` · 🔥 ${state.dayStreak}d` : ''}`;
+    updateUndoUI();
+    SoundFX.done();
+    haptic([12, 30, 12, 30, 20]);
     showView('done');
   }
 
@@ -1240,10 +1598,26 @@
   document.getElementById('homeBtn').onclick = () => renderStart();
   document.getElementById('menuBtn').onclick = () => openMenu('sync');
   document.getElementById('quickShareBtn').onclick = () => shareSyncLink(true);
+  document.getElementById('soundBtn').onclick = () => {
+    state.soundOn = !state.soundOn;
+    safeSave();
+    updateSoundBtn();
+    if (state.soundOn) SoundFX.flip();
+    toast(state.soundOn ? 'Sound on' : 'Sound muted');
+  };
   document.getElementById('closeMenuBtn').onclick = closeMenu;
   document.getElementById('menuBackdrop').onclick = (e) => { if (e.target.id === 'menuBackdrop') closeMenu(); };
   document.getElementById('lightbox').onclick = closeLightbox;
   document.getElementById('undoBtn').onclick = performUndo;
+  document.getElementById('doneUndoBtn').onclick = performUndo;
+
+  // Fitts's Law: tap anywhere on the unrevealed flashcard face to reveal answer!
+  document.getElementById('cardEl').onclick = (e) => {
+    if (currentMode === 'fc' && !revealed) {
+      if (e && e.target && e.target.closest && e.target.closest('.media-box')) return;
+      revealFlashcard(false);
+    }
+  };
 
   document.querySelectorAll('.tab').forEach(t => t.onclick = () => switchTab(t.dataset.tab));
   document.querySelectorAll('.preset-btn').forEach(b => {
@@ -1314,9 +1688,12 @@
     if (!confirm('Reset all local progress on this device?')) return;
     localStorage.removeItem(STORAGE_KEY);
     state = defaultState();
-    undoSnapshot = null;
+    undoStack = [];
+    lastShownCard = null;
     rebuildDeck();
     resolveTodaySchedule();
+    updateSoundBtn();
+    updateUndoUI();
     closeMenu();
     renderStart();
     toast('Progress reset');
@@ -1340,7 +1717,7 @@
   document.getElementById('trapReviewBtn').onclick = () => {
     const traps = allCards.filter(c => c.trap && !isPaused(c) && (c.day ?? 0) <= state.activeDay);
     if (!traps.length) { toast('No traps due yet'); return; }
-    traps.sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    traps.sort((a, b) => scoreCard(ensureCardState(b), 1, b).score - scoreCard(ensureCardState(a), 1, a).score);
     state.drillIds = traps.slice(0, 15).map(c => c.id);
     state.drillLabel = 'Past-Paper Traps';
     for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
@@ -1349,7 +1726,7 @@
   };
   document.getElementById('weakReviewBtn').onclick = () => {
     const active = getActiveCards();
-    const ranked = active.slice().sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    const ranked = active.slice().sort((a, b) => scoreCard(ensureCardState(b), 1, b).score - scoreCard(ensureCardState(a), 1, a).score);
     state.drillIds = ranked.slice(0, 10).map(c => c.id);
     state.drillLabel = 'Weakest 10';
     for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
@@ -1375,8 +1752,14 @@
       return;
     }
     const k = e.key.toLowerCase();
-    if (k === 'm') { e.preventDefault(); openMenu('sync'); return; }
-    if (k === 'z' && undoSnapshot && !views.study.classList.contains('hidden')) {
+    if (k === 'm' && !e.metaKey && !e.ctrlKey) { e.preventDefault(); openMenu('sync'); return; }
+    if (k === 'v' && !e.metaKey && !e.ctrlKey) {
+      e.preventDefault();
+      document.getElementById('soundBtn').click();
+      return;
+    }
+    const onStudyOrDone = !views.study.classList.contains('hidden') || !views.done.classList.contains('hidden');
+    if ((k === 'z' || ((e.metaKey || e.ctrlKey) && k === 'z')) && undoStack.length && onStudyOrDone) {
       e.preventDefault(); performUndo(); return;
     }
     if (!views.start.classList.contains('hidden')) {
@@ -1387,10 +1770,10 @@
       if (e.key === 'Escape') { e.preventDefault(); renderStart(); return; }
       if (currentMode === 'fc') {
         if (!revealed && (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowUp' || k === 'w')) {
-          e.preventDefault(); revealFlashcard();
+          e.preventDefault(); revealFlashcard(false);
         } else if (revealed) {
           const map = { '1': 1, 'a': 1, 'arrowleft': 1, '2': 2, 's': 2, 'arrowdown': 2, '3': 3, 'd': 3, 'arrowright': 3, '4': 4, 'f': 4 };
-          if (map[k]) { e.preventDefault(); applyRating(currentCard, map[k]); renderStudy(); }
+          if (map[k]) { e.preventDefault(); applyRating(currentCard, map[k], { restoreRevealed: true }); renderStudy(); }
         }
       } else if (currentMode === 'mcq') {
         if (!revealed) {
@@ -1407,6 +1790,8 @@
   (async function boot() {
     safeLoad();
     rebuildDeck();
+    updateSoundBtn();
+    updateUndoUI();
     const synced = await checkIncomingSyncUrl();
     resolveTodaySchedule();
     if (synced && state.currentCardId) renderStudy(state.currentCardId);

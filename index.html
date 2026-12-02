@@ -9,13 +9,13 @@
 <body>
 
 <header class="topbar">
-  <div class="brand" id="homeBtn" style="cursor:pointer" title="Back to Start">
+  <div class="brand" id="homeBtn" role="button" tabindex="0" title="Back to Start">
     <span>Mastery Trainer</span>
   </div>
   <div class="top-actions">
-    <button class="icon-btn hidden" id="undoBtn" title="Undo last rating (Z)">↩</button>
-    <button class="icon-btn" id="quickShareBtn" title="Copy / Share Sync Link">↗</button>
-    <button class="icon-btn" id="menuBtn" title="Menu (M)">☰</button>
+    <button class="icon-btn" id="soundBtn" title="Toggle tactile sound (V)" aria-label="Toggle sound">🔊</button>
+    <button class="icon-btn" id="quickShareBtn" title="Copy / Share Sync Link" aria-label="Share sync link">↗</button>
+    <button class="icon-btn" id="menuBtn" title="Menu (M)" aria-label="Open menu">☰</button>
   </div>
 </header>
 
@@ -25,63 +25,86 @@
     <h1 class="start-title">Mastery Trainer</h1>
     <div class="day-pill" id="startDayPill"><b>Day 1</b> · Dec 1</div>
     <button class="start-btn" id="startBtn">Start</button>
+    <div class="start-hint hidden" id="startHint"></div>
   </section>
 
-  <!-- ZERO-SCROLL OPEN-CANVAS STUDY SCREEN (Fixed Bottom Dock) -->
+  <!-- CALM, ERGONOMIC, ZERO-CLUTTER STUDY SCREEN -->
   <section id="studyView" class="hidden">
     <div class="hud-wrap">
       <div class="hud">
         <div class="hud-left">
-          <span class="chip" id="hudDay">Day 1</span>
-          <span class="chip" id="hudDone">0 / 0</span>
+          <span class="hud-label" id="hudDay">Day 1</span>
+          <span class="hud-count" id="hudDone">0 / 0</span>
         </div>
         <div class="hud-right">
-          <span class="chip streak" id="hudStreak" title="Consecutive days studied">🔥 0d</span>
-          <span class="chip combo" id="hudCombo" title="In-session combo">×0</span>
-          <span class="chip" id="hudRound">R1</span>
+          <span class="whisper" id="hudWhisper" aria-live="polite"></span>
+          <span class="chip streak hidden" id="hudStreak" title="Consecutive days studied">🔥 0d</span>
+          <span class="chip combo hidden" id="hudCombo" title="In-session combo">×0</span>
+          <span class="chip round hidden" id="hudRound">R1</span>
         </div>
       </div>
-      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+        <span class="p-tick" style="left:25%"></span>
+        <span class="p-tick" style="left:50%"></span>
+        <span class="p-tick" style="left:75%"></span>
+      </div>
     </div>
 
-    <div class="stage" id="cardEl">
-      <div class="card-meta">
-        <div class="meta-left">
-          <span class="subj-tag" id="cardSubj">Subject</span>
-          <span class="trap-tag hidden" id="cardTrap">TRAP</span>
-        </div>
-        <span class="sf-badge" id="cardSF"><span class="ok">✓ 0</span><span class="no">✗ 0</span></span>
-      </div>
-
-      <div class="card-body">
-        <div class="card-main">
-          <div class="card-text-col">
-            <div class="prompt" id="cardPrompt"></div>
-            <div id="answerWrap" class="answer-wrap hidden">
-              <div class="answer-box" id="cardAnswer"></div>
-              <div class="why-box hidden" id="cardWhy"></div>
+    <!-- DYNAMIC CONTENT STAGE (Never clips top, never reserves weird empty voids) -->
+    <div class="stage" id="cardEl" data-len="med">
+      <div class="card-scroll" id="cardScroll">
+        <div class="card-flow" id="cardFlow">
+          <div class="card-meta">
+            <div class="meta-left">
+              <span class="subj-tag" id="cardSubj">Subject</span>
+              <span class="trap-tag hidden" id="cardTrap">TRAP</span>
+              <span class="redeem-tag hidden" id="cardRedeem">REDEEM</span>
             </div>
+            <span class="sf-badge" id="cardSF"><span class="ok">✓ 0</span><span class="no">✗ 0</span></span>
           </div>
-          <div id="cardMediaWrap" class="hidden"></div>
+
+          <div class="card-main">
+            <div class="card-text-col">
+              <div class="prompt" id="cardPrompt"></div>
+              <div id="answerWrap" class="answer-wrap hidden">
+                <div class="answer-box" id="cardAnswer"></div>
+                <div class="why-box hidden" id="cardWhy"></div>
+              </div>
+            </div>
+            <div id="cardMediaWrap" class="hidden"></div>
+          </div>
         </div>
       </div>
     </div>
 
-    <!-- UNIFIED FIXED-POSITION 2x2 EQUAL-SPACING ACTION ZONE -->
+    <!-- MCQ OPTIONS ZONE (Equal spacing, 100% readable, zero truncation, stays in place on verdict!) -->
+    <div id="mcqDock" class="mcq-dock hidden"></div>
+
+    <!-- LOCKED 58px ERGONOMIC BOTTOM ACTION BAR (Reveal / 4-across Ratings / Next) -->
     <div class="dock" id="controlsWrap"></div>
+
+    <!-- LOCKED BOTTOM UTILITY RAIL (Undo NEVER moves a single pixel across all states!) -->
+    <div class="util-rail">
+      <button class="undo-pill" id="undoBtn" disabled title="Undo last action (Z / Ctrl+Z)">
+        <span class="u-ico">↩</span><span id="undoLabel">Undo</span>
+      </button>
+      <span class="rail-hint" id="railHint">Tap card or Space</span>
+    </div>
   </section>
 
-  <!-- DONE SCREEN -->
+  <!-- PEAK-END DONE SCREEN -->
   <section id="doneView" class="hidden">
     <div class="done-card">
-      <h2 style="margin:0;font-size:26px;font-weight:800;color:var(--orange);" id="doneTitle">Done</h2>
-      <p style="margin:0;color:var(--muted);font-size:13.5px;" id="doneSub">All active cards hit target lock.</p>
+      <h2 class="done-title" id="doneTitle">Done</h2>
+      <p class="done-sub" id="doneSub">All active cards hit target lock.</p>
       <div class="done-stats">
         <div class="stat-box"><strong id="dsReps">0</strong><span>Reps</span></div>
         <div class="stat-box"><strong id="dsAcc">100%</strong><span>Accuracy</span></div>
-        <div class="stat-box"><strong id="dsXP">+0</strong><span>XP Today</span></div>
-        <div class="stat-box"><strong id="dsLvl">Lv 1</strong><span>Rank</span></div>
+        <div class="stat-box"><strong id="dsSpeed">—</strong><span>Avg Recall</span></div>
+        <div class="stat-box"><strong id="dsCombo">×0</strong><span>Best Combo</span></div>
       </div>
+      <div class="done-xp-line" id="doneXpLine">+0 XP today · Level 1 Starter</div>
       <div class="done-actions">
         <button class="dock-btn primary-blue" style="height:52px;" id="loadMoreBtn">+ Load 15 More New Concepts</button>
         <div class="done-row">
@@ -92,7 +115,10 @@
           <button class="btn-soft" id="weakReviewBtn">Drill Weakest 10</button>
           <button class="btn-soft" id="doneShareBtn">Copy Sync Link</button>
         </div>
-        <button class="btn-soft" id="doneStopBtn">Back to Start</button>
+        <div class="done-row">
+          <button class="btn-soft" id="doneUndoBtn">↩ Undo Last</button>
+          <button class="btn-soft" id="doneStopBtn">Back to Start</button>
+        </div>
       </div>
     </div>
   </section>
@@ -185,11 +211,11 @@
       <button class="dock-btn primary-blue" style="height:46px;" id="importCardsBtn">Import Card_Bank JSON(s)</button>
       <input type="file" id="cardsFileInput" accept=".json" multiple class="hidden" />
       <div id="deckStatsNote" style="font-size:12px;color:var(--muted);font-weight:700;"></div>
-      <div style="font-size:12px;color:var(--muted);line-height:1.55;background:#FAF6EC;border:1.5px solid var(--sand);padding:10px 12px;border-radius:11px;">
+      <div style="font-size:12px;color:var(--muted);line-height:1.6;background:#FAF6EC;border:1.5px solid var(--sand);padding:10px 12px;border-radius:11px;">
         <b>Controls:</b><br/>
-        • Flip / Next: <code>Space</code>, <code>Enter</code>, <code>↑</code>, <code>W</code><br/>
+        • Flip / Next: <code>Space</code>, <code>Enter</code>, <code>↑</code>, <code>W</code>, or tap card<br/>
         • Rate: <code>1–4</code> or <code>A / S / D / F</code> or <code>← / ↓ / →</code><br/>
-        • MCQ: <code>1–4</code> or <code>A–D</code> · Undo: <code>Z</code> · Menu: <code>M</code> · Start: <code>Esc</code>
+        • MCQ: <code>1–4</code> or <code>A–D</code> · Undo: <code>Z</code> / <code>⌘Z</code> · Sound: <code>V</code> · Menu: <code>M</code>
       </div>
       <button class="btn-soft" id="resetTodayBtn" style="color:var(--red);">Reset All Local Progress</button>
     </div>
