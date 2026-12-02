@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="108" height="24" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="72.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="0.5">IGCSE BIOLOGY</text>
+  <text x="138" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Hormonal Control of the Menstrual Cycle</text>
+  <text x="138" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 16 • Reproduction in Humans (CIE 0610)</text>
+  <rect x="74.0" y="66" width="87.9" height="364" fill="#FEF2F2" opacity="0.85"/>
+  <text x="117.9" y="79" text-anchor="middle" font-size="9" font-weight="700" fill="#DC2626">Menstruation</text>
+  <rect x="307.7" y="66" width="24.6" height="364" fill="#FEF9C3" opacity="0.7"/>
+  <line x1="320.0" y1="66" x2="320.0" y2="430" stroke="#D97706" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <rect x="274.0" y="62" width="92" height="19" rx="9" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.2"/>
+  <text x="320.0" y="75" text-anchor="middle" font-size="9.5" font-weight="800" fill="#B45309">Day 14: Ovulation</text>
+  <rect x="74" y="88" width="492" height="110" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="42" y="137.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Pituitary</text>
+  <text x="42" y="150.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Hormones</text>
+  <rect x="74" y="210" width="492" height="110" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="42" y="259.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Ovarian</text>
+  <text x="42" y="272.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Hormones</text>
+  <rect x="74" y="332" width="492" height="98" fill="none" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="42" y="375.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Uterus</text>
+  <text x="42" y="388.0" text-anchor="middle" font-size="10" font-weight="800" fill="#0F172A">Lining</text>
+  <path d="M 74.0 168 C 91.6 168, 91.6 158, 109.1 158 C 126.7 158, 126.7 144, 144.3 144 C 161.9 144, 161.9 150, 179.4 150 C 205.8 150, 205.8 166, 232.1 166 C 258.5 166, 258.5 170, 284.9 170 C 298.0 170, 298.0 146, 311.2 146 C 315.6 146, 315.6 132, 320.0 132 C 328.8 132, 328.8 168, 337.6 168 C 363.9 168, 363.9 176, 390.3 176 C 425.4 176, 425.4 178, 460.6 178 C 495.7 178, 495.7 174, 530.9 174 C 548.4 174, 548.4 168, 566.0 168" fill="none" stroke="#2563EB" stroke-width="2.6"/>
+  <path d="M 74.0 180 C 117.9 180, 117.9 180, 161.9 180 C 205.8 180, 205.8 178, 249.7 178 C 267.3 178, 267.3 172, 284.9 172 C 293.6 172, 293.6 138, 302.4 138 C 311.2 138, 311.2 98, 320.0 98 C 328.8 98, 328.8 158, 337.6 158 C 346.4 158, 346.4 178, 355.1 178 C 399.1 178, 399.1 180, 443.0 180 C 504.5 180, 504.5 180, 566.0 180" fill="none" stroke="#DC2626" stroke-width="2.8"/>
+  <text x="165.4" y="138" font-size="10" font-weight="800" fill="#2563EB">FSH</text>
+  <text x="341.1" y="112" font-size="10" font-weight="800" fill="#DC2626">LH peak</text>
+  <path d="M 74.0 302 C 109.1 302, 109.1 298, 144.3 298 C 179.4 298, 179.4 284, 214.6 284 C 240.9 284, 240.9 254, 267.3 254 C 280.5 254, 280.5 226, 293.6 226 C 306.8 226, 306.8 264, 320.0 264 C 337.6 264, 337.6 286, 355.1 286 C 390.3 286, 390.3 264, 425.4 264 C 451.8 264, 451.8 268, 478.1 268 C 504.5 268, 504.5 294, 530.9 294 C 548.4 294, 548.4 302, 566.0 302" fill="none" stroke="#7C3AED" stroke-width="2.6"/>
+  <path d="M 74.0 306 C 126.7 306, 126.7 306, 179.4 306 C 232.1 306, 232.1 305, 284.9 305 C 302.4 305, 302.4 296, 320.0 296 C 337.6 296, 337.6 268, 355.1 268 C 381.5 268, 381.5 232, 407.9 232 C 429.8 232, 429.8 224, 451.8 224 C 473.8 224, 473.8 244, 495.7 244 C 513.3 244, 513.3 282, 530.9 282 C 548.4 282, 548.4 304, 566.0 304" fill="none" stroke="#059669" stroke-width="2.8"/>
+  <text x="235.7" y="246" font-size="10" font-weight="800" fill="#7C3AED">Oestrogen</text>
+  <text x="451.8" y="220" text-anchor="middle" font-size="10" font-weight="800" fill="#059669">Progesterone</text>
+  <path d="M 74.0 368 C 91.6 368, 91.6 396, 109.1 396 C 135.5 396, 135.5 418, 161.9 418 C 188.2 418, 188.2 402, 214.6 402 C 249.7 402, 249.7 374, 284.9 374 C 302.4 374, 302.4 366, 320.0 366 C 355.1 366, 355.1 354, 390.3 354 C 434.2 354, 434.2 352, 478.1 352 C 504.5 352, 504.5 356, 530.9 356 C 548.4 356, 548.4 368, 566.0 368 L 566.0 430 L 74.0 430 Z" fill="#FDA4AF" stroke="#E11D48" stroke-width="2.2" opacity="0.85"/>
+  <text x="240.9" y="416" text-anchor="middle" font-size="9.3" font-weight="700" fill="#9F1239">Repairs &amp; thickens</text>
+  <text x="443.0" y="396" text-anchor="middle" font-size="9.5" font-weight="700" fill="#881337">Maintained thick &amp; spongy</text>
+  <text x="443.0" y="410" text-anchor="middle" font-size="8.8" fill="#9F1239">(ready for embryo implantation)</text>
+  <line x1="74.0" y1="430" x2="74.0" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="74.0" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">0</text>
+  <line x1="161.9" y1="430" x2="161.9" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="161.9" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">5</text>
+  <line x1="249.7" y1="430" x2="249.7" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="249.7" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">10</text>
+  <line x1="320.0" y1="430" x2="320.0" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="320.0" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">14</text>
+  <line x1="425.4" y1="430" x2="425.4" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="425.4" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">20</text>
+  <line x1="513.3" y1="430" x2="513.3" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="513.3" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">25</text>
+  <line x1="566.0" y1="430" x2="566.0" y2="436" stroke="#0F172A" stroke-width="1.3"/>
+  <text x="566.0" y="449" text-anchor="middle" font-size="10" font-weight="700" fill="#0F172A">28</text>
+  <text x="320.0" y="466" text-anchor="middle" font-size="11" font-weight="800" fill="#0F172A">Time (Days of Menstrual Cycle)</text>
+  <rect x="580" y="62" width="204" height="402" rx="10" fill="#FFFFFF" stroke="#F9A8D4" stroke-width="1.3"/>
+  <path d="M 590 62 H 774 Q 784 62 784 72 V 88 H 580 V 72 Q 580 62 590 62 Z" fill="#FDF2F8"/>
+  <line x1="580" y1="88" x2="784" y2="88" stroke="#F9A8D4" stroke-width="1"/>
+  <text x="682.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#DB2777">4 Key Hormones (CIE)</text>
+  <rect x="590" y="98" width="184" height="84" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="600" y="115" font-size="10.8" font-weight="800" fill="#2563EB">FSH</text>
+  <text x="764" y="115" text-anchor="end" font-size="8.6" font-weight="600" fill="#64748B">Pituitary gland</text>
+  <text x="600" y="131" font-size="9" fill="#334155">Stimulates egg maturation in</text>
+  <text x="600" y="144" font-size="9" fill="#334155">ovary follicle &amp;</text>
+  <text x="600" y="157" font-size="9" fill="#334155">stimulates oestrogen</text>
+  <text x="600" y="170" font-size="9" fill="#334155">secretion.</text>
+  <rect x="590" y="189" width="184" height="84" rx="7" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="600" y="206" font-size="10.8" font-weight="800" fill="#7C3AED">Oestrogen</text>
+  <text x="764" y="206" text-anchor="end" font-size="8.6" font-weight="600" fill="#64748B">Ovaries</text>
+  <text x="600" y="222" font-size="9" fill="#334155">Repairs &amp; thickens uterus</text>
+  <text x="600" y="235" font-size="9" fill="#334155">lining; inhibits FSH;</text>
+  <text x="600" y="248" font-size="9" fill="#334155">stimulates LH surge.</text>
+  <rect x="590" y="280" width="184" height="84" rx="7" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="600" y="297" font-size="10.8" font-weight="800" fill="#DC2626">LH</text>
+  <text x="764" y="297" text-anchor="end" font-size="8.6" font-weight="600" fill="#64748B">Pituitary gland</text>
+  <text x="600" y="313" font-size="9" fill="#334155">Peak at Day 14 triggers</text>
+  <text x="600" y="326" font-size="9" fill="#334155">OVULATION (release of mature</text>
+  <text x="600" y="339" font-size="9" fill="#334155">egg).</text>
+  <rect x="590" y="371" width="184" height="84" rx="7" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="600" y="388" font-size="10.8" font-weight="800" fill="#059669">Progesterone</text>
+  <text x="764" y="388" text-anchor="end" font-size="8.6" font-weight="600" fill="#64748B">Corpus luteum (ovary)</text>
+  <text x="600" y="404" font-size="9" fill="#334155">Maintains thick uterus</text>
+  <text x="600" y="417" font-size="9" fill="#334155">lining; inhibits FSH &amp;</text>
+  <text x="600" y="430" font-size="9" fill="#334155">LH. Drop triggers</text>
+  <text x="600" y="443" font-size="9" fill="#334155">menstruation.</text>
+</svg>

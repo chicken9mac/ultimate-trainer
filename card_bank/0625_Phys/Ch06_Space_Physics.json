@@ -1,0 +1,674 @@
+[
+  {
+    "id": "phys_0625_6.1_earth_rotation_day_night",
+    "variantId": "phys_0625_6.1_earth_rotation_day_night_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "How does Earth's rotation explain the periodic cycle of day and night and the apparent motion of the Sun?",
+    "answer": "Earth rotates on its tilted axis (23.5°) once every approximately 24 hours (west to east).\nThe side facing the Sun experiences day and the side facing away experiences night; the Sun appears to rise in the east and set in the west.",
+    "why": "Core CIE 6.1 objective linking Earth's 24-hour axial rotation to day/night."
+  },
+  {
+    "id": "phys_0625_6.1_earth_rotation_day_night",
+    "variantId": "phys_0625_6.1_earth_rotation_day_night_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "What causes the Sun to appear to rise in the east and set in the west each day?",
+    "options": [
+      "Earth rotates on its axis once every ~24 hours from west to east",
+      "The Sun orbits Earth once every 24 hours",
+      "Earth orbits the Sun once every 365 days",
+      "The Moon blocks the Sun once every 24 hours"
+    ],
+    "answer": 0,
+    "why": "Apparent daily solar motion is caused by Earth spinning on its own axis once per ~24 hours."
+  },
+  {
+    "id": "phys_0625_6.1_earth_orbit_seasons",
+    "variantId": "phys_0625_6.1_earth_orbit_seasons_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What causes the periodic cycle of the seasons on Earth?",
+    "answer": "Earth orbits the Sun once in approximately 365 days while its rotational axis remains tilted at 23.5°.\nWhen a hemisphere tilts towards the Sun, it receives more concentrated sunlight at a higher angle and longer daylight hours (summer); when tilted away, it experiences winter.",
+    "why": "Classic misconception trap: seasons are caused by Earth's AXIAL TILT, NOT by Earth being closer to the Sun!"
+  },
+  {
+    "id": "phys_0625_6.1_earth_orbit_seasons",
+    "variantId": "phys_0625_6.1_earth_orbit_seasons_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Why does the Northern Hemisphere experience summer in June while the Southern Hemisphere experiences winter?",
+    "options": [
+      "Earth is much closer to the Sun in June than in December",
+      "Earth's tilted axis leans the Northern Hemisphere towards the Sun, giving steeper sunlight and longer days",
+      "The Sun emits more thermal radiation towards the Northern Hemisphere in June",
+      "Earth rotates more slowly in June, allowing the Northern Hemisphere to heat up"
+    ],
+    "answer": 1,
+    "why": "Earth's 23.5° axial tilt causes opposite hemispheres to tilt towards or away from the Sun during its 365-day orbit."
+  },
+  {
+    "id": "phys_0625_6.1_moon_orbit_phases",
+    "variantId": "phys_0625_6.1_moon_orbit_phases_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Explain the periodic cycle of the phases of the Moon and its approximate orbital period.",
+    "answer": "The Moon orbits Earth once approximately every month (~27–29.5 days).\nHalf of the Moon is always lit by the Sun; phases occur because we view varying proportions of that sunlit half from Earth as the Moon orbits.",
+    "why": "Trap: phases are NOT caused by Earth's shadow (that is a lunar eclipse)."
+  },
+  {
+    "id": "phys_0625_6.1_moon_orbit_phases",
+    "variantId": "phys_0625_6.1_moon_orbit_phases_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Why does the Moon appear to change shape through a monthly cycle of phases?",
+    "options": [
+      "Earth's shadow covers different fractions of the Moon each night",
+      "The Moon generates varying amounts of its own light during the month",
+      "As the Moon orbits Earth roughly once a month, we see different fractions of its sunlit half",
+      "Clouds in space block light from the Moon periodically"
+    ],
+    "answer": 2,
+    "why": "The Moon reflects sunlight; as it orbits Earth in ~1 month, our viewing angle of its illuminated hemisphere changes."
+  },
+  {
+    "id": "phys_0625_6.1_orbital_speed_formula",
+    "variantId": "phys_0625_6.1_orbital_speed_formula_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State the equation for the average orbital speed v of a planet or satellite (Supplement).",
+    "answer": "v = 2πr / T\nwhere r is the average radius of the orbit and T is the orbital period (time for one complete orbit).",
+    "why": "2πr is the circumference of a circular orbit; always ensure r and T are in consistent units (e.g. m and s for m/s)."
+  },
+  {
+    "id": "phys_0625_6.1_orbital_speed_formula",
+    "variantId": "phys_0625_6.1_orbital_speed_formula_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "A satellite orbits a planet in a circular path of radius 7.0 × 10⁶ m with an orbital period of 5600 s. What is its average orbital speed?",
+    "options": [
+      "1250 m/s",
+      "3927 m/s",
+      "15700 m/s",
+      "7854 m/s"
+    ],
+    "answer": 3,
+    "why": "v = 2πr / T = (2 × π × 7.0 × 10⁶) / 5600 ≈ 7854 m/s."
+  },
+  {
+    "id": "phys_0625_6.1_solar_system_structure",
+    "variantId": "phys_0625_6.1_solar_system_structure_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Describe the composition and planet order of our Solar System (CIE 0625).",
+    "answer": "Contains 1 star (the Sun), 8 planets (4 inner small rocky: Mercury, Venus, Earth, Mars; 4 outer large gaseous: Jupiter, Saturn, Uranus, Neptune), minor/dwarf planets (e.g. Pluto), moons, asteroids (belt between Mars & Jupiter), and comets.",
+    "why": "Examiner trap: never list other stars or galaxies as objects inside the Solar System!"
+  },
+  {
+    "id": "phys_0625_6.1_solar_system_structure",
+    "variantId": "phys_0625_6.1_solar_system_structure_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which statement correctly compares the four inner planets with the four outer planets of our Solar System?",
+    "options": [
+      "The four inner planets are small and rocky; the four outer planets are large and gaseous",
+      "The four inner planets are large gas giants; the four outer planets are small and rocky",
+      "All eight planets have identical rocky compositions and diameters",
+      "The asteroid belt lies between Uranus and Neptune"
+    ],
+    "answer": 0,
+    "why": "Inner planets (Mercury–Mars) are small and rocky; outer planets (Jupiter–Neptune) are large gas/ice giants."
+  },
+  {
+    "id": "phys_0625_6.1_accretion_model_planets",
+    "variantId": "phys_0625_6.1_accretion_model_planets_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Explain the accretion model for the formation of the Solar System and why inner planets are rocky while outer planets are gaseous (Supplement).",
+    "answer": "Gravity pulled a spinning nebula of gas and dust together to form the Sun surrounded by a flat rotating accretion disc.\nNear the hot Sun, only heavy elements with high melting points remained solid (forming rocky inner planets); in the cooler outer disc, light gases and ices condensed to form large gas giants.",
+    "why": "CIE 2026–2028 6.1 explicitly tests the accretion disc model explaining rocky inner vs gaseous outer planets."
+  },
+  {
+    "id": "phys_0625_6.1_accretion_model_planets",
+    "variantId": "phys_0625_6.1_accretion_model_planets_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "According to the accretion model of Solar System formation, why are the four inner planets rocky rather than gaseous?",
+    "options": [
+      "Light gases were all pulled into the outer asteroid belt by moons",
+      "High temperatures near the young Sun prevented light gases from condensing, leaving mainly high-melting-point rocky/metallic materials",
+      "Outer planets collided with inner planets and stripped away their atmospheres",
+      "Gravity near the Sun is weaker so inner planets could not hold onto gases"
+    ],
+    "answer": 1,
+    "why": "Near the hot young Sun, volatile light gases could not condense; only high-melting-point silicates/metals accreted into rocky worlds."
+  },
+  {
+    "id": "phys_0625_6.1_gravity_and_orbital_distance",
+    "variantId": "phys_0625_6.1_gravity_and_orbital_distance_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do gravitational field strength (g), orbital speed (v), and orbital period (T) change as a planet's distance from the Sun increases?",
+    "answer": "The Sun contains >99% of the Solar System's mass, providing the gravitational force that keeps planets in orbit.\nAs distance from the Sun increases: gravitational field strength g DECREASES, orbital speed v DECREASES, and orbital period T INCREASES.",
+    "why": "Students often wrongly think outer planets move faster; weaker gravity at larger r gives slower orbital speed AND longer path."
+  },
+  {
+    "id": "phys_0625_6.1_gravity_and_orbital_distance",
+    "variantId": "phys_0625_6.1_gravity_and_orbital_distance_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Compare Neptune (outermost planet) with Mercury (innermost planet) in their orbits around the Sun.",
+    "options": [
+      "Neptune experiences stronger solar gravity and orbits faster than Mercury",
+      "Neptune experiences weaker solar gravity and orbits faster than Mercury",
+      "Neptune experiences weaker solar gravity, moves at a lower orbital speed, and has a much longer orbital period",
+      "Both planets orbit at the same speed because the Sun's mass is constant"
+    ],
+    "answer": 2,
+    "why": "Greater distance from the Sun means weaker gravitational attraction, slower orbital speed, and a vastly longer orbital period."
+  },
+  {
+    "id": "phys_0625_6.1_elliptical_orbits_comets",
+    "variantId": "phys_0625_6.1_elliptical_orbits_comets_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Describe the shape of a comet's orbit and explain, in terms of conservation of energy, how its speed changes as it orbits the Sun (Supplement).",
+    "answer": "Comets follow highly elliptical orbits with the Sun at one focus (not the centre).\nAs a comet moves closer to the Sun, gravitational potential energy transfers into kinetic energy, so it travels FASTEST when closest to the Sun and SLOWEST when furthest away.",
+    "why": "CIE 6.1.2 Supplement explicitly requires explaining speed variation using conservation of energy (GPE ↔ KE)."
+  },
+  {
+    "id": "phys_0625_6.1_elliptical_orbits_comets",
+    "variantId": "phys_0625_6.1_elliptical_orbits_comets_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "As a comet moves in its elliptical orbit from its furthest point towards its closest approach to the Sun, what happens to its energy and speed?",
+    "options": [
+      "Kinetic energy converts to gravitational potential energy, so its speed decreases",
+      "Both kinetic energy and gravitational potential energy decrease",
+      "Its speed stays constant throughout the entire elliptical orbit",
+      "Gravitational potential energy converts to kinetic energy, so its speed increases"
+    ],
+    "answer": 3,
+    "why": "By conservation of energy, falling closer to the Sun reduces GPE and increases KE, making the comet move fastest near the Sun."
+  },
+  {
+    "id": "phys_0625_6.1_light_travel_time_calc",
+    "variantId": "phys_0625_6.1_light_travel_time_calc_v1",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "How do you calculate the time taken for light or radio waves to travel between the Sun and a planet?",
+    "answer": "All electromagnetic waves travel at c = 3.0 × 10⁸ m/s in a vacuum, so time t = d / c.\nFor example, Sun to Earth (d = 1.5 × 10¹¹ m): t = (1.5 × 10¹¹) / (3.0 × 10⁸) = 500 s (~8.3 minutes).",
+    "why": "Core CIE 6.1 numerical objective; remember to convert km to m (×10³) before dividing by 3.0 × 10⁸ m/s."
+  },
+  {
+    "id": "phys_0625_6.1_light_travel_time_calc",
+    "variantId": "phys_0625_6.1_light_travel_time_calc_v2",
+    "subject": "0625",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Mars is at an average distance of 2.28 × 10¹¹ m from the Sun. How long does sunlight take to reach Mars? (c = 3.0 × 10⁸ m/s)",
+    "options": [
+      "760 s",
+      "76 s",
+      "6.84 × 10¹⁹ s",
+      "132 s"
+    ],
+    "answer": 0,
+    "why": "t = d / c = (2.28 × 10¹¹ m) / (3.0 × 10⁸ m/s) = 760 s (~12.7 minutes)."
+  },
+  {
+    "id": "phys_0625_6.2_sun_radiation_and_fusion",
+    "variantId": "phys_0625_6.2_sun_radiation_and_fusion_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "What is the Sun made of, which EM regions carry most of its radiated energy, and what powers it?",
+    "answer": "The Sun is a medium-sized star made mostly of hydrogen and helium.\nIt radiates most of its energy in the infrared, visible, and ultraviolet regions of the EM spectrum, powered by nuclear fusion of hydrogen into helium in its core.",
+    "why": "CIE 6.2.1 explicitly names those three exact EM regions: infrared, visible, and ultraviolet."
+  },
+  {
+    "id": "phys_0625_6.2_sun_radiation_and_fusion",
+    "variantId": "phys_0625_6.2_sun_radiation_and_fusion_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "In which three regions of the electromagnetic spectrum does the Sun radiate most of its energy?",
+    "options": [
+      "Radio waves, microwaves, and gamma rays",
+      "Infrared, visible light, and ultraviolet",
+      "X-rays, gamma rays, and microwaves",
+      "Radio waves, infrared, and X-rays"
+    ],
+    "answer": 1,
+    "why": "CIE 6.2.1 specifies infrared, visible, and ultraviolet as the primary regions emitted by the Sun."
+  },
+  {
+    "id": "phys_0625_6.2_galaxies_and_milky_way",
+    "variantId": "phys_0625_6.2_galaxies_and_milky_way_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State the name and approximate diameter of our galaxy, and how it relates to the Universe.",
+    "answer": "Our Sun is one of many billions of stars in the Milky Way galaxy, which has a diameter of approximately 100,000 light-years.\nThe Milky Way is one of many billions of galaxies making up the Universe.",
+    "why": "100,000 light-years is an explicit numerical fact in CIE 0625 6.2.2."
+  },
+  {
+    "id": "phys_0625_6.2_galaxies_and_milky_way",
+    "variantId": "phys_0625_6.2_galaxies_and_milky_way_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "What is the approximate diameter of the Milky Way galaxy?",
+    "options": [
+      "100 light-years",
+      "1,000 light-years",
+      "100,000 light-years",
+      "100,000,000 light-years"
+    ],
+    "answer": 2,
+    "why": "The Milky Way contains billions of stars and spans roughly 100,000 light-years across."
+  },
+  {
+    "id": "phys_0625_6.2_light_year_definition_value",
+    "variantId": "phys_0625_6.2_light_year_definition_value_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Define one light-year and state its value in metres (CIE 0625).",
+    "answer": "One light-year is the DISTANCE travelled by light in a vacuum in one year.\n1 light-year = 9.5 × 10¹⁵ m.",
+    "why": "Classic trap: a light-year measures DISTANCE, never time! Memorise 9.5 × 10¹⁵ m for calculations."
+  },
+  {
+    "id": "phys_0625_6.2_light_year_definition_value",
+    "variantId": "phys_0625_6.2_light_year_definition_value_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which statement correctly defines one light-year and gives its value in metres?",
+    "options": [
+      "The time taken for sunlight to reach Earth; 500 s",
+      "The speed of light in one Earth orbit; 3.0 × 10⁸ m/s",
+      "The distance from Earth to the Sun; 1.5 × 10¹¹ m",
+      "The distance travelled by light in a vacuum in one year; 9.5 × 10¹⁵ m"
+    ],
+    "answer": 3,
+    "why": "A light-year is a distance: 3.0 × 10⁸ m/s × (365.25 × 24 × 3600 s) ≈ 9.5 × 10¹⁵ m."
+  },
+  {
+    "id": "phys_0625_6.2_star_birth_protostar_main_sequence",
+    "variantId": "phys_0625_6.2_star_birth_protostar_main_sequence_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Describe the stages in the formation of a stable (main-sequence) star from an interstellar cloud.",
+    "answer": "1) A cloud of interstellar gas (mainly hydrogen) and dust (a nebula) collapses inward due to gravitational attraction.\n2) The collapsing cloud heats up and becomes denser, forming a protostar.\n3) When core temperature and pressure become high enough, nuclear fusion of hydrogen into helium begins, forming a stable star.",
+    "why": "Exact CIE 6.2.2 star-birth sequence: nebula → protostar → stable (main-sequence) star."
+  },
+  {
+    "id": "phys_0625_6.2_star_birth_protostar_main_sequence",
+    "variantId": "phys_0625_6.2_star_birth_protostar_main_sequence_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "What event marks the transition from a protostar to a stable (main-sequence) star?",
+    "options": [
+      "Core temperature becomes high enough for nuclear fusion of hydrogen into helium to begin",
+      "All hydrogen in the core runs out and helium fusion begins",
+      "The star explodes as a supernova leaving a neutron star",
+      "The star sheds its outer layers to form a planetary nebula"
+    ],
+    "answer": 0,
+    "why": "Gravitational collapse heats a protostar until hydrogen fusion ignites in the core, establishing equilibrium."
+  },
+  {
+    "id": "phys_0625_6.2_main_sequence_equilibrium",
+    "variantId": "phys_0625_6.2_main_sequence_equilibrium_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Why does a stable (main-sequence) star neither expand nor collapse?",
+    "answer": "The inward force of gravitational attraction is balanced by the outward force (radiation/thermal pressure) produced by the very high temperature from nuclear fusion in its core.",
+    "why": "CIE 6.2.2 mark schemes specifically require naming BOTH balanced opposing forces: inward gravity = outward thermal/radiation force."
+  },
+  {
+    "id": "phys_0625_6.2_main_sequence_equilibrium",
+    "variantId": "phys_0625_6.2_main_sequence_equilibrium_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "What keeps a main-sequence star like the Sun stable in size for billions of years?",
+    "options": [
+      "Centrifugal force from its rotation balances atmospheric air pressure",
+      "Inward gravitational attraction is balanced by outward force from high core temperature produced by fusion",
+      "Electrostatic attraction balances magnetic repulsion in the corona",
+      "Nuclear fission in the outer layers prevents gravitational collapse"
+    ],
+    "answer": 1,
+    "why": "Hydrostatic equilibrium in a stable star is the exact balance between inward gravity and outward fusion-driven pressure."
+  },
+  {
+    "id": "phys_0625_6.2_lifecycle_sun_like_star",
+    "variantId": "phys_0625_6.2_lifecycle_sun_like_star_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State the complete life-cycle sequence of a less massive star (about the mass of the Sun) after its stable stage.",
+    "answer": "Stable star → runs out of hydrogen in core → expands and cools into a red giant → sheds outer layers as a planetary nebula → hot, dense core remains as a white dwarf (eventually cools to a black dwarf).",
+    "why": "Contrast carefully with massive stars: Sun-like stars do NOT explode as supernovae or form black holes."
+  },
+  {
+    "id": "phys_0625_6.2_lifecycle_sun_like_star",
+    "variantId": "phys_0625_6.2_lifecycle_sun_like_star_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which sequence correctly shows the later life-cycle stages of a star with a mass similar to our Sun?",
+    "options": [
+      "Stable star → red supergiant → supernova → neutron star",
+      "Stable star → white dwarf → red giant → supernova",
+      "Stable star → red giant → planetary nebula + white dwarf",
+      "Stable star → red giant → supernova → black hole"
+    ],
+    "answer": 2,
+    "why": "Less massive stars evolve from main sequence to red giant, then form a planetary nebula around a white dwarf."
+  },
+  {
+    "id": "phys_0625_6.2_lifecycle_massive_star",
+    "variantId": "phys_0625_6.2_lifecycle_massive_star_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "State the life-cycle sequence of a massive star (much more massive than the Sun) after its stable stage.",
+    "answer": "Stable star → expands into a red supergiant → explodes as a supernova (forming a nebula containing heavy elements) → collapsed core becomes a neutron star, or a black hole if the core is massive enough.",
+    "why": "Only MASSIVE stars become red supergiants, explode in supernovae, and leave neutron stars or black holes."
+  },
+  {
+    "id": "phys_0625_6.2_lifecycle_massive_star",
+    "variantId": "phys_0625_6.2_lifecycle_massive_star_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "What are the two possible final core remnants left behind after a massive star explodes as a supernova?",
+    "options": [
+      "White dwarf or planetary nebula",
+      "Protostar or red giant",
+      "Black dwarf or comet",
+      "Neutron star or black hole"
+    ],
+    "answer": 3,
+    "why": "A supernova leaves a dense neutron star—or, if the remaining core mass is large enough, collapses into a black hole."
+  },
+  {
+    "id": "phys_0625_6.2_heavy_elements_origin",
+    "variantId": "phys_0625_6.2_heavy_elements_origin_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Where are elements heavier than helium formed, and how do they end up in new planets like Earth?",
+    "answer": "Lighter heavy elements (up to iron) form by nuclear fusion in stars; elements heavier than iron are created during supernova explosions.\nThe supernova blasts these heavy elements into space as a nebula, which later collapses to form new stars and rocky planets.",
+    "why": "CIE 6.2.2 specifically links supernova nebulae to the formation of new star systems with heavy-element planets."
+  },
+  {
+    "id": "phys_0625_6.2_heavy_elements_origin",
+    "variantId": "phys_0625_6.2_heavy_elements_origin_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "How did heavy elements such as gold and uranium become present in the rocks of Earth?",
+    "options": [
+      "They were formed in a supernova explosion and scattered into the nebula from which our Solar System formed",
+      "They were created by hydrogen fusion in the Sun's outer atmosphere",
+      "They were produced directly during the first second of the Big Bang",
+      "They formed inside white dwarfs after planetary nebulae cooled"
+    ],
+    "answer": 0,
+    "why": "Elements heavier than iron require the extreme energy of a supernova and are dispersed into nebulae that form new planetary systems."
+  },
+  {
+    "id": "phys_0625_6.2_redshift_definition_and_evidence",
+    "variantId": "phys_0625_6.2_redshift_definition_and_evidence_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Define redshift and explain how galactic redshift provides evidence for the expanding Universe.",
+    "answer": "Redshift is an increase in the observed wavelength (decrease in frequency) of electromagnetic radiation emitted from receding stars and galaxies.\nLight from distant galaxies is redshifted because space itself is expanding, stretching light waves; further galaxies show greater redshift, proving they recede faster.",
+    "why": "Examiners look for 'increase in observed wavelength' and 'space expanding', supporting the Big Bang Theory."
+  },
+  {
+    "id": "phys_0625_6.2_redshift_definition_and_evidence",
+    "variantId": "phys_0625_6.2_redshift_definition_and_evidence_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Galaxy B shows a much larger redshift in its spectral lines than Galaxy A. What does this indicate?",
+    "options": [
+      "Galaxy B is moving towards Earth faster than Galaxy A",
+      "Galaxy B is receding faster and is further away from Earth than Galaxy A",
+      "Galaxy B emits shorter-wavelength blue light than Galaxy A",
+      "Galaxy B is cooler and closer to Earth than Galaxy A"
+    ],
+    "answer": 1,
+    "why": "Greater redshift = greater increase in wavelength = higher recessional speed = greater distance in an expanding Universe."
+  },
+  {
+    "id": "phys_0625_6.2_big_bang_theory",
+    "variantId": "phys_0625_6.2_big_bang_theory_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State the Big Bang Theory and name the two key pieces of observational evidence supporting it.",
+    "answer": "Big Bang Theory: the Universe began from a single extremely hot, dense point and has been expanding and cooling ever since.\nTwo key pieces of evidence: 1) Redshift of light from distant galaxies (showing expansion); 2) Cosmic Microwave Background Radiation (CMBR).",
+    "why": "Both redshift and CMBR are required when asked for two lines of evidence for the Big Bang."
+  },
+  {
+    "id": "phys_0625_6.2_big_bang_theory",
+    "variantId": "phys_0625_6.2_big_bang_theory_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which pair of observations provides the two main pillars of evidence for the Big Bang Theory in CIE 0625?",
+    "options": [
+      "Solar eclipses and the phases of the Moon",
+      "Elliptical comet orbits and asteroid belts",
+      "Redshift of distant galaxies and Cosmic Microwave Background Radiation (CMBR)",
+      "Alpha scattering and background radon gas"
+    ],
+    "answer": 2,
+    "why": "Galactic redshift proves ongoing expansion, and CMBR is the redshifted radiation left over from the early hot Universe."
+  },
+  {
+    "id": "phys_0625_6.2_cmbr_origin_and_evidence",
+    "variantId": "phys_0625_6.2_cmbr_origin_and_evidence_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What is Cosmic Microwave Background Radiation (CMBR) and how was it produced (Supplement)?",
+    "answer": "CMBR is microwave radiation of a specific frequency observed uniformly at all points in space around us.\nIt was produced shortly after the Big Bang as high-energy, short-wavelength radiation; as the Universe expanded over billions of years, its wavelength was stretched (redshifted) into the microwave region.",
+    "why": "CIE mark schemes require: produced shortly after the Big Bang + stretched/redshifted into microwaves by expansion of space."
+  },
+  {
+    "id": "phys_0625_6.2_cmbr_origin_and_evidence",
+    "variantId": "phys_0625_6.2_cmbr_origin_and_evidence_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Why is radiation left over from the hot early Universe now detected as microwaves (CMBR) from every direction in space?",
+    "options": [
+      "Microwaves are emitted uniformly by planets in the Milky Way",
+      "Earth's atmosphere converts starlight into microwaves",
+      "Black holes reflect visible light into microwaves",
+      "Expansion of the Universe stretched (redshifted) the original short-wavelength radiation into the microwave region"
+    ],
+    "answer": 3,
+    "why": "As space expanded after the Big Bang, the wavelength of early high-energy radiation increased until it reached the microwave band."
+  },
+  {
+    "id": "phys_0625_6.2_measuring_galaxy_speed_and_distance",
+    "variantId": "phys_0625_6.2_measuring_galaxy_speed_and_distance_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "How do astronomers determine (a) the recessional speed v and (b) the distance d of a far-away galaxy (Supplement)?",
+    "answer": "(a) Speed v: determined from the change in wavelength (redshift) of the galaxy's starlight.\n(b) Distance d: determined using the observed brightness of a supernova in that galaxy.",
+    "why": "Exact CIE 6.2.3 Supplement objective—students frequently forget 'brightness of a supernova' for distance d."
+  },
+  {
+    "id": "phys_0625_6.2_measuring_galaxy_speed_and_distance",
+    "variantId": "phys_0625_6.2_measuring_galaxy_speed_and_distance_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "In the CIE 0625 Supplement syllabus, how is the distance d to a very distant galaxy determined?",
+    "options": [
+      "Using the brightness of a supernova in that galaxy",
+      "By bouncing radar pulses off the galaxy and timing the echo",
+      "By measuring the orbital period of its planets",
+      "By counting the total number of stars in the galaxy"
+    ],
+    "answer": 0,
+    "why": "Recessional speed v comes from redshift; distance d to distant galaxies comes from the brightness of a supernova."
+  },
+  {
+    "id": "phys_0625_6.2_hubble_constant_equation_value",
+    "variantId": "phys_0625_6.2_hubble_constant_equation_value_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Define the Hubble constant H₀, write its equation, and state its accepted CIE value with units (Supplement).",
+    "answer": "H₀ is the ratio of the speed at which a galaxy is moving away from Earth to its distance from Earth: H₀ = v / d.\nCurrent accepted CIE value: H₀ = 2.2 × 10⁻¹⁸ s⁻¹ (per second).",
+    "why": "Memorise H₀ = 2.2 × 10⁻¹⁸ s⁻¹ and check that v (m/s) ÷ d (m) gives units of s⁻¹."
+  },
+  {
+    "id": "phys_0625_6.2_hubble_constant_equation_value",
+    "variantId": "phys_0625_6.2_hubble_constant_equation_value_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which equation and accepted value for the Hubble constant H₀ are specified in the CIE 0625 syllabus?",
+    "options": [
+      "H₀ = d / v ; 2.2 × 10⁻¹⁸ s",
+      "H₀ = v / d ; 2.2 × 10⁻¹⁸ s⁻¹",
+      "H₀ = v × d ; 9.5 × 10¹⁵ s⁻¹",
+      "H₀ = v / d ; 3.0 × 10⁸ s⁻¹"
+    ],
+    "answer": 1,
+    "why": "H₀ = v / d with SI unit s⁻¹, and the CIE accepted value is 2.2 × 10⁻¹⁸ s⁻¹."
+  },
+  {
+    "id": "phys_0625_6.2_age_of_universe_estimate",
+    "variantId": "phys_0625_6.2_age_of_universe_estimate_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Explain how the equation d / v = 1 / H₀ gives an estimate for the age of the Universe and calculate its value in seconds (Supplement).",
+    "answer": "Assuming constant expansion speed v since all matter started at one point, time elapsed = distance / speed = d / v = 1 / H₀.\nAge ≈ 1 / (2.2 × 10⁻¹⁸ s⁻¹) ≈ 4.5 × 10¹⁷ s (~1.4 × 10¹⁰ years).",
+    "why": "Students often compute H₀ instead of 1/H₀; check units: 1 / (s⁻¹) = s (time!)."
+  },
+  {
+    "id": "phys_0625_6.2_age_of_universe_estimate",
+    "variantId": "phys_0625_6.2_age_of_universe_estimate_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Using H₀ = 2.2 × 10⁻¹⁸ s⁻¹, what is the estimated age of the Universe in seconds?",
+    "options": [
+      "2.2 × 10¹⁸ s",
+      "4.5 × 10⁻¹⁷ s",
+      "4.5 × 10¹⁷ s",
+      "9.5 × 10¹⁵ s"
+    ],
+    "answer": 2,
+    "why": "t = 1 / H₀ = 1 / (2.2 × 10⁻¹⁸ s⁻¹) = 4.55 × 10¹⁷ s ≈ 4.5 × 10¹⁷ s."
+  },
+  {
+    "id": "phys_0625_6.2_hubble_law_unit_conversion",
+    "variantId": "phys_0625_6.2_hubble_law_unit_conversion_v1",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "When calculating a galaxy's recessional speed v = H₀ d given distance d in light-years, what critical unit conversion must you do first?",
+    "answer": "Convert distance d from light-years into metres by multiplying by 9.5 × 10¹⁵ m/ly before multiplying by H₀ (2.2 × 10⁻¹⁸ s⁻¹).\nThen v = H₀ × d gives the speed directly in m/s.",
+    "why": "Paper 4 #1 calculation trap: forgetting to convert light-years to metres makes the answer off by a factor of 10¹⁶!"
+  },
+  {
+    "id": "phys_0625_6.2_hubble_law_unit_conversion",
+    "variantId": "phys_0625_6.2_hubble_law_unit_conversion_v2",
+    "subject": "0625",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A galaxy is 1.0 × 10⁸ light-years away. Using 1 ly = 9.5 × 10¹⁵ m and H₀ = 2.2 × 10⁻¹⁸ s⁻¹, what is its recessional speed?",
+    "options": [
+      "2.2 × 10⁻¹⁰ m/s",
+      "9.5 × 10²³ m/s",
+      "4.3 × 10⁵ m/s",
+      "2.1 × 10⁶ m/s"
+    ],
+    "answer": 3,
+    "why": "d = 1.0 × 10⁸ × 9.5 × 10¹⁵ = 9.5 × 10²³ m; v = H₀ d = (2.2 × 10⁻¹⁸) × (9.5 × 10²³) = 2.09 × 10⁶ ≈ 2.1 × 10⁶ m/s."
+  }
+]

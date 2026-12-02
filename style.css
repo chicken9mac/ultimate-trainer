@@ -185,15 +185,15 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
   transition: width .25s ease;
 }
 
-/* Open Cream Study Stage (NO generic white SaaS card box!) */
+/* Open Cream Study Stage (Adjusts cleanly above the fixed bottom button grid!) */
 .stage {
   flex: 1 1 auto;
   min-height: 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: clamp(8px, 1.4dvh, 14px);
-  padding: clamp(6px, 1.2dvh, 12px) 4px;
+  gap: clamp(8px, 1.5dvh, 16px);
+  padding: clamp(8px, 1.4dvh, 14px) 6px;
   border-top: 2px solid var(--sand);
   border-bottom: 2px solid var(--sand);
   overflow: hidden;
@@ -222,6 +222,7 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
 .subj-tag.phys { background: #EDE9FE; color: #5B21B6; border-color: #C4B5FD; }
 .subj-tag.cs   { background: #E0E7FF; color: #3730A3; border-color: #A5B4FC; }
 .subj-tag.eng  { background: #FCE7F3; color: #9D174D; border-color: #F9A8D4; }
+.subj-tag.math { background: #CCFBF1; color: #115E59; border-color: #5EEAD4; }
 .subj-tag.proc { background: #FFEDD5; color: #C2410C; border-color: #FDBA74; }
 
 .trap-tag {
@@ -240,14 +241,14 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
 .sf-badge .ok { color: var(--green); }
 .sf-badge .no { color: var(--red); }
 
-/* Center Content Area */
+/* Center Content Area — spreads content comfortably across full available height */
 .card-body {
   flex: 1 1 auto;
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: clamp(8px, 1.4dvh, 14px);
+  justify-content: center;
+  gap: clamp(10px, 1.8dvh, 18px);
   overflow-y: auto;
   scrollbar-width: none;
 }
@@ -258,24 +259,24 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
   min-height: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: space-evenly;
   align-items: center;
-  gap: clamp(8px, 1.4dvh, 14px);
+  gap: clamp(10px, 1.6dvh, 18px);
 }
 .card-text-col {
   width: 100%;
-  max-width: 780px;
+  max-width: 800px;
   display: flex;
   flex-direction: column;
-  gap: clamp(8px, 1.3dvh, 13px);
+  gap: clamp(10px, 1.5dvh, 15px);
 }
 
 @media (min-width: 680px) {
   .stage.has-media .card-main {
     display: grid;
-    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.98fr);
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1.02fr);
     align-items: center;
-    gap: 18px;
+    gap: 20px;
   }
   .stage.has-media .prompt { text-align: left; }
 }
@@ -287,7 +288,7 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
   font-family: "Trebuchet MS", "Gill Sans", sans-serif;
   font-size: clamp(18px, 2.7vw, 27px);
   font-weight: 800;
-  line-height: 1.28;
+  line-height: 1.3;
   color: #0B8BD0;
 }
 .ar {
@@ -310,106 +311,103 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
 .media-box:hover { border-color: var(--blue); }
 .media-box img, .media-box svg {
   width: 100%; max-width: 100%;
-  max-height: clamp(115px, 24dvh, 235px);
+  max-height: clamp(120px, 26dvh, 250px);
   object-fit: contain; border-radius: 7px; display: block;
 }
 @media (max-width: 679px) {
   .stage.is-revealed .media-box img,
-  .stage.is-revealed .media-box svg { max-height: clamp(84px, 15dvh, 135px); }
+  .stage.is-revealed .media-box svg { max-height: clamp(86px, 16dvh, 145px); }
 }
 @media (min-width: 680px) {
   .stage.has-media .media-box img,
-  .stage.has-media .media-box svg { max-height: clamp(175px, 35dvh, 290px); }
+  .stage.has-media .media-box svg { max-height: clamp(180px, 38dvh, 320px); }
 }
 .media-cap { font-size: 11px; color: var(--muted); font-weight: 700; }
 
 /* Answer & Why */
-.answer-wrap { display: flex; flex-direction: column; gap: 7px; }
+.answer-wrap { display: flex; flex-direction: column; gap: 8px; }
 .answer-box {
   background: #FAF6EC;
   border-left: 5px solid var(--orange);
   border-radius: 10px;
-  padding: clamp(10px, 1.4dvh, 14px) 15px;
+  padding: clamp(10px, 1.5dvh, 15px) 16px;
   font-size: clamp(14.5px, 1.85vw, 17px);
   font-weight: 700;
   line-height: 1.42;
   color: var(--ink);
 }
+.answer-box.ok-verdict  { border-left-color: var(--green); background: var(--green-bg); color: #065F46; }
+.answer-box.bad-verdict { border-left-color: var(--red);   background: var(--red-bg);   color: #991B1B; }
 .why-box {
   background: #FFF7E6;
   border-left: 4px solid var(--amber);
   border-radius: 10px;
-  padding: clamp(7px, 1.1dvh, 10px) 14px;
-  font-size: clamp(12.5px, 1.55vw, 14px);
+  padding: clamp(8px, 1.2dvh, 11px) 14px;
+  font-size: clamp(12.5px, 1.55vw, 14.5px);
   line-height: 1.4;
   color: #7C2D12;
 }
 
-/* MCQ Options — consistent 2x2 grid anchored at bottom of stage */
-.options {
-  flex: 0 0 auto;
+/* === UNIFIED FIXED-POSITION EQUAL-SPACING ACTION ZONE (NEVER MOVES, ZERO SPACE DIFFERENCE!) === */
+.dock {
+  flex: 0 0 132px;
+  height: 132px;
   display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+.dock.single-action {
   grid-template-columns: 1fr;
-  gap: 8px;
+  grid-template-rows: 1fr;
 }
-@media (min-width: 560px) {
-  .options { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-}
+
+/* Equal-sized MCQ Option Buttons (exact same 2x2 coordinates & spacing as rating buttons!) */
 .opt-btn {
+  width: 100%;
+  height: 100%;
   text-align: left;
-  padding: clamp(9px, 1.35dvh, 13px) 14px;
-  border-radius: 18px;
+  padding: 8px 14px;
+  border-radius: 20px;
   background: var(--blue-ice);
-  border: 3px double var(--ink);
-  font-size: clamp(13.5px, 1.65vw, 15.5px);
+  border: 4px double var(--ink);
+  font-size: clamp(13px, 1.55vw, 15px);
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
   color: var(--ink);
-  display: flex; align-items: flex-start; gap: 10px;
-  transition: transform .08s ease, filter .1s ease, background .1s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow: hidden;
+  transition: transform .08s ease, filter .1s ease;
 }
 .opt-btn:hover:not(:disabled) { filter: brightness(1.03); border-color: var(--blue); }
 .opt-btn:active:not(:disabled) { transform: translateY(2px); }
+.opt-btn .opt-txt {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .opt-key {
-  flex: 0 0 24px; height: 24px; border-radius: 8px;
+  flex: 0 0 26px; height: 26px; border-radius: 8px;
   background: var(--bg); border: 1.5px solid var(--amber);
   display: grid; place-items: center;
   font-size: 12px; font-weight: 800; color: var(--orange);
-  margin-top: 1px;
-}
-.opt-btn.correct { background: var(--green-bg); border-color: var(--green); color: #065F46; }
-.opt-btn.correct .opt-key { background: var(--green); color: #fff; border-color: var(--green); }
-.opt-btn.wrong { background: var(--red-bg); border-color: var(--red); color: #991B1B; }
-.opt-btn.wrong .opt-key { background: var(--red); color: #fff; border-color: var(--red); }
-
-/* === FIXED BOTTOM MUSCLE-MEMORY DOCK (Malek's .Difficulty double-bordered squircle buttons!) === */
-.dock {
-  flex: 0 0 68px;
-  height: 68px;
-  display: grid;
-  align-items: center;
-  gap: 8px;
-}
-.dock.rate-grid { grid-template-columns: repeat(4, 1fr); }
-.dock-placeholder {
-  height: 60px;
-  border-radius: 26px;
-  border: 2px dashed var(--sand);
-  display: grid; place-items: center;
-  font-size: 13px; font-weight: 700; color: var(--muted);
 }
 
-/* Primary dock trigger (Reveal Answer / Next) */
+/* Full-footprint Reveal / Next Button (occupies exact same fixed 132px zone!) */
 .dock-btn {
   width: 100%;
-  height: 60px;
-  border-radius: 28px;
+  height: 100%;
+  border-radius: 24px;
   background: var(--blue-ice);
   border: 4px double var(--ink);
   color: var(--amber);
-  font-size: clamp(16px, 2.2vw, 20px);
+  font-size: clamp(18px, 2.5vw, 23px);
   font-weight: 800;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.02em;
   transition: transform .08s ease, filter .12s ease;
 }
 .dock-btn:hover { filter: brightness(1.03); }
@@ -417,32 +415,33 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
 .dock-btn.primary-blue {
   background: var(--blue);
   border: 2px solid var(--amber);
-  box-shadow: 0 5px 0 var(--orange);
+  box-shadow: 0 6px 0 var(--orange);
   color: var(--bg);
   text-shadow: 0 2px 0 var(--orange);
 }
-.dock-btn.primary-blue:active { transform: translateY(4px); box-shadow: 0 1px 0 var(--orange); }
+.dock-btn.primary-blue:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--orange); }
 
-/* Malek's .Difficulty rating buttons (4 fixed columns, always same coordinates!) */
+/* Equal-sized 2x2 Flashcard Rating Buttons (exact same 2x2 grid & 10px gap as MCQs!) */
 .rate-btn {
-  height: 60px;
-  padding: 4px;
-  border-radius: 26px;
+  width: 100%;
+  height: 100%;
+  padding: 6px 10px;
+  border-radius: 20px;
   background: var(--blue-ice);
   border: 4px double var(--ink);
   font-weight: 800;
-  font-size: clamp(14px, 1.8vw, 17px);
+  font-size: clamp(15px, 1.9vw, 18px);
   color: var(--amber);
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 1px;
+  gap: 8px;
   transition: transform .08s ease, filter .1s ease;
 }
 .rate-btn:hover { filter: brightness(1.03); }
-.rate-btn:active { transform: translateY(3px); }
-.rate-btn .r-sub { font-size: 10.5px; font-weight: 700; color: var(--muted); }
+.rate-btn:active { transform: translateY(2px); }
+.rate-btn .r-sub { font-size: 11.5px; font-weight: 700; opacity: 0.78; }
 .r1 { background: #FEE2E2; color: #B91C1C; }
 .r2 { background: #FFEDD5; color: #C2410C; }
 .r3 { background: #D6EFFC; color: #0369A1; }
@@ -587,9 +586,8 @@ button:focus-visible { outline: 2.5px solid var(--orange); outline-offset: 2px; 
   .topbar { flex: 0 0 42px; padding-top: 4px; }
   .icon-btn { width: 34px; height: 34px; font-size: 15px; }
   .prompt { font-size: clamp(16px, 2.3vw, 22px); }
-  .opt-btn { padding: 8px 11px; font-size: 13px; }
+  .opt-btn { padding: 6px 10px; font-size: 12.5px; }
   .answer-box { padding: 8px 12px; font-size: 13.5px; }
   .why-box { padding: 6px 10px; font-size: 12px; }
-  .dock { flex: 0 0 58px; height: 58px; }
-  .dock-btn, .rate-btn, .dock-placeholder { height: 52px; }
+  .dock { flex: 0 0 116px; height: 116px; gap: 8px; }
 }

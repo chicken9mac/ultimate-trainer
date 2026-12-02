@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="122" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="79.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" letter-spacing="0.5">IGCSE CHEMISTRY</text>
+  <text x="152" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Heating Curve &amp; Gas Diffusion (States of Matter)</text>
+  <text x="152" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 1 • States of Matter (CIE 0620)</text>
+  <rect x="16" y="62" width="412" height="402" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 26 62 H 418 Q 428 62 428 72 V 88 H 16 V 72 Q 16 62 26 62 Z" fill="#EFF6FF"/>
+  <line x1="16" y1="88" x2="428" y2="88" stroke="#93C5FD" stroke-width="1"/>
+  <text x="222.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">Heating Curve of a Pure Substance</text>
+  <line x1="74" y1="386" x2="406" y2="386" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+  <line x1="74" y1="386" x2="74" y2="104" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+  <text x="240" y="408" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">Time (constant heat supply)</text>
+  <text x="42" y="246" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A" transform="rotate(-90 42 246)">Temperature (°C)</text>
+  <polyline points="82,366 134,308 206,308 266,192 346,192 394,126" fill="none" stroke="#DC2626" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="74" y1="308" x2="134" y2="308" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="68" y="311" text-anchor="end" font-size="9.5" font-weight="700" fill="#2563EB">m.p.</text>
+  <line x1="74" y1="192" x2="266" y2="192" stroke="#64748B" stroke-width="1.2" stroke-dasharray="4,3"/>
+  <text x="68" y="195" text-anchor="end" font-size="9.5" font-weight="700" fill="#DC2626">b.p.</text>
+  <text x="112" y="352" font-size="10" font-weight="800" fill="#1D4ED8">SOLID</text>
+  <text x="170" y="296" text-anchor="middle" font-size="9.8" font-weight="800" fill="#D97706">Melting (S + L)</text>
+  <text x="170" y="324" text-anchor="middle" font-size="8.6" fill="#475569">T constant</text>
+  <text x="248" y="256" font-size="10" font-weight="800" fill="#059669">LIQUID</text>
+  <text x="306" y="180" text-anchor="middle" font-size="9.8" font-weight="800" fill="#D97706">Boiling (L + G)</text>
+  <text x="306" y="208" text-anchor="middle" font-size="8.6" fill="#475569">T constant</text>
+  <text x="378" y="152" font-size="10" font-weight="800" fill="#7C3AED">GAS</text>
+  <rect x="88" y="114" width="44" height="44" rx="5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.1"/>
+  <circle cx="99" cy="125" r="4.5" fill="#2563EB"/>
+  <circle cx="110" cy="125" r="4.5" fill="#2563EB"/>
+  <circle cx="121" cy="125" r="4.5" fill="#2563EB"/>
+  <circle cx="99" cy="136" r="4.5" fill="#2563EB"/>
+  <circle cx="110" cy="136" r="4.5" fill="#2563EB"/>
+  <circle cx="121" cy="136" r="4.5" fill="#2563EB"/>
+  <circle cx="99" cy="147" r="4.5" fill="#2563EB"/>
+  <circle cx="110" cy="147" r="4.5" fill="#2563EB"/>
+  <circle cx="121" cy="147" r="4.5" fill="#2563EB"/>
+  <text x="110" y="170" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1D4ED8">Solid</text>
+  <rect x="144" y="114" width="44" height="44" rx="5" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.1"/>
+  <circle cx="154" cy="148" r="4.2" fill="#059669"/>
+  <circle cx="164" cy="149" r="4.2" fill="#059669"/>
+  <circle cx="175" cy="147" r="4.2" fill="#059669"/>
+  <circle cx="158" cy="139" r="4.2" fill="#059669"/>
+  <circle cx="169" cy="138" r="4.2" fill="#059669"/>
+  <circle cx="179" cy="140" r="4.2" fill="#059669"/>
+  <circle cx="162" cy="130" r="4.2" fill="#059669"/>
+  <circle cx="173" cy="129" r="4.2" fill="#059669"/>
+  <text x="166" y="170" text-anchor="middle" font-size="8.8" font-weight="700" fill="#059669">Liquid</text>
+  <rect x="200" y="114" width="44" height="44" rx="5" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.1"/>
+  <circle cx="210" cy="124" r="4" fill="#7C3AED"/>
+  <circle cx="232" cy="126" r="4" fill="#7C3AED"/>
+  <circle cx="218" cy="144" r="4" fill="#7C3AED"/>
+  <circle cx="235" cy="148" r="4" fill="#7C3AED"/>
+  <text x="222" y="170" text-anchor="middle" font-size="8.8" font-weight="700" fill="#7C3AED">Gas</text>
+  <rect x="28" y="418" width="388" height="36" rx="6" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.1"/>
+  <text x="222" y="433" text-anchor="middle" font-size="9.2" font-weight="700" fill="#92400E">At plateaus: heat energy overcomes intermolecular attractions</text>
+  <text x="222" y="446" text-anchor="middle" font-size="8.9" fill="#78350F">(NOT raising kinetic energy → temperature stays constant; sharp m.p./b.p. = pure)</text>
+  <rect x="442" y="62" width="342" height="402" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <path d="M 452 62 H 774 Q 784 62 784 72 V 88 H 442 V 72 Q 442 62 452 62 Z" fill="#F5F3FF"/>
+  <line x1="442" y1="88" x2="784" y2="88" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="613.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">Diffusion of Gases: NH₃ vs HCl</text>
+  <rect x="468" y="170" width="290" height="50" rx="6" fill="#F8FAFC" stroke="#475569" stroke-width="2.5"/>
+  <rect x="454" y="166" width="16" height="58" rx="3" fill="#475569"/>
+  <rect x="756" y="166" width="16" height="58" rx="3" fill="#475569"/>
+  <ellipse cx="484" cy="195" rx="12" ry="18" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <ellipse cx="742" cy="195" rx="12" ry="18" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="652" y="173" width="20" height="44" rx="8" fill="#E2E8F0" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <ellipse cx="662" cy="195" rx="7" ry="19" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="502" y1="195" x2="642" y2="195" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arr-blue)"/>
+  <text x="572" y="188" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1D4ED8">Faster diffusion</text>
+  <line x1="726" y1="195" x2="678" y2="195" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arr-red)"/>
+  <text x="702" y="188" text-anchor="middle" font-size="9.2" font-weight="700" fill="#DC2626">Slower</text>
+  <line x1="484" y1="174" x2="484" y2="128" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="484" cy="174" r="2.4" fill="#2563EB"/>
+  <text x="489" y="131.5" text-anchor="start" font-size="10" font-weight="700" fill="#1D4ED8">Conc. NH₃(aq)</text>
+  <text x="489" y="143" text-anchor="start" font-size="9.2" fill="#475569">Mᵣ = 14 + 3 = 17</text>
+  <line x1="742" y1="174" x2="742" y2="128" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="742" cy="174" r="2.4" fill="#DC2626"/>
+  <text x="737" y="131.5" text-anchor="end" font-size="10" font-weight="700" fill="#DC2626">Conc. HCl(aq)</text>
+  <text x="737" y="143" text-anchor="end" font-size="9.2" fill="#475569">Mᵣ = 1 + 35.5 = 36.5</text>
+  <line x1="662" y1="222" x2="662" y2="256" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="662" cy="222" r="2.4" fill="#475569"/>
+  <text x="662" y="259.5" text-anchor="middle" font-size="10.2" font-weight="700" fill="#0F172A">White smoke ring of NH₄Cl(s)</text>
+  <text x="662" y="271" text-anchor="middle" font-size="9.2" fill="#475569">Forms closer to HCl end!</text>
+  <rect x="458" y="290" width="310" height="158" rx="8" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.2"/>
+  <text x="613" y="312" text-anchor="middle" font-size="11.5" font-weight="800" fill="#5B21B6">NH₃(g)  +  HCl(g)  →  NH₄Cl(s)</text>
+  <line x1="472" y1="322" x2="754" y2="322" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="470" y="340.0" font-size="9.5" font-weight="700" fill="#334155">1. NH₃ has a LOWER relative molecular mass</text>
+  <text x="470" y="355.5" font-size="9.5" font-weight="500" fill="#334155">   (Mᵣ = 17) than HCl (Mᵣ = 36.5).</text>
+  <text x="470" y="371.0" font-size="9.5" font-weight="700" fill="#334155">2. Therefore, NH₃ particles move &amp; diffuse</text>
+  <text x="470" y="386.5" font-size="9.5" font-weight="500" fill="#334155">   FASTER than heavier HCl particles.</text>
+  <text x="470" y="402.0" font-size="9.5" font-weight="700" fill="#334155">3. NH₃ travels a greater distance in the same</text>
+  <text x="470" y="417.5" font-size="9.5" font-weight="500" fill="#334155">   time → white ring forms closer to HCl.</text>
+  <text x="470" y="433.0" font-size="9.5" font-weight="500" fill="#334155">4. Higher temperature also increases diffusion rate.</text>
+</svg>

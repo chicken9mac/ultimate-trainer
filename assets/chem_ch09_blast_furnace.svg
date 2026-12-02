@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="122" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="79.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" letter-spacing="0.5">IGCSE CHEMISTRY</text>
+  <text x="152" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Blast Furnace &amp; Rusting of Iron</text>
+  <text x="152" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 9 • Metals (CIE 0620)</text>
+  <rect x="16" y="62" width="434" height="402" rx="10" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <path d="M 26 62 H 440 Q 450 62 450 72 V 88 H 16 V 72 Q 16 62 26 62 Z" fill="#FFF7ED"/>
+  <line x1="16" y1="88" x2="450" y2="88" stroke="#FDBA74" stroke-width="1"/>
+  <text x="233.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#EA580C">Blast Furnace: Extraction of Iron (Fe₂O₃)</text>
+  <path d="M 134 126 L 178 126 L 178 148 L 210 318 L 198 390 L 114 390 L 102 318 L 134 148 Z" fill="#FEF3C7" stroke="#9A3412" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 114 390 L 198 390 L 201 364 L 111 364 Z" fill="#EF4444" stroke="#991B1B" stroke-width="1.5"/>
+  <text x="156" y="381" text-anchor="middle" font-size="8.8" font-weight="800" fill="#FFFFFF">Molten Iron</text>
+  <path d="M 111 364 L 201 364 L 204 342 L 108 342 Z" fill="#94A3B8" stroke="#475569" stroke-width="1.5"/>
+  <text x="156" y="357" text-anchor="middle" font-size="8.5" font-weight="800" fill="#FFFFFF">Molten Slag</text>
+  <line x1="156" y1="100" x2="156" y2="124" stroke="#0F172A" stroke-width="2.2" marker-end="url(#arr-ink)"/>
+  <text x="156" y="96" text-anchor="middle" font-size="9.2" font-weight="800" fill="#0F172A">Hematite (Fe₂O₃) + Coke (C) + Limestone (CaCO₃)</text>
+  <path d="M 134 146 L 86 146" fill="none" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr-slate)"/>
+  <text x="80" y="142" text-anchor="end" font-size="8.8" font-weight="700" fill="#475569">Waste gases</text>
+  <text x="80" y="153" text-anchor="end" font-size="8.3" fill="#64748B">(CO₂, N₂)</text>
+  <line x1="58" y1="322" x2="100" y2="322" stroke="#EA580C" stroke-width="2.6" marker-end="url(#arr-amber)"/>
+  <text x="54" y="318" text-anchor="end" font-size="8.8" font-weight="800" fill="#C2410C">Hot air</text>
+  <text x="54" y="329" text-anchor="end" font-size="8.3" fill="#9A3412">(O₂)</text>
+  <line x1="202" y1="352" x2="238" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <text x="242" y="355" font-size="8.8" font-weight="700" fill="#475569">Slag (CaSiO₃) out</text>
+  <line x1="199" y1="378" x2="238" y2="378" stroke="#DC2626" stroke-width="2" marker-end="url(#arr-red)"/>
+  <text x="242" y="381" font-size="8.8" font-weight="800" fill="#DC2626">Molten Fe out</text>
+  <text x="156" y="196" text-anchor="middle" font-size="9" font-weight="700" fill="#B45309">~400 °C</text>
+  <text x="156" y="256" text-anchor="middle" font-size="9" font-weight="700" fill="#C2410C">~1000 °C</text>
+  <text x="156" y="312" text-anchor="middle" font-size="9" font-weight="800" fill="#DC2626">~1900 °C</text>
+  <rect x="224" y="128" width="216" height="200" rx="8" fill="#FFF7ED" stroke="#FDBA74" stroke-width="1.2"/>
+  <text x="332" y="146" text-anchor="middle" font-size="10.2" font-weight="800" fill="#9A3412">5 Key Blast Furnace Equations</text>
+  <text x="234" y="164" font-size="8.6" font-weight="700" fill="#7C2D12">1. Coke burns (exothermic heat):</text>
+  <text x="240" y="177" font-size="9.5" font-weight="800" fill="#0F172A">C + O₂ → CO₂</text>
+  <text x="234" y="196" font-size="8.6" font-weight="700" fill="#7C2D12">2. Forms reducing agent (CO):</text>
+  <text x="240" y="209" font-size="9.5" font-weight="800" fill="#0F172A">CO₂ + C → 2CO</text>
+  <text x="234" y="228" font-size="8.6" font-weight="700" fill="#7C2D12">3. Iron(III) oxide reduced:</text>
+  <text x="240" y="241" font-size="9.5" font-weight="800" fill="#0F172A">Fe₂O₃ + 3CO → 2Fe + 3CO₂</text>
+  <text x="234" y="260" font-size="8.6" font-weight="700" fill="#7C2D12">4. Limestone thermal decomp.:</text>
+  <text x="240" y="273" font-size="9.5" font-weight="800" fill="#0F172A">CaCO₃ → CaO + CO₂</text>
+  <text x="234" y="292" font-size="8.6" font-weight="700" fill="#7C2D12">5. Slag removes sand (SiO₂):</text>
+  <text x="240" y="305" font-size="9.5" font-weight="800" fill="#0F172A">CaO + SiO₂ → CaSiO₃</text>
+  <rect x="28" y="406" width="410" height="46" rx="7" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="233" y="424" text-anchor="middle" font-size="9.3" font-weight="700" fill="#0F172A">Why Limestone (CaCO₃)? CaO (basic) neutralises acidic SiO₂ (sand)</text>
+  <text x="233" y="439" text-anchor="middle" font-size="9" fill="#475569">forming molten calcium silicate slag (CaSiO₃), which floats on denser iron.</text>
+  <rect x="464" y="62" width="320" height="402" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 474 62 H 774 Q 784 62 784 72 V 88 H 464 V 72 Q 464 62 474 62 Z" fill="#EFF6FF"/>
+  <line x1="464" y1="88" x2="784" y2="88" stroke="#93C5FD" stroke-width="1"/>
+  <text x="624.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">Rusting of Iron (3-Tube Experiment)</text>
+  <text x="520" y="114" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0F172A">Tube 1</text>
+  <path d="M 498 214 H 542 V 274 A 22 22 0 0 1 498 274 Z" fill="#BAE6FD"/>
+  <line x1="512" y1="184" x2="528" y2="274" stroke="#B45309" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="507" y1="184" x2="517" y2="184" stroke="#B45309" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="518" cy="216" r="4.2" fill="#EA580C" opacity="0.85"/>
+  <circle cx="522" cy="232" r="4.2" fill="#EA580C" opacity="0.85"/>
+  <circle cx="524" cy="250" r="4.2" fill="#EA580C" opacity="0.85"/>
+  <circle cx="519" cy="240" r="4.2" fill="#EA580C" opacity="0.85"/>
+  <path d="M 498 130 V 274 A 22 22 0 0 0 542 274 V 130" fill="none" stroke="#334155" stroke-width="2.4"/>
+  <line x1="494" y1="130" x2="546" y2="130" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="520" y="314" text-anchor="middle" font-size="8.8" font-weight="700" fill="#334155">Air + Water</text>
+  <rect x="486" y="322" width="68" height="22" rx="11" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="520" y="337" text-anchor="middle" font-size="9.5" font-weight="800" fill="#DC2626">RUSTS!</text>
+  <text x="624" y="114" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0F172A">Tube 2</text>
+  <path d="M 602 206 H 646 V 274 A 22 22 0 0 1 602 274 Z" fill="#DBEAFE"/>
+  <rect x="602" y="194" width="44" height="12" fill="#FDE047"/>
+  <text x="624" y="203" text-anchor="middle" font-size="7.5" font-weight="800" fill="#854D0E">Oil layer</text>
+  <line x1="616" y1="184" x2="632" y2="274" stroke="#64748B" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="611" y1="184" x2="621" y2="184" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 602 130 V 274 A 22 22 0 0 0 646 274 V 130" fill="none" stroke="#334155" stroke-width="2.4"/>
+  <line x1="598" y1="130" x2="650" y2="130" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="624" y="314" text-anchor="middle" font-size="8.8" font-weight="700" fill="#334155">Boiled H₂O + Oil</text>
+  <rect x="590" y="322" width="68" height="22" rx="11" fill="#DCFCE7" stroke="#059669" stroke-width="1.2"/>
+  <text x="624" y="337" text-anchor="middle" font-size="9.5" font-weight="800" fill="#059669">NO RUST</text>
+  <text x="728" y="114" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0F172A">Tube 3</text>
+  <rect x="707" y="122" width="42" height="16" rx="2" fill="#475569"/>
+  <path d="M 707 262 H 749 V 274 A 21 21 0 0 1 707 274 Z" fill="#E2E8F0"/>
+  <circle cx="716" cy="276" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="724" cy="279" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="732" cy="279" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="740" cy="276" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="720" cy="282" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="728" cy="276" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <circle cx="736" cy="282" r="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="0.8"/>
+  <line x1="720" y1="184" x2="736" y2="274" stroke="#64748B" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="715" y1="184" x2="725" y2="184" stroke="#64748B" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 706 130 V 274 A 22 22 0 0 0 750 274 V 130" fill="none" stroke="#334155" stroke-width="2.4"/>
+  <line x1="702" y1="130" x2="754" y2="130" stroke="#334155" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="728" y="314" text-anchor="middle" font-size="8.8" font-weight="700" fill="#334155">Dry Air + CaCl₂</text>
+  <rect x="694" y="322" width="68" height="22" rx="11" fill="#DCFCE7" stroke="#059669" stroke-width="1.2"/>
+  <text x="728" y="337" text-anchor="middle" font-size="9.5" font-weight="800" fill="#059669">NO RUST</text>
+  <text x="624" y="357" text-anchor="middle" font-size="8" fill="#64748B">(No O₂)</text>
+  <text x="728" y="357" text-anchor="middle" font-size="8" fill="#64748B">(No H₂O)</text>
+  <rect x="478" y="368" width="292" height="84" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="624" y="385" text-anchor="middle" font-size="9.8" font-weight="800" fill="#1E40AF">Conclusion: Rusting requires BOTH O₂ &amp; H₂O</text>
+  <text x="488" y="402" font-size="9" fill="#334155">• Rust = hydrated iron(III) oxide (Fe₂O₃·xH₂O).</text>
+  <text x="488" y="416" font-size="9" fill="#334155">• <tspan font-weight="700" fill="#0F172A">Barrier methods:</tspan> Paint, grease/oil, plastic coating.</text>
+  <text x="488" y="430" font-size="9" fill="#334155">• <tspan font-weight="700" fill="#059669">Sacrificial / Galvanising (Zn):</tspan> Zn is more reactive</text>
+  <text x="494" y="443" font-size="9" fill="#334155">than Fe → Zn oxidises preferentially even if scratched!</text>
+</svg>

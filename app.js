@@ -16,81 +16,65 @@
     [2800, 'Distinction'], [4800, 'A* Contender'], [7500, 'Master'], [12000, 'Grandmaster']
   ];
 
-  // Publication-grade cartographic vector map of Cold War Europe (1949–1955)
-  const IRON_CURTAIN_SVG = `<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
-    <rect width="800" height="450" fill="#DDEFF9"/>
-    <rect width="800" height="50" fill="#FFFFFF"/>
-    <line x1="0" y1="50" x2="800" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
-    <text x="24" y="33" font-family="Outfit,-apple-system,Segoe UI,sans-serif" font-size="21" font-weight="800" fill="#1E293B">Cold War Europe: The Iron Curtain (1949–1955)</text>
-    <g fill="#E2E8F0" stroke="#64748B" stroke-width="1.4" stroke-linejoin="round">
-      <path d="M98,214 L124,208 L130,234 L106,248 L92,236 Z"/>
-      <path d="M112,340 L214,344 L224,382 L182,422 L116,416 L104,376 Z"/>
-      <path d="M358,72 L408,68 L422,126 L388,186 L356,178 L348,128 Z"/>
-      <path d="M416,66 L466,70 L476,144 L430,164 L414,126 Z"/>
-      <path d="M294,296 L332,294 L336,316 L296,318 Z"/>
-      <path d="M334,292 L392,286 L396,310 L338,314 Z"/>
-      <path d="M386,314 L446,316 L456,368 L412,374 L378,340 Z"/>
-    </g>
-    <g fill="#7DD3FC" stroke="#0369A1" stroke-width="1.6" stroke-linejoin="round">
-      <path d="M138,162 L176,158 L194,202 L208,244 L154,254 L132,232 L144,198 Z"/>
-      <path d="M292,158 L332,74 L362,72 L352,130 L342,170 L306,182 Z"/>
-      <path d="M168,266 L248,256 L294,274 L292,324 L256,348 L212,344 L172,318 Z"/>
-      <path d="M250,236 L292,226 L298,266 L252,258 Z"/>
-      <path d="M312,188 L338,186 L342,216 L314,218 Z"/>
-      <path d="M292,220 L344,216 L356,288 L294,294 L290,260 Z"/>
-      <path d="M298,320 L356,316 L388,364 L418,410 L398,426 L362,388 L322,354 Z"/>
-      <path d="M432,376 L478,376 L468,424 L436,416 Z"/>
-      <path d="M492,366 L618,360 L626,412 L494,414 Z"/>
-    </g>
-    <g fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.6" stroke-linejoin="round">
-      <path d="M346,214 L394,212 L396,262 L354,264 Z"/>
-      <path d="M394,206 L474,198 L482,258 L398,262 Z"/>
-      <path d="M358,264 L468,258 L472,286 L364,290 Z"/>
-      <path d="M394,288 L466,286 L468,316 L392,314 Z"/>
-      <path d="M466,288 L544,294 L536,340 L454,336 Z"/>
-      <path d="M454,338 L534,340 L526,374 L452,372 Z"/>
-      <path d="M468,66 L784,66 L784,362 L614,352 L546,318 L544,290 L482,258 L474,196 L432,164 L476,144 Z"/>
-    </g>
-    <path d="M345,204 L350,262 L358,292 L392,314 L448,318 L452,374 L484,376" fill="none" stroke="#0F172A" stroke-width="5.5" stroke-dasharray="11 7" stroke-linecap="round"/>
-    <circle cx="372" cy="233" r="4.5" fill="#0F172A" stroke="#FFFFFF" stroke-width="2"/>
-    <text x="372" y="224" font-family="Outfit,-apple-system,sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#0F172A">Berlin</text>
-    <g font-family="Outfit,-apple-system,sans-serif" font-weight="800" text-anchor="middle">
-      <text x="168" y="218" font-size="15" fill="#0C4A6E">UK</text>
-      <text x="232" y="304" font-size="15" fill="#0C4A6E">France</text>
-      <text x="322" y="262" font-size="12" fill="#0C4A6E">W. Ger.</text>
-      <text x="371" y="250" font-size="11.5" fill="#7F1D1D">E. Ger.</text>
-      <text x="436" y="236" font-size="14" fill="#7F1D1D">Poland</text>
-      <text x="628" y="218" font-size="24" fill="#7F1D1D">USSR</text>
-      <text x="628" y="242" font-size="13" fill="#991B1B">(Soviet Buffer Zone)</text>
-      <text x="348" y="356" font-size="13" fill="#0C4A6E">Italy</text>
-      <text x="415" y="346" font-size="11" fill="#475569">Yugo.</text>
-      <text x="164" y="388" font-size="13" fill="#475569">Spain</text>
-    </g>
-    <rect x="234" y="394" width="124" height="28" rx="8" fill="#0F172A"/>
-    <text x="296" y="413" font-family="Outfit,-apple-system,sans-serif" font-size="13" font-weight="800" text-anchor="middle" fill="#FFFFFF">IRON CURTAIN</text>
-    <path d="M358,406 L396,356" stroke="#0F172A" stroke-width="2" stroke-dasharray="4 3"/>
-    <rect x="16" y="66" width="232" height="104" rx="11" fill="#FFFFFF" fill-opacity="0.95" stroke="#CBD5E1" stroke-width="1.5"/>
-    <rect x="30" y="82" width="16" height="16" rx="4" fill="#7DD3FC" stroke="#0369A1" stroke-width="1.4"/>
-    <text x="54" y="95" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Western Bloc · NATO (1949)</text>
-    <rect x="30" y="108" width="16" height="16" rx="4" fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.4"/>
-    <text x="54" y="121" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Eastern Bloc · Warsaw (1955)</text>
-    <line x1="30" y1="143" x2="48" y2="143" stroke="#0F172A" stroke-width="4" stroke-dasharray="6 4"/>
-    <text x="54" y="147" font-family="Outfit,-apple-system,sans-serif" font-size="12.5" font-weight="700" fill="#1E293B">Iron Curtain Divide</text>
-    <rect x="30" y="157" width="16" height="8" rx="2" fill="#E2E8F0" stroke="#64748B" stroke-width="1"/>
-    <text x="54" y="165" font-family="Outfit,-apple-system,sans-serif" font-size="11" font-weight="600" fill="#64748B">Neutral / Non-aligned</text>
-  </svg>`;
-
+  // Complete 51-file Cambridge IGCSE textbook diagram registry (all stored locally in assets/)
   const MEDIA_META = {
-    flower:         { src: 'assets/flower.jpg',         cap: 'Insect-pollinated flower anatomy' },
-    placenta:       { src: 'assets/placenta.jpg',       cap: 'Placental exchange (mother ↔ fetus)' },
-    meiosis:        { src: 'assets/meiosis.jpg',        cap: 'Meiosis: diploid (2n) → 4 haploid (n) gametes' },
-    distillation:   { src: 'assets/distillation.jpg',   cap: 'Fractional distillation of petroleum' },
-    chromatography: { src: 'assets/chromatography.jpg', cap: 'Paper chromatography & Rf value' },
-    motor:          { src: 'assets/motor.jpg',          cap: 'Simple DC motor with split-ring commutator' },
-    transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-up transformer & turns ratio' },
-    fleming:        { src: 'assets/fleming.jpg',        cap: "Fleming's Left-Hand Rule (all at 90°)" },
-    iron_curtain:   { svg: IRON_CURTAIN_SVG,            cap: 'Cold War Europe: NATO vs Warsaw Pact' },
-    cuba_map:       { src: 'assets/cuba_map.jpg',       cap: 'Cuban Missile Crisis (Oct 1962) ranges & blockade' }
+    // Biology 0610
+    bio_ch02_cells:          { src: 'assets/bio_ch02_cells.svg',          cap: 'Plant vs Animal vs Bacterial Cell' },
+    bio_ch03_osmosis:        { src: 'assets/bio_ch03_osmosis.svg',        cap: 'Osmosis: Turgid, Flaccid & Plasmolysed' },
+    bio_ch05_enzymes:        { src: 'assets/bio_ch05_enzymes.svg',        cap: 'Enzyme Active Site, Temp & pH Graphs' },
+    bio_ch06_leaf:           { src: 'assets/bio_ch06_leaf.svg',           cap: 'Dicot Leaf Cross-Section' },
+    bio_ch07_villus:         { src: 'assets/bio_ch07_villus.svg',         cap: 'Small Intestine Villus Absorption' },
+    bio_ch08_xylem_phloem:   { src: 'assets/bio_ch08_xylem_phloem.svg',   cap: 'Xylem vs Phloem & Vascular Bundles' },
+    bio_ch09_heart:          { src: 'assets/bio_ch09_heart.svg',          cap: 'Mammalian Heart & Double Circulation' },
+    bio_ch11_alveoli:        { src: 'assets/bio_ch11_alveoli.svg',        cap: 'Alveolus Gas Exchange & Ventilation' },
+    bio_ch13_nephron:        { src: 'assets/bio_ch13_nephron.svg',        cap: 'Kidney Nephron Filtration & Reabsorption' },
+    bio_ch14_reflex_eye:     { src: 'assets/bio_ch14_reflex_eye.svg',     cap: 'Reflex Arc & Human Eye Anatomy' },
+    flower:                  { src: 'assets/flower.jpg',                  cap: 'Insect-Pollinated Flower Anatomy' },
+    placenta:                { src: 'assets/placenta.jpg',                cap: 'Placental Exchange (Mother ↔ Fetus)' },
+    bio_ch16_menstrual:      { src: 'assets/bio_ch16_menstrual.svg',      cap: 'Menstrual Cycle Hormone Graph' },
+    meiosis:                 { src: 'assets/meiosis.jpg',                 cap: 'Meiosis: 2n → 4 Haploid (n) Gametes' },
+    bio_ch17_punnett:        { src: 'assets/bio_ch17_punnett.svg',        cap: 'DNA Base Pairing & Genetic Crosses' },
+    // Chemistry 0620
+    chem_ch01_heating_curve: { src: 'assets/chem_ch01_heating_curve.svg', cap: 'Heating Curve & NH₃/HCl Diffusion' },
+    chem_ch02_bonding:       { src: 'assets/chem_ch02_bonding.svg',       cap: 'Ionic, Molecular, Giant Covalent & Metallic' },
+    chem_ch04_electrolysis:  { src: 'assets/chem_ch04_electrolysis.svg',  cap: 'Electrolysis Cell & Discharge Rules' },
+    chem_ch05_energetics:    { src: 'assets/chem_ch05_energetics.svg',    cap: 'Exothermic vs Endothermic Pathways' },
+    chem_ch06_rates_equil:   { src: 'assets/chem_ch06_rates_equil.svg',   cap: 'Reaction Rate Curves & Haber/Contact' },
+    chem_ch07_salt_prep:     { src: 'assets/chem_ch07_salt_prep.svg',     cap: 'CIE Salt Preparation Flowchart' },
+    chem_ch08_periodic:      { src: 'assets/chem_ch08_periodic.svg',      cap: 'Periodic Table Group Trends' },
+    chem_ch09_blast_furnace: { src: 'assets/chem_ch09_blast_furnace.svg', cap: 'Blast Furnace & 3-Tube Rusting' },
+    distillation:            { src: 'assets/distillation.jpg',            cap: 'Fractional Distillation of Petroleum' },
+    chem_ch11_polymers:      { src: 'assets/chem_ch11_polymers.svg',      cap: 'Addition vs Condensation Polymers (PET/Nylon)' },
+    chromatography:          { src: 'assets/chromatography.jpg',          cap: 'Paper Chromatography & Rf Value' },
+    chem_ch12_qa_chart:      { src: 'assets/chem_ch12_qa_chart.svg',      cap: 'CIE 2026–2028 Ion, Gas & Flame Tests' },
+    // Physics 0625
+    phys_ch01_graphs:        { src: 'assets/phys_ch01_graphs.svg',        cap: 'Distance–Time & Speed–Time Graphs' },
+    phys_ch01_moments:       { src: 'assets/phys_ch01_moments.svg',       cap: 'Moments, Hooke’s Law & Pressure' },
+    phys_ch02_thermal:       { src: 'assets/phys_ch02_thermal.svg',       cap: 'Conduction, Convection & Radiation' },
+    phys_ch03_waves_optics:  { src: 'assets/phys_ch03_waves_optics.svg',  cap: 'Refraction, TIR & Lens Ray Diagrams' },
+    phys_ch03_em_spectrum:   { src: 'assets/phys_ch03_em_spectrum.svg',   cap: 'Electromagnetic Spectrum Uses & Dangers' },
+    phys_ch04_circuits_iv:   { src: 'assets/phys_ch04_circuits_iv.svg',   cap: 'I–V Graphs & Potential Divider' },
+    motor:                   { src: 'assets/motor.jpg',                   cap: 'Simple DC Motor & Split-Ring Commutator' },
+    fleming:                 { src: 'assets/fleming.jpg',                 cap: "Fleming's Left-Hand Rule (All at 90°)" },
+    transformer:             { src: 'assets/transformer.jpg',             cap: 'Step-Up Transformer & Turns Ratio' },
+    phys_ch04_ac_gen:        { src: 'assets/phys_ch04_ac_gen.svg',        cap: 'AC Generator Slip Rings & Waveform' },
+    // CS 0478
+    cs_ch01_binary_units:    { src: 'assets/cs_ch01_binary_units.svg',    cap: "Two's Complement, Shifts & IEC 1024 Units" },
+    cs_ch02_packets:         { src: 'assets/cs_ch02_packets.svg',         cap: 'Data Packet Structure & Parity Block' },
+    cs_ch03_von_neumann:     { src: 'assets/cs_ch03_von_neumann.svg',     cap: 'Von Neumann CPU & Bus Architecture' },
+    cs_ch07_flowchart:       { src: 'assets/cs_ch07_flowchart.svg',       cap: 'CIE Flowcharts & Test Data Boundaries' },
+    cs_ch10_logic_gates:     { src: 'assets/cs_ch10_logic_gates.svg',     cap: 'All 6 CIE Logic Gates & Truth Tables' },
+    // History 0470 (KQ1–KQ6)
+    hist_kq1_versailles:     { src: 'assets/hist_kq1_versailles.svg',     cap: '1919 Treaty of Versailles & Big Three' },
+    hist_kq2_league:         { src: 'assets/hist_kq2_league.svg',         cap: 'League of Nations Structure & 1920s–30s' },
+    hist_kq3_road_ww2:       { src: 'assets/hist_kq3_road_ww2.svg',       cap: 'Road to WWII Timeline (1933–1939)' },
+    hist_kq4_iron_curtain:   { src: 'assets/hist_kq4_iron_curtain.svg',   cap: 'Cold War Europe: NATO vs Warsaw Pact' },
+    cuba_map:                { src: 'assets/cuba_map.jpg',                cap: 'Cuban Missile Crisis (Oct 1962) Map' },
+    hist_kq5_korea_vietnam:  { src: 'assets/hist_kq5_korea_vietnam.svg',  cap: 'Containment: Korea (38th) vs Vietnam (17th)' },
+    hist_kq6_soviet_control: { src: 'assets/hist_kq6_soviet_control.svg', cap: 'Soviet Control of Eastern Europe (1948–89)' },
+    // Math 0580
+    math_circle_theorems:    { src: 'assets/math_circle_theorems.svg',    cap: 'All 8 IGCSE Circle Theorems' },
+    math_completing_square:  { src: 'assets/math_completing_square.svg',  cap: 'Completing the Square & Exact Trig Values' }
   };
 
   // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Day-by-Day Mastery Sprint)
@@ -934,35 +918,31 @@
     document.getElementById('cardPrompt').innerHTML = currentMode === 'mcq' ? currentCard.mcq.q : currentCard.fc.q;
     renderMedia(currentCard.media);
 
-    const mcqWrap = document.getElementById('mcqWrap');
     const ansWrap = document.getElementById('answerWrap');
     const ansEl = document.getElementById('cardAnswer');
     const whyEl = document.getElementById('cardWhy');
     const dock = document.getElementById('controlsWrap');
 
     ansWrap.classList.add('hidden');
-    ansEl.classList.remove('hidden');
+    ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
     whyEl.classList.add('hidden');
-    mcqWrap.innerHTML = '';
     dock.innerHTML = '';
-    dock.className = 'dock';
 
     if (currentMode === 'mcq') {
-      mcqWrap.classList.remove('hidden');
+      dock.className = 'dock';
       const opts = currentCard.mcq.opts;
       mcqOrder = shuffleArray(opts.map((_, i) => i));
       mcqOrder.forEach((origIdx, pos) => {
         const btn = document.createElement('button');
         btn.className = 'opt-btn';
         btn.dataset.pos = pos;
-        btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span>${opts[origIdx]}</span>`;
+        btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span class="opt-txt">${opts[origIdx]}</span>`;
+        btn.title = opts[origIdx];
         btn.onclick = () => handleMcqPick(pos);
-        mcqWrap.appendChild(btn);
+        dock.appendChild(btn);
       });
-      // Keep bottom dock height rock-steady even before MCQ pick!
-      dock.innerHTML = `<div class="dock-placeholder">Pick 1–4 or tap an option</div>`;
     } else {
-      mcqWrap.classList.add('hidden');
+      dock.className = 'dock single-action';
       const revBtn = document.createElement('button');
       revBtn.className = 'dock-btn';
       revBtn.id = 'revealBtn';
@@ -978,8 +958,9 @@
     if (revealed || currentMode !== 'fc') return;
     revealed = true;
     document.getElementById('cardEl').classList.add('is-revealed');
-    document.getElementById('cardAnswer').innerHTML = currentCard.fc.a;
-    document.getElementById('cardAnswer').classList.remove('hidden');
+    const ansEl = document.getElementById('cardAnswer');
+    ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
+    ansEl.innerHTML = currentCard.fc.a;
     const whyEl = document.getElementById('cardWhy');
     if (currentCard.fc.why) {
       whyEl.innerHTML = `<b>Note:</b> ${currentCard.fc.why}`;
@@ -994,13 +975,14 @@
     const h3 = previewRatingHint(currentCard, 3);
     const h4 = previewRatingHint(currentCard, 4);
 
+    // Exact same 2x2 equal-spaced grid as MCQ options!
     const dock = document.getElementById('controlsWrap');
-    dock.className = 'dock rate-grid';
+    dock.className = 'dock';
     dock.innerHTML = `
-      <button class="rate-btn r1" data-r="1">Again<span class="r-sub">${h1}</span></button>
-      <button class="rate-btn r2" data-r="2">Hard<span class="r-sub">${h2}</span></button>
-      <button class="rate-btn r3" data-r="3">Good<span class="r-sub">${h3}</span></button>
-      <button class="rate-btn r4" data-r="4">Easy<span class="r-sub">${h4}</span></button>
+      <button class="rate-btn r1" data-r="1">Again <span class="r-sub">${h1}</span></button>
+      <button class="rate-btn r2" data-r="2">Hard <span class="r-sub">${h2}</span></button>
+      <button class="rate-btn r3" data-r="3">Good <span class="r-sub">${h3}</span></button>
+      <button class="rate-btn r4" data-r="4">Easy <span class="r-sub">${h4}</span></button>
     `;
     dock.querySelectorAll('.rate-btn').forEach(b => {
       b.onclick = () => {
@@ -1016,28 +998,34 @@
     const pickedOrig = mcqOrder[pos];
     const correctOrig = currentCard.mcq.ans;
     const isCorrect = pickedOrig === correctOrig;
-
-    document.querySelectorAll('#mcqWrap .opt-btn').forEach((b, i) => {
-      b.disabled = true;
-      if (mcqOrder[i] === correctOrig) b.classList.add('correct');
-      else if (i === pos && !isCorrect) b.classList.add('wrong');
-    });
+    const pickedText = currentCard.mcq.opts[pickedOrig];
+    const correctText = currentCard.mcq.opts[correctOrig];
 
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
+
+    // Display clear verdict + correct answer + Why inside the adjusting content box
+    const ansEl = document.getElementById('cardAnswer');
+    ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
+    ansEl.classList.add(isCorrect ? 'ok-verdict' : 'bad-verdict');
+    ansEl.innerHTML = isCorrect
+      ? `✓ Correct: ${correctText}`
+      : `✗ You picked: ${pickedText}<br/>✓ Answer: ${correctText}`;
 
     const whyEl = document.getElementById('cardWhy');
     if (currentCard.mcq.why) {
       whyEl.innerHTML = `<b>${isCorrect ? 'Why:' : 'Trap:'}</b> ${currentCard.mcq.why}`;
       whyEl.classList.remove('hidden');
-      document.getElementById('answerWrap').classList.remove('hidden');
-      document.getElementById('cardAnswer').classList.add('hidden');
+    } else {
+      whyEl.classList.add('hidden');
     }
+    document.getElementById('answerWrap').classList.remove('hidden');
 
     applyRating(currentCard, isCorrect ? 3 : 1);
 
+    // Full-box fixed-position Next button (exact same footprint as Reveal Answer!)
     const dock = document.getElementById('controlsWrap');
-    dock.className = 'dock';
+    dock.className = 'dock single-action';
     const nextBtn = document.createElement('button');
     nextBtn.className = 'dock-btn primary-blue';
     nextBtn.id = 'nextBtn';

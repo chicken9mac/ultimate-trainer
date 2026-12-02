@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F172A"/></marker>
+  <marker id="arr-ink2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#334155"/></marker>
+  <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#DC2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0D9488"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+  </defs>
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="4" fill="#0D9488"/>
+  <text x="22" y="31" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="18.5" font-weight="800" fill="#0F172A">Flowchart Symbols &amp; Test Data Categories</text>
+  <text x="22" y="47" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500" fill="#64748B">Chapter 7 · Algorithm Design &amp; Problem-Solving — CIE Standard Notation &amp; Boundary Testing</text>
+  <rect x="600.4" y="13" width="179.6" height="24" rx="12" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="690.2" y="28.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" fill="#0D9488" text-anchor="middle">COMPUTER SCIENCE 0478</text>
+  <line x1="20" y1="54" x2="780" y2="54" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="20.0" y="64.0" width="392.0" height="400.0" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="20.0" y="64.0" width="392.0" height="28.0" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="20.6" y="80.0" width="390.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <line x1="20.0" y1="92.0" x2="412.0" y2="92.0" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+  <rect x="30.0" y="71.0" width="4.0" height="14.0" rx="2" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="41.0" y="82.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">CIE Standard Flowchart Symbols</text>
+  <rect x="42.0" y="110.0" width="114.0" height="38.0" rx="19" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="99.0" y="133.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#B91C1C" text-anchor="middle">START / STOP</text>
+  <text x="174.0" y="124.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" fill="#0F172A" text-anchor="start">Terminator</text>
+  <text x="174.0" y="140.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="start">Marks start or end of algorithm</text>
+  <polygon points="52.0,174.0 158.0,174.0 144.0,214.0 38.0,214.0" fill="#F0FDFA" stroke="#0D9488" stroke-width="2" stroke-linejoin="round"/>
+  <text x="98.0" y="198.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#0D9488" text-anchor="middle">INPUT Score</text>
+  <text x="174.0" y="189.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" fill="#0F172A" text-anchor="start">Input / Output</text>
+  <text x="174.0" y="205.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="start">Data entered or displayed (Parallelogram)</text>
+  <rect x="42.0" y="238.0" width="114.0" height="40.0" rx="3" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="99.0" y="262.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="800" fill="#1D4ED8" text-anchor="middle">Total ← Total + x</text>
+  <text x="174.0" y="253.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" fill="#0F172A" text-anchor="start">Process</text>
+  <text x="174.0" y="269.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="start">Assignment, calculation, or operation</text>
+  <polygon points="99.0,306.0 155.0,336.0 99.0,366.0 43.0,336.0" fill="#FFFBEB" stroke="#D97706" stroke-width="2" stroke-linejoin="round"/>
+  <text x="99.0" y="340.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#D97706" text-anchor="middle">Score &gt;= 50?</text>
+  <line x1="155.0" y1="336.0" x2="181.0" y2="336.0" stroke="#059669" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-green)"/>
+  <text x="167.0" y="330.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="800" fill="#059669" text-anchor="middle">Yes</text>
+  <line x1="99.0" y1="366.0" x2="99.0" y2="386.0" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-red)"/>
+  <text x="115.0" y="380.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="800" fill="#DC2626" text-anchor="start">No</text>
+  <text x="192.0" y="326.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="800" fill="#0F172A" text-anchor="start">Decision</text>
+  <text x="192.0" y="342.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="400" fill="#334155" text-anchor="start">Boolean condition branching flow</text>
+  <text x="192.0" y="357.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="600" fill="#D97706" text-anchor="start">(Always label Yes / No arrows!)</text>
+  <rect x="42.0" y="408.0" width="114.0" height="36.0" rx="2" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <line x1="54.0" y1="408.0" x2="54.0" y2="444.0" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="144.0" y1="408.0" x2="144.0" y2="444.0" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="99.0" y="430.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.2" font-weight="800" fill="#7C3AED" text-anchor="middle">Subroutine</text>
+  <text x="174.0" y="422.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#0F172A" text-anchor="start">Predefined Process / Subroutine</text>
+  <text x="174.0" y="437.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="start">Calls a procedure or function · Arrows = flowlines</text>
+  <rect x="428.0" y="64.0" width="352.0" height="400.0" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="428.0" y="64.0" width="352.0" height="28.0" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="428.6" y="80.0" width="350.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <line x1="428.0" y1="92.0" x2="780.0" y2="92.0" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+  <rect x="438.0" y="71.0" width="4.0" height="14.0" rx="2" fill="#059669" stroke="none" stroke-width="1"/>
+  <text x="449.0" y="82.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Test Data Categories (Valid Range: 1–100)</text>
+  <rect x="448.0" y="138.0" width="62.0" height="20.0" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <rect x="510.0" y="138.0" width="186.0" height="20.0" rx="2" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+  <rect x="696.0" y="138.0" width="68.0" height="20.0" rx="4" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1"/>
+  <circle cx="466.0" cy="148.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="466.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#DC2626" text-anchor="middle">-5</text>
+  <text x="466.0" y="130.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="700" fill="#DC2626" text-anchor="middle">Abnormal</text>
+  <circle cx="502.0" cy="148.0" r="4.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="502.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#D97706" text-anchor="middle">0</text>
+  <circle cx="519.0" cy="148.0" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="519.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#2563EB" text-anchor="middle">1</text>
+  <circle cx="603.0" cy="148.0" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="603.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#059669" text-anchor="middle">50</text>
+  <text x="603.0" y="130.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="700" fill="#059669" text-anchor="middle">Normal</text>
+  <circle cx="684.0" cy="148.0" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="684.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#2563EB" text-anchor="middle">100</text>
+  <circle cx="712.0" cy="148.0" r="4.5" fill="#D97706" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="712.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#D97706" text-anchor="middle">101</text>
+  <circle cx="748.0" cy="148.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="748.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="800" fill="#DC2626" text-anchor="middle">&quot;hi&quot;</text>
+  <text x="748.0" y="130.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="700" fill="#DC2626" text-anchor="middle">Abnormal</text>
+  <path d="M 502 128 L 502 120 L 519 120 L 519 128" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510.5" y="114.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.8" font-weight="800" fill="#D97706" text-anchor="middle">Boundary</text>
+  <path d="M 684 128 L 684 120 L 712 120 L 712 128" fill="none" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="698.0" y="114.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.8" font-weight="800" fill="#D97706" text-anchor="middle">Boundary</text>
+  <rect x="444.0" y="192.0" width="320.0" height="58.0" rx="8" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="456.0" y="210.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="800" fill="#059669" text-anchor="start">Normal Data</text>
+  <text x="456.0" y="226.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">Typical valid data within range — should be ACCEPTED.</text>
+  <text x="456.0" y="241.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="start">Examples: 25, 50, 78</text>
+  <rect x="444.0" y="258.0" width="320.0" height="58.0" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="456.0" y="276.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="800" fill="#2563EB" text-anchor="start">Extreme Data</text>
+  <text x="456.0" y="292.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">Largest &amp; smallest valid values — BOTH ACCEPTED.</text>
+  <text x="456.0" y="307.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="start">Examples: 1 (min) and 100 (max)</text>
+  <rect x="444.0" y="324.0" width="320.0" height="58.0" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <text x="456.0" y="342.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="800" fill="#D97706" text-anchor="start">Boundary Data</text>
+  <text x="456.0" y="358.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">Pair at each limit: largest/smallest valid + 1st invalid.</text>
+  <text x="456.0" y="373.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="start">Examples: (0 &amp; 1) and (100 &amp; 101)</text>
+  <rect x="444.0" y="390.0" width="320.0" height="58.0" rx="8" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="456.0" y="408.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="800" fill="#DC2626" text-anchor="start">Abnormal / Erroneous</text>
+  <text x="456.0" y="424.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="400" fill="#334155" text-anchor="start">Invalid type or outside range — MUST BE REJECTED.</text>
+  <text x="456.0" y="439.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="700" fill="#0F172A" text-anchor="start">Examples: -5, 150, &quot;ten&quot;, 42.7</text>
+</svg>

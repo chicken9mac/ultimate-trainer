@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F172A"/></marker>
+  <marker id="arr-ink2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#334155"/></marker>
+  <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#DC2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0D9488"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+  </defs>
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="4" fill="#0D9488"/>
+  <text x="22" y="31" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="18.5" font-weight="800" fill="#0F172A">Von Neumann CPU Architecture &amp; System Buses</text>
+  <text x="22" y="47" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500" fill="#64748B">Chapter 3 · Hardware — Registers, Control Unit, ALU, IAS Memory &amp; Fetch–Decode–Execute</text>
+  <rect x="600.4" y="13" width="179.6" height="24" rx="12" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="690.2" y="28.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" fill="#0D9488" text-anchor="middle">COMPUTER SCIENCE 0478</text>
+  <line x1="20" y1="54" x2="780" y2="54" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="20.0" y="66.0" width="444.0" height="396.0" rx="12" fill="#F8FAFC" stroke="#2563EB" stroke-width="2" stroke-dasharray="6,3"/>
+  <rect x="34.0" y="58.0" width="224.0" height="22.0" rx="6" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="146.0" y="73.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">CENTRAL PROCESSING UNIT (CPU)</text>
+  <rect x="38.0" y="96.0" width="174.0" height="84.0" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8"/>
+  <text x="125.0" y="118.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="800" fill="#7C3AED" text-anchor="middle">Control Unit (CU)</text>
+  <text x="125.0" y="136.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">Decodes instructions,</text>
+  <text x="125.0" y="149.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">manages FDE cycle &amp;</text>
+  <text x="125.0" y="162.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">sends control signals</text>
+  <rect x="72.0" y="188.0" width="106.0" height="22.0" rx="11.0" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="125.0" y="202.3" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#7C3AED" text-anchor="middle">System Clock</text>
+  <rect x="38.0" y="246.0" width="174.0" height="84.0" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+  <text x="125.0" y="268.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="800" fill="#0D9488" text-anchor="middle">ALU</text>
+  <text x="125.0" y="285.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">Arithmetic Logic Unit</text>
+  <text x="125.0" y="298.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">Calculations (+, −, shifts)</text>
+  <text x="125.0" y="311.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.6" font-weight="400" fill="#334155" text-anchor="middle">Logic (AND, OR, NOT)</text>
+  <rect x="38.0" y="354.0" width="174.0" height="62.0" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="125.0" y="376.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11.8" font-weight="800" fill="#059669" text-anchor="middle">Accumulator (ACC)</text>
+  <text x="125.0" y="394.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">Temporarily holds ALU</text>
+  <text x="125.0" y="407.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="400" fill="#334155" text-anchor="middle">intermediate results</text>
+  <line x1="125.0" y1="330.0" x2="125.0" y2="352.0" stroke="#059669" stroke-width="2" stroke-linecap="round" marker-end="url(#arr-green)" marker-start="url(#arr-green)"/>
+  <rect x="254.0" y="96.0" width="192.0" height="68.0" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.7"/>
+  <rect x="254.0" y="96.0" width="46.0" height="68.0" rx="8" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <rect x="290.0" y="96.0" width="10.0" height="68.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="277.0" y="135.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">PC</text>
+  <text x="308.0" y="122.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="start">Program Counter</text>
+  <text x="308.0" y="138.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="400" fill="#64748B" text-anchor="start">Address of next instruction</text>
+  <rect x="254.0" y="180.0" width="192.0" height="68.0" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.7"/>
+  <rect x="254.0" y="180.0" width="46.0" height="68.0" rx="8" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <rect x="290.0" y="180.0" width="10.0" height="68.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="277.0" y="219.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MAR</text>
+  <text x="308.0" y="206.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="start">Memory Address Reg.</text>
+  <text x="308.0" y="222.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="400" fill="#64748B" text-anchor="start">Address of memory location</text>
+  <rect x="254.0" y="264.0" width="192.0" height="68.0" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.7"/>
+  <rect x="254.0" y="264.0" width="46.0" height="68.0" rx="8" fill="#059669" stroke="none" stroke-width="1"/>
+  <rect x="290.0" y="264.0" width="10.0" height="68.0" rx="0" fill="#059669" stroke="none" stroke-width="1"/>
+  <text x="277.0" y="303.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">MDR</text>
+  <text x="308.0" y="290.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="start">Memory Data Reg.</text>
+  <text x="308.0" y="306.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="400" fill="#64748B" text-anchor="start">Data / instruction transferred</text>
+  <rect x="254.0" y="348.0" width="192.0" height="68.0" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.7"/>
+  <rect x="254.0" y="348.0" width="46.0" height="68.0" rx="8" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <rect x="290.0" y="348.0" width="10.0" height="68.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <text x="277.0" y="387.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="800" fill="#FFFFFF" text-anchor="middle">CIR</text>
+  <text x="308.0" y="374.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#0F172A" text-anchor="start">Current Instruction Reg.</text>
+  <text x="308.0" y="390.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="400" fill="#64748B" text-anchor="start">Instruction being decoded</text>
+  <line x1="350.0" y1="164.0" x2="350.0" y2="178.0" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <line x1="350.0" y1="332.0" x2="350.0" y2="346.0" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-purple)"/>
+  <line x1="254.0" y1="294.0" x2="214.0" y2="294.0" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arr-teal)" marker-start="url(#arr-teal)"/>
+  <path d="M 254 382 L 232 382 L 232 138 L 214 138" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-purple)"/>
+  <line x1="446.0" y1="214.0" x2="606.0" y2="214.0" stroke="#2563EB" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <rect x="476.0" y="184.0" width="110.0" height="24.0" rx="5" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="531.0" y="195.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="800" fill="#1D4ED8" text-anchor="middle">Address Bus</text>
+  <text x="531.0" y="205.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.6" font-weight="700" fill="#2563EB" text-anchor="middle">(Unidirectional →)</text>
+  <line x1="448.0" y1="298.0" x2="606.0" y2="298.0" stroke="#059669" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-green)" marker-start="url(#arr-green)"/>
+  <rect x="476.0" y="268.0" width="110.0" height="24.0" rx="5" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1"/>
+  <text x="531.0" y="279.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="800" fill="#059669" text-anchor="middle">Data Bus</text>
+  <text x="531.0" y="289.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.6" font-weight="700" fill="#059669" text-anchor="middle">(Bidirectional ↔)</text>
+  <path d="M 125 96 L 125 84 L 531 84 L 531 130 L 606 130" fill="none" stroke="#D97706" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr-amber)" marker-start="url(#arr-amber)"/>
+  <rect x="476.0" y="100.0" width="110.0" height="24.0" rx="5" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
+  <text x="531.0" y="111.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="800" fill="#D97706" text-anchor="middle">Control Bus</text>
+  <text x="531.0" y="121.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.6" font-weight="700" fill="#D97706" text-anchor="middle">(Bidirectional ↔)</text>
+  <rect x="610.0" y="66.0" width="170.0" height="396.0" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="610.0" y="66.0" width="170.0" height="28.0" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="610.6" y="82.0" width="168.8" height="12.0" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <line x1="610.0" y1="94.0" x2="780.0" y2="94.0" stroke="#E2E8F0" stroke-width="1" stroke-linecap="round"/>
+  <rect x="620.0" y="73.0" width="4.0" height="14.0" rx="2" fill="#D97706" stroke="none" stroke-width="1"/>
+  <text x="631.0" y="84.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12.5" font-weight="700" fill="#0F172A" text-anchor="start">Main Memory (RAM)</text>
+  <text x="695.0" y="112.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="700" fill="#64748B" text-anchor="middle">Immediate Access Store</text>
+  <rect x="622.0" y="122.0" width="50.0" height="22.0" rx="0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <rect x="672.0" y="122.0" width="96.0" height="22.0" rx="0" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="647.0" y="136.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Addr</text>
+  <text x="720.0" y="136.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="800" fill="#0F172A" text-anchor="middle">Contents</text>
+  <rect x="622.0" y="144.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="144.0" width="96.0" height="26.0" rx="0" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="161.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0000</text>
+  <text x="720.0" y="161.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">LDA 0104</text>
+  <rect x="622.0" y="170.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="170.0" width="96.0" height="26.0" rx="0" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="187.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0001</text>
+  <text x="720.0" y="187.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">ADD 0105</text>
+  <rect x="622.0" y="196.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="196.0" width="96.0" height="26.0" rx="0" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="213.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0002</text>
+  <text x="720.0" y="213.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">STO 0106</text>
+  <rect x="622.0" y="222.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="222.0" width="96.0" height="26.0" rx="0" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="239.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0003</text>
+  <text x="720.0" y="239.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">OUT</text>
+  <rect x="622.0" y="248.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="248.0" width="96.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="265.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">...</text>
+  <text x="720.0" y="265.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">...</text>
+  <rect x="622.0" y="274.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="274.0" width="96.0" height="26.0" rx="0" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="291.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0104</text>
+  <text x="720.0" y="291.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">00010110</text>
+  <rect x="622.0" y="300.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="300.0" width="96.0" height="26.0" rx="0" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="317.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0105</text>
+  <text x="720.0" y="317.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">00001010</text>
+  <rect x="622.0" y="326.0" width="50.0" height="26.0" rx="0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <rect x="672.0" y="326.0" width="96.0" height="26.0" rx="0" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="647.0" y="343.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#64748B" text-anchor="middle">0106</text>
+  <text x="720.0" y="343.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#0F172A" text-anchor="middle">00100000</text>
+  <rect x="622.0" y="364.0" width="146.0" height="84.0" rx="7" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.1"/>
+  <text x="695.0" y="381.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#D97706" text-anchor="middle">Stored-Program</text>
+  <text x="695.0" y="396.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="400" fill="#334155" text-anchor="middle">Instructions (blue) &amp;</text>
+  <text x="695.0" y="409.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="400" fill="#334155" text-anchor="middle">Data (green) are stored</text>
+  <text x="695.0" y="422.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="400" fill="#334155" text-anchor="middle">together in the same</text>
+  <text x="695.0" y="435.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="400" fill="#334155" text-anchor="middle">addressable RAM.</text>
+  <rect x="38.0" y="426.0" width="408.0" height="26.0" rx="6" fill="#0F172A" stroke="none" stroke-width="1"/>
+  <text x="242.0" y="443.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Fetch (PC→MAR→MDR→CIR, PC+1)  →  Decode (CU)  →  Execute (ALU/ACC)</text>
+</svg>

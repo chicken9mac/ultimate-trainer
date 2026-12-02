@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="108" height="24" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="72.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="0.5">IGCSE BIOLOGY</text>
+  <text x="138" y="26" font-size="16.5" font-weight="800" fill="#0F172A">DNA Structure, Punnett Squares &amp; Sex-Linkage</text>
+  <text x="138" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 17 • Inheritance (CIE 0610)</text>
+  <rect x="16" y="62" width="252" height="402" rx="10" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.3"/>
+  <path d="M 26 62 H 258 Q 268 62 268 72 V 88 H 16 V 72 Q 16 62 26 62 Z" fill="#F0FDFA"/>
+  <line x1="16" y1="88" x2="268" y2="88" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="142.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">DNA Base-Pairing Ladder</text>
+  <rect x="64" y="106" width="14" height="260" rx="7" fill="#0D9488"/>
+  <rect x="206" y="106" width="14" height="260" rx="7" fill="#0D9488"/>
+  <text x="48" y="236" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0F766E" transform="rotate(-90 48 236)">Sugar–phosphate backbone</text>
+  <rect x="78" y="122" width="54" height="24" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="105" y="138" text-anchor="middle" font-size="11.5" font-weight="800" fill="#16A34A">A</text>
+  <rect x="152" y="122" width="54" height="24" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="179" y="138" text-anchor="middle" font-size="11.5" font-weight="800" fill="#DC2626">T</text>
+  <line x1="134" y1="131" x2="150" y2="131" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="137" x2="150" y2="137" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="78" y="162" width="54" height="24" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="105" y="178" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563EB">C</text>
+  <rect x="152" y="162" width="54" height="24" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="179" y="178" text-anchor="middle" font-size="11.5" font-weight="800" fill="#D97706">G</text>
+  <line x1="134" y1="171" x2="150" y2="171" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="177" x2="150" y2="177" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="78" y="202" width="54" height="24" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="105" y="218" text-anchor="middle" font-size="11.5" font-weight="800" fill="#D97706">G</text>
+  <rect x="152" y="202" width="54" height="24" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="179" y="218" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563EB">C</text>
+  <line x1="134" y1="211" x2="150" y2="211" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="217" x2="150" y2="217" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="78" y="242" width="54" height="24" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="105" y="258" text-anchor="middle" font-size="11.5" font-weight="800" fill="#DC2626">T</text>
+  <rect x="152" y="242" width="54" height="24" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="179" y="258" text-anchor="middle" font-size="11.5" font-weight="800" fill="#16A34A">A</text>
+  <line x1="134" y1="251" x2="150" y2="251" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="257" x2="150" y2="257" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="78" y="282" width="54" height="24" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="105" y="298" text-anchor="middle" font-size="11.5" font-weight="800" fill="#16A34A">A</text>
+  <rect x="152" y="282" width="54" height="24" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="179" y="298" text-anchor="middle" font-size="11.5" font-weight="800" fill="#DC2626">T</text>
+  <line x1="134" y1="291" x2="150" y2="291" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="297" x2="150" y2="297" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="78" y="322" width="54" height="24" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="105" y="338" text-anchor="middle" font-size="11.5" font-weight="800" fill="#2563EB">C</text>
+  <rect x="152" y="322" width="54" height="24" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="179" y="338" text-anchor="middle" font-size="11.5" font-weight="800" fill="#D97706">G</text>
+  <line x1="134" y1="331" x2="150" y2="331" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <line x1="134" y1="337" x2="150" y2="337" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <rect x="28" y="378" width="228" height="74" rx="8" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1.1"/>
+  <text x="142" y="396" text-anchor="middle" font-size="10.2" font-weight="800" fill="#0F766E">Complementary Base Pairing</text>
+  <text x="142" y="414" text-anchor="middle" font-size="10" font-weight="700" fill="#15803D">A (Adenine)  pairs with  T (Thymine)</text>
+  <text x="142" y="430" text-anchor="middle" font-size="10" font-weight="700" fill="#1D4ED8">C (Cytosine)  pairs with  G (Guanine)</text>
+  <text x="142" y="444" text-anchor="middle" font-size="8.8" fill="#475569">Sequence of bases codes for amino acids</text>
+  <rect x="282" y="62" width="502" height="196" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 292 62 H 774 Q 784 62 784 72 V 88 H 282 V 72 Q 282 62 292 62 Z" fill="#EFF6FF"/>
+  <line x1="282" y1="88" x2="784" y2="88" stroke="#93C5FD" stroke-width="1"/>
+  <text x="533.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">Monohybrid Cross: Heterozygous Bb × Bb (3 : 1 Ratio)</text>
+  <rect x="304" y="102" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="129" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0F172A">Gametes</text>
+  <rect x="362" y="102" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="129" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">B</text>
+  <rect x="420" y="102" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="129" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">b</text>
+  <rect x="304" y="146" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="173" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">B</text>
+  <rect x="362" y="146" width="58" height="44" fill="#DBEAFE" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="173" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1D4ED8">BB</text>
+  <rect x="420" y="146" width="58" height="44" fill="#DBEAFE" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="173" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1D4ED8">Bb</text>
+  <rect x="304" y="190" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="217" text-anchor="middle" font-size="13.5" font-weight="800" fill="#0F172A">b</text>
+  <rect x="362" y="190" width="58" height="44" fill="#DBEAFE" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="217" text-anchor="middle" font-size="13.5" font-weight="800" fill="#1D4ED8">Bb</text>
+  <rect x="420" y="190" width="58" height="44" fill="#FEE2E2" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="217" text-anchor="middle" font-size="13.5" font-weight="800" fill="#DC2626">bb</text>
+  <rect x="496" y="102" width="272" height="132" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="510" y="122" font-size="10.5" font-weight="800" fill="#0F172A">Key: B = Dominant • b = Recessive</text>
+  <text x="510" y="142" font-size="10" font-weight="700" fill="#1D4ED8">Genotype ratio:  1 BB : 2 Bb : 1 bb</text>
+  <text x="510" y="160" font-size="10" font-weight="700" fill="#059669">Phenotype ratio:  3 Dominant : 1 Recessive</text>
+  <text x="510" y="178" font-size="9.5" fill="#334155">• 75% chance of dominant phenotype (BB, Bb)</text>
+  <text x="510" y="194" font-size="9.5" fill="#DC2626">• 25% chance of recessive phenotype (bb)</text>
+  <text x="510" y="216" font-size="9" font-style="italic" fill="#64748B">Note: Test cross uses homozygous recessive (bb).</text>
+  <rect x="282" y="270" width="502" height="194" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <path d="M 292 270 H 774 Q 784 270 784 280 V 296 H 282 V 280 Q 282 270 292 270 Z" fill="#F5F3FF"/>
+  <line x1="282" y1="296" x2="784" y2="296" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="533.0" y="287.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">Sex-Linked Inheritance: Carrier XᴴXʰ × Normal Male XᴴY</text>
+  <rect x="304" y="310" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="337" text-anchor="middle" font-size="9.5" font-weight="800" fill="#0F172A">Gametes</text>
+  <rect x="362" y="310" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="337" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0F172A">Xᴴ</text>
+  <rect x="420" y="310" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="337" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0F172A">Y</text>
+  <rect x="304" y="354" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="381" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0F172A">Xᴴ</text>
+  <rect x="362" y="354" width="58" height="44" fill="#DCFCE7" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="381" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803D">XᴴXᴴ</text>
+  <rect x="420" y="354" width="58" height="44" fill="#DCFCE7" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="381" text-anchor="middle" font-size="12.5" font-weight="800" fill="#15803D">XᴴY</text>
+  <rect x="304" y="398" width="58" height="44" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="333.0" y="425" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0F172A">Xʰ</text>
+  <rect x="362" y="398" width="58" height="44" fill="#FEF3C7" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="391.0" y="425" text-anchor="middle" font-size="12.5" font-weight="800" fill="#B45309">XᴴXʰ</text>
+  <rect x="420" y="398" width="58" height="44" fill="#FEE2E2" stroke="#94A3B8" stroke-width="1.3"/>
+  <text x="449.0" y="425" text-anchor="middle" font-size="12.5" font-weight="800" fill="#DC2626">XʰY</text>
+  <rect x="496" y="310" width="272" height="132" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+  <text x="510" y="329" font-size="10.2" font-weight="800" fill="#6D28D9">Offspring Outcomes (e.g. Colour Blindness):</text>
+  <text x="510" y="348" font-size="9.5" font-weight="700" fill="#15803D">• XᴴXᴴ (25%): Normal female</text>
+  <text x="510" y="364" font-size="9.5" font-weight="700" fill="#B45309">• XᴴXʰ (25%): Normal carrier female</text>
+  <text x="510" y="380" font-size="9.5" font-weight="700" fill="#15803D">• XᴴY  (25%): Normal male</text>
+  <text x="510" y="396" font-size="9.5" font-weight="700" fill="#DC2626">• XʰY  (25%): Affected male (50% of sons)</text>
+  <text x="510" y="417" font-size="8.9" fill="#475569">Y chromosome is shorter &amp; lacks the gene locus →</text>
+  <text x="510" y="430" font-size="8.9" fill="#475569">males only need 1 recessive allele (Xʰ) to be affected.</text>
+</svg>

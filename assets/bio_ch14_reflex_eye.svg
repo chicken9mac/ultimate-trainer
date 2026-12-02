@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="108" height="24" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.2"/>
+  <text x="72.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669" letter-spacing="0.5">IGCSE BIOLOGY</text>
+  <text x="138" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Reflex Arc, Synapse &amp; Human Eye</text>
+  <text x="138" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 14 • Coordination and Response (CIE 0610)</text>
+  <rect x="16" y="62" width="376" height="402" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <path d="M 26 62 H 382 Q 392 62 392 72 V 88 H 16 V 72 Q 16 62 26 62 Z" fill="#F5F3FF"/>
+  <line x1="16" y1="88" x2="392" y2="88" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="204.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">Reflex Arc &amp; Synapse (Involuntary Action)</text>
+  <ellipse cx="292" cy="172" rx="76" ry="52" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <path d="M 264 146 Q 282 162 292 162 Q 302 162 320 146 Q 312 172 320 198 Q 302 182 292 182 Q 282 182 264 198 Q 272 172 264 146 Z" fill="#FDE68A" stroke="#B45309" stroke-width="1.4"/>
+  <text x="292" y="114" text-anchor="middle" font-size="10" font-weight="800" fill="#B45309">Spinal Cord (CNS)</text>
+  <rect x="30" y="114" width="66" height="32" rx="7" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="63" y="130" text-anchor="middle" font-size="9.5" font-weight="800" fill="#991B1B">Receptor</text>
+  <text x="63" y="141" text-anchor="middle" font-size="8.2" fill="#B91C1C">(Skin / heat)</text>
+  <path d="M 96 130 C 148 130, 200 130, 266 154" fill="none" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arr-blue)"/>
+  <circle cx="176" cy="126" r="6" fill="#2563EB"/>
+  <text x="176" y="115" text-anchor="middle" font-size="9.3" font-weight="700" fill="#1D4ED8">Sensory neurone</text>
+  <path d="M 274 158 C 292 166, 296 178, 276 186" fill="none" stroke="#7C3AED" stroke-width="3"/>
+  <circle cx="290" cy="172" r="4.5" fill="#7C3AED"/>
+  <text x="334" y="176" text-anchor="middle" font-size="9" font-weight="700" fill="#6D28D9">Relay</text>
+  <path d="M 268 188 C 210 218, 154 226, 98 226" fill="none" stroke="#059669" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="184" y="242" text-anchor="middle" font-size="9.3" font-weight="700" fill="#047857">Motor neurone</text>
+  <rect x="30" y="210" width="66" height="32" rx="7" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.6"/>
+  <text x="63" y="226" text-anchor="middle" font-size="9.5" font-weight="800" fill="#166534">Effector</text>
+  <text x="63" y="237" text-anchor="middle" font-size="8.2" fill="#15803D">(Muscle)</text>
+  <rect x="28" y="256" width="352" height="24" rx="6" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
+  <text x="204" y="271" text-anchor="middle" font-size="9.2" font-weight="700" fill="#5B21B6">Stimulus → Receptor → Sensory → Relay (CNS) → Motor → Effector</text>
+  <rect x="28" y="290" width="352" height="162" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="204" y="307" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0F172A">Synapse (Gap Between Two Neurones)</text>
+  <path d="M 42 362 L 104 362 C 122 362, 134 334, 152 334 C 166 334, 168 398, 152 398 C 134 398, 122 372, 104 372 L 42 372" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="136" cy="352" r="6.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <circle cx="134" cy="352" r="1.4" fill="#DC2626"/>
+  <circle cx="138" cy="353" r="1.4" fill="#DC2626"/>
+  <circle cx="148" cy="366" r="6.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <circle cx="146" cy="366" r="1.4" fill="#DC2626"/>
+  <circle cx="150" cy="367" r="1.4" fill="#DC2626"/>
+  <circle cx="138" cy="380" r="6.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="1.2"/>
+  <circle cx="136" cy="380" r="1.4" fill="#DC2626"/>
+  <circle cx="140" cy="381" r="1.4" fill="#DC2626"/>
+  <circle cx="178" cy="352" r="2.6" fill="#DC2626"/>
+  <circle cx="186" cy="364" r="2.6" fill="#DC2626"/>
+  <circle cx="176" cy="376" r="2.6" fill="#DC2626"/>
+  <circle cx="190" cy="358" r="2.6" fill="#DC2626"/>
+  <circle cx="184" cy="382" r="2.6" fill="#DC2626"/>
+  <line x1="170" y1="366" x2="198" y2="366" stroke="#DC2626" stroke-width="1.4" marker-end="url(#arr-red)"/>
+  <path d="M 272 362 L 222 362 C 208 362, 206 336, 206 336 L 206 396 C 206 396, 208 372, 222 372 L 272 372" fill="#DCFCE7" stroke="#059669" stroke-width="2"/>
+  <rect x="200" y="344" width="8" height="8" rx="2" fill="#7C3AED"/>
+  <rect x="200" y="360" width="8" height="8" rx="2" fill="#7C3AED"/>
+  <rect x="200" y="376" width="8" height="8" rx="2" fill="#7C3AED"/>
+  <text x="92" y="330" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1D4ED8">Vesicles release</text>
+  <text x="92" y="341" text-anchor="middle" font-size="8.8" font-weight="700" fill="#1D4ED8">neurotransmitter</text>
+  <text x="184" y="324" text-anchor="middle" font-size="8.8" font-weight="700" fill="#DC2626">Synaptic</text>
+  <text x="184" y="335" text-anchor="middle" font-size="8.8" font-weight="700" fill="#DC2626">cleft</text>
+  <text x="322" y="348" text-anchor="middle" font-size="8.8" font-weight="700" fill="#6D28D9">Complementary</text>
+  <text x="322" y="359" text-anchor="middle" font-size="8.8" font-weight="700" fill="#6D28D9">receptors bind →</text>
+  <text x="322" y="370" text-anchor="middle" font-size="8.8" fill="#047857">new impulse</text>
+  <text x="204" y="424" text-anchor="middle" font-size="9.2" font-weight="700" fill="#0F172A">Synapses ensure impulses travel in ONE DIRECTION only</text>
+  <text x="204" y="439" text-anchor="middle" font-size="8.8" fill="#475569">(Vesicles only on pre-synaptic side; receptors only on post-synaptic side)</text>
+  <rect x="404" y="62" width="380" height="402" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 414 62 H 774 Q 784 62 784 72 V 88 H 404 V 72 Q 404 62 414 62 Z" fill="#EFF6FF"/>
+  <line x1="404" y1="88" x2="784" y2="88" stroke="#93C5FD" stroke-width="1"/>
+  <text x="594.0" y="79.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">Structure of the Human Eye</text>
+  <path d="M 678 242 L 732 256 L 728 282 L 672 268 Z" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+  <circle cx="598" cy="224" r="88" fill="#F8FAFC" stroke="#475569" stroke-width="4"/>
+  <path d="M 556 146 A 82 82 0 1 1 556 302" fill="none" stroke="#F59E0B" stroke-width="5"/>
+  <path d="M 526 172 C 494 196, 494 252, 526 276" fill="#E0F2FE" stroke="#0284C7" stroke-width="3"/>
+  <rect x="524" y="174" width="10" height="32" rx="4" fill="#2563EB"/>
+  <rect x="524" y="242" width="10" height="32" rx="4" fill="#2563EB"/>
+  <ellipse cx="554" cy="158" rx="12" ry="8" fill="#EF4444"/>
+  <ellipse cx="554" cy="290" rx="12" ry="8" fill="#EF4444"/>
+  <line x1="554" y1="166" x2="554" y2="188" stroke="#64748B" stroke-width="1.6"/>
+  <line x1="554" y1="260" x2="554" y2="282" stroke="#64748B" stroke-width="1.6"/>
+  <ellipse cx="554" cy="224" rx="14" ry="36" fill="#BAE6FD" stroke="#0284C7" stroke-width="2"/>
+  <line x1="464" y1="214" x2="554" y2="214" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <line x1="554" y1="214" x2="682" y2="224" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <line x1="464" y1="234" x2="554" y2="234" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <line x1="554" y1="234" x2="682" y2="224" stroke="#D97706" stroke-width="1.3" stroke-dasharray="4,2"/>
+  <circle cx="681" cy="224" r="3.5" fill="#DC2626"/>
+  <circle cx="676" cy="256" r="4" fill="#0F172A"/>
+  <line x1="506" y1="200" x2="416" y2="174" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="506" cy="200" r="2.4" fill="#0284C7"/>
+  <text x="421" y="177.5" text-anchor="start" font-size="9.3" font-weight="700" fill="#0284C7">Cornea</text>
+  <text x="421" y="189" text-anchor="start" font-size="9.2" fill="#475569">(refracts light)</text>
+  <line x1="528" y1="186" x2="416" y2="134" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="528" cy="186" r="2.4" fill="#2563EB"/>
+  <text x="421" y="137.5" text-anchor="start" font-size="9.3" font-weight="700" fill="#1D4ED8">Iris</text>
+  <text x="421" y="149" text-anchor="start" font-size="9.2" fill="#475569">(controls pupil)</text>
+  <line x1="528" y1="224" x2="416" y2="248" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="528" cy="224" r="2.4" fill="#0F172A"/>
+  <text x="421" y="251.5" text-anchor="start" font-size="9.3" font-weight="700" fill="#0F172A">Pupil</text>
+  <text x="421" y="263" text-anchor="start" font-size="9.2" fill="#475569">(light enters)</text>
+  <line x1="554" y1="152" x2="536" y2="108" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="554" cy="152" r="2.4" fill="#EF4444"/>
+  <text x="531" y="111.5" text-anchor="end" font-size="9.2" font-weight="700" fill="#DC2626">Ciliary muscle</text>
+  <line x1="554" y1="178" x2="578" y2="114" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="554" cy="178" r="2.4" fill="#64748B"/>
+  <text x="583" y="117.5" text-anchor="start" font-size="9.1" font-weight="700" fill="#475569">Suspensory</text>
+  <text x="583" y="129" text-anchor="start" font-size="9.2" fill="#475569">ligaments</text>
+  <line x1="554" y1="244" x2="416" y2="294" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="554" cy="244" r="2.4" fill="#0284C7"/>
+  <text x="421" y="297.5" text-anchor="start" font-size="9.3" font-weight="700" fill="#0284C7">Lens</text>
+  <text x="421" y="309" text-anchor="start" font-size="9.2" fill="#475569">(fine focus)</text>
+  <line x1="668" y1="174" x2="700" y2="154" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="668" cy="174" r="2.4" fill="#F59E0B"/>
+  <text x="705" y="157.5" text-anchor="start" font-size="9.3" font-weight="700" fill="#D97706">Retina</text>
+  <text x="705" y="169" text-anchor="start" font-size="9.2" fill="#475569">(rods/cones)</text>
+  <line x1="682" y1="224" x2="706" y2="214" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="682" cy="224" r="2.4" fill="#DC2626"/>
+  <text x="711" y="217.5" text-anchor="start" font-size="9.2" font-weight="700" fill="#DC2626">Fovea</text>
+  <text x="711" y="229" text-anchor="start" font-size="9.2" fill="#475569">(sharpest)</text>
+  <line x1="676" y1="256" x2="694" y2="304" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="676" cy="256" r="2.4" fill="#0F172A"/>
+  <text x="699" y="307.5" text-anchor="start" font-size="9.1" font-weight="700" fill="#0F172A">Blind spot</text>
+  <text x="699" y="319" text-anchor="start" font-size="9.2" fill="#475569">(no receptors)</text>
+  <line x1="714" y1="266" x2="706" y2="246" stroke="#64748B" stroke-width="1.15"/>
+  <circle cx="714" cy="266" r="2.4" fill="#B45309"/>
+  <text x="711" y="249.5" text-anchor="start" font-size="9.1" font-weight="700" fill="#92400E">Optic nerve</text>
+  <rect x="418" y="356" width="352" height="96" rx="8" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="594" y="373" text-anchor="middle" font-size="10.2" font-weight="800" fill="#1E40AF">Accommodation (Focusing on Near vs Distant Objects)</text>
+  <line x1="428" y1="380" x2="760" y2="380" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="428" y="396" font-size="9.4" font-weight="800" fill="#059669">Near object:</text>
+  <text x="498" y="396" font-size="9.2" fill="#334155">Ciliary muscles CONTRACT → Ligaments SLACK →</text>
+  <text x="498" y="409" font-size="9.2" font-weight="700" fill="#0F172A">Lens becomes THICKER (more curved, refracts more)</text>
+  <text x="428" y="428" font-size="9.4" font-weight="800" fill="#2563EB">Distant object:</text>
+  <text x="506" y="428" font-size="9.2" fill="#334155">Ciliary muscles RELAX → Ligaments PULLED TAUT →</text>
+  <text x="506" y="441" font-size="9.2" font-weight="700" fill="#0F172A">Lens becomes THINNER (less curved, refracts less)</text>
+</svg>

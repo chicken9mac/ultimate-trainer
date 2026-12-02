@@ -1,0 +1,534 @@
+[
+  {
+    "id": "math_0580_2.2_changing_subject_appears_twice",
+    "variantId": "math_0580_2.2_changing_subject_appears_twice_v1",
+    "subject": "0580",
+    "subtopic": "2.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Make x the subject of y = (3x + 1) / (x − 2) when x appears in both numerator and denominator.",
+    "answer": "1. Clear denominator: y(x − 2) = 3x + 1 → xy − 2y = 3x + 1.\n2. Collect x-terms on one side: xy − 3x = 2y + 1.\n3. Factorise x and divide: x(y − 3) = 2y + 1 → x = (2y + 1) / (y − 3).",
+    "why": "Never leave x on both sides — the unlock step is ALWAYS collecting target terms and factorising."
+  },
+  {
+    "id": "math_0580_2.2_changing_subject_appears_twice",
+    "variantId": "math_0580_2.2_changing_subject_appears_twice_v2",
+    "subject": "0580",
+    "subtopic": "2.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Rearrange a = (x + 4) / (x − 1) to make x the subject.",
+    "options": [
+      "x = (a + 4) / (a − 1)",
+      "x = (4 − a) / (a − 1)",
+      "x = (a − 4) / (a + 1)",
+      "x = (a + 4) / (a + 1)"
+    ],
+    "answer": 0,
+    "why": "ax − a = x + 4 → ax − x = a + 4 → x(a − 1) = a + 4 → x = (a + 4)/(a − 1)."
+  },
+  {
+    "id": "math_0580_2.3_algebraic_fractions_simplifying",
+    "variantId": "math_0580_2.3_algebraic_fractions_simplifying_v1",
+    "subject": "0580",
+    "subtopic": "2.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you simplify (x² − 9) / (6 − 2x), and what is the sign-flip trap?",
+    "answer": "Factorise first: (x − 3)(x + 3) / [2(3 − x)].\nUse (x − 3) / (3 − x) = −1 → −(x + 3) / 2.",
+    "why": "You can ONLY cancel whole factors, NEVER terms across + or −; (a − b)/(b − a) always equals −1."
+  },
+  {
+    "id": "math_0580_2.3_algebraic_fractions_simplifying",
+    "variantId": "math_0580_2.3_algebraic_fractions_simplifying_v2",
+    "subject": "0580",
+    "subtopic": "2.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Simplify (2x² − 8) / (x² − 5x + 6) completely.",
+    "options": [
+      "(2x + 4) / (x − 3)",
+      "(2x − 4) / (x − 3)",
+      "2(x + 2) / (x + 3)",
+      "−8 / (−5x + 6)"
+    ],
+    "answer": 0,
+    "why": "Numerator = 2(x − 2)(x + 2), denominator = (x − 2)(x − 3); cancelling (x − 2) leaves 2(x + 2)/(x − 3) = (2x + 4)/(x − 3)."
+  },
+  {
+    "id": "math_0580_2.3_algebraic_fractions_subtract_trap",
+    "variantId": "math_0580_2.3_algebraic_fractions_subtract_trap_v1",
+    "subject": "0580",
+    "subtopic": "2.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Write 3/(x + 1) − 2/(x − 2) as a single fraction without falling for the sign trap.",
+    "answer": "[3(x − 2) − 2(x + 1)] / [(x + 1)(x − 2)]\n= (3x − 6 − 2x − 2) / [(x + 1)(x − 2)] = (x − 8) / [(x + 1)(x − 2)].",
+    "why": "Distribute the minus to BOTH terms of −2(x + 1): writing −2x + 2 instead of −2x − 2 is a top examiner-report error."
+  },
+  {
+    "id": "math_0580_2.3_algebraic_fractions_subtract_trap",
+    "variantId": "math_0580_2.3_algebraic_fractions_subtract_trap_v2",
+    "subject": "0580",
+    "subtopic": "2.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Express 4/(x − 1) − 3/(x − 2) as a single simplified fraction.",
+    "options": [
+      "(x − 11) / [(x − 1)(x − 2)]",
+      "(x − 5) / [(x − 1)(x − 2)]",
+      "(x + 5) / [(x − 1)(x − 2)]",
+      "(7x − 11) / [(x − 1)(x − 2)]"
+    ],
+    "answer": 1,
+    "why": "4(x − 2) − 3(x − 1) = 4x − 8 − 3x + 3 = x − 5 (note −3 × −1 = +3)."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_3step",
+    "variantId": "math_0580_2.5_completing_square_3step_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "What are the 3 mechanical steps to complete the square for x² + bx + c?",
+    "answer": "1. Halve b inside a squared bracket: (x + b/2)².\n2. Subtract the square of that half: − (b/2)².\n3. Append + c and simplify: (x + b/2)² + [c − (b/2)²].",
+    "why": "Expanding (x + b/2)² produces an extra +(b/2)², so subtracting (b/2)² keeps the expression identical."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_3step",
+    "variantId": "math_0580_2.5_completing_square_3step_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Write x² − 10x + 7 in the form (x + p)² + q.",
+    "options": [
+      "(x − 5)² + 32",
+      "(x − 10)² − 93",
+      "(x − 5)² − 18",
+      "(x + 5)² − 18"
+    ],
+    "answer": 2,
+    "why": "Half of −10 is −5: (x − 5)² − 25 + 7 = (x − 5)² − 18."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_turning_pt",
+    "variantId": "math_0580_2.5_completing_square_turning_pt_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Given y = a(x + p)² + q, how do you read off the turning point (vertex) and line of symmetry?",
+    "answer": "Turning point = (−p, q) — FLIP the sign inside the bracket, KEEP the sign outside!\nLine of symmetry: x = −p. Minimum if a > 0; maximum if a < 0.",
+    "why": "The squared term is minimised at 0 when x + p = 0 (so x = −p), leaving y = q."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_turning_pt",
+    "variantId": "math_0580_2.5_completing_square_turning_pt_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A curve has equation y = (x + 3)² − 11. What are the coordinates of its minimum point?",
+    "options": [
+      "(3, −11)",
+      "(−3, 11)",
+      "(3, 11)",
+      "(−3, −11)"
+    ],
+    "answer": 3,
+    "why": "Flip +3 inside the bracket to x = −3, and keep −11 outside → (−3, −11)."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_a_not_1",
+    "variantId": "math_0580_2.5_completing_square_a_not_1_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Complete the square for 2x² − 12x + 7 (the a ≠ 1 trap).",
+    "answer": "1. Factor a out of x² & x terms: 2[x² − 6x] + 7.\n2. Complete square inside: 2[(x − 3)² − 9] + 7.\n3. Multiply −9 by 2 when expanding: 2(x − 3)² − 18 + 7 = 2(x − 3)² − 11.",
+    "why": "The #1 completing-the-square error is forgetting to multiply the subtracted square (−9) by the outer factor a (= 2)."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_a_not_1",
+    "variantId": "math_0580_2.5_completing_square_a_not_1_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Write 3x² + 12x + 5 in the form a(x + p)² + q.",
+    "options": [
+      "3(x + 2)² + 1",
+      "3(x + 2)² − 7",
+      "3(x + 6)² − 31",
+      "3(x + 2)² + 17"
+    ],
+    "answer": 1,
+    "why": "3[x² + 4x] + 5 = 3[(x + 2)² − 4] + 5 = 3(x + 2)² − 12 + 5 = 3(x + 2)² − 7."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_solve",
+    "variantId": "math_0580_2.5_completing_square_solve_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Solve x² − 6x + 2 = 0 in exact surd form using completing the square.",
+    "answer": "(x − 3)² − 9 + 2 = 0 → (x − 3)² = 7.\nTake ± square root: x − 3 = ±√7 → x = 3 ± √7.",
+    "why": "Dropping the ± when square-rooting loses one of the two roots and forfeits accuracy marks."
+  },
+  {
+    "id": "math_0580_2.5_completing_square_solve",
+    "variantId": "math_0580_2.5_completing_square_solve_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Given 5 − 4x − x² = q − (x + p)², find p and q (and the maximum value).",
+    "options": [
+      "p = 2, q = 9 (max = 9)",
+      "p = −2, q = 9 (max = 9)",
+      "p = 2, q = 1 (max = 1)",
+      "p = −2, q = 1 (max = 1)"
+    ],
+    "answer": 0,
+    "why": "−(x² + 4x) + 5 = −[(x + 2)² − 4] + 5 = −(x + 2)² + 9 = 9 − (x + 2)², so p = 2, q = 9."
+  },
+  {
+    "id": "math_0580_2.5_quadratic_formula_traps",
+    "variantId": "math_0580_2.5_quadratic_formula_traps_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "List the 3 classic mark-losing errors when substituting into the quadratic formula x = (−b ± √(b² − 4ac)) / 2a.",
+    "answer": "1. Forgetting to rearrange to ax² + bx + c = 0 first.\n2. Typing −b² instead of (−b)² on a calculator (b² is ALWAYS ≥ 0).\n3. Drawing the ÷ 2a bar under ONLY the square root instead of the entire numerator.",
+    "why": "CIE mark schemes award M1 only if the fraction bar spans −b ± √(...) and signs of a, b, c match = 0 form."
+  },
+  {
+    "id": "math_0580_2.5_quadratic_formula_traps",
+    "variantId": "math_0580_2.5_quadratic_formula_traps_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which substitution correctly solves 2x² − 5x = 4 using the quadratic formula?",
+    "options": [
+      "x = (−5 ± √(−25 − 32)) / 4",
+      "x = (5 ± √(25 − 32)) / 4",
+      "x = (5 ± √(25 + 32)) / 4",
+      "x = 5 ± √(25 + 32) / 4"
+    ],
+    "answer": 2,
+    "why": "Rearrange to 2x² − 5x − 4 = 0: a = 2, b = −5, c = −4 → −b = +5, (−5)² − 4(2)(−4) = 25 + 32, all divided by 4."
+  },
+  {
+    "id": "math_0580_2.5_discriminant_roots",
+    "variantId": "math_0580_2.5_discriminant_roots_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "How does the discriminant Δ = b² − 4ac determine the roots of ax² + bx + c = 0 (and line–curve intersections)?",
+    "answer": "Δ > 0 → 2 distinct real roots (line cuts curve twice).\nΔ = 0 → 1 repeated root (line is TANGENT to curve).\nΔ < 0 → no real roots (line misses curve).",
+    "why": "Δ sits inside √(b² − 4ac), controlling whether ±√Δ yields two, one, or zero real values."
+  },
+  {
+    "id": "math_0580_2.5_discriminant_roots",
+    "variantId": "math_0580_2.5_discriminant_roots_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "For what positive value of k does x² + kx + 9 = 0 have exactly one repeated root?",
+    "options": [
+      "k = 3",
+      "k = 9",
+      "k = 36",
+      "k = 6"
+    ],
+    "answer": 3,
+    "why": "Repeated root means b² − 4ac = 0 → k² − 4(1)(9) = 0 → k² = 36 → positive k = 6."
+  },
+  {
+    "id": "math_0580_2.5_simultaneous_linear_quadratic",
+    "variantId": "math_0580_2.5_simultaneous_linear_quadratic_v1",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What are the key steps and final-line trap when solving simultaneous equations like y = x + 1 and x² + y² = 13?",
+    "answer": "1. Substitute the linear expression into the quadratic: x² + (x + 1)² = 13 → 2x² + 2x − 12 = 0 → x = 2 or x = −3.\n2. Substitute EACH x back into the LINEAR equation to pair exact solutions: (2, 3) and (−3, −2).",
+    "why": "Substituting into the quadratic to find y can introduce extraneous signs; always pair (x₁, y₁) and (x₂, y₂) clearly."
+  },
+  {
+    "id": "math_0580_2.5_simultaneous_linear_quadratic",
+    "variantId": "math_0580_2.5_simultaneous_linear_quadratic_v2",
+    "subject": "0580",
+    "subtopic": "2.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Find the intersection points of y = 2x − 1 and y = x² − 4.",
+    "options": [
+      "(3, 5) and (−1, −3)",
+      "(3, −3) and (−1, 5)",
+      "(3, 5) only",
+      "(−3, −7) and (1, 1)"
+    ],
+    "answer": 0,
+    "why": "x² − 4 = 2x − 1 → x² − 2x − 3 = 0 → (x − 3)(x + 1) = 0; using y = 2x − 1 gives (3, 5) and (−1, −3)."
+  },
+  {
+    "id": "math_0580_2.6_quadratic_inequalities",
+    "variantId": "math_0580_2.6_quadratic_inequalities_v1",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you write the solution to (a) (x − 1)(x − 5) < 0 and (b) (x − 1)(x − 5) > 0?",
+    "answer": "Sketch the U-shaped parabola with roots 1 and 5:\n(a) Below x-axis (< 0): single interval 1 < x < 5.\n(b) Above x-axis (> 0): two separate tails x < 1 or x > 5.",
+    "why": "Writing 1 > x > 5 is mathematically impossible (no number is both < 1 and > 5) and loses the accuracy mark."
+  },
+  {
+    "id": "math_0580_2.6_quadratic_inequalities",
+    "variantId": "math_0580_2.6_quadratic_inequalities_v2",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Solve the inequality x² − x − 12 ≥ 0.",
+    "options": [
+      "−3 ≤ x ≤ 4",
+      "x ≤ −3 or x ≥ 4",
+      "x ≥ −3 and x ≥ 4",
+      "−3 ≥ x ≥ 4"
+    ],
+    "answer": 1,
+    "why": "(x − 4)(x + 3) ≥ 0 is on or above the x-axis outside the roots −3 and 4: x ≤ −3 or x ≥ 4."
+  },
+  {
+    "id": "math_0580_2.6_inequalities_flip_sign",
+    "variantId": "math_0580_2.6_inequalities_flip_sign_v1",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Solve 7 − 3x ≥ 19 and state the golden inequality rule.",
+    "answer": "−3x ≥ 12 → divide by −3 and FLIP the sign → x ≤ −4.\nMultiplying or dividing an inequality by a NEGATIVE number reverses its direction.",
+    "why": "Forgetting to reverse ≥ to ≤ when dividing by a negative coefficient is one of the most common Paper 2 slips."
+  },
+  {
+    "id": "math_0580_2.6_inequalities_flip_sign",
+    "variantId": "math_0580_2.6_inequalities_flip_sign_v2",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Find the largest integer value of x satisfying 5 − 2x > 11.",
+    "options": [
+      "−2",
+      "−3",
+      "−4",
+      "3"
+    ],
+    "answer": 2,
+    "why": "−2x > 6 → x < −3 (strict inequality), so the largest integer strictly less than −3 is −4."
+  },
+  {
+    "id": "math_0580_2.6_inequality_regions_shading",
+    "variantId": "math_0580_2.6_inequality_regions_shading_v1",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What are the 3 CIE rules for drawing inequality regions on a coordinate grid?",
+    "answer": "1. Solid line for ≤ or ≥; dashed line for < or >.\n2. Test a point not on the line (e.g. (0, 0)) to find which side satisfies it.\n3. ALWAYS read whether CIE asks to shade the UNWANTED region so region R stays clear!",
+    "why": "Cambridge 0580 almost always asks you to shade the UNWANTED regions — shading the wanted side loses marks."
+  },
+  {
+    "id": "math_0580_2.6_inequality_regions_shading",
+    "variantId": "math_0580_2.6_inequality_regions_shading_v2",
+    "subject": "0580",
+    "subtopic": "2.6",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "To show the region satisfying y > 2x − 3 by shading the UNWANTED region, how should the line y = 2x − 3 be drawn and shaded?",
+    "options": [
+      "Solid line, shade above the line",
+      "Dashed line, shade above the line",
+      "Solid line, shade below the line",
+      "Dashed line, shade below the line"
+    ],
+    "answer": 3,
+    "why": "Strict > needs a dashed line; (0, 0) gives 0 > −3 (true, above line), so shade the UNWANTED side below."
+  },
+  {
+    "id": "math_0580_2.8_direct_inverse_proportion",
+    "variantId": "math_0580_2.8_direct_inverse_proportion_v1",
+    "subject": "0580",
+    "subtopic": "2.8",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "y is inversely proportional to the square of x. Write the equation, and state what happens to y if x is tripled.",
+    "answer": "y = k / x².\nIf x → 3x, then y_new = k / (3x)² = (1/9)(k / x²) = y / 9 (y is divided by 9).",
+    "why": "Always square the scaling factor too — thinking y is divided by 3 ignores the square."
+  },
+  {
+    "id": "math_0580_2.8_direct_inverse_proportion",
+    "variantId": "math_0580_2.8_direct_inverse_proportion_v2",
+    "subject": "0580",
+    "subtopic": "2.8",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "y is inversely proportional to √x. When x = 16, y = 3. Find y when x = 36.",
+    "options": [
+      "2",
+      "4.5",
+      "1.33",
+      "6.75"
+    ],
+    "answer": 0,
+    "why": "y = k/√x → 3 = k/4 → k = 12. When x = 36, y = 12/√36 = 12/6 = 2."
+  },
+  {
+    "id": "math_0580_2.13_composite_functions_order",
+    "variantId": "math_0580_2.13_composite_functions_order_v1",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Given f(x) = 2x + 1 and g(x) = x², how do you evaluate fg(x) vs gf(x)?",
+    "answer": "Work RIGHT-TO-LEFT:\nfg(x) = f(g(x)) = 2(x²) + 1 = 2x² + 1.\ngf(x) = g(f(x)) = (2x + 1)² = 4x² + 4x + 1.",
+    "why": "Examiner reports repeatedly flag reversing the order or multiplying f(x) × g(x)."
+  },
+  {
+    "id": "math_0580_2.13_composite_functions_order",
+    "variantId": "math_0580_2.13_composite_functions_order_v2",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "If f(x) = 3x − 2 and g(x) = x² + 1, what is fg(2)?",
+    "options": [
+      "17",
+      "13",
+      "20",
+      "11"
+    ],
+    "answer": 1,
+    "why": "Evaluate inner function first: g(2) = 2² + 1 = 5, then f(5) = 3(5) − 2 = 13."
+  },
+  {
+    "id": "math_0580_2.13_inverse_function_method",
+    "variantId": "math_0580_2.13_inverse_function_method_v1",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you find f⁻¹(x), and what is the fastest shortcut to find a numerical value like f⁻¹(7)?",
+    "answer": "Algebraic: write y = f(x), rearrange for x, then swap x and y (f⁻¹(x) is NOT 1/f(x)!).\nShortcut for f⁻¹(7): simply solve f(x) = 7 for x.",
+    "why": "Since f⁻¹ reverses f, f⁻¹(7) = x is identical to f(x) = 7 — saving time and algebra errors."
+  },
+  {
+    "id": "math_0580_2.13_inverse_function_method",
+    "variantId": "math_0580_2.13_inverse_function_method_v2",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Given f(x) = (2x − 5) / 3, find f⁻¹(x).",
+    "options": [
+      "3 / (2x − 5)",
+      "(3x − 5) / 2",
+      "(3x + 5) / 2",
+      "(2x + 5) / 3"
+    ],
+    "answer": 2,
+    "why": "y = (2x − 5)/3 → 3y = 2x − 5 → x = (3y + 5)/2 → f⁻¹(x) = (3x + 5)/2."
+  },
+  {
+    "id": "math_0580_2.13_domain_exclusions",
+    "variantId": "math_0580_2.13_domain_exclusions_v1",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What are the two standard domain restrictions in IGCSE 0580 real-valued functions?",
+    "answer": "1. Fraction denominator ≠ 0 (e.g. f(x) = 4/(2x − 5) excludes x = 2.5).\n2. Inside a square root ≥ 0 (e.g. g(x) = √(x − 3) requires x ≥ 3).",
+    "why": "Division by zero is undefined and square roots of negative numbers are not real."
+  },
+  {
+    "id": "math_0580_2.13_domain_exclusions",
+    "variantId": "math_0580_2.13_domain_exclusions_v2",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which value of x must be excluded from the domain of h(x) = 5 / (3x + 6)?",
+    "options": [
+      "x = 0",
+      "x = 2",
+      "x = −6",
+      "x = −2"
+    ],
+    "answer": 3,
+    "why": "Set denominator to zero: 3x + 6 = 0 → x = −2 makes the function undefined."
+  },
+  {
+    "id": "math_0580_2.13_range_quadratic_and_inverse",
+    "variantId": "math_0580_2.13_range_quadratic_and_inverse_v1",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you find the range of a quadratic like f(x) = (x − 2)² + 3 for −1 ≤ x ≤ 4, and how does it link to f⁻¹?",
+    "answer": "Check BOTH the vertex AND endpoints: vertex at x = 2 gives min f(2) = 3; endpoints give f(−1) = 12 and f(4) = 7 → range is 3 ≤ f(x) ≤ 12.\nFor an inverse: Domain(f⁻¹) = Range(f) and Range(f⁻¹) = Domain(f).",
+    "why": "Evaluating only endpoints (getting 7 ≤ f(x) ≤ 12) misses the turning point inside the domain!"
+  },
+  {
+    "id": "math_0580_2.13_range_quadratic_and_inverse",
+    "variantId": "math_0580_2.13_range_quadratic_and_inverse_v2",
+    "subject": "0580",
+    "subtopic": "2.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "The function f(x) = x² − 4x + 9 has domain x ≥ 2. What is the domain of f⁻¹(x)?",
+    "options": [
+      "x ≥ 5",
+      "x ≥ 2",
+      "x ≥ 9",
+      "x ≥ 0"
+    ],
+    "answer": 0,
+    "why": "Complete the square: f(x) = (x − 2)² + 5, so Range(f) is y ≥ 5, which becomes Domain(f⁻¹): x ≥ 5."
+  },
+  {
+    "id": "math_0580_2.7_nth_term_quadratic_exponential",
+    "variantId": "math_0580_2.7_nth_term_quadratic_exponential_v1",
+    "subject": "0580",
+    "subtopic": "2.7",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you find the nth term of a quadratic sequence (an² + bn + c) from its second differences?",
+    "answer": "1. Constant 2nd difference = 2a → so a = ½(2nd difference).\n2. Subtract an² from every term of the sequence.\n3. The remaining sequence is linear (bn + c); add it to an².",
+    "why": "Setting a equal to the 2nd difference instead of HALF the 2nd difference is the #1 quadratic sequence trap."
+  },
+  {
+    "id": "math_0580_2.7_nth_term_quadratic_exponential",
+    "variantId": "math_0580_2.7_nth_term_quadratic_exponential_v2",
+    "subject": "0580",
+    "subtopic": "2.7",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Find the nth term of the quadratic sequence: 5, 11, 21, 35, 53, ...",
+    "options": [
+      "4n² + 1",
+      "2n² + 3",
+      "2n² + 2n + 1",
+      "n² + 4"
+    ],
+    "answer": 1,
+    "why": "1st diffs: 6, 10, 14, 18; 2nd diff = 4 → a = 4/2 = 2. Subtracting 2n² (2, 8, 18, 32...) leaves 3, 3, 3, 3 → 2n² + 3."
+  }
+]

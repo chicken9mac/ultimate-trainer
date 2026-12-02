@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480">
+  <defs>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0F172A"/></marker>
+  <marker id="arr-ink2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#334155"/></marker>
+  <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#64748B"/></marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#2563EB"/></marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#DC2626"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#059669"/></marker>
+  <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#D97706"/></marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#0D9488"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M 1 1.5 L 9 5 L 1 8.5 z" fill="#7C3AED"/></marker>
+  </defs>
+  <rect width="800" height="480" fill="#FFFFFF"/>
+  <rect x="0" y="0" width="800" height="4" fill="#7C3AED"/>
+  <text x="22" y="31" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="18.5" font-weight="800" fill="#0F172A">All 8 IGCSE Circle Theorems (Mark-Scheme Wording)</text>
+  <text x="22" y="47" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500" fill="#64748B">Geometry · Exact Visual Angle Relationships &amp; Required Exam Justification Phrases</text>
+  <rect x="638.4" y="13" width="141.6" height="24" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="709.2" y="28.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" fill="#7C3AED" text-anchor="middle">MATHEMATICS 0580</text>
+  <line x1="20" y1="54" x2="780" y2="54" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="17.0" y="64.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="17.0" y="64.0" width="184.0" height="24.0" rx="9" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <rect x="17.0" y="78.0" width="184.0" height="10.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="109.0" y="80.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">1. Angle at Centre</text>
+  <circle cx="109.0" cy="156.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="109.0" cy="156.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <polyline points="71.3,182.4 102.6,110.4 146.7,182.4" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="71.3,182.4 109.0,156.0 146.7,182.4" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 98.4 163.5 A 13.0 13.0 0 0 0 119.6 163.5" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="109.0" y="179.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#DC2626" text-anchor="middle">2x</text>
+  <text x="104.6" y="132.4" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#2563EB" text-anchor="middle">x</text>
+  <circle cx="102.6" cy="110.4" r="2.5" fill="#2563EB" stroke="none" stroke-width="1.5"/>
+  <rect x="23.0" y="218.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="109.0" y="233.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Angle at centre is twice</text>
+  <text x="109.0" y="247.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#2563EB" text-anchor="middle">angle at circumference</text>
+  <rect x="211.0" y="64.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="211.0" y="64.0" width="184.0" height="24.0" rx="9" fill="#0D9488" stroke="none" stroke-width="1"/>
+  <rect x="211.0" y="78.0" width="184.0" height="10.0" rx="0" fill="#0D9488" stroke="none" stroke-width="1"/>
+  <text x="303.0" y="80.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">2. Semicircle = 90°</text>
+  <circle cx="303.0" cy="156.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="303.0" cy="156.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="257.0" y1="156.0" x2="349.0" y2="156.0" stroke="#0F172A" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="257.0,156.0 324.6,115.4 349.0,156.0" fill="none" stroke="#0D9488" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="316.9,120.0 321.5,127.7 329.2,123.1" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="314.6" y="137.4" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#DC2626" text-anchor="middle">90°</text>
+  <text x="303.0" y="170.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.8" font-weight="400" fill="#64748B" text-anchor="middle">diameter</text>
+  <rect x="217.0" y="218.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="303.0" y="233.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Angle in a semicircle</text>
+  <text x="303.0" y="247.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0D9488" text-anchor="middle">is a right angle (90°)</text>
+  <rect x="405.0" y="64.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="405.0" y="64.0" width="184.0" height="24.0" rx="9" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <rect x="405.0" y="78.0" width="184.0" height="10.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <text x="497.0" y="80.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">3. Same Segment</text>
+  <circle cx="497.0" cy="156.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="497.0" cy="156.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="459.3" y1="182.4" x2="534.7" y2="182.4" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3,3"/>
+  <polyline points="459.3,182.4 470.6,118.3 534.7,182.4" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="459.3,182.4 523.4,118.3 534.7,182.4" fill="none" stroke="#7C3AED" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="476.6" y="140.3" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#7C3AED" text-anchor="middle">x</text>
+  <text x="517.4" y="140.3" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#7C3AED" text-anchor="middle">x</text>
+  <rect x="411.0" y="218.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="497.0" y="233.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Angles in the same</text>
+  <text x="497.0" y="247.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#7C3AED" text-anchor="middle">segment are equal</text>
+  <rect x="599.0" y="64.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="599.0" y="64.0" width="184.0" height="24.0" rx="9" fill="#059669" stroke="none" stroke-width="1"/>
+  <rect x="599.0" y="78.0" width="184.0" height="10.0" rx="0" fill="#059669" stroke="none" stroke-width="1"/>
+  <text x="691.0" y="80.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">4. Cyclic Quadrilateral</text>
+  <circle cx="691.0" cy="156.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="691.0" cy="156.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <polygon points="658.5,123.5 725.2,125.2 720.6,191.2 655.8,185.6" fill="#ECFDF5" stroke="#059669" stroke-width="1.9" stroke-linejoin="round" opacity="0.85"/>
+  <text x="672.5" y="138.5" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#DC2626" text-anchor="start">a</text>
+  <text x="703.6" y="183.2" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="800" fill="#DC2626" text-anchor="start">b</text>
+  <text x="707.2" y="140.2" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="start">c</text>
+  <text x="667.8" y="177.6" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="start">d</text>
+  <text x="691.0" y="160.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.2" font-weight="800" fill="#DC2626" text-anchor="middle">a+b=180°</text>
+  <rect x="605.0" y="218.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="691.0" y="233.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Opposite angles in cyclic</text>
+  <text x="691.0" y="247.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#059669" text-anchor="middle">quad sum to 180°</text>
+  <rect x="17.0" y="272.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="17.0" y="272.0" width="184.0" height="24.0" rx="9" fill="#DC2626" stroke="none" stroke-width="1"/>
+  <rect x="17.0" y="286.0" width="184.0" height="10.0" rx="0" fill="#DC2626" stroke="none" stroke-width="1"/>
+  <text x="109.0" y="288.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">5. Tangent ⊥ Radius</text>
+  <circle cx="109.0" cy="364.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="109.0" cy="364.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="109.0" y1="364.0" x2="109.0" y2="410.0" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <line x1="51.0" y1="410.0" x2="167.0" y2="410.0" stroke="#DC2626" stroke-width="2.2" stroke-linecap="round"/>
+  <polyline points="109.0,400.0 119.0,400.0 119.0,410.0" fill="none" stroke="#DC2626" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="122.0" y="396.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="800" fill="#DC2626" text-anchor="start">90°</text>
+  <text x="104.0" y="384.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.8" font-weight="700" fill="#2563EB" text-anchor="end">radius</text>
+  <text x="71.0" y="423.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="8.8" font-weight="700" fill="#DC2626" text-anchor="start">tangent</text>
+  <rect x="23.0" y="426.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="109.0" y="441.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Tangent meets radius</text>
+  <text x="109.0" y="455.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#DC2626" text-anchor="middle">at 90° at contact point</text>
+  <rect x="211.0" y="272.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="211.0" y="272.0" width="184.0" height="24.0" rx="9" fill="#D97706" stroke="none" stroke-width="1"/>
+  <rect x="211.0" y="286.0" width="184.0" height="10.0" rx="0" fill="#D97706" stroke="none" stroke-width="1"/>
+  <text x="303.0" y="288.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">6. Two Tangents</text>
+  <circle cx="273.0" cy="364.0" r="34.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="273.0" cy="364.0" r="2.3" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="273.0" y1="364.0" x2="285.0" y2="332.2" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3,2"/>
+  <line x1="273.0" y1="364.0" x2="285.0" y2="395.8" stroke="#64748B" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3,2"/>
+  <line x1="285.0" y1="332.2" x2="369.0" y2="364.0" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="285.0" y1="395.8" x2="369.0" y2="364.0" stroke="#D97706" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="369.0" cy="364.0" r="3.2" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="324.0" y1="343.1" x2="330.0" y2="353.1" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <line x1="324.0" y1="384.9" x2="330.0" y2="374.9" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <text x="375.0" y="368.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10" font-weight="800" fill="#0F172A" text-anchor="start">P</text>
+  <text x="331.0" y="339.1" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#D97706" text-anchor="start">a</text>
+  <text x="331.0" y="395.9" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#D97706" text-anchor="start">a</text>
+  <rect x="217.0" y="426.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="303.0" y="441.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Tangents from an external</text>
+  <text x="303.0" y="455.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#D97706" text-anchor="middle">point are equal in length</text>
+  <rect x="405.0" y="272.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="405.0" y="272.0" width="184.0" height="24.0" rx="9" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <rect x="405.0" y="286.0" width="184.0" height="10.0" rx="0" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="497.0" y="288.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">7. Alternate Segment</text>
+  <circle cx="497.0" cy="364.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="497.0" cy="364.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="439.0" y1="410.0" x2="555.0" y2="410.0" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="497.0,410.0 459.3,337.6 534.7,337.6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8" stroke-linejoin="round" opacity="0.75"/>
+  <path d="M 511.0 410.0 A 14.0 14.0 0 0 0 504.4 398.1" fill="none" stroke="#DC2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="526.0" y="406.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#DC2626" text-anchor="start">x</text>
+  <text x="474.3" y="351.6" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.5" font-weight="800" fill="#DC2626" text-anchor="start">x</text>
+  <rect x="411.0" y="426.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="497.0" y="441.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Angle (tangent &amp; chord) =</text>
+  <text x="497.0" y="455.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#2563EB" text-anchor="middle">angle in alternate segment</text>
+  <rect x="599.0" y="272.0" width="184.0" height="196.0" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="599.0" y="272.0" width="184.0" height="24.0" rx="9" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <rect x="599.0" y="286.0" width="184.0" height="10.0" rx="0" fill="#7C3AED" stroke="none" stroke-width="1"/>
+  <text x="691.0" y="288.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="10.8" font-weight="800" fill="#FFFFFF" text-anchor="middle">8. Chord Bisector</text>
+  <circle cx="691.0" cy="364.0" r="46.0" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.7"/>
+  <circle cx="691.0" cy="364.0" r="2.5" fill="#0F172A" stroke="none" stroke-width="1.5"/>
+  <line x1="652.0" y1="388.4" x2="730.0" y2="388.4" stroke="#7C3AED" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="691.0" y1="364.0" x2="691.0" y2="388.4" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <polyline points="691.0,379.4 700.0,379.4 700.0,388.4" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="671.5" y1="383.4" x2="671.5" y2="393.4" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <line x1="710.5" y1="383.4" x2="710.5" y2="393.4" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+  <text x="708.0" y="377.4" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.5" font-weight="800" fill="#DC2626" text-anchor="start">90°</text>
+  <rect x="605.0" y="426.0" width="172.0" height="36.0" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.9"/>
+  <text x="691.0" y="441.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#0F172A" text-anchor="middle">Perpendicular from centre</text>
+  <text x="691.0" y="455.0" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="9.4" font-weight="700" fill="#7C3AED" text-anchor="middle">bisects the chord</text>
+</svg>

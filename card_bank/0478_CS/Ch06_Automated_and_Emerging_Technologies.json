@@ -1,0 +1,506 @@
+[
+  {
+    "id": "cs_0478_6.1_automated_system_definition_components",
+    "variantId": "cs_0478_6.1_automated_system_definition_components_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Define an automated system and name the three core hardware components it combines.",
+    "answer": "An automated system is a combination of software and hardware designed and programmed to work automatically without continuous human intervention.\nCore components: 1) Sensors (input physical data), 2) Microprocessor (processes data & makes decisions), 3) Actuators (carry out physical output actions).",
+    "why": "Exact CIE 6.1 foundation: sensors → microprocessor → actuators."
+  },
+  {
+    "id": "cs_0478_6.1_automated_system_definition_components",
+    "variantId": "cs_0478_6.1_automated_system_definition_components_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which three core hardware components combine to create an automated control system?",
+    "options": [
+      "Sensors, a microprocessor, and actuators",
+      "Keyboards, printers, and web browsers",
+      "DNS servers, firewalls, and cookies",
+      "Hard drives, ROM chips, and routers"
+    ],
+    "answer": 0,
+    "why": "Automated systems sense physical conditions, process readings in a microprocessor, and act via actuators."
+  },
+  {
+    "id": "cs_0478_6.1_feedback_loop_adc_process",
+    "variantId": "cs_0478_6.1_feedback_loop_adc_process_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Describe the complete 4-step feedback loop of an automated system (including ADC and pre-set values).",
+    "answer": "1) Sensors continuously measure physical data from the environment.\n2) An ADC (Analogue-to-Digital Converter) converts analogue sensor data into digital signals for the microprocessor.\n3) The microprocessor compares incoming values against pre-set stored values; if outside range, it sends signals (via DAC if needed) to actuators to take action, and the loop repeats continuously.",
+    "why": "High-scoring Paper 1 5-mark template—students lose marks by omitting 'continuously', 'ADC', or 'compare to pre-set values'."
+  },
+  {
+    "id": "cs_0478_6.1_feedback_loop_adc_process",
+    "variantId": "cs_0478_6.1_feedback_loop_adc_process_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Why is an Analogue-to-Digital Converter (ADC) required between a temperature sensor and a microprocessor in an automated greenhouse?",
+    "options": [
+      "To supply electrical power to the greenhouse heater",
+      "To convert continuous analogue sensor signals into binary digital data the microprocessor can process",
+      "To store pre-set threshold temperatures permanently",
+      "To translate binary commands into physical water-valve movement"
+    ],
+    "answer": 1,
+    "why": "Sensors measure continuous analogue quantities, whereas microprocessors only process discrete digital (binary) data."
+  },
+  {
+    "id": "cs_0478_6.1_automated_industry_transport",
+    "variantId": "cs_0478_6.1_automated_industry_transport_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Give specific examples of automated systems in industry and transport (CIE 0478 6.1).",
+    "answer": "Industry: nuclear reactor control, automated paracetamol/chemical manufacture (pH/temp/flow sensors), factory assembly lines.\nTransport: self-parking cars, adaptive cruise control, autonomous vehicles (LiDAR/radar/cameras), automated railway signalling.",
+    "why": "CIE 6.1 scenario questions ask you to match appropriate sensors and actuators to industry and transport contexts."
+  },
+  {
+    "id": "cs_0478_6.1_automated_industry_transport",
+    "variantId": "cs_0478_6.1_automated_industry_transport_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "In an automated self-parking car, which pair of devices best serves as the sensor and actuator?",
+    "options": [
+      "pH sensor and heater",
+      "Moisture sensor and sprinkler valve",
+      "Ultrasonic/proximity sensors and steering/braking motors",
+      "Light sensor and greenhouse window motor"
+    ],
+    "answer": 2,
+    "why": "Ultrasonic/proximity sensors detect distance to nearby obstacles, and actuators control steering, acceleration, and brakes."
+  },
+  {
+    "id": "cs_0478_6.1_automated_agriculture_weather",
+    "variantId": "cs_0478_6.1_automated_agriculture_weather_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Describe how automated systems are used in agriculture and weather monitoring.",
+    "answer": "Agriculture: automated irrigation and greenhouse control using soil moisture, temperature, light, and pH sensors to trigger water valves, heaters, or vents.\nWeather: automated weather stations in remote/harsh locations continuously logging temperature, wind speed/direction, rainfall, humidity, and barometric pressure 24/7.",
+    "why": "Direct CIE 6.1 syllabus application scenarios—know which sensors measure which environmental variables."
+  },
+  {
+    "id": "cs_0478_6.1_automated_agriculture_weather",
+    "variantId": "cs_0478_6.1_automated_agriculture_weather_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Why are automated weather stations particularly advantageous compared to manual human measurements in polar or mountain regions?",
+    "options": [
+      "They never require any calibration or maintenance",
+      "They eliminate the need for any sensors or ADC hardware",
+      "They physically alter local rainfall and wind speed",
+      "They collect accurate, consistent data 24/7 without endangering humans in hazardous environments"
+    ],
+    "answer": 3,
+    "why": "Automated stations work continuously in harsh/remote locations with consistent precision and zero risk to human operators."
+  },
+  {
+    "id": "cs_0478_6.1_automated_gaming_lighting_science",
+    "variantId": "cs_0478_6.1_automated_gaming_lighting_science_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Give examples of automated systems in gaming, lighting, and science laboratories.",
+    "answer": "Gaming: accelerometers and proximity sensors in controllers/VR headsets updating on-screen motion and triggering haptic vibration actuators.\nLighting: light (LDR) and infrared/motion sensors automatically switching street or security lights on/off.\nScience: automated chemical titrations/experiments using pH/temperature/colorimeter sensors and burette valves for high repeatability.",
+    "why": "Covers the remaining three CIE 6.1 syllabus scenarios (gaming, lighting, science)."
+  },
+  {
+    "id": "cs_0478_6.1_automated_gaming_lighting_science",
+    "variantId": "cs_0478_6.1_automated_gaming_lighting_science_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which sensors are most suitable for an automated street-lighting and security-lighting system that saves electricity?",
+    "options": [
+      "Light sensors (detect darkness) and infrared/motion sensors (detect nearby people/vehicles)",
+      "pH sensors and gas sensors",
+      "Soil moisture sensors and pressure mats",
+      "Sound sensors and hygrometers"
+    ],
+    "answer": 0,
+    "why": "Light sensors detect ambient darkness while infrared/motion sensors trigger full brightness only when movement is detected."
+  },
+  {
+    "id": "cs_0478_6.1_automated_systems_pros_cons",
+    "variantId": "cs_0478_6.1_automated_systems_pros_cons_v1",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "State three advantages and three disadvantages of automated systems in CIE 0478 exams.",
+    "answer": "Advantages: much faster reaction time than humans; safer in hazardous/toxic environments; consistent 24/7 operation with higher accuracy/efficiency.\nDisadvantages: high initial setup & maintenance costs; subject to cyberattacks or software bugs; cannot adapt to unforeseen conditions outside their programming.",
+    "why": "Examiners penalise saying 'cheaper' without specifying 'lower long-term running/labour costs (despite high initial cost)'."
+  },
+  {
+    "id": "cs_0478_6.1_automated_systems_pros_cons",
+    "variantId": "cs_0478_6.1_automated_systems_pros_cons_v2",
+    "subject": "0478",
+    "subtopic": "6.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which statement correctly identifies a genuine disadvantage of replacing a manual factory process with an automated system?",
+    "options": [
+      "Automated systems always react slower than human operators",
+      "High initial capital/maintenance costs and inability to cope with unexpected situations not covered by programming",
+      "Automated systems cannot operate continuously during night shifts",
+      "Automated systems produce less consistent product quality than manual work"
+    ],
+    "answer": 1,
+    "why": "Automated systems excel at speed, consistency, and 24/7 work, but are expensive to install/maintain and rigid against unforeseen events."
+  },
+  {
+    "id": "cs_0478_6.2_robot_three_characteristics",
+    "variantId": "cs_0478_6.2_robot_three_characteristics_v1",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "State the THREE mandatory characteristics of a robot in the CIE 0478 syllabus.",
+    "answer": "1) Has a mechanical structure or framework.\n2) Has electrical components (such as sensors, microprocessors, and actuators).\n3) Is programmable (can be programmed/reprogrammed to carry out tasks).",
+    "why": "Exact 3-mark Paper 1 question—a software chatbot is NOT a robot because it lacks a mechanical structure!"
+  },
+  {
+    "id": "cs_0478_6.2_robot_three_characteristics",
+    "variantId": "cs_0478_6.2_robot_three_characteristics_v2",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Why is a web-based customer-service chatbot NOT classified as a robot under the CIE 0478 definition?",
+    "options": [
+      "It cannot connect to the Internet",
+      "It is not programmable",
+      "It has no physical mechanical structure/framework",
+      "It does not use any electrical power"
+    ],
+    "answer": 2,
+    "why": "A robot must have all three characteristics: a mechanical structure/framework, electrical components, and programmability."
+  },
+  {
+    "id": "cs_0478_6.2_independent_vs_dependent_robots",
+    "variantId": "cs_0478_6.2_independent_vs_dependent_robots_v1",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Distinguish between independent robots and dependent robots with an example of each.",
+    "answer": "Independent robots: have no direct human control; they operate autonomously and REPLACE human activity completely (e.g. autonomous warehouse/delivery robot, robotic vacuum).\nDependent robots: have a human interface so a human controls/directs them; they SUPPLEMENT/enhance human activity rather than replace it (e.g. surgeon-operated surgical robot arm).",
+    "why": "Classic CIE 6.2 distinction: independent = autonomous & replaces human; dependent = human interface & supplements human."
+  },
+  {
+    "id": "cs_0478_6.2_independent_vs_dependent_robots",
+    "variantId": "cs_0478_6.2_independent_vs_dependent_robots_v2",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A surgeon uses hand controllers at a console to guide micro-robotic arms during keyhole heart surgery. How is this robot classified?",
+    "options": [
+      "An independent robot because it moves electrical actuators",
+      "A non-programmable mechanical lever",
+      "An expert system because it advises a doctor",
+      "A dependent robot because it relies on a human interface to supplement human skill"
+    ],
+    "answer": 3,
+    "why": "Dependent robots interface directly with a human operator to enhance precision rather than replacing the human autonomously."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_roles_industry_transport_agriculture",
+    "variantId": "cs_0478_6.2_robotics_roles_industry_transport_agriculture_v1",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Give examples of the roles of robots in industry, transport, and agriculture.",
+    "answer": "Industry: welding car bodies, spray-painting, assembling microchips, heavy lifting.\nTransport: autonomous cars/trains, autonomous delivery drones and warehouse pickers.\nAgriculture: automated fruit harvesting, precision weed-spraying/crop-monitoring drones, autonomous seed-planting tractors.",
+    "why": "CIE 6.2 expects concrete task examples across each syllabus sector."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_roles_industry_transport_agriculture",
+    "variantId": "cs_0478_6.2_robotics_roles_industry_transport_agriculture_v2",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Why are industrial robots widely used for spray-painting and welding car frames on assembly lines?",
+    "options": [
+      "They work safely in toxic/high-heat environments with consistent precision and high speed 24/7",
+      "They cost nothing to purchase or maintain",
+      "They can invent new car designs creatively without being programmed",
+      "They never require electrical sensors or actuators"
+    ],
+    "answer": 0,
+    "why": "Spray-painting involves toxic fumes and welding involves extreme heat—ideal hazardous, repetitive tasks for robots."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_roles_medicine_domestic_entertainment",
+    "variantId": "cs_0478_6.2_robotics_roles_medicine_domestic_entertainment_v1",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "Give examples of the roles of robots in medicine, domestic environments, and entertainment.",
+    "answer": "Medicine: precision keyhole surgical robots, bionic prosthetics, automated pharmacy dispensing, UV-disinfection robots.\nDomestic: autonomous robotic vacuum cleaners, lawnmowers, pool cleaners.\nEntertainment: theme-park animatronics, synchronised drone light shows, robotic film camera rigs.",
+    "why": "Completes all six CIE 6.2 robotics application areas."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_roles_medicine_domestic_entertainment",
+    "variantId": "cs_0478_6.2_robotics_roles_medicine_domestic_entertainment_v2",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which is a major advantage of using robotic assistance in keyhole surgery?",
+    "options": [
+      "It completely eliminates the need for trained doctors in hospitals",
+      "Greater steadiness and precision allow smaller incisions, less blood loss, and faster patient recovery",
+      "Surgical robots are cheaper than standard handheld scalpels",
+      "Robots feel emotional empathy for nervous patients"
+    ],
+    "answer": 1,
+    "why": "Robotic surgical tools eliminate hand tremor and operate through tiny incisions with sub-millimetre accuracy."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_pros_cons",
+    "variantId": "cs_0478_6.2_robotics_pros_cons_v1",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State key advantages and disadvantages of using robots in society and workplaces.",
+    "answer": "Advantages: operate continuously without fatigue/breaks; perform dangerous, dirty, or repetitive jobs safely; high precision and productivity; lower long-term wage costs.\nDisadvantages: high initial purchase and maintenance costs; cause unemployment and deskilling of human workers; cannot handle unusual/creative tasks requiring human judgement.",
+    "why": "Balanced evaluation points required for 4–6 mark discussion questions in CIE 0478."
+  },
+  {
+    "id": "cs_0478_6.2_robotics_pros_cons",
+    "variantId": "cs_0478_6.2_robotics_pros_cons_v2",
+    "subject": "0478",
+    "subtopic": "6.2",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "What is meant by 'deskilling' as a social disadvantage of widespread robotics in manufacturing?",
+    "options": [
+      "Robots slowly lose their programmed instructions over time",
+      "Factory electricity bills drop too quickly",
+      "Traditional manual craft skills are lost as workers no longer practise or learn them",
+      "Robotic arms move too fast for sensors to measure"
+    ],
+    "answer": 2,
+    "why": "Deskilling occurs when automation replaces skilled manual jobs, reducing the workforce's traditional practical skills."
+  },
+  {
+    "id": "cs_0478_6.3_ai_definition_and_characteristics",
+    "variantId": "cs_0478_6.3_ai_definition_and_characteristics_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Define Artificial Intelligence (AI) and state its three main characteristics in CIE 0478 wording.",
+    "answer": "AI is a branch of computer science dealing with the simulation of intelligent behaviours by computers.\nThree main characteristics: 1) Collection of data and the rules for using that data; 2) Ability to reason (draw logical conclusions); 3) Ability to learn and adapt from experience.",
+    "why": "CIE 6.3.1/6.3.2 explicitly tests these exact three characteristics: data + rules, reasoning, and learning/adapting."
+  },
+  {
+    "id": "cs_0478_6.3_ai_definition_and_characteristics",
+    "variantId": "cs_0478_6.3_ai_definition_and_characteristics_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which list gives the three core characteristics of Artificial Intelligence specified in the CIE 0478 syllabus?",
+    "options": [
+      "Mechanical structure, electrical actuators, and Bluetooth",
+      "HTML rendering, DNS lookup, and cookie storage",
+      "Encryption keys, blockchain hashing, and firewalls",
+      "Collection of data and rules, ability to reason, and ability to learn and adapt"
+    ],
+    "answer": 3,
+    "why": "CIE 6.3 defines AI characteristics as collecting data/rules, reasoning, and learning/adapting."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_definition_uses",
+    "variantId": "cs_0478_6.3_expert_system_definition_uses_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "What is an expert system, and give three real-world applications?",
+    "answer": "An expert system is a computer program designed to mimic the decision-making ability of a human expert in a specialised domain.\nApplications: medical diagnosis, oil/mineral prospecting, car engine fault diagnostics, financial/tax advice, chess playing.",
+    "why": "CIE 6.3 frequently frames expert-system questions around medical diagnosis or fault diagnostics."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_definition_uses",
+    "variantId": "cs_0478_6.3_expert_system_definition_uses_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which application is a classic use of a rule-based expert system?",
+    "options": [
+      "Diagnosing car engine faults or medical conditions from entered symptoms",
+      "Compressing MP3 music files using lossy algorithms",
+      "Routing IP packets across submarine fibre-optic cables",
+      "Generating random session cookies for online shops"
+    ],
+    "answer": 0,
+    "why": "Expert systems apply stored expert facts and IF–THEN rules to diagnose problems in narrow domains."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_components",
+    "variantId": "cs_0478_6.3_expert_system_components_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Name and state the role of the four core components of an expert system (plus the explanation system).",
+    "answer": "1) User interface: allows user to input data/answers and view conclusions.\n2) Knowledge base: database of facts gathered from human experts.\n3) Rule base: set of logical IF–THEN inference rules.\n4) Inference engine: main processing element that applies rules from the rule base to facts in the knowledge base to reach conclusions (Explanation system explains HOW/WHY a conclusion was reached).",
+    "why": "#1 CIE 6.3 trap: do NOT mix up Knowledge Base (facts), Rule Base (IF–THEN rules), and Inference Engine (reasoning processor)."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_components",
+    "variantId": "cs_0478_6.3_expert_system_components_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which component of an expert system acts as the main processing element, applying logical rules from the rule base to facts in the knowledge base?",
+    "options": [
+      "The user interface",
+      "The inference engine",
+      "The knowledge base",
+      "The ADC converter"
+    ],
+    "answer": 1,
+    "why": "The inference engine is the reasoning 'search engine' that matches user inputs against the rule base and knowledge base."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_operation_flow",
+    "variantId": "cs_0478_6.3_expert_system_operation_flow_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Explain step by step how an expert system operates to diagnose a problem for a user.",
+    "answer": "1) User enters symptoms/answers interactive questions via the user interface.\n2) The inference engine searches the knowledge base and applies matching IF–THEN rules from the rule base (asking follow-up questions if needed).\n3) The system outputs suggested conclusions/probabilities (and reasoning via the explanation system) through the interface.",
+    "why": "Standard 4-mark Paper 1 trace—always connect all four components in sequence."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_operation_flow",
+    "variantId": "cs_0478_6.3_expert_system_operation_flow_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "What is the role of the explanation system inside a medical expert system?",
+    "options": [
+      "It translates HTML web pages for the doctor",
+      "It automatically prescribes and dispenses tablets via actuators",
+      "It informs the user HOW and WHY the inference engine reached its suggested diagnosis",
+      "It replaces the knowledge base with random machine-learning weights"
+    ],
+    "answer": 2,
+    "why": "The explanation system shows the chain of rules and facts used so human professionals can verify and trust the advice."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_pros_cons",
+    "variantId": "cs_0478_6.3_expert_system_pros_cons_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "State two advantages and two disadvantages of using an expert system.",
+    "answer": "Advantages: combines expertise of multiple human experts; gives consistent, fast 24/7 advice without forgetting or tiring.\nDisadvantages: lacks human common sense/empathy; expensive and time-consuming to build and update; errors in the knowledge/rule base cause wrong outputs.",
+    "why": "Common CIE 6.3 evaluation question comparing expert systems with human specialists."
+  },
+  {
+    "id": "cs_0478_6.3_expert_system_pros_cons",
+    "variantId": "cs_0478_6.3_expert_system_pros_cons_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which statement is a true limitation of a traditional expert system?",
+    "options": [
+      "It gets tired after working for more than 8 hours",
+      "It cannot store knowledge from more than one human expert",
+      "It can only run without a user interface",
+      "It lacks common sense and gives wrong advice if the knowledge or rule base contains errors or is outdated"
+    ],
+    "answer": 3,
+    "why": "Expert systems are only as accurate as their programmed knowledge and rule bases and cannot apply human common sense."
+  },
+  {
+    "id": "cs_0478_6.3_machine_learning_definition",
+    "variantId": "cs_0478_6.3_machine_learning_definition_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Define machine learning in exact CIE 0478 wording.",
+    "answer": "Machine learning is a subset of AI in which algorithms are trained on large sets of data so that a program has the ability to automatically adapt its own processes and improve performance without being explicitly reprogrammed.",
+    "why": "Key mark-scheme phrase: 'program automatically adapts its own processes/data without being explicitly programmed'."
+  },
+  {
+    "id": "cs_0478_6.3_machine_learning_definition",
+    "variantId": "cs_0478_6.3_machine_learning_definition_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "What distinguishes a machine learning system from a standard fixed-rule program?",
+    "options": [
+      "It analyses training data to recognise patterns and automatically adapt its own processes without explicit reprogramming",
+      "It must be built inside a physical robot with mechanical actuators",
+      "It only works if a human rewrites every IF–THEN rule manually after each error",
+      "It stores all data in volatile session cookies"
+    ],
+    "answer": 0,
+    "why": "Machine learning improves autonomously from data/experience rather than relying solely on manually coded static rules."
+  },
+  {
+    "id": "cs_0478_6.3_ai_vs_machine_learning_examples",
+    "variantId": "cs_0478_6.3_ai_vs_machine_learning_examples_v1",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Contrast an expert system with a machine learning system, and give three real-world uses of machine learning.",
+    "answer": "An expert system relies on fixed human-authored facts and IF–THEN rules (does not self-adapt), whereas machine learning learns patterns from vast training data and automatically adapts its own model.\nUses of ML: spam email filtering, credit-card fraud detection, search-engine ranking, e-commerce product recommendations, speech/image recognition.",
+    "why": "CIE 6.3.3 directly contrasts rule-based expert systems with self-adapting machine learning applications."
+  },
+  {
+    "id": "cs_0478_6.3_ai_vs_machine_learning_examples",
+    "variantId": "cs_0478_6.3_ai_vs_machine_learning_examples_v2",
+    "subject": "0478",
+    "subtopic": "6.3",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "An email filter analyses millions of emails marked 'spam' or 'safe' by users and automatically updates its detection patterns to catch new spam styles. What technology is this?",
+    "options": [
+      "A mechanical dependent robot",
+      "Machine learning",
+      "A static BIOS firmware table",
+      "A blockchain digital ledger"
+    ],
+    "answer": 1,
+    "why": "Learning from large labelled datasets and adapting automatically to new spam patterns is classic machine learning."
+  }
+]

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="122" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="79.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" letter-spacing="0.5">IGCSE CHEMISTRY</text>
+  <text x="152" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Structure &amp; Bonding: Four Lattice Types</text>
+  <text x="152" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 2 • Atoms, Elements and Compounds (CIE 0620)</text>
+  <rect x="16" y="60" width="376" height="196" rx="10" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 26 60 H 382 Q 392 60 392 70 V 86 H 16 V 70 Q 16 60 26 60 Z" fill="#EFF6FF"/>
+  <line x1="16" y1="86" x2="392" y2="86" stroke="#93C5FD" stroke-width="1"/>
+  <text x="204.0" y="77.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">1. Giant Ionic Lattice (e.g. NaCl)</text>
+  <line x1="48" y1="114" x2="82" y2="114" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="48" y1="114" x2="48" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="82" y1="114" x2="116" y2="114" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="82" y1="114" x2="82" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="116" y1="114" x2="150" y2="114" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="116" y1="114" x2="116" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="150" y1="114" x2="150" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="48" y1="148" x2="82" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="48" y1="148" x2="48" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="82" y1="148" x2="116" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="82" y1="148" x2="82" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="116" y1="148" x2="150" y2="148" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="116" y1="148" x2="116" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="150" y1="148" x2="150" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="48" y1="182" x2="82" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="82" y1="182" x2="116" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="116" y1="182" x2="150" y2="182" stroke="#94A3B8" stroke-width="1.5"/>
+  <circle cx="48" cy="114" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="48" y="117.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="82" cy="114" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="82" y="117.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <circle cx="116" cy="114" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="116" y="117.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="150" cy="114" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="150" y="117.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <circle cx="48" cy="148" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="48" y="151.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <circle cx="82" cy="148" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="82" y="151.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="116" cy="148" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="116" y="151.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <circle cx="150" cy="148" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="150" y="151.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="48" cy="182" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="48" y="185.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="82" cy="182" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="82" y="185.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <circle cx="116" cy="182" r="11" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="116" y="185.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#2563EB">Na⁺</text>
+  <circle cx="150" cy="182" r="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/>
+  <text x="150" y="185.5" text-anchor="middle" font-size="8.5" font-weight="800" fill="#16A34A">Cl⁻</text>
+  <text x="190" y="112" font-size="9.6" font-weight="700" fill="#334155">• Strong electrostatic attraction</text>
+  <text x="190" y="130" font-size="9.6" font-weight="500" fill="#334155">  between oppositely charged ions.</text>
+  <text x="190" y="148" font-size="9.6" font-weight="700" fill="#334155">• High m.p. &amp; b.p. (lots of energy</text>
+  <text x="190" y="166" font-size="9.6" font-weight="500" fill="#334155">  needed to break ionic bonds).</text>
+  <text x="190" y="184" font-size="9.6" font-weight="700" fill="#334155">• Conducts ONLY when molten or</text>
+  <text x="190" y="202" font-size="9.6" font-weight="500" fill="#334155">  aqueous (free-moving ions).</text>
+  <text x="190" y="220" font-size="9.6" font-weight="500" fill="#334155">• Brittle; usually soluble in water.</text>
+  <rect x="408" y="60" width="376" height="196" rx="10" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.3"/>
+  <path d="M 418 60 H 774 Q 784 60 784 70 V 86 H 408 V 70 Q 408 60 418 60 Z" fill="#F0FDFA"/>
+  <line x1="408" y1="86" x2="784" y2="86" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="596.0" y="77.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">2. Simple Molecular (e.g. H₂O, CO₂)</text>
+  <line x1="478" y1="134" x2="520" y2="134" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="472" y1="146" x2="492" y2="180" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="526" y1="150" x2="508" y2="182" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="460" y1="128" x2="445" y2="141" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="460" y1="128" x2="475" y2="141" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="460" cy="128" r="11" fill="#FECACA" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="460" y="131.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#991B1B">O</text>
+  <circle cx="445" cy="141" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="445" y="144" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <circle cx="475" cy="141" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="475" y="144" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <line x1="538" y1="134" x2="523" y2="147" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="538" y1="134" x2="553" y2="147" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="538" cy="134" r="11" fill="#FECACA" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="538" y="137.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#991B1B">O</text>
+  <circle cx="523" cy="147" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="523" y="150" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <circle cx="553" cy="147" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="553" y="150" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <line x1="496" y1="198" x2="481" y2="211" stroke="#0F172A" stroke-width="2.5"/>
+  <line x1="496" y1="198" x2="511" y2="211" stroke="#0F172A" stroke-width="2.5"/>
+  <circle cx="496" cy="198" r="11" fill="#FECACA" stroke="#DC2626" stroke-width="1.8"/>
+  <text x="496" y="201.5" text-anchor="middle" font-size="9.5" font-weight="800" fill="#991B1B">O</text>
+  <circle cx="481" cy="211" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="481" y="214" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <circle cx="511" cy="211" r="7.5" fill="#F1F5F9" stroke="#475569" stroke-width="1.4"/>
+  <text x="511" y="214" text-anchor="middle" font-size="8" font-weight="800" fill="#0F172A">H</text>
+  <text x="498" y="238" text-anchor="middle" font-size="8.6" font-weight="700" fill="#64748B">Dashed = weak intermolecular forces</text>
+  <text x="582" y="115" font-size="9.6" font-weight="700" fill="#334155">• Strong covalent bonds INSIDE</text>
+  <text x="582" y="135" font-size="9.6" font-weight="500" fill="#334155">  each molecule (shared e⁻ pairs).</text>
+  <text x="582" y="155" font-size="9.6" font-weight="700" fill="#334155">• Weak intermolecular forces</text>
+  <text x="582" y="175" font-size="9.6" font-weight="500" fill="#334155">  BETWEEN molecules → LOW m.p.</text>
+  <text x="582" y="195" font-size="9.6" font-weight="700" fill="#334155">• Does NOT conduct electricity</text>
+  <text x="582" y="215" font-size="9.6" font-weight="500" fill="#334155">  (no free ions or delocalised e⁻).</text>
+  <rect x="16" y="268" width="376" height="198" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <path d="M 26 268 H 382 Q 392 268 392 278 V 294 H 16 V 278 Q 16 268 26 268 Z" fill="#F5F3FF"/>
+  <line x1="16" y1="294" x2="392" y2="294" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="204.0" y="285.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">3. Giant Covalent: Diamond vs Graphite</text>
+  <text x="92" y="311" text-anchor="middle" font-size="10" font-weight="800" fill="#5B21B6">Diamond (4 bonds/C)</text>
+  <line x1="92" y1="326" x2="92" y2="354" stroke="#475569" stroke-width="2"/>
+  <line x1="92" y1="354" x2="62" y2="372" stroke="#475569" stroke-width="2"/>
+  <line x1="92" y1="354" x2="122" y2="372" stroke="#475569" stroke-width="2"/>
+  <line x1="92" y1="354" x2="92" y2="386" stroke="#475569" stroke-width="2"/>
+  <line x1="62" y1="372" x2="44" y2="396" stroke="#475569" stroke-width="2"/>
+  <line x1="62" y1="372" x2="76" y2="404" stroke="#475569" stroke-width="2"/>
+  <line x1="122" y1="372" x2="108" y2="404" stroke="#475569" stroke-width="2"/>
+  <line x1="122" y1="372" x2="140" y2="396" stroke="#475569" stroke-width="2"/>
+  <circle cx="92" cy="326" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="92" cy="354" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="62" cy="372" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="122" cy="372" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="92" cy="386" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="44" cy="396" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="76" cy="404" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="108" cy="404" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <circle cx="140" cy="396" r="5.5" fill="#7C3AED" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="92" y="426" text-anchor="middle" font-size="8.8" font-weight="700" fill="#334155">Very hard • High m.p.</text>
+  <text x="92" y="439" text-anchor="middle" font-size="8.8" fill="#DC2626">Does NOT conduct e⁻</text>
+  <text x="92" y="452" text-anchor="middle" font-size="8.5" fill="#64748B">(Cutting tools)</text>
+  <line x1="184" y1="302" x2="184" y2="456" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="288" y="311" text-anchor="middle" font-size="10" font-weight="800" fill="#5B21B6">Graphite (3 bonds/C)</text>
+  <line x1="226" y1="338" x2="250" y2="328" stroke="#334155" stroke-width="2.2"/>
+  <line x1="250" y1="328" x2="274" y2="338" stroke="#334155" stroke-width="2.2"/>
+  <line x1="274" y1="338" x2="298" y2="328" stroke="#334155" stroke-width="2.2"/>
+  <line x1="298" y1="328" x2="322" y2="338" stroke="#334155" stroke-width="2.2"/>
+  <line x1="322" y1="338" x2="346" y2="328" stroke="#334155" stroke-width="2.2"/>
+  <circle cx="226" cy="338" r="5" fill="#1E293B"/>
+  <circle cx="250" cy="328" r="5" fill="#1E293B"/>
+  <circle cx="274" cy="338" r="5" fill="#1E293B"/>
+  <circle cx="298" cy="328" r="5" fill="#1E293B"/>
+  <circle cx="322" cy="338" r="5" fill="#1E293B"/>
+  <circle cx="346" cy="328" r="5" fill="#1E293B"/>
+  <line x1="226" y1="386" x2="250" y2="376" stroke="#334155" stroke-width="2.2"/>
+  <line x1="250" y1="376" x2="274" y2="386" stroke="#334155" stroke-width="2.2"/>
+  <line x1="274" y1="386" x2="298" y2="376" stroke="#334155" stroke-width="2.2"/>
+  <line x1="298" y1="376" x2="322" y2="386" stroke="#334155" stroke-width="2.2"/>
+  <line x1="322" y1="386" x2="346" y2="376" stroke="#334155" stroke-width="2.2"/>
+  <circle cx="226" cy="386" r="5" fill="#1E293B"/>
+  <circle cx="250" cy="376" r="5" fill="#1E293B"/>
+  <circle cx="274" cy="386" r="5" fill="#1E293B"/>
+  <circle cx="298" cy="376" r="5" fill="#1E293B"/>
+  <circle cx="322" cy="386" r="5" fill="#1E293B"/>
+  <circle cx="346" cy="376" r="5" fill="#1E293B"/>
+  <line x1="250" y1="334" x2="250" y2="372" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <line x1="298" y1="334" x2="298" y2="372" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <line x1="346" y1="334" x2="346" y2="372" stroke="#94A3B8" stroke-width="1.4" stroke-dasharray="3,3"/>
+  <circle cx="266" cy="360" r="6.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.2"/>
+  <text x="266" y="363" text-anchor="middle" font-size="8" font-weight="800" fill="#854D0E">e⁻</text>
+  <circle cx="316" cy="360" r="6.5" fill="#FEF08A" stroke="#CA8A04" stroke-width="1.2"/>
+  <text x="316" y="363" text-anchor="middle" font-size="8" font-weight="800" fill="#854D0E">e⁻</text>
+  <text x="288" y="414" text-anchor="middle" font-size="8.8" font-weight="700" fill="#334155">Layers slide → Soft/Lubricant</text>
+  <text x="288" y="427" text-anchor="middle" font-size="8.8" font-weight="700" fill="#059669">CONDUCTS (delocalised e⁻)</text>
+  <text x="288" y="440" text-anchor="middle" font-size="8.5" fill="#64748B">(Electrodes • High m.p.)</text>
+  <rect x="408" y="268" width="376" height="198" rx="10" fill="#FFFFFF" stroke="#FCD34D" stroke-width="1.3"/>
+  <path d="M 418 268 H 774 Q 784 268 784 278 V 294 H 408 V 278 Q 408 268 418 268 Z" fill="#FFFBEB"/>
+  <line x1="408" y1="294" x2="784" y2="294" stroke="#FCD34D" stroke-width="1"/>
+  <text x="596.0" y="285.5" text-anchor="middle" font-size="12" font-weight="700" fill="#D97706">4. Metallic Lattice (e.g. Cu, Fe, Mg)</text>
+  <rect x="424" y="308" width="152" height="122" rx="8" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.2"/>
+  <circle cx="446" cy="330" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="446" y="334" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="482" cy="330" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="482" y="334" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="518" cy="330" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="518" y="334" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="554" cy="330" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="554" y="334" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="446" cy="368" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="446" y="372" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="482" cy="368" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="482" y="372" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="518" cy="368" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="518" y="372" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="554" cy="368" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="554" y="372" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="446" cy="406" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="446" y="410" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="482" cy="406" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="482" y="410" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="518" cy="406" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="518" y="410" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="554" cy="406" r="12" fill="#FDBA74" stroke="#C2410C" stroke-width="1.8"/>
+  <text x="554" y="410" text-anchor="middle" font-size="11" font-weight="800" fill="#7C2D12">+</text>
+  <circle cx="464" cy="319" r="5" fill="#2563EB"/>
+  <text x="464" y="321.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="500" cy="322" r="5" fill="#2563EB"/>
+  <text x="500" y="324.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="536" cy="319" r="5" fill="#2563EB"/>
+  <text x="536" y="321.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="434" cy="350" r="5" fill="#2563EB"/>
+  <text x="434" y="352.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="482" cy="349" r="5" fill="#2563EB"/>
+  <text x="482" y="351.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="518" cy="350" r="5" fill="#2563EB"/>
+  <text x="518" y="352.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="556" cy="348" r="5" fill="#2563EB"/>
+  <text x="556" y="350.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="464" cy="388" r="5" fill="#2563EB"/>
+  <text x="464" y="390.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="502" cy="387" r="5" fill="#2563EB"/>
+  <text x="502" y="389.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="538" cy="389" r="5" fill="#2563EB"/>
+  <text x="538" y="391.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="436" cy="416" r="5" fill="#2563EB"/>
+  <text x="436" y="418.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <circle cx="498" cy="418" r="5" fill="#2563EB"/>
+  <text x="498" y="420.6" text-anchor="middle" font-size="6.8" font-weight="800" fill="#FFFFFF">e⁻</text>
+  <text x="500" y="446" text-anchor="middle" font-size="8.4" font-weight="700" fill="#B45309">Cations + sea of delocalised e⁻</text>
+  <text x="594" y="318.0" font-size="9.2" font-weight="700" fill="#334155">• Strong electrostatic attraction</text>
+  <text x="594" y="335.5" font-size="9.2" font-weight="500" fill="#334155">  between cations &amp; delocalised e⁻.</text>
+  <text x="594" y="353.0" font-size="9.2" font-weight="700" fill="#334155">• Good electrical &amp; thermal</text>
+  <text x="594" y="370.5" font-size="9.2" font-weight="500" fill="#334155">  conductor (mobile e⁻).</text>
+  <text x="594" y="388.0" font-size="9.2" font-weight="700" fill="#334155">• Malleable &amp; ductile: regular</text>
+  <text x="594" y="405.5" font-size="9.2" font-weight="500" fill="#334155">  layers of cations can slide.</text>
+  <text x="594" y="423.0" font-size="9.2" font-weight="700" fill="#334155">• Alloys: different-sized atoms</text>
+  <text x="594" y="440.5" font-size="9.2" font-weight="500" fill="#334155">  disrupt layers → harder!</text>
+</svg>

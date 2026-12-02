@@ -1,0 +1,506 @@
+[
+  {
+    "id": "math_0580_1.1_hcf_lcm_prime_factors",
+    "variantId": "math_0580_1.1_hcf_lcm_prime_factors_v1",
+    "subject": "0580",
+    "subtopic": "1.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Given A = 2³ × 3² × 5 and B = 2² × 3⁴ × 7, how do you find HCF(A, B) and LCM(A, B) from prime factors?",
+    "answer": "HCF = product of COMMON primes with their LOWEST powers = 2² × 3² = 36.\nLCM = product of ALL primes present with their HIGHEST powers = 2³ × 3⁴ × 5 × 7 = 22 680.",
+    "why": "Examiners note candidates routinely swap lowest/highest powers or include non-common primes in the HCF."
+  },
+  {
+    "id": "math_0580_1.1_hcf_lcm_prime_factors",
+    "variantId": "math_0580_1.1_hcf_lcm_prime_factors_v2",
+    "subject": "0580",
+    "subtopic": "1.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "P = 2⁴ × 3 × 5² and Q = 2² × 3³ × 11. What are the HCF and LCM of P and Q in index form?",
+    "options": [
+      "HCF = 2⁴ × 3³, LCM = 2² × 3 × 5² × 11",
+      "HCF = 2² × 3, LCM = 2⁴ × 3³ × 5² × 11",
+      "HCF = 2² × 3 × 5² × 11, LCM = 2⁶ × 3⁴ × 5² × 11",
+      "HCF = 2² × 3, LCM = 2⁶ × 3⁴ × 5² × 11"
+    ],
+    "answer": 1,
+    "why": "HCF uses common primes at minimum powers (2² × 3); LCM uses every prime at maximum power, NOT added powers."
+  },
+  {
+    "id": "math_0580_1.1_hcf_lcm_product_rule",
+    "variantId": "math_0580_1.1_hcf_lcm_product_rule_v1",
+    "subject": "0580",
+    "subtopic": "1.1",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Given 180 = 2² × 3² × 5, how do you find the smallest positive integer k so that 180k is a (a) square number, (b) cube number?",
+    "answer": "(a) Square: make every prime power EVEN → multiply by 5 (k = 5).\n(b) Cube: make every prime power a MULTIPLE OF 3 → multiply by 2 × 3 × 5² = 150 (k = 150).",
+    "why": "A perfect nth power requires every prime exponent to be divisible by n."
+  },
+  {
+    "id": "math_0580_1.1_hcf_lcm_product_rule",
+    "variantId": "math_0580_1.1_hcf_lcm_product_rule_v2",
+    "subject": "0580",
+    "subtopic": "1.1",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Two numbers a and b have HCF = 12 and LCM = 360. If a = 72, what is b?",
+    "options": [
+      "30",
+      "48",
+      "60",
+      "120"
+    ],
+    "answer": 2,
+    "why": "For any two positive integers, a × b = HCF × LCM, so b = (12 × 360) ÷ 72 = 60."
+  },
+  {
+    "id": "math_0580_1.5_recurring_decimals_fraction",
+    "variantId": "math_0580_1.5_recurring_decimals_fraction_v1",
+    "subject": "0580",
+    "subtopic": "1.5",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you algebraically convert a mixed recurring decimal like 0.27̇ (0.2777...) into an exact fraction on non-calculator Paper 2?",
+    "answer": "Let x = 0.2777...\nMultiply to align the repeating tail: 10x = 2.777... and 100x = 27.777...\nSubtract: 90x = 25 → x = 25/90 = 5/18.",
+    "why": "Using 10x − x fails to cancel the recurring tail when non-recurring digits sit after the decimal point."
+  },
+  {
+    "id": "math_0580_1.5_recurring_decimals_fraction",
+    "variantId": "math_0580_1.5_recurring_decimals_fraction_v2",
+    "subject": "0580",
+    "subtopic": "1.5",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Convert 0.14̇5̇ (0.1454545...) into a fraction in its simplest form.",
+    "options": [
+      "145 / 999",
+      "144 / 999",
+      "8 / 55",
+      "16 / 111"
+    ],
+    "answer": 2,
+    "why": "1000x − 10x = 145.45... − 1.45... = 144, so 990x = 144 → 144/990 = 8/55."
+  },
+  {
+    "id": "math_0580_1.7_negative_fractional_indices",
+    "variantId": "math_0580_1.7_negative_fractional_indices_v1",
+    "subject": "0580",
+    "subtopic": "1.7",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What is the safest 3-step non-calculator order to evaluate (16/81)^(−3/4)?",
+    "answer": "1. Negative index → flip the fraction: (81/16)^(3/4).\n2. Denominator 4 → take the 4th root FIRST: (3/2)³.\n3. Numerator 3 → cube: 27/8.",
+    "why": "Taking the root before the power keeps numbers small without a calculator; a negative power NEVER makes the answer negative."
+  },
+  {
+    "id": "math_0580_1.7_negative_fractional_indices",
+    "variantId": "math_0580_1.7_negative_fractional_indices_v2",
+    "subject": "0580",
+    "subtopic": "1.7",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Evaluate 27^(−2/3) without a calculator.",
+    "options": [
+      "1/9",
+      "−9",
+      "−1/9",
+      "1/18"
+    ],
+    "answer": 0,
+    "why": "27^(−2/3) = 1 / (∛27)² = 1 / 3² = 1/9; negative indices mean reciprocal, not a minus sign."
+  },
+  {
+    "id": "math_0580_1.7_index_equations_same_base",
+    "variantId": "math_0580_1.7_index_equations_same_base_v1",
+    "subject": "0580",
+    "subtopic": "1.7",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you solve 9^(x − 1) = 1 / 27^x without a calculator?",
+    "answer": "Rewrite both sides with base 3: (3²)^(x−1) = 3^(−3x) → 3^(2x−2) = 3^(−3x).\nEquate exponents: 2x − 2 = −3x → 5x = 2 → x = 2/5.",
+    "why": "Multiply the ENTIRE binomial exponent by 2 (2x − 2, not 2x − 1) when applying (a^m)^n = a^(mn)."
+  },
+  {
+    "id": "math_0580_1.7_index_equations_same_base",
+    "variantId": "math_0580_1.7_index_equations_same_base_v2",
+    "subject": "0580",
+    "subtopic": "1.7",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Solve 4^(x + 1) = 8^x for x.",
+    "options": [
+      "x = 1",
+      "x = 2",
+      "x = 1/2",
+      "x = −2"
+    ],
+    "answer": 1,
+    "why": "(2²)^(x+1) = (2³)^x gives 2x + 2 = 3x, so x = 2."
+  },
+  {
+    "id": "math_0580_1.8_standard_form_normalization",
+    "variantId": "math_0580_1.8_standard_form_normalization_v1",
+    "subject": "0580",
+    "subtopic": "1.8",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you add or subtract numbers in standard form like (4 × 10⁵) + (3 × 10⁴) without a calculator?",
+    "answer": "Match the powers of 10 first: (4 × 10⁵) + (0.3 × 10⁵) = 4.3 × 10⁵.\nAlways verify 1 ≤ A < 10 in the final form A × 10^n.",
+    "why": "Examiners report candidates wrongly adding both mantissas and powers (e.g. 7 × 10⁹)."
+  },
+  {
+    "id": "math_0580_1.8_standard_form_normalization",
+    "variantId": "math_0580_1.8_standard_form_normalization_v2",
+    "subject": "0580",
+    "subtopic": "1.8",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Calculate (6 × 10⁻³) − (4 × 10⁻⁴) in standard form.",
+    "options": [
+      "2 × 10¹",
+      "2 × 10⁻⁷",
+      "5.6 × 10⁻⁴",
+      "5.6 × 10⁻³"
+    ],
+    "answer": 3,
+    "why": "Rewrite 4 × 10⁻⁴ as 0.4 × 10⁻³; then (6 − 0.4) × 10⁻³ = 5.6 × 10⁻³."
+  },
+  {
+    "id": "math_0580_1.8_standard_form_division_trap",
+    "variantId": "math_0580_1.8_standard_form_division_trap_v1",
+    "subject": "0580",
+    "subtopic": "1.8",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What is the double trap when calculating (2 × 10³) ÷ (5 × 10⁻²) in standard form?",
+    "answer": "Divide mantissas: 2 ÷ 5 = 0.4. Subtract powers: 3 − (−2) = 5 → 0.4 × 10⁵.\nNormalise (×10 to mantissa, −1 to power): 4 × 10⁴.",
+    "why": "Two classic Paper 2 errors: doing 3 − 2 = 1 instead of 3 − (−2) = 5, and adjusting 0.4 × 10⁵ to 4 × 10⁶ instead of 4 × 10⁴."
+  },
+  {
+    "id": "math_0580_1.8_standard_form_division_trap",
+    "variantId": "math_0580_1.8_standard_form_division_trap_v2",
+    "subject": "0580",
+    "subtopic": "1.8",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Work out (3 × 10⁻⁴) ÷ (6 × 10⁻⁹) in standard form.",
+    "options": [
+      "5 × 10⁴",
+      "5 × 10⁶",
+      "0.5 × 10⁵",
+      "5 × 10⁻¹⁴"
+    ],
+    "answer": 0,
+    "why": "(3 ÷ 6) × 10^(−4 − (−9)) = 0.5 × 10⁵ = 5 × 10⁴."
+  },
+  {
+    "id": "math_0580_1.10_bounds_half_unit_rule",
+    "variantId": "math_0580_1.10_bounds_half_unit_rule_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "A length x is 6.4 cm correct to 1 d.p. Write the exact error interval for x.",
+    "answer": "Half of 0.1 is 0.05 → 6.35 ≤ x < 6.45.\nAlways use ≤ on the lower bound and strict < on the upper bound.",
+    "why": "6.45 itself rounds up to 6.5, so writing ≤ 6.45 loses the mark; NEVER write 6.449."
+  },
+  {
+    "id": "math_0580_1.10_bounds_half_unit_rule",
+    "variantId": "math_0580_1.10_bounds_half_unit_rule_v2",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A mass m is 450 g correct to the nearest 10 g. Which statement is exact?",
+    "options": [
+      "445 ≤ m ≤ 455",
+      "445 < m ≤ 455",
+      "445 ≤ m < 455",
+      "440 ≤ m < 460"
+    ],
+    "answer": 2,
+    "why": "Half of 10 g is 5 g, giving 445 ≤ m < 455 with strict inequality on the upper bound."
+  },
+  {
+    "id": "math_0580_1.10_bounds_division_trap",
+    "variantId": "math_0580_1.10_bounds_division_trap_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "For a quotient Q = A / B (with A, B > 0), how do you calculate the Upper Bound and Lower Bound of Q?",
+    "answer": "Upper Bound of A/B = UB(A) ÷ LB(B).\nLower Bound of A/B = LB(A) ÷ UB(B).",
+    "why": "Dividing by a smaller number makes the result larger — blindly doing UB ÷ UB or LB ÷ LB is the #1 bounds error."
+  },
+  {
+    "id": "math_0580_1.10_bounds_division_trap",
+    "variantId": "math_0580_1.10_bounds_division_trap_v2",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Distance d = 200 m (nearest 10 m) and time t = 25 s (nearest second). Which calculation gives the LOWER bound of speed d / t?",
+    "options": [
+      "195 ÷ 24.5",
+      "195 ÷ 25.5",
+      "205 ÷ 24.5",
+      "205 ÷ 25.5"
+    ],
+    "answer": 1,
+    "why": "Minimum speed requires minimum distance (195) divided by maximum time (25.5)."
+  },
+  {
+    "id": "math_0580_1.10_bounds_subtraction_trap",
+    "variantId": "math_0580_1.10_bounds_subtraction_trap_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "For a difference D = A − B, how do you calculate the Upper Bound and Lower Bound of D?",
+    "answer": "Upper Bound of (A − B) = UB(A) − LB(B).\nLower Bound of (A − B) = LB(A) − UB(B).",
+    "why": "To minimise A − B you must subtract the LARGEST possible B from the SMALLEST possible A."
+  },
+  {
+    "id": "math_0580_1.10_bounds_subtraction_trap",
+    "variantId": "math_0580_1.10_bounds_subtraction_trap_v2",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A plank of length 120 cm (nearest cm) has a piece of length 45 cm (nearest cm) cut off. What is the UPPER bound for the remaining length?",
+    "options": [
+      "75 cm",
+      "75.5 cm",
+      "76 cm",
+      "74 cm"
+    ],
+    "answer": 2,
+    "why": "UB(120 − 45) = UB(120) − LB(45) = 120.5 − 44.5 = 76 cm."
+  },
+  {
+    "id": "math_0580_1.10_bounds_suitable_accuracy",
+    "variantId": "math_0580_1.10_bounds_suitable_accuracy_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "A Paper 4 question asks for the value of P 'to a suitable degree of accuracy' after giving rounded inputs. What must you show?",
+    "answer": "1. Calculate BOTH UB(P) and LB(P) to at least 4–5 s.f.\n2. Round both to the highest accuracy where they AGREE.\n3. State that both bounds round to this same value.",
+    "why": "Writing a single mid-value calculation without proving UB and LB agree scores zero for the accuracy justification."
+  },
+  {
+    "id": "math_0580_1.10_bounds_suitable_accuracy",
+    "variantId": "math_0580_1.10_bounds_suitable_accuracy_v2",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "For a quantity P, LB(P) = 4.321 and UB(P) = 4.348. What is P to a suitable degree of accuracy?",
+    "options": [
+      "4.33 (3 s.f.)",
+      "4.34 (3 s.f.)",
+      "4.3 (2 s.f.)",
+      "4 (1 s.f.)"
+    ],
+    "answer": 2,
+    "why": "To 3 s.f. they differ (4.32 vs 4.35), but to 2 s.f. both LB and UB round to 4.3."
+  },
+  {
+    "id": "math_0580_1.13_reverse_percentage_trap",
+    "variantId": "math_0580_1.13_reverse_percentage_trap_v1",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "After a 15% sale discount, a jacket costs $170. How do you find its original price?",
+    "answer": "$170 represents 85% (multiplier 0.85).\nOriginal price = 170 ÷ 0.85 = $200.",
+    "why": "Adding 15% of $170 ($195.50) is wrong because the 15% was taken off the larger original price, not $170."
+  },
+  {
+    "id": "math_0580_1.13_reverse_percentage_trap",
+    "variantId": "math_0580_1.13_reverse_percentage_trap_v2",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "After a 20% price increase, a laptop costs $720. What was the price before the increase?",
+    "options": [
+      "$576",
+      "$600",
+      "$580",
+      "$620"
+    ],
+    "answer": 1,
+    "why": "120% = $720, so original = 720 ÷ 1.20 = $600 (taking 20% off $720 gives the wrong answer $576)."
+  },
+  {
+    "id": "math_0580_1.13_compound_interest_vs_total",
+    "variantId": "math_0580_1.13_compound_interest_vs_total_v1",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "What is the compound interest formula, and what is the classic wording trap in Paper 4 finance questions?",
+    "answer": "Final Amount A = P(1 + r/100)^n (use minus for depreciation).\nTRAP: If asked for the INTEREST earned (not total value), subtract the principal: Interest = A − P.",
+    "why": "Examiner reports repeatedly flag candidates who leave A as their final answer when asked for 'the interest earned'."
+  },
+  {
+    "id": "math_0580_1.13_compound_interest_vs_total",
+    "variantId": "math_0580_1.13_compound_interest_vs_total_v2",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "$1000 is invested at 10% per year compound interest for 2 years. What is the compound INTEREST earned?",
+    "options": [
+      "$1210",
+      "$200",
+      "$1200",
+      "$210"
+    ],
+    "answer": 3,
+    "why": "Total A = 1000 × 1.1² = $1210, so compound interest earned = 1210 − 1000 = $210."
+  },
+  {
+    "id": "math_0580_1.13_compound_period_trap",
+    "variantId": "math_0580_1.13_compound_period_trap_v1",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "$5000 is invested at 6% per year compounded HALF-YEARLY for 3 years. How do you adjust r and n?",
+    "answer": "Divide annual rate by 2 → 3% per half-year; multiply years by 2 → 6 periods.\nAmount = 5000 × (1.03)⁶.",
+    "why": "The rate per compounding period and the number of periods must always match the same time unit."
+  },
+  {
+    "id": "math_0580_1.13_compound_period_trap",
+    "variantId": "math_0580_1.13_compound_period_trap_v2",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "An investment of $P grows at 12% per year compounded MONTHLY for 2 years. Which expression gives its final value?",
+    "options": [
+      "P × (1.01)²⁴",
+      "P × (1.12)²⁴",
+      "P × (1.01)²",
+      "P × (1.06)¹²"
+    ],
+    "answer": 0,
+    "why": "12% ÷ 12 = 1% per month (multiplier 1.01) for 2 × 12 = 24 months."
+  },
+  {
+    "id": "math_0580_1.18_surds_simplification_addition",
+    "variantId": "math_0580_1.18_surds_simplification_addition_v1",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you simplify √75 − √12 on non-calculator Paper 2?",
+    "answer": "Factor out the largest square from each: √(25×3) − √(4×3) = 5√3 − 2√3 = 3√3.\nOnly LIKE surds can be added or subtracted.",
+    "why": "√a − √b ≠ √(a − b): writing √75 − √12 = √63 is the classic surd blunder."
+  },
+  {
+    "id": "math_0580_1.18_surds_simplification_addition",
+    "variantId": "math_0580_1.18_surds_simplification_addition_v2",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Simplify √50 + √18 − √8.",
+    "options": [
+      "√60",
+      "6√2",
+      "10√2",
+      "4√2"
+    ],
+    "answer": 1,
+    "why": "√50 = 5√2, √18 = 3√2, √8 = 2√2, so 5√2 + 3√2 − 2√2 = 6√2."
+  },
+  {
+    "id": "math_0580_1.18_surds_expanding_brackets",
+    "variantId": "math_0580_1.18_surds_expanding_brackets_v1",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "Expand and simplify (a) (2 + √3)² and (b) (5 + √2)(5 − √2).",
+    "answer": "(a) 4 + 4√3 + 3 = 7 + 4√3.\n(b) 5² − (√2)² = 25 − 2 = 23.",
+    "why": "Forgetting the middle 2ab term (writing 2² + (√3)² = 7) is a frequent Paper 2 mark-loser."
+  },
+  {
+    "id": "math_0580_1.18_surds_expanding_brackets",
+    "variantId": "math_0580_1.18_surds_expanding_brackets_v2",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Expand and simplify (3 − √5)².",
+    "options": [
+      "4",
+      "14",
+      "4 − 6√5",
+      "14 − 6√5"
+    ],
+    "answer": 3,
+    "why": "(3 − √5)(3 − √5) = 9 − 3√5 − 3√5 + 5 = 14 − 6√5 (note (−√5)² = +5)."
+  },
+  {
+    "id": "math_0580_1.18_surds_rationalise_monomial",
+    "variantId": "math_0580_1.18_surds_rationalise_monomial_v1",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": false,
+    "type": "flashcard",
+    "prompt": "How do you rationalise a single-surd denominator such as 10 / (2√5)?",
+    "answer": "Multiply numerator and denominator by √5: (10√5) / (2 × 5) = 10√5 / 10 = √5.\nAlways simplify the outer fraction afterward.",
+    "why": "Multiplying by √5/√5 equals multiplying by 1 and removes the radical since √5 × √5 = 5."
+  },
+  {
+    "id": "math_0580_1.18_surds_rationalise_monomial",
+    "variantId": "math_0580_1.18_surds_rationalise_monomial_v2",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Rationalise the denominator and simplify 12 / √6.",
+    "options": [
+      "2√6",
+      "6√2",
+      "12√6",
+      "√2"
+    ],
+    "answer": 0,
+    "why": "(12 × √6) / (√6 × √6) = 12√6 / 6 = 2√6."
+  },
+  {
+    "id": "math_0580_1.18_surds_rationalise_conjugate",
+    "variantId": "math_0580_1.18_surds_rationalise_conjugate_v1",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "flashcard",
+    "prompt": "How do you rationalise a binomial surd denominator like 6 / (3 − √7) on Paper 2?",
+    "answer": "Multiply top & bottom by the conjugate (3 + √7):\nNumerator: 6(3 + √7). Denominator: 3² − (√7)² = 9 − 7 = 2.\nSimplify: 6(3 + √7)/2 = 3(3 + √7) = 9 + 3√7.",
+    "why": "Multiplying by the conjugate triggers difference of two squares so the surd cancels completely; remember to divide BOTH numerator terms by 2."
+  },
+  {
+    "id": "math_0580_1.18_surds_rationalise_conjugate",
+    "variantId": "math_0580_1.18_surds_rationalise_conjugate_v2",
+    "subject": "0580",
+    "subtopic": "1.18",
+    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Rationalise the denominator and simplify 8 / (√5 + 1).",
+    "options": [
+      "2√5 + 2",
+      "8√5 − 8",
+      "4√5 − 4",
+      "2√5 − 2"
+    ],
+    "answer": 3,
+    "why": "Multiply by (√5 − 1): 8(√5 − 1) / (5 − 1) = 8(√5 − 1) / 4 = 2√5 − 2."
+  }
+]

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0F172A"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#059669"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="50" fill="#F8FAFC"/>
+  <line x1="0" y1="50" x2="800" y2="50" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="18" y="13" width="122" height="24" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <text x="79.0" y="29" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" letter-spacing="0.5">IGCSE CHEMISTRY</text>
+  <text x="152" y="26" font-size="16.5" font-weight="800" fill="#0F172A">Qualitative Analysis Quick-Visual Reference</text>
+  <text x="152" y="41" font-size="10.5" font-weight="500" fill="#64748B">Chapter 12 • Experimental Techniques &amp; Chemical Analysis (CIE 0620 2026–2028)</text>
+  <rect x="14" y="58" width="410" height="272" rx="8" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.3"/>
+  <path d="M 22 58 H 416 Q 424 58 424 66 V 84 H 14 V 66 Q 14 58 22 58 Z" fill="#EFF6FF"/>
+  <line x1="14" y1="84" x2="424" y2="84" stroke="#93C5FD" stroke-width="1"/>
+  <text x="219.0" y="75.5" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">Tests for Aqueous Cations (NaOH &amp; NH₃)</text>
+  <rect x="22" y="90" width="46" height="22" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.9"/>
+  <text x="45.0" y="104.5" text-anchor="middle" font-size="9" font-weight="800" fill="#0F172A">Ion</text>
+  <rect x="68" y="90" width="174" height="22" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.9"/>
+  <text x="155.0" y="104.5" text-anchor="middle" font-size="9" font-weight="800" fill="#0F172A">+ aq. NaOH (drops → excess)</text>
+  <rect x="242" y="90" width="174" height="22" fill="#E2E8F0" stroke="#94A3B8" stroke-width="0.9"/>
+  <text x="329.0" y="104.5" text-anchor="middle" font-size="9" font-weight="800" fill="#0F172A">+ aq. NH₃ (drops → excess)</text>
+  <rect x="22" y="112.0" width="46" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="128.5" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Al³⁺</text>
+  <rect x="68" y="112.0" width="174" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="128.5" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">White ppt → dissolves (colourless)</text>
+  <rect x="242" y="112.0" width="174" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="128.5" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">White ppt → INSOLUBLE</text>
+  <rect x="22" y="138.2" width="46" height="26.2" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="154.7" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Zn²⁺</text>
+  <rect x="68" y="138.2" width="174" height="26.2" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="154.7" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">White ppt → dissolves (colourless)</text>
+  <rect x="242" y="138.2" width="174" height="26.2" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="154.7" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">White ppt → dissolves (colourless)</text>
+  <rect x="22" y="164.4" width="46" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="180.9" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Ca²⁺</text>
+  <rect x="68" y="164.4" width="174" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="180.9" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">White ppt → INSOLUBLE</text>
+  <rect x="242" y="164.4" width="174" height="26.2" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="180.9" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">No ppt (or very slight white ppt)</text>
+  <rect x="22" y="190.6" width="46" height="26.2" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="207.1" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Cr³⁺</text>
+  <rect x="68" y="190.6" width="174" height="26.2" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="207.1" text-anchor="start" font-size="8.7" font-weight="600" fill="#047857">Green ppt → dissolves (green soln)</text>
+  <rect x="242" y="190.6" width="174" height="26.2" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="207.1" text-anchor="start" font-size="8.7" font-weight="800" fill="#047857">Green ppt → INSOLUBLE in excess</text>
+  <rect x="22" y="216.8" width="46" height="26.2" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="233.3" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Cu²⁺</text>
+  <rect x="68" y="216.8" width="174" height="26.2" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="233.3" text-anchor="start" font-size="8.7" font-weight="600" fill="#1D4ED8">Light blue ppt → INSOLUBLE</text>
+  <rect x="242" y="216.8" width="174" height="26.2" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="233.3" text-anchor="start" font-size="8.7" font-weight="600" fill="#1D4ED8">Light blue ppt → dark blue soln</text>
+  <rect x="22" y="243.0" width="46" height="26.2" fill="#F0FDF4" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="259.5" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Fe²⁺</text>
+  <rect x="68" y="243.0" width="174" height="26.2" fill="#F0FDF4" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="259.5" text-anchor="start" font-size="8.7" font-weight="600" fill="#15803D">Green ppt → INSOLUBLE (turns brown)</text>
+  <rect x="242" y="243.0" width="174" height="26.2" fill="#F0FDF4" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="259.5" text-anchor="start" font-size="8.7" font-weight="600" fill="#15803D">Green ppt → INSOLUBLE</text>
+  <rect x="22" y="269.2" width="46" height="26.2" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="285.7" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">Fe³⁺</text>
+  <rect x="68" y="269.2" width="174" height="26.2" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="285.7" text-anchor="start" font-size="8.7" font-weight="600" fill="#991B1B">Red-brown ppt → INSOLUBLE</text>
+  <rect x="242" y="269.2" width="174" height="26.2" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="285.7" text-anchor="start" font-size="8.7" font-weight="600" fill="#991B1B">Red-brown ppt → INSOLUBLE</text>
+  <rect x="22" y="295.4" width="46" height="26.2" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="45.0" y="311.9" text-anchor="middle" font-size="8.7" font-weight="800" fill="#0F172A">NH₄⁺</text>
+  <rect x="68" y="295.4" width="174" height="26.2" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="73.0" y="311.9" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">Warm → NH₃ gas (red litmus → blue)</text>
+  <rect x="242" y="295.4" width="174" height="26.2" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="0.8"/>
+  <text x="247.0" y="311.9" text-anchor="start" font-size="8.7" font-weight="600" fill="#0F172A">— (No test with aq. NH₃)</text>
+  <rect x="14" y="338" width="410" height="132" rx="8" fill="#FFFFFF" stroke="#FDBA74" stroke-width="1.3"/>
+  <path d="M 22 338 H 416 Q 424 338 424 346 V 364 H 14 V 346 Q 14 338 22 338 Z" fill="#FFF7ED"/>
+  <line x1="14" y1="364" x2="424" y2="364" stroke="#FDBA74" stroke-width="1"/>
+  <text x="219.0" y="355.5" text-anchor="middle" font-size="12" font-weight="700" fill="#EA580C">Flame Tests for Metal Cations (6 CIE Ions)</text>
+  <rect x="24" y="374" width="124" height="38" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <path d="M 42 384 C 49 392, 48 402, 42 402 C 36 402, 35 392, 42 384 Z" fill="#DC2626"/>
+  <text x="58" y="392" font-size="11" font-weight="800" fill="#0F172A">Li⁺</text>
+  <text x="58" y="405" font-size="9.5" font-weight="700" fill="#DC2626">Red</text>
+  <rect x="156" y="374" width="124" height="38" rx="8" fill="#FEF9C3" stroke="#CA8A04" stroke-width="1.5"/>
+  <path d="M 174 384 C 181 392, 180 402, 174 402 C 168 402, 167 392, 174 384 Z" fill="#CA8A04"/>
+  <text x="190" y="392" font-size="11" font-weight="800" fill="#0F172A">Na⁺</text>
+  <text x="190" y="405" font-size="9.5" font-weight="700" fill="#CA8A04">Yellow</text>
+  <rect x="288" y="374" width="124" height="38" rx="8" fill="#F3E8FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <path d="M 306 384 C 313 392, 312 402, 306 402 C 300 402, 299 392, 306 384 Z" fill="#7C3AED"/>
+  <text x="322" y="392" font-size="11" font-weight="800" fill="#0F172A">K⁺</text>
+  <text x="322" y="405" font-size="9.5" font-weight="700" fill="#7C3AED">Lilac</text>
+  <rect x="24" y="420" width="124" height="38" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <path d="M 42 430 C 49 438, 48 448, 42 448 C 36 448, 35 438, 42 430 Z" fill="#EA580C"/>
+  <text x="58" y="438" font-size="11" font-weight="800" fill="#0F172A">Ca²⁺</text>
+  <text x="58" y="451" font-size="9.5" font-weight="700" fill="#EA580C">Orange-red</text>
+  <rect x="156" y="420" width="124" height="38" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <path d="M 174 430 C 181 438, 180 448, 174 448 C 168 448, 167 438, 174 430 Z" fill="#16A34A"/>
+  <text x="190" y="438" font-size="11" font-weight="800" fill="#0F172A">Ba²⁺</text>
+  <text x="190" y="451" font-size="9.5" font-weight="700" fill="#16A34A">Light green</text>
+  <rect x="288" y="420" width="124" height="38" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.5"/>
+  <path d="M 306 430 C 313 438, 312 448, 306 448 C 300 448, 299 438, 306 430 Z" fill="#0D9488"/>
+  <text x="322" y="438" font-size="11" font-weight="800" fill="#0F172A">Cu²⁺</text>
+  <text x="322" y="451" font-size="9.5" font-weight="700" fill="#0D9488">Blue-green</text>
+  <rect x="434" y="58" width="352" height="220" rx="8" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+  <path d="M 442 58 H 778 Q 786 58 786 66 V 84 H 434 V 66 Q 434 58 442 58 Z" fill="#F5F3FF"/>
+  <line x1="434" y1="84" x2="786" y2="84" stroke="#C4B5FD" stroke-width="1"/>
+  <text x="610.0" y="75.5" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">Tests for Aqueous Anions (CIE 2026–2028)</text>
+  <rect x="444" y="92" width="332" height="33" rx="6" fill="#FEF2F2" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="450" y="112" font-size="9.3" font-weight="800" fill="#DC2626">CO₃²⁻</text>
+  <text x="514" y="105" font-size="8.4" font-weight="600" fill="#1E293B">Add dilute acid → effervescence; CO₂ turns</text>
+  <text x="514" y="117.5" font-size="8.4" font-weight="600" fill="#1E293B">limewater milky.</text>
+  <rect x="444" y="129" width="332" height="33" rx="6" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="450" y="149" font-size="9.3" font-weight="800" fill="#B45309">Cl⁻, Br⁻, I⁻</text>
+  <text x="514" y="142" font-size="8.4" font-weight="600" fill="#1E293B">Acidify w/ dil. HNO₃ + AgNO₃(aq) → White / Cream /</text>
+  <text x="514" y="154.5" font-size="8.4" font-weight="600" fill="#1E293B">Yellow ppt.</text>
+  <rect x="444" y="166" width="332" height="33" rx="6" fill="#EFF6FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="450" y="186" font-size="9.3" font-weight="800" fill="#1D4ED8">NO₃⁻</text>
+  <text x="514" y="179" font-size="8.4" font-weight="600" fill="#1E293B">Add aq. NaOH + Al foil, warm → NH₃ gas (red litmus</text>
+  <text x="514" y="191.5" font-size="8.4" font-weight="600" fill="#1E293B">→ blue).</text>
+  <rect x="444" y="203" width="332" height="33" rx="6" fill="#F5F3FF" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="450" y="223" font-size="9.3" font-weight="800" fill="#6D28D9">SO₄²⁻</text>
+  <text x="514" y="216" font-size="8.4" font-weight="600" fill="#1E293B">Acidify w/ dil. HNO₃ + Ba(NO₃)₂(aq) → White</text>
+  <text x="514" y="228.5" font-size="8.4" font-weight="600" fill="#1E293B">precipitate.</text>
+  <rect x="444" y="240" width="332" height="33" rx="6" fill="#ECFDF5" stroke="#CBD5E1" stroke-width="0.9"/>
+  <text x="450" y="260" font-size="9.3" font-weight="800" fill="#047857">SO₃²⁻</text>
+  <text x="514" y="253" font-size="8.4" font-weight="600" fill="#1E293B">Add dil. acid, warm → SO₂ turns acidified KMnO₄</text>
+  <text x="514" y="265.5" font-size="8.4" font-weight="600" fill="#1E293B">purple→colourless.</text>
+  <rect x="434" y="286" width="352" height="184" rx="8" fill="#FFFFFF" stroke="#5EEAD4" stroke-width="1.3"/>
+  <path d="M 442 286 H 778 Q 786 286 786 294 V 312 H 434 V 294 Q 434 286 442 286 Z" fill="#F0FDFA"/>
+  <line x1="434" y1="312" x2="786" y2="312" stroke="#5EEAD4" stroke-width="1"/>
+  <text x="610.0" y="303.5" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">Tests for Gases (6 CIE Syllabus Gases)</text>
+  <rect x="444" y="320" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="320" width="44" height="22" rx="5" fill="#2563EB"/>
+  <text x="466" y="334.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">NH₃</text>
+  <text x="496" y="334.5" font-size="8.9" font-weight="600" fill="#1E293B">Damp red litmus paper → turns BLUE (alkaline gas)</text>
+  <rect x="444" y="344.5" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="344.5" width="44" height="22" rx="5" fill="#475569"/>
+  <text x="466" y="359.0" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">CO₂</text>
+  <text x="496" y="359.0" font-size="8.9" font-weight="600" fill="#1E293B">Bubble through limewater → turns MILKY (white ppt)</text>
+  <rect x="444" y="369.0" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="369.0" width="44" height="22" rx="5" fill="#16A34A"/>
+  <text x="466" y="383.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">Cl₂</text>
+  <text x="496" y="383.5" font-size="8.9" font-weight="600" fill="#1E293B">Damp litmus paper → BLEACHES it WHITE</text>
+  <rect x="444" y="393.5" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="393.5" width="44" height="22" rx="5" fill="#EA580C"/>
+  <text x="466" y="408.0" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">H₂</text>
+  <text x="496" y="408.0" font-size="8.9" font-weight="600" fill="#1E293B">Lighted splint → burns with a SQUEAKY POP</text>
+  <rect x="444" y="418.0" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="418.0" width="44" height="22" rx="5" fill="#DC2626"/>
+  <text x="466" y="432.5" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">O₂</text>
+  <text x="496" y="432.5" font-size="8.9" font-weight="600" fill="#1E293B">Glowing splint → RELIGHTS</text>
+  <rect x="444" y="442.5" width="332" height="22" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.8"/>
+  <rect x="444" y="442.5" width="44" height="22" rx="5" fill="#7C3AED"/>
+  <text x="466" y="457.0" text-anchor="middle" font-size="9.8" font-weight="800" fill="#FFFFFF">SO₂</text>
+  <text x="496" y="457.0" font-size="8.9" font-weight="600" fill="#1E293B">Acidified aq. KMnO₄ → PURPLE to COLOURLESS</text>
+</svg>
