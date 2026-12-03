@@ -235,8 +235,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "What mnemonic does Mr Allsop use to remember the terms of the Treaty of Versailles?",
-    "answer": "GARGLE: Guilt, Arms, Reparations, German Territory, League of Nations.",
+    "prompt": "What were the five main areas covered by the Treaty of Versailles (1919)?",
+    "answer": "War guilt (Article 231), disarmament/military limits, reparations (£6.6 billion), territorial losses, and establishing the League of Nations.",
     "why": ""
   },
   {
@@ -1191,7 +1191,7 @@
     "type": "flashcard",
     "prompt": "What were the exact terms of the Treaty of Versailles regarding the Rhineland?",
     "answer": "It remained German territory, but the west bank and a 50 km strip east of the Rhine were permanently demilitarised (no German troops or fortifications). Allied troops occupied the west bank for 15 years at Germany's expense.",
-    "why": "Major 4-mark pitfall: students wrongly say France annexed the Rhineland—it stayed German, demilitarised, and temporarily Allied-occupied."
+    "why": "Students wrongly say France annexed the Rhineland—it stayed German, demilitarised, and temporarily Allied-occupied."
   },
   {
     "id": "hist_0470_kq1_rhineland_exact_terms",
@@ -1555,7 +1555,7 @@
     "type": "flashcard",
     "prompt": "Why did French Marshal Ferdinand Foch call Versailles 'an armistice for twenty years'?",
     "answer": "He believed Versailles was TOO LENIENT—failing to give France permanent control of the Rhineland and leaving Germany united and strong enough to attack France again.",
-    "why": "Classic the exam source pitfall: students routinely misread Foch's quote as saying Versailles was too harsh!"
+    "why": "Students routinely misread Foch's quote as saying Versailles was too harsh!"
   },
   {
     "id": "hist_0470_kq1_keynes_vs_foch_trap",
@@ -1581,7 +1581,7 @@
     "type": "flashcard",
     "prompt": "What was British economist J.M. Keynes's verdict on the Treaty of Versailles in 1919?",
     "answer": "Keynes resigned from the British delegation in protest, warning that Versailles was a ruinous 'Carthaginian peace' whose harsh reparations would wreck Europe's economy.",
-    "why": "Frequently used alongside Foch (c) and the exam to show contemporary criticism from the opposite angle."
+    "why": "Frequently used alongside Foch (c) to show contemporary criticism from the opposite angle."
   },
   {
     "id": "hist_0470_kq1_keynes_vs_foch_trap_p2",

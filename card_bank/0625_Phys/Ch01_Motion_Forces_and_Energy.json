@@ -3180,7 +3180,7 @@
       "type": "flashcard",
       "prompt": "Compare what a horizontal line (above zero) means on a distance-time graph vs a speed-time graph.",
       "answer": "Distance-time graph: stationary (at rest).<br>Speed-time graph: CONSTANT NON-ZERO SPEED (still moving forwards!).",
-      "why": "Avoid confusing a flat speed-time line with 'at rest'; it actually means constant speed."
+      "why": "Note the distinction between a flat speed-time line with 'at rest'; it actually means constant speed."
     },
     {
       "id": "phys_0625_1.2_trap_dt_vs_vt_horizontal",
@@ -3206,7 +3206,7 @@
         "Decelerating uniformly"
       ],
       "answer": 0,
-      "why": "Avoid confusing a flat speed-time line with 'at rest'; it actually means constant speed."
+      "why": "Note the distinction between a flat speed-time line with 'at rest'; it actually means constant speed."
     },
     {
       "id": "phys_0625_1.2_trap_vt_downward_slope",

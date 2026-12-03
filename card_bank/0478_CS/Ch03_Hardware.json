@@ -2122,7 +2122,7 @@
       "type": "flashcard",
       "prompt": "What is the defining difference between primary storage and secondary storage?",
       "answer": "Primary storage (RAM, ROM) is directly accessible by the CPU and fast. Secondary storage (HDD, SSD, optical) is NOT directly accessible by the CPU and provides non-volatile long-term storage.",
-      "why": "Stating only 'primary is volatile' is a pitfall because ROM is primary storage yet non-volatile."
+      "why": ""
     },
     {
       "id": "cs_0478_3.3_primary_vs_secondary_storage",
@@ -2214,7 +2214,7 @@
       "type": "flashcard",
       "prompt": "State two disadvantages of SSDs compared to HDDs, and confirm whether SSDs are volatile.",
       "answer": "SSDs are NON-volatile (electrons stay trapped without power). Disadvantages: higher cost per GiB than HDDs, and limited longevity (finite number of read/write cycles).",
-      "why": "Avoid confusing solid-state flash (non-volatile) with RAM (volatile) or forget write-cycle endurance."
+      "why": "Note the distinction between solid-state flash (non-volatile) with RAM (volatile) or forget write-cycle endurance."
     },
     {
       "id": "cs_0478_3.3_trap_ssd_endurance_and_nonvolatile",

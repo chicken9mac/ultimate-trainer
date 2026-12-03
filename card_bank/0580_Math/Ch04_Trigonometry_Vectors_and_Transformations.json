@@ -6,7 +6,7 @@
     "subtopic": "6.3",
     "type": "flashcard",
     "prompt": "State ALL 6 exact trigonometric values for 30° and 60° and how to derive them fast.",
-    "answer": "sin 30° = 1/2,  cos 30° = √3/2,  tan 30° = 1/√3 (= √3/3).\nsin 60° = √3/2, cos 60° = 1/2,   tan 60° = √3.\nDerive by halving a side-2 equilateral triangle into sides 1, √3, and hypotenuse 2.",
+    "answer": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3 (= √3/3).\nsin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.\nDerive by halving a side-2 equilateral triangle into sides 1, √3, and hypotenuse 2.",
     "why": "The exam bans calculators — sketching the 1–√3–2 triangle in 5 seconds prevents swapping sin 30° and cos 30°."
   },
   {
@@ -32,7 +32,7 @@
     "subtopic": "6.3",
     "type": "flashcard",
     "prompt": "State all 3 exact trigonometric values for 45° and the triangle used to derive them.",
-    "answer": "From a right-angled isosceles triangle with legs 1, 1 and hypotenuse √2:\nsin 45° = 1/√2 (= √2/2),  cos 45° = 1/√2 (= √2/2),  tan 45° = 1.",
+    "answer": "From a right-angled isosceles triangle with legs 1, 1 and hypotenuse √2:\nsin 45° = 1/√2 (= √2/2), cos 45° = 1/√2 (= √2/2), tan 45° = 1.",
     "why": "Since the two acute angles are equal, sin 45° and cos 45° are identical, and sin²45° = (√2/2)² = 1/2."
   },
   {
@@ -58,7 +58,7 @@
     "subtopic": "6.3",
     "type": "flashcard",
     "prompt": "State ALL exact trigonometric values for the boundary angles 0° and 90°.",
-    "answer": "0°: sin 0° = 0,  cos 0° = 1,  tan 0° = 0.\n90°: sin 90° = 1,  cos 90° = 0,  tan 90° = undefined (asymptote).",
+    "answer": "0°: sin 0° = 0, cos 0° = 1, tan 0° = 0.\n90°: sin 90° = 1, cos 90° = 0, tan 90° = undefined (asymptote).",
     "why": "Visualise the start and peak of the sine and cosine curves: sin starts at 0 and peaks at 1 (90°); cos starts at 1 and drops to 0 (90°)."
   },
   {
@@ -162,7 +162,7 @@
     "subtopic": "6.5",
     "type": "flashcard",
     "prompt": "State the Sine Rule formula and how to orient it for the cleanest algebraic rearrangement.",
-    "answer": "• To find a SIDE: a / sin A = b / sin B  (put unknown side on TOP).\n• To find an ANGLE: sin A / a = sin B / b  (put unknown angle on TOP).",
+    "answer": "• To find a SIDE: a / sin A = b / sin B (put unknown side on TOP).\n• To find an ANGLE: sin A / a = sin B / b (put unknown angle on TOP).",
     "why": "Putting the unknown in the numerator turns the rearrangement into a single multiplication, avoiding inversion errors."
   },
   {
@@ -239,9 +239,9 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "State the Cosine Rule for finding a missing SIDE, and explain the exact BIDMAS order required.",
-    "answer": "a² = b² + c² − 2bc cos A (and remember to take √ at the end to find a).\nBIDMAS order: evaluate the product 2bc × cos A FIRST before subtracting from b² + c² — NEVER evaluate (b² + c² − 2bc) and then multiply by cos A!",
-    "why": "Evaluating (b² + c² − 2bc) × cos A is a classic BIDMAS error; also note that if A is obtuse, cos A is negative so −2bc cos A becomes a PLUS."
+    "prompt": "State the Cosine Rule for finding a missing side and the order of operations required.",
+    "answer": "a² = b² + c² − 2bc cos A (then take √ to find a). Multiply 2bc cos A completely before subtracting from b² + c².",
+    "why": "Evaluating (b² + c² − 2bc) × cos A is a classic order of operations error; also note that if A is obtuse, cos A is negative so −2bc cos A becomes a PLUS."
   },
   {
     "id": "math_0580_6.5_cosine_rule_side_and_angle",

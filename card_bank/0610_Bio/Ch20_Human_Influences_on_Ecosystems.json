@@ -137,7 +137,7 @@
     "type": "flashcard",
     "prompt": "Give TWO distinct reasons why deforestation increases the concentration of carbon dioxide in the atmosphere.",
     "answer": "1) Fewer trees remain to absorb CO₂ from the atmosphere by photosynthesis.\n2) Burning the felled trees (combustion) — or aerobic respiration by decomposers breaking down dead wood/roots — releases large amounts of stored carbon as CO₂.",
-    "why": "Classic 2-mark pitfall: giving only 'less photosynthesis' gets 1/2—always add 'combustion / decomposer respiration releases CO₂'!"
+    "why": "Giving only 'less photosynthesis' gets 1/2—always add 'combustion / decomposer respiration releases CO₂'!"
   },
   {
     "id": "bio_0610_20.2_deforestation_carbon_dioxide_trap",
@@ -189,7 +189,7 @@
     "type": "flashcard",
     "prompt": "State the FINAL THREE steps of eutrophication after aquatic plants and algae die.",
     "answer": "4) Increased decomposition of dead plants/algae by aerobic decomposer bacteria, whose population increases rapidly.\n5) Increased AEROBIC RESPIRATION by these decomposers uses up dissolved oxygen in the water.\n6) Dissolved oxygen concentration drops sharply, causing fish and other aerobic aquatic organisms to suffocate and die.",
-    "why": "#1 CIE Biology mark-scheme pitfall: fish die because DECOMPOSER BACTERIA RESPIRE AEROBICALLY and deplete O₂—never skip the bacteria!"
+    "why": "fish die because DECOMPOSER BACTERIA RESPIRE AEROBICALLY and deplete O₂—never skip the bacteria!"
   },
   {
     "id": "bio_0610_20.3_eutrophication_bacteria_oxygen_depletion",
@@ -283,7 +283,7 @@
       "Chlorine and hydrogen"
     ],
     "answer": 2,
-    "why": "CO₂ and CH₄ pitfall outgoing infrared radiation in Earth's atmosphere, driving global warming and climate change."
+    "why": ""
   },
   {
     "id": "bio_0610_20.3_pesticides_herbicides_food_web_impact",
@@ -423,7 +423,7 @@
     "type": "flashcard",
     "prompt": "Explain why a species whose population drops to very small numbers is at high risk of extinction even if hunting stops.",
     "answer": "A very small population has severely REDUCED GENETIC VARIATION (increased inbreeding and loss of alleles).\nWith fewer alleles in the gene pool, the population is far less able to adapt by natural selection to environmental changes, climate shifts, or new diseases.",
-    "why": "High-value CIE 20.4 Supplement pitfall—always link small population → reduced genetic variation → inability to adapt to disease/change."
+    "why": "High-value CIE 20.4 Supplement detail—always link small population → reduced genetic variation → inability to adapt to disease/change."
   },
   {
     "id": "bio_0610_20.4_small_population_genetic_variation_trap",

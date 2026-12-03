@@ -1178,7 +1178,7 @@
       "type": "flashcard",
       "prompt": "What happens when pure sucrose solution is heated with Benedict's solution, and why?",
       "answer": "It stays BLUE because sucrose is a non-reducing sugar (unlike glucose and maltose, which give green to brick-red).",
-      "why": "The exam and the exam regularly use sucrose as a pitfall to test whether candidates know Benedict's detects reducing sugars only."
+      "why": ""
     },
     {
       "id": "bio_0610_4.1_trap_benedicts_non_reducing_heating",
@@ -1224,7 +1224,7 @@
       "type": "flashcard",
       "prompt": "Which of the five standard CIE 0610 food tests requires heating?",
       "answer": "ONLY Benedict's test for reducing sugars (~80 °C hot water bath). Iodine, Biuret, ethanol emulsion, and DCPIP do NOT require heating.",
-      "why": "The exam and the exam regularly use sucrose as a pitfall to test whether candidates know Benedict's detects reducing sugars only."
+      "why": ""
     },
     {
       "id": "bio_0610_4.1_trap_benedicts_non_reducing_heating_p2",

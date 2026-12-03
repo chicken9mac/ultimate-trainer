@@ -1441,6 +1441,54 @@
       ],
       "answer": 1,
       "why": "In solid PbBr₂ ions are locked in the lattice; melting frees Pb²⁺ and Br⁻ ions to migrate to electrodes."
+    },
+    {
+      "id": "chem_0620_4.1_charge_carriers",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What carries electric charge in (a) the external wires and (b) the electrolyte during electrolysis?",
+      "answer": "(a) Delocalised electrons move in the external circuit from anode to cathode; (b) mobile ions move in the electrolyte (cations to cathode, anions to anode).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_4.1_charge_carriers",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "multiple-choice",
+      "prompt": "How does charge move through the electrolyte during electrolysis?",
+      "options": [
+        "By the movement of mobile ions toward opposite electrodes",
+        "By free electrons swimming through the liquid",
+        "By neutral atoms diffusing randomly",
+        "By protons jumping between water molecules"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_4.1_inert_electrodes",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Why are graphite or platinum used as inert electrodes in electrolysis?",
+      "answer": "They conduct electricity well and do not react with the electrolyte or the products formed.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_4.1_inert_electrodes",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "multiple-choice",
+      "prompt": "Why is graphite chosen for inert electrodes in electrolysis?",
+      "options": [
+        "It conducts electricity and is chemically unreactive with the electrolyte.",
+        "It dissolves to supply metal ions.",
+        "It lowers the melting point of the ionic solid.",
+        "It absorbs hydrogen gas."
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

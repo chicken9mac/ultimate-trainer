@@ -893,7 +893,7 @@
       "type": "flashcard",
       "prompt": "Which graph type is used to display continuous variation vs discontinuous variation?",
       "answer": "Continuous variation (range of intermediates, e.g. height): HISTOGRAM (touching bars / smooth bell-shaped normal distribution curve, no gaps). Discontinuous variation (distinct categories, e.g. ABO blood group): BAR CHART with gaps between bars.",
-      "why": "The exam and the exam regularly ask candidates to identify continuous vs discontinuous variation solely from graph shape."
+      "why": "Questions regularly ask candidates to identify continuous vs discontinuous variation solely from graph shape."
     },
     {
       "id": "bio_0610_18.1_trap_variation_graphs_histogram_vs_bar",

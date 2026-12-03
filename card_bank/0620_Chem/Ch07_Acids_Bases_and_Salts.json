@@ -1418,7 +1418,7 @@
       "type": "flashcard",
       "prompt": "Compare 25 cm³ of 1.0 mol/dm³ HCl (strong) vs 25 cm³ of 1.0 mol/dm³ CH₃COOH (weak) reacting with excess Mg or titrated with NaOH.",
       "answer": "Different: HCl has lower pH and faster initial rate (higher [H⁺]).<br>SAME: total H₂ gas volume and volume of NaOH needed to neutralise (equal total moles of acid!).",
-      "why": "Top 2020–2025 the exam/4 pitfall: students wrongly think a weak acid needs less NaOH or makes less H₂."
+      "why": ""
     },
     {
       "id": "chem_0620_7.1_trap_strong_weak_same_moles",
@@ -1462,8 +1462,8 @@
       "imageOn": null,
       "variantId": "chem_0620_7.3_trap_salt_reagent_choice_v1",
       "type": "flashcard",
-      "prompt": "Why can't you prepare CuSO₄ from Cu + dilute H₂SO₄, and why can't you prepare NaCl from Na + dilute HCl?",
-      "answer": "Cu is below H in the reactivity series so does NOT react with dilute acid (use excess CuO/CuCO₃).<br>Na reacts violently/explosively with acid (use titration with NaOH).",
+      "prompt": "Why cannot CuSO₄ be prepared by reacting copper metal directly with dilute H₂SO₄?",
+      "answer": "Copper is below hydrogen in the reactivity series, so it does not react with dilute acids (use excess CuO or CuCO₃ instead).",
       "why": "Routinely pick 'Cu + H₂SO₄' or 'Na + HCl' in salt-preparation questions."
     },
     {
@@ -1537,6 +1537,78 @@
       ],
       "answer": 1,
       "why": "Strong heating to dryness removes the 5H₂O water of crystallisation needed for blue hydrated crystals."
+    },
+    {
+      "id": "chem_0620_7.2_neutral_oxides",
+      "subject": "0620",
+      "subtopic": "7.2",
+      "type": "flashcard",
+      "prompt": "What is a neutral oxide? Give two examples.",
+      "answer": "An oxide that reacts with neither acids nor alkalis — e.g. carbon monoxide (CO), nitrogen monoxide (NO), or water (H₂O).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_7.2_neutral_oxides",
+      "subject": "0620",
+      "subtopic": "7.2",
+      "type": "multiple-choice",
+      "prompt": "Which oxide is neutral (reacts with neither acids nor alkalis)?",
+      "options": [
+        "Carbon monoxide (CO)",
+        "Carbon dioxide (CO₂)",
+        "Calcium oxide (CaO)",
+        "Aluminium oxide (Al₂O₃)"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_7.1_strong_weak_equations",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "flashcard",
+      "prompt": "Write dissociation equations showing the difference between strong HCl(aq) and weak CH₃COOH(aq).",
+      "answer": "HCl(aq) → H⁺(aq) + Cl⁻(aq) (complete dissociation); CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (partial, reversible dissociation).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_7.1_strong_weak_equations",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "multiple-choice",
+      "prompt": "Which equation correctly shows why ethanoic acid is a weak acid?",
+      "options": [
+        "CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq)",
+        "CH₃COOH(aq) → H⁺(aq) + CH₃COO⁻(aq)",
+        "HCl(aq) ⇌ H⁺(aq) + Cl⁻(aq)",
+        "NaOH(aq) → Na⁺(aq) + OH⁻(aq)"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_7.3_no_na_plus_acid_p2",
+      "subject": "0620",
+      "subtopic": "7.3",
+      "type": "flashcard",
+      "prompt": "Why is NaCl never prepared by reacting sodium metal directly with dilute HCl?",
+      "answer": "Sodium reacts violently/explosively with dilute acid (use NaOH + HCl titration instead).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_7.3_no_na_plus_acid_p2",
+      "subject": "0620",
+      "subtopic": "7.3",
+      "type": "multiple-choice",
+      "prompt": "Why is titration (NaOH + HCl) used instead of Na + HCl to make NaCl?",
+      "options": [
+        "Sodium reacts violently and dangerously with dilute acid.",
+        "Sodium is less reactive than hydrogen.",
+        "NaCl is insoluble in water.",
+        "Sodium does not dissolve in acid."
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

@@ -58,7 +58,7 @@
     "subtopic": "5.4",
     "type": "flashcard",
     "prompt": "State the Curved Surface Area (CSA) and Total Surface Area (TSA) formulas for a solid cone, and how to find slant height l.",
-    "answer": "CSA = πrl  |  TSA = πrl + πr² (curved surface + circular base).\nSlant height l = √(r² + h²) via Pythagoras — NEVER substitute vertical height h into πrl!",
+    "answer": "CSA = πrl | TSA = πrl + πr² (curved surface + circular base).\nSlant height l = √(r² + h²) via Pythagoras — NEVER substitute vertical height h into πrl!",
     "why": "Substituting vertical height h instead of slant height l (or forgetting the flat circular base πr² for TSA) are the top two cone mistakes."
   },
   {
@@ -422,7 +422,7 @@
     "subtopic": "9.6",
     "type": "flashcard",
     "prompt": "From a cumulative frequency curve with total frequency N, how do you read off the Median, Quartiles, IQR, and pth percentile?",
-    "answer": "Read horizontally from the y-axis to the curve, then down to the x-axis:\n• Median: at y = 0.5N\n• LQ (Q₁): at y = 0.25N  |  UQ (Q₃): at y = 0.75N  |  IQR = Q₃ − Q₁ (difference of x-values!)\n• pth percentile: at y = (p/100) × N.",
+    "answer": "Read horizontally from the y-axis to the curve, then down to the x-axis:\n• Median: at y = 0.5N\n• LQ (Q₁): at y = 0.25N | UQ (Q₃): at y = 0.75N | IQR = Q₃ − Q₁ (difference of x-values!)\n• pth percentile: at y = (p/100) × N.",
     "why": "Never subtract the y-axis cumulative frequencies (0.75N − 0.25N) for the IQR — always subtract the corresponding x-axis data values Q₃ − Q₁."
   },
   {
@@ -552,7 +552,7 @@
     "subtopic": "8.4",
     "type": "flashcard",
     "prompt": "How does the phrase 'GIVEN THAT event B happened' change a probability calculation P(A | B)?",
-    "answer": "Shrink the sample space (denominator) ONLY to event B:\nP(A | B) = n(A ∩ B) / n(B)  (or P(A ∩ B) / P(B)).\nNEVER divide by the grand total N!",
+    "answer": "Shrink the sample space (denominator) ONLY to event B:\nP(A | B) = n(A ∩ B) / n(B) (or P(A ∩ B) / P(B)).\nNEVER divide by the grand total N!",
     "why": "Dividing by the full class total instead of the restricted 'given' subgroup."
   },
   {
@@ -644,7 +644,7 @@
       "84 / 240",
       "84",
       "0.35",
-      "84 : 156"
+      "84: 156"
     ],
     "answer": 1,
     "why": "Expected frequency = p × N = 0.35 × 240 = 84 (a count, NEVER written as a fraction or ratio)."
@@ -656,7 +656,7 @@
     "subtopic": "8.3",
     "type": "flashcard",
     "prompt": "Which notation formats are ACCEPTED — and which are FORBIDDEN — for a probability answer on Cambridge IGCSE 0580?",
-    "answer": "ACCEPTED (value from 0 to 1): exact fraction (e.g. 3/8), decimal (0.375), or percentage (37.5%).\nFORBIDDEN (0 marks): ratios (like '3 : 5' or '3 : 8') and words (like '3 in 8' or '3 out of 8').",
+    "answer": "ACCEPTED (value from 0 to 1): exact fraction (e.g. 3/8), decimal (0.375), or percentage (37.5%).\nFORBIDDEN (0 marks): ratios (like '3: 5' or '3: 8') and words (like '3 in 8' or '3 out of 8').",
     "why": "CIE mark schemes explicitly award zero marks for probability written as a ratio or in words like '3 out of 8'."
   },
   {
@@ -667,8 +667,8 @@
     "type": "multiple-choice",
     "prompt": "A bag holds 3 green and 5 yellow counters. One counter is picked at random. Which answer format is ACCEPTABLE on a CIE mark scheme for P(green)?",
     "options": [
-      "3 : 5",
-      "3 : 8",
+      "3: 5",
+      "3: 8",
       "3 out of 8",
       "3/8"
     ],

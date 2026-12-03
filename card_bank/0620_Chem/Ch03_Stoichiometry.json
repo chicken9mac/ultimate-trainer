@@ -1272,8 +1272,8 @@
       "imageOn": null,
       "variantId": "chem_0620_3.1_trap_ionic_eq_precip_disp_v1",
       "type": "flashcard",
-      "prompt": "Write the ionic equations for: (a) AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), and (b) Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).",
-      "answer": "(a) Ag⁺(aq) + Cl⁻(aq) → AgCl(s).<br>(b) Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).<br>(Only split (aq) ionic compounds; keep solids/liquids/gases intact!)",
+      "prompt": "Write the ionic equation for AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).",
+      "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s) (Na⁺ and NO₃⁻ are spectator ions).",
       "why": "Students lose the exam marks by splitting precipitates or solid metals into ions."
     },
     {
@@ -1410,8 +1410,8 @@
       "imageOn": null,
       "variantId": "chem_0620_3.3_trap_atoms_vs_molecules_avogadro_v1",
       "type": "flashcard",
-      "prompt": "How many ATOMS are in 1.0 mol of CH₄, and how many IONS are in 1.0 mol of MgCl₂?",
-      "answer": "CH₄ has 5 atoms/molecule → 5 × 6.02 × 10²³ = 3.01 × 10²⁴ atoms.<br>MgCl₂ has 3 ions/unit (1 Mg²⁺ + 2 Cl⁻) → 3 × 6.02 × 10²³ ions.",
+      "prompt": "How many total ATOMS are in 1.0 mol of CH₄ molecules?",
+      "answer": "5 × 6.02 × 10²³ = 3.01 × 10²⁴ atoms (each CH₄ molecule has 1 C + 4 H = 5 atoms).",
       "why": "Mark schemes students who answer 6.02 × 10²³ without multiplying by atoms per molecule or ions per formula unit."
     },
     {
@@ -1439,6 +1439,78 @@
       ],
       "answer": 2,
       "why": "Each NH₃ molecule has 4 atoms (4 mol atoms total), more than He (1), O₂ (2), or CO₂ (3)."
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "State the formulae and charges of the nitrate, hydroxide, carbonate, sulfate, and ammonium ions.",
+      "answer": "NO₃⁻, OH⁻, CO₃²⁻, SO₄²⁻, and NH₄⁺.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "multiple-choice",
+      "prompt": "Which pair of polyatomic ion formulae and charges is completely correct?",
+      "options": [
+        "SO₄²⁻ and NH₄⁺",
+        "SO₄⁻ and NH₄²⁺",
+        "NO₃²⁻ and CO₃⁻",
+        "OH²⁻ and NH₃⁺"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_3.1_ionic_eq_displacement_p2",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Write the ionic equation for Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).",
+      "answer": "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s) (SO₄²⁻ is the spectator ion).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_3.1_ionic_eq_displacement_p2",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "multiple-choice",
+      "prompt": "Which ion is the spectator ion in Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s)?",
+      "options": [
+        "SO₄²⁻(aq)",
+        "Cu²⁺(aq)",
+        "Zn²⁺(aq)",
+        "Cu(s)"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_3.3_mole_definition",
+      "subject": "0620",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Define one mole of a substance.",
+      "answer": "The amount of substance that contains 6.02 × 10²³ particles (atoms, ions, or molecules — the Avogadro constant).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_3.3_mole_definition",
+      "subject": "0620",
+      "subtopic": "3.3",
+      "type": "multiple-choice",
+      "prompt": "One mole of any substance always contains the same number of what?",
+      "options": [
+        "Particles (6.02 × 10²³)",
+        "Grams (12 g)",
+        "Cubic decimetres (1 dm³)",
+        "Protons"
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

@@ -545,8 +545,8 @@
       "subject": "0610",
       "subtopic": "17.2",
       "type": "flashcard",
-      "prompt": "State what happens to chromosomes before and during mitosis.",
-      "answer": "Exact replication of chromosomes occurs before mitosis; during mitosis the copies separate so each daughter cell keeps the full chromosome number.",
+      "prompt": "What happens to chromosomes immediately before mitosis begins?",
+      "answer": "Each chromosome duplicates (replicates) to form an exact copy before the nucleus divides.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -558,7 +558,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": ""
     },
     {
       "id": "0610_17_12",
@@ -1121,8 +1122,8 @@
       "subject": "0610",
       "subtopic": "17.4",
       "type": "flashcard",
-      "prompt": "State the expected offspring phenotypic ratios for (a) Tt x Tt and (b) Tt x tt.",
-      "answer": "(a) Tt x Tt gives 3 dominant : 1 recessive (3:1). (b) Tt x tt gives 1 dominant : 1 recessive (1:1).",
+      "prompt": "What is the expected offspring phenotypic ratio from a heterozygous cross (Tt × Tt)?",
+      "answer": "3 dominant: 1 recessive (genotypes 1 TT: 2 Tt: 1 tt).",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1134,7 +1135,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": ""
     },
     {
       "id": "0610_17_24",
@@ -1145,9 +1147,9 @@
       "prompt": "Two heterozygous tall plants (Tt x Tt) are crossed. What is the expected phenotypic ratio?",
       "options": [
         "All tall",
-        "3 tall : 1 dwarf",
-        "1 tall : 1 dwarf",
-        "1 tall : 2 medium : 1 dwarf"
+        "3 tall: 1 dwarf",
+        "1 tall: 1 dwarf",
+        "1 tall: 2 medium: 1 dwarf"
       ],
       "answer": 1,
       "mastery": 0.38,
@@ -1421,7 +1423,7 @@
       "type": "flashcard",
       "prompt": "State the golden pedigree-diagram rule to prove whether an inherited condition is recessive or dominant (Syllabus 17.4 Core).",
       "answer": "Two UNAFFECTED parents having an AFFECTED child proves the condition is RECESSIVE (both parents are heterozygous carriers, Aa × Aa → aa). Two AFFECTED parents having an UNAFFECTED child proves it is DOMINANT (Aa × Aa → aa).",
-      "why": "Interpreting pedigree diagrams is an explicit Syllabus 17.4 Core bullet tested nearly every year and the exam."
+      "why": "Interpreting pedigree diagrams is an explicit Syllabus 17.4 Core bullet tested nearly every year."
     },
     {
       "id": "bio_0610_17.4_pedigree_deduction_rule",
@@ -1465,9 +1467,9 @@
       "imageOn": null,
       "variantId": "bio_0610_17.4_trap_sex_linked_notation_father_son_v1",
       "type": "flashcard",
-      "prompt": "How must X-linked genotypes be written in genetic diagrams, and can a colour-blind father pass colour blindness to his son?",
-      "answer": "Write alleles as superscripts on X ONLY, with NO allele on Y (e.g. XᴮXᵇ, XᵇY — never 'bb' or 'XᵇYᵇ'). A colour-blind father (XᵇY) CANNOT pass an X-linked condition to his son (he passes Y to sons and Xᵇ to all daughters).",
-      "why": "The exam sex-linked Punnett squares penalise omitting X/Y symbols or putting alleles on the Y chromosome."
+      "prompt": "How must sex-linked alleles be written in a genetic diagram?",
+      "answer": "As superscripts on the X chromosome (e.g. XᴴXʰ or XʰY), never as standalone letters like Hh.",
+      "why": ""
     },
     {
       "id": "bio_0610_17.4_trap_sex_linked_notation_father_son",
@@ -1511,9 +1513,9 @@
       "imageOn": null,
       "variantId": "bio_0610_17.4_trap_genetic_probability_actual_ratios_v1",
       "type": "flashcard",
-      "prompt": "If parents already have three daughters, what is the probability their fourth child is a boy, and why do actual offspring counts rarely match exact 3:1 or 1:1 ratios?",
-      "answer": "Probability is STILL 50% (0.5 / 1 in 2) because each fertilisation is an independent event. Actual counts differ from expected ratios because fertilisation is RANDOM and sample sizes are small.",
-      "why": "The exam and the exam repeatedly ask both the independent-birth probability trick and why observed ratios deviate from predicted ones."
+      "prompt": "If parents already have three daughters, what is the probability their fourth child is a boy?",
+      "answer": "50% (0.5 or 1 in 2) — each fertilisation is an independent random event.",
+      "why": ""
     },
     {
       "id": "bio_0610_17.4_trap_genetic_probability_actual_ratios",
@@ -1540,6 +1542,270 @@
       ],
       "answer": 2,
       "why": "Expected ratios (3:1) are probabilities; random fertilisation causes chance fluctuations, especially in small samples."
+    },
+    {
+      "id": "bio_0610_17.1_human_chrom_counts",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "flashcard",
+      "prompt": "How many chromosomes are in a human diploid body cell vs a haploid gamete?",
+      "answer": "46 chromosomes (23 pairs) in a diploid body cell; 23 single chromosomes in a haploid gamete.",
+      "why": "Gametes are haploid (n = 23) so fertilisation restores the diploid number (2n = 46)."
+    },
+    {
+      "id": "bio_0610_17.1_human_chrom_counts",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "multiple-choice",
+      "prompt": "How many chromosomes are in a normal human sperm or egg cell?",
+      "options": [
+        "23",
+        "46",
+        "92",
+        "12"
+      ],
+      "answer": 0,
+      "why": "Gametes are haploid (n = 23) so fertilisation restores the diploid number (2n = 46)."
+    },
+    {
+      "id": "bio_0610_17.1_why_gametes_haploid",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "flashcard",
+      "prompt": "Why must gametes contain a haploid nucleus?",
+      "answer": "So that when two gametes fuse at fertilisation, the diploid chromosome number (2n = 46) is restored rather than doubling every generation.",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.1_why_gametes_haploid",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "multiple-choice",
+      "prompt": "What would happen at fertilisation if gametes were diploid instead of haploid?",
+      "options": [
+        "The chromosome number would double every generation.",
+        "The zygote would have half the normal DNA.",
+        "No proteins could be synthesised.",
+        "All offspring would be female."
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.1_dna_base_pairing",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "flashcard",
+      "prompt": "State the complementary base-pairing rule in a DNA double helix.",
+      "answer": "Adenine (A) always pairs with Thymine (T), and Cytosine (C) always pairs with Guanine (G).",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.1_dna_base_pairing",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "multiple-choice",
+      "prompt": "In DNA, which base always pairs with Cytosine (C)?",
+      "options": [
+        "Guanine (G)",
+        "Thymine (T)",
+        "Adenine (A)",
+        "Uracil (U)"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.1_protein_examples_shape",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "flashcard",
+      "prompt": "Give three types of proteins whose function depends on their exact 3D shape determined by amino acid sequence.",
+      "answer": "Enzymes (active site shape), antibodies (antigen binding site), and cell-membrane receptors (neurotransmitter binding site).",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.1_protein_examples_shape",
+      "subject": "0610",
+      "subtopic": "17.1",
+      "type": "multiple-choice",
+      "prompt": "Which property of an enzyme is directly determined by the sequence of amino acids coded by a gene?",
+      "options": [
+        "The specific 3D shape of its active site",
+        "The number of chromosomes in the nucleus",
+        "The thickness of the cell wall",
+        "The rate of osmosis"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.2_stem_cell_examples",
+      "subject": "0610",
+      "subtopic": "17.2",
+      "type": "flashcard",
+      "prompt": "Give two examples of where stem cells are found in mammals.",
+      "answer": "Early embryos (can specialise into almost any body cell) and adult bone marrow (divide to form new blood cells).",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.2_stem_cell_examples",
+      "subject": "0610",
+      "subtopic": "17.2",
+      "type": "multiple-choice",
+      "prompt": "Which tissue in adult humans contains stem cells that divide to produce new blood cells?",
+      "options": [
+        "Bone marrow",
+        "Enamel",
+        "Red blood cells",
+        "Xylem"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.3_meiosis_locations",
+      "subject": "0610",
+      "subtopic": "17.3",
+      "type": "flashcard",
+      "prompt": "Where does meiosis take place in humans and in flowering plants?",
+      "answer": "In humans: testes and ovaries. In flowering plants: anthers (pollen) and ovules (egg cells).",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.3_meiosis_locations",
+      "subject": "0610",
+      "subtopic": "17.3",
+      "type": "multiple-choice",
+      "prompt": "Where does meiosis occur in a flowering plant?",
+      "options": [
+        "Anthers and ovules",
+        "Root tips and stem meristems",
+        "Palisade mesophyll cells",
+        "Guard cells and stomata"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.3_meiosis_variation",
+      "subject": "0610",
+      "subtopic": "17.3",
+      "type": "flashcard",
+      "prompt": "Why does meiosis produce genetically different gametes?",
+      "answer": "Maternal and paternal chromosomes are randomly assorted into haploid nuclei, giving each gamete a unique combination of alleles.",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.3_meiosis_variation",
+      "subject": "0610",
+      "subtopic": "17.3",
+      "type": "multiple-choice",
+      "prompt": "How many daughter cells are formed from one diploid cell by meiosis, and are they genetically identical?",
+      "options": [
+        "Four genetically different haploid cells",
+        "Two genetically identical diploid cells",
+        "Two genetically different diploid cells",
+        "Four genetically identical haploid cells"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_ratio_tt_cross",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "flashcard",
+      "prompt": "What is the expected offspring phenotypic ratio from a heterozygous × homozygous recessive cross (Tt × tt)?",
+      "answer": "1 dominant: 1 recessive (50% Tt, 50% tt).",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_ratio_tt_cross",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "multiple-choice",
+      "prompt": "Crossing Tt × tt produces what expected phenotypic ratio?",
+      "options": [
+        "1: 1",
+        "3: 1",
+        "2: 1",
+        "4: 0"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_actual_vs_expected",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "flashcard",
+      "prompt": "Why do actual offspring numbers often differ from predicted 3:1 or 1:1 genetic ratios?",
+      "answer": "Fertilisation is random (chance), and sample sizes in real families or small crosses are small.",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_actual_vs_expected",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "multiple-choice",
+      "prompt": "A Tt × Tt cross produces 4 offspring and all 4 show the dominant trait. Why?",
+      "options": [
+        "Fertilisation is random and the sample size is small.",
+        "The recessive allele was destroyed.",
+        "Mitosis overrode meiosis.",
+        "The dominant parent must be homozygous."
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_father_to_son_xlinked",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "flashcard",
+      "prompt": "Can a colour-blind father (XʰY) pass colour blindness to his son? Explain why.",
+      "answer": "No — a father always passes his Y chromosome to his son and his X chromosome only to his daughters.",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_father_to_son_xlinked",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "multiple-choice",
+      "prompt": "Which parent passes an X-linked recessive allele to a male child (XY)?",
+      "options": [
+        "The mother only",
+        "The father only",
+        "Both parents equally",
+        "Neither parent"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_carrier_definition",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "flashcard",
+      "prompt": "In X-linked recessive inheritance, what is a female carrier (XᴴXʰ)?",
+      "answer": "A heterozygous female who has a normal phenotype (because Xᴴ is dominant) but can pass the recessive allele (Xʰ) to her offspring.",
+      "why": ""
+    },
+    {
+      "id": "bio_0610_17.4_carrier_definition",
+      "subject": "0610",
+      "subtopic": "17.4",
+      "type": "multiple-choice",
+      "prompt": "What is the genotype of a female carrier of an X-linked recessive condition (using H/h)?",
+      "options": [
+        "XᴴXʰ",
+        "XᴴXᴴ",
+        "XʰXʰ",
+        "XʰY"
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

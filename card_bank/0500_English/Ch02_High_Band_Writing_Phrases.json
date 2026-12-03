@@ -347,7 +347,7 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Give a crisp paired phrase for directed writing (articles, reports, letters) that concedes an obvious first impression before revealing a deeper truth.",
-      "answer": "<b>at first glance, ... yet on closer inspection</b><br><i>Example:</i> At first glance, the four-day school week sounds liberating; yet on closer inspection, it squeezes vital practical lessons into exhausting days.",
+      "answer": "<b>at first glance,... yet on closer inspection</b><br><i>Example:</i> At first glance, the four-day school week sounds liberating; yet on closer inspection, it squeezes vital practical lessons into exhausting days.",
       "why": "Instantly signals balanced, evaluative thinking—mark schemes reward students who weigh surface appeal against deeper evidence."
     },
     {
@@ -358,10 +358,10 @@
       "type": "multiple-choice",
       "prompt": "Choose the most polished evaluative frame for a discursive article:<br>______, the new pedestrian zone appears costly; ______, it has revived dozens of local shops.",
       "options": [
-        "On initial eye ... however on nearer look",
-        "At first glance ... yet on closer inspection",
-        "In the first view ... although at deep seeing",
-        "From opening sight ... but in tight checking"
+        "On initial eye... however on nearer look",
+        "At first glance... yet on closer inspection",
+        "In the first view... although at deep seeing",
+        "From opening sight... but in tight checking"
       ],
       "answer": 1,
       "why": "'At first glance... yet on closer inspection' creates a balanced, authoritative pivot that fits reports, articles, and speeches."

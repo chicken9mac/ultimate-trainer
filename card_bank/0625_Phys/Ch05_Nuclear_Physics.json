@@ -293,7 +293,7 @@
     "type": "flashcard",
     "prompt": "State the nature, charge, ionising effect, and penetrating power of gamma (γ) radiation.",
     "answer": "Nature: high-frequency electromagnetic wave (zero mass, zero charge).\nWeakly ionising; very high penetrating power — greatly reduced (not completely stopped) by several cm of thick lead or metres of concrete.",
-    "why": "Precision pitfall: gamma is an EM wave (not a particle) and is strongly attenuated by thick lead/concrete."
+    "why": ""
   },
   {
     "id": "phys_0625_5.2_gamma_properties",
@@ -423,7 +423,7 @@
     "type": "flashcard",
     "prompt": "Explain what happens inside the nucleus during beta (β⁻) decay and write the general decay equation.",
     "answer": "A neutron inside the nucleus changes into a proton and an electron (¹₀n → ¹₁p + ⁰₋₁e); the electron is ejected as a β⁻ particle.\nEquation: ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁β (A stays constant, Z INCREASES by 1).",
-    "why": "Major pitfall: students subtract 1 from Z instead of adding 1 (remember Z = (Z + 1) + (−1))."
+    "why": "Students subtract 1 from Z instead of adding 1 (remember Z = (Z + 1) + (−1))."
   },
   {
     "id": "phys_0625_5.2_beta_decay_equation",

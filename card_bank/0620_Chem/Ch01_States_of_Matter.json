@@ -1009,6 +1009,102 @@
       ],
       "answer": 3,
       "why": "Both gases move faster at higher temperature, so they meet sooner at the same point closer to the heavier HCl."
+    },
+    {
+      "id": "chem_0620_1.1_temp_kinetic_energy",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "How does increasing temperature affect the kinetic energy and motion of particles?",
+      "answer": "Particles gain average kinetic energy and move (or vibrate in a solid) faster.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.1_temp_kinetic_energy",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "multiple-choice",
+      "prompt": "When a gas is heated, what happens to its particles?",
+      "options": [
+        "Their average kinetic energy increases and they move faster.",
+        "Their mass increases.",
+        "The particles expand in size.",
+        "Their average kinetic energy decreases."
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.1_gas_compressibility",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "Why can gases be compressed easily whereas solids and liquids cannot?",
+      "answer": "Gas particles have large empty spaces between them, whereas particles in solids and liquids are already touching.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.1_gas_compressibility",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "multiple-choice",
+      "prompt": "Why are liquids almost incompressible?",
+      "options": [
+        "Their particles are already touching with virtually no space between them.",
+        "Their particles cannot move.",
+        "Their particles are arranged in a fixed lattice.",
+        "Their intermolecular forces are infinite."
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.2_nh3_hcl_tube",
+      "subject": "0620",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "In a glass tube with NH₃(g) (Mr 17) at one end and HCl(g) (Mr 36.5) at the other, where does the white NH₄Cl ring form and why?",
+      "answer": "Closer to the HCl end, because NH₃ molecules have a lower relative molecular mass (Mr) and therefore diffuse faster.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.2_nh3_hcl_tube",
+      "subject": "0620",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "In the NH₃ / HCl diffusion tube, why does the white smoke form nearer the HCl cotton wool?",
+      "options": [
+        "NH₃ has a smaller Mr (17 vs 36.5) so it diffuses faster.",
+        "HCl is denser and falls to the bottom.",
+        "NH₃ is more acidic than HCl.",
+        "HCl evaporates slower than water."
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.2_temp_diffusion_rate",
+      "subject": "0620",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "How does increasing temperature affect the rate of diffusion?",
+      "answer": "Rate of diffusion increases because particles have more kinetic energy and move faster.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_1.2_temp_diffusion_rate",
+      "subject": "0620",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Why does potassium manganate(VII) diffuse faster in hot water than cold water?",
+      "options": [
+        "Particles have higher kinetic energy and move faster at higher temperature.",
+        "Hot water has a lower Mr.",
+        "Water molecules shrink when heated.",
+        "Diffusion only occurs above 50 °C."
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

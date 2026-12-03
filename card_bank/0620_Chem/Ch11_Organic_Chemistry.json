@@ -2331,7 +2331,7 @@
       "type": "flashcard",
       "prompt": "What two product combinations can cracking a long-chain alkane produce, and how do you check a cracking equation?",
       "answer": "Either: shorter alkane + alkene(s), OR alkene(s) + hydrogen gas (H₂).<br>Check: total C atoms and total H atoms must balance exactly on both sides.",
-      "why": "Avoid confusing cracking equations that produce H₂ (e.g. C₁₀H₂₂ → C₆H₁₂ + 2C₂H₄ + H₂)."
+      "why": "Note the distinction between cracking equations that produce H₂ (e.g. C₁₀H₂₂ → C₆H₁₂ + 2C₂H₄ + H₂)."
     },
     {
       "id": "chem_0620_11.5_trap_cracking_balance_h2",

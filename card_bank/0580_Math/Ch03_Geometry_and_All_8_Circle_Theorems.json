@@ -163,7 +163,7 @@
     "type": "flashcard",
     "prompt": "What is the Exterior Angle property of a cyclic quadrilateral, and how does it contrast with opposite interior angles?",
     "answer": "Exterior angle of a cyclic quadrilateral EQUALS the interior opposite angle.\n(Interior opposite angles sum to 180°; straight line sums to 180° → exterior = interior opposite.)",
-    "why": "Avoid confusing the two and subtract the exterior angle from 180° instead of setting it equal."
+    "why": "Note the distinction between the two and subtract the exterior angle from 180° instead of setting it equal."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_exterior",
@@ -448,7 +448,7 @@
     "subtopic": "4.4",
     "type": "flashcard",
     "prompt": "For mathematically similar 3D solids, how do length, area, and volume (or mass) scale factors relate?",
-    "answer": "Length ratio = k  |  Area ratio = k²  |  Volume (or mass of same material) ratio = k³.\nTRAP: To go from Area → Volume, take √ first to get k, THEN cube k (never cube the area ratio!).",
+    "answer": "Length ratio = k | Area ratio = k² | Volume (or mass of same material) ratio = k³.\nTRAP: To go from Area → Volume, take √ first to get k, THEN cube k (never cube the area ratio!).",
     "why": "Routinely multiply volumes by k or k² instead of k³, or jump directly from area to volume."
   },
   {

@@ -1226,7 +1226,7 @@
       "type": "flashcard",
       "prompt": "Write the balanced equation for sodium reacting with cold water and state why the solution turns thymolphthalein blue.",
       "answer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g).<br>NaOH(aq) is a strong alkali containing OH⁻ ions, turning thymolphthalein blue.",
-      "why": "Avoid confusing NaO instead of NaOH or forget to balance with 2Na + 2H₂O."
+      "why": "Note the distinction between NaO instead of NaOH or forget to balance with 2Na + 2H₂O."
     },
     {
       "id": "chem_0620_8.2_trap_group1_water_eq_alkaline",

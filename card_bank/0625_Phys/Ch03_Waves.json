@@ -2042,7 +2042,7 @@
       "type": "flashcard",
       "prompt": "What is the difference between crest-to-crest distance on a displacement-distance graph vs a displacement-time graph, and how is period T linked to frequency f?",
       "answer": "Displacement-distance graph: crest-to-crest = wavelength (lambda).<br>Displacement-time graph: crest-to-crest = period T, where f = 1 / T.<br>Trap: N consecutive crests span (N - 1) wavelengths, not N.",
-      "why": "Reading period T as wavelength lambda (or counting 5 crests as 5 wavelengths instead of 4) is a top the exam/4 pitfall."
+      "why": "Reading period T as wavelength lambda (or counting 5 crests as 5 wavelengths instead of 4) is a top the exam/4 detail."
     },
     {
       "id": "phys_0625_3.1_trap_graph_lambda_vs_T",
@@ -2272,7 +2272,7 @@
       "type": "flashcard",
       "prompt": "A thin converging lens forms a sharp image on a screen. What happens if opaque card covers the top half of the lens?",
       "answer": "The COMPLETE image is still formed in the same position and size, but it becomes DIMMER (less bright) because half as much light reaches the screen.",
-      "why": "A perennial the exam/4 pitfall: students wrongly think half of the image disappears when half the lens is covered."
+      "why": ""
     },
     {
       "id": "phys_0625_3.2_trap_half_covered_lens",
@@ -2410,7 +2410,7 @@
       "type": "flashcard",
       "prompt": "Does increasing a sound's pitch (frequency) or loudness (amplitude) change its speed in air, and how do two-wall echoes work?",
       "answer": "NO — speed of sound in air (at constant temp) is unchanged by frequency or amplitude; higher f simply means shorter wavelength (v = f*lambda).<br>Standing between two cliffs: 1st echo time = 2*d_near / v; 2nd echo time = 2*d_far / v.",
-      "why": "The exam MCQs frequently pitfall students into thinking louder or higher-pitched sounds travel faster."
+      "why": ""
     },
     {
       "id": "phys_0625_3.4_trap_sound_speed_echo",

@@ -345,7 +345,7 @@
     "type": "flashcard",
     "prompt": "Name and state the role of the four core components of an expert system (plus the explanation system).",
     "answer": "1) User interface: allows user to input data/answers and view conclusions.\n2) Knowledge base: database of facts gathered from human experts.\n3) Rule base: set of logical IF–THEN inference rules.\n4) Inference engine: main processing element that applies rules from the rule base to facts in the knowledge base to reach conclusions (Explanation system explains HOW/WHY a conclusion was reached).",
-    "why": "#1 CIE 6.3 pitfall: do NOT mix up Knowledge Base (facts), Rule Base (IF–THEN rules), and Inference Engine (reasoning processor)."
+    "why": "do NOT mix up Knowledge Base (facts), Rule Base (IF–THEN rules), and Inference Engine (reasoning processor)."
   },
   {
     "id": "cs_0478_6.3_expert_system_components",

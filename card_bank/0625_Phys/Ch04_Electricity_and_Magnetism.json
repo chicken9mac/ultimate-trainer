@@ -2807,7 +2807,7 @@
       "type": "flashcard",
       "prompt": "How does doubling the DIAMETER (or radius) of a uniform metallic wire affect its resistance?",
       "answer": "Cross-sectional area A = pi*r^2 increases by a factor of 4 (2^2).<br>Since R is inversely proportional to A, resistance becomes ONE QUARTER (1/4), not one half.",
-      "why": "Halving resistance instead of quartering it when diameter doubles is a classic the exam/4 pitfall."
+      "why": "Halving resistance instead of quartering it when diameter doubles is a classic the exam/4 detail."
     },
     {
       "id": "phys_0625_4.2_trap_wire_diameter_squared",

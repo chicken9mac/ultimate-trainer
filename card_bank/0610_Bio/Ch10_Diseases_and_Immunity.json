@@ -1085,7 +1085,7 @@
       "type": "flashcard",
       "prompt": "Describe the blood antibody concentration graph following passive immunity (injected antibodies).",
       "answer": "Immediate high peak at injection/transfer, followed by a steady decline back to zero because NO memory cells are produced.",
-      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency the exam and the exam immunity questions."
+      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency questions immunity questions."
     },
     {
       "id": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph",
@@ -1131,7 +1131,7 @@
       "type": "flashcard",
       "prompt": "Compare the secondary active immune response graph to the primary response on re-exposure.",
       "answer": "Due to memory cells, the secondary response has a shorter delay, MUCH faster rise, higher peak antibody concentration, and stays high longer.",
-      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency the exam and the exam immunity questions."
+      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency questions immunity questions."
     },
     {
       "id": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph_p2",

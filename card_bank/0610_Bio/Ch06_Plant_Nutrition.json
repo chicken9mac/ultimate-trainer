@@ -1562,7 +1562,7 @@
       "type": "flashcard",
       "prompt": "Why must a potted plant be kept in darkness for 24–48 h before a starch photosynthesis experiment?",
       "answer": "To destarch the leaves (existing starch is used up in respiration with no photosynthesis) so any starch found later was made DURING the test.",
-      "why": "Both destarching rationale and ethanol fire safety are high-frequency the exam and the exam mark-scheme points."
+      "why": "Both destarching rationale and ethanol fire safety are high-frequency questions mark-scheme points."
     },
     {
       "id": "bio_0610_6.1_trap_destarching_and_ethanol_safety",
@@ -1608,7 +1608,7 @@
       "type": "flashcard",
       "prompt": "Why must the Bunsen burner be turned OFF when heating a leaf in ethanol during the starch test?",
       "answer": "Ethanol is highly flammable, so it must be heated safely in a hot water bath with all naked flames extinguished.",
-      "why": "Both destarching rationale and ethanol fire safety are high-frequency the exam and the exam mark-scheme points."
+      "why": "Both destarching rationale and ethanol fire safety are high-frequency questions mark-scheme points."
     },
     {
       "id": "bio_0610_6.1_trap_destarching_and_ethanol_safety_p2",
@@ -1792,7 +1792,7 @@
       "type": "flashcard",
       "prompt": "Why does red hydrogencarbonate indicator stay RED with a green leaf in dim light (compensation point)?",
       "answer": "Plants respire 24 h/day; at the compensation point in dim light, photosynthesis rate equals respiration rate, so there is no net CO2 change.",
-      "why": "Avoid confusing plants still respire in the light, or mispredict the indicator colour at the compensation point."
+      "why": "Note the distinction between plants still respire in the light, or mispredict the indicator colour at the compensation point."
     },
     {
       "id": "bio_0610_6.1_trap_compensation_point_24h_respiration",

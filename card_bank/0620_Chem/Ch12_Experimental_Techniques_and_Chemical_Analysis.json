@@ -2460,7 +2460,7 @@
       "type": "flashcard",
       "prompt": "Why must you acidify with dilute HNO₃ before adding AgNO₃ (halides) or Ba(NO₃)₂ (sulfates), and why NOT use HCl or H₂SO₄?",
       "answer": "HNO₃ removes interfering CO₃²⁻/SO₃²⁻ ions that would form false white precipitates.<br>Never use HCl before AgNO₃ (adds Cl⁻ → false white AgCl) or H₂SO₄ before Ba(NO₃)₂ (adds SO₄²⁻ → false white BaSO₄).",
-      "why": "One of the highest-frequency the exam & the exam qualitative analysis pitfall questions."
+      "why": "One of the highest-frequency the exam & the exam qualitative analysis detail questions."
     },
     {
       "id": "chem_0620_12.5_trap_acidify_hno3_why",
@@ -2506,7 +2506,7 @@
       "type": "flashcard",
       "prompt": "Both NH₄⁺ and NO₃⁻ tests produce ammonia gas with NaOH(aq). How do the two tests differ?",
       "answer": "NH₄⁺: add NaOH(aq) and warm ONLY → NH₃ evolved.<br>NO₃⁻: add NaOH(aq) + aluminium foil and warm → Al reduces NO₃⁻ to NH₃.",
-      "why": "Avoid confusing the aluminium foil in the nitrate test or accidentally add it to the ammonium test."
+      "why": "Note the distinction between the aluminium foil in the nitrate test or accidentally add it to the ammonium test."
     },
     {
       "id": "chem_0620_12.5_trap_no3_vs_nh4",
@@ -2644,7 +2644,7 @@
       "type": "flashcard",
       "prompt": "Why can concentrated H₂SO₄ dry Cl₂, CO₂, or HCl gas, but CANNOT be used to dry ammonia (NH₃) gas?",
       "answer": "NH₃ is an alkaline gas, so it reacts with acidic concentrated H₂SO₄ (forming ammonium sulfate).<br>Dry NH₃ with basic calcium oxide (CaO) instead.",
-      "why": "Classic the exam drying-agent pitfall testing acid-base compatibility."
+      "why": ""
     },
     {
       "id": "chem_0620_12.5_trap_drying_gases_nh3_h2so4",

@@ -1406,7 +1406,7 @@
       "type": "flashcard",
       "prompt": "State the unit rules for magnification calculations (I = A × M).",
       "answer": "Convert both lengths to the SAME unit first (1 cm = 10 mm = 10,000 µm). Magnification has NO units (write ×250, never 250 mm).",
-      "why": "2022–2024 mark schemes reports flag unit mismatches (mm vs µm or cm) and writing units after magnification as top mark-losers."
+      "why": "2022–2024 mark schemes flag unit mismatches (mm vs µm or cm) and writing units after magnification as top mark-losers."
     },
     {
       "id": "bio_0610_2.2_trap_magnification_scalebar_units",
@@ -1452,7 +1452,7 @@
       "type": "flashcard",
       "prompt": "How do you calculate magnification from a micrograph scale bar?",
       "answer": "Measure the scale bar length with a ruler, convert to the same unit as the stated value, then divide: M = measured bar length / stated bar length.",
-      "why": "2022–2024 mark schemes reports flag unit mismatches (mm vs µm or cm) and writing units after magnification as top mark-losers."
+      "why": "2022–2024 mark schemes flag unit mismatches (mm vs µm or cm) and writing units after magnification as top mark-losers."
     },
     {
       "id": "bio_0610_2.2_trap_magnification_scalebar_units_p2",

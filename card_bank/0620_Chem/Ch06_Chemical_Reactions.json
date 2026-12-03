@@ -1754,7 +1754,7 @@
       "type": "flashcard",
       "prompt": "Excess CaCO₃ reacts with 50 cm³ of 1.0 mol/dm³ HCl (Curve X). How does the CO₂ vs time curve change if you use 50 cm³ of 2.0 mol/dm³ HCl?",
       "answer": "Steeper initial gradient (faster rate) AND DOUBLE the final plateau volume (2× moles of limiting HCl).",
-      "why": "The exam & 4 constantly pitfall students who keep the same plateau when changing the LIMITING reactant's concentration."
+      "why": ""
     },
     {
       "id": "chem_0620_6.2_trap_rate_graph_excess_limiting",
@@ -1965,6 +1965,54 @@
       ],
       "answer": 0,
       "why": "NO loses oxygen (N goes +2 → 0, reduced) while CO gains oxygen (C goes +2 → +4, oxidised)."
+    },
+    {
+      "id": "chem_0620_6.4_oxnum_h_and_o",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "What are the standard oxidation numbers of hydrogen and oxygen in most compounds?",
+      "answer": "Hydrogen is +1 (except in metal hydrides where it is −1); oxygen is −2 (except in peroxides where it is −1).",
+      "why": "2(+1) + S + 4(−2) = 0 → S = +6."
+    },
+    {
+      "id": "chem_0620_6.4_oxnum_h_and_o",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "multiple-choice",
+      "prompt": "What is the oxidation number of sulfur in H₂SO₄ (given H = +1, O = −2)?",
+      "options": [
+        "+6",
+        "+4",
+        "−2",
+        "+2"
+      ],
+      "answer": 0,
+      "why": "2(+1) + S + 4(−2) = 0 → S = +6."
+    },
+    {
+      "id": "chem_0620_6.4_displacement_redox",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), which species is oxidised and which is reduced?",
+      "answer": "Zn is oxidised (loses 2 electrons: 0 → +2); Cu²⁺ is reduced (gains 2 electrons: +2 → 0).",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_6.4_displacement_redox",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "multiple-choice",
+      "prompt": "In Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s), what happens to the Cu²⁺ ions?",
+      "options": [
+        "They gain electrons and are reduced.",
+        "They lose electrons and are oxidised.",
+        "They gain electrons and are oxidised.",
+        "Their oxidation number stays unchanged."
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

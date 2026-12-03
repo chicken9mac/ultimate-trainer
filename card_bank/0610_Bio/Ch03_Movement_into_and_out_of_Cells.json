@@ -1222,7 +1222,7 @@
       "type": "flashcard",
       "prompt": "State the formula for percentage change in mass In a osmosis practical.",
       "answer": "Percentage change = ((final mass − initial mass) / initial mass) × 100. Always keep the + or − sign.",
-      "why": "Mark schemes reports flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting",
@@ -1268,7 +1268,7 @@
       "type": "flashcard",
       "prompt": "Why is percentage change in mass calculated instead of raw mass change in osmosis experiments?",
       "answer": "To allow a fair comparison because the potato cylinders start with slightly different initial masses.",
-      "why": "Mark schemes reports flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting_p2",
@@ -1314,7 +1314,7 @@
       "type": "flashcard",
       "prompt": "Why are potato cylinders blotted dry with a paper towel before weighing?",
       "answer": "To remove excess surface liquid so only the mass of the potato tissue (not clinging solution) is measured.",
-      "why": "Mark schemes reports flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting_p3",

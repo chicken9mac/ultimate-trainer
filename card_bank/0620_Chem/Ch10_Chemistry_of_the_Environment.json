@@ -137,7 +137,7 @@
     "type": "flashcard",
     "prompt": "Describe the three stages in the treatment of the domestic water supply (CIE 2026–2028).",
     "answer": "1) Sedimentation and filtration — removes insoluble solid particles.\n2) Use of carbon (activated charcoal) — removes unpleasant tastes and odours.\n3) Chlorination — kills harmful microbes.",
-    "why": "Avoid confusing the activated carbon stage (removes tastes and odours), explicitly listed in 2026–2028 10.1."
+    "why": "Note the distinction between the activated carbon stage (removes tastes and odours), explicitly listed in 2026–2028 10.1."
   },
   {
     "id": "chem_0620_10.1_domestic_water_treatment",
@@ -189,7 +189,7 @@
     "type": "flashcard",
     "prompt": "Why should a farmer NOT add calcium hydroxide (slaked lime) to soil at the same time as an ammonium fertiliser?",
     "answer": "Calcium hydroxide is a base that reacts with ammonium salts to displace ammonia gas (NH₃), which escapes into the air.\nThis reduces the nitrogen content left in the soil for crops.",
-    "why": "Frequent the exam cross-topic pitfall linking acids/bases (NH₄⁺ + OH⁻ → NH₃ + H₂O) with 10.2 fertilisers."
+    "why": "2 fertilisers."
   },
   {
     "id": "chem_0620_10.2_ammonium_salts_lime_trap",
@@ -319,7 +319,7 @@
     "type": "flashcard",
     "prompt": "How are oxides of nitrogen (NOₓ) formed in car engines, and what are their adverse effects?",
     "answer": "Source: Very high temperatures inside car engines cause nitrogen (N₂) and oxygen (O₂) from the air to react together.\nAdverse effects: Acid rain, photochemical smog, and respiratory problems.",
-    "why": "Major past-paper pitfall: NOₓ comes from atmospheric N₂ + O₂ reacting at high temperature, NOT from nitrogen impurities in petrol."
+    "why": "NOₓ comes from atmospheric N₂ + O₂ reacting at high temperature, NOT from nitrogen impurities in petrol."
   },
   {
     "id": "chem_0620_10.3_oxides_of_nitrogen_source_effects",
@@ -423,7 +423,7 @@
     "type": "flashcard",
     "prompt": "Explain how flue gas desulfurisation reduces acid rain from power stations, including the chemical used and reaction type.",
     "answer": "Waste acidic sulfur dioxide (SO₂) gas in chimneys is reacted with basic calcium oxide (CaO) or calcium carbonate (CaCO₃) in a neutralisation reaction to form harmless solid calcium sulfite/sulfate.\nUsing low-sulfur fuels also reduces SO₂ emissions.",
-    "why": "Avoid confusing that SO₂ is an acidic oxide neutralised by basic CaO or CaCO₃."
+    "why": "Note the distinction between that SO₂ is an acidic oxide neutralised by basic CaO or CaCO₃."
   },
   {
     "id": "chem_0620_10.3_flue_gas_desulfurisation",
@@ -527,7 +527,7 @@
     "type": "flashcard",
     "prompt": "Write the balanced symbol equation for photosynthesis and state whether it is endothermic or exothermic.",
     "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\nIt is an endothermic reaction (absorbs light energy from the surroundings).",
-    "why": "Avoid confusing the '6' in front of O₂ or write C₆H₁₂O₆ wrongly; remember 6-6-1-6."
+    "why": "Note the distinction between the '6' in front of O₂ or write C₆H₁₂O₆ wrongly; remember 6-6-1-6."
   },
   {
     "id": "chem_0620_10.3_photosynthesis_symbol_equation",

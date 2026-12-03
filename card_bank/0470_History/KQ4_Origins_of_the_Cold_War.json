@@ -633,7 +633,7 @@
     "type": "flashcard",
     "prompt": "Despite rising tensions, what four concrete points WERE agreed at the Potsdam Conference (July–August 1945)?",
     "answer": "(1) Confirmed four occupation zones for Germany and Berlin; (2) demilitarisation, denazification, democratisation, and war-crimes trials (Nuremberg); (3) each power took reparations from its own zone (plus USSR got 25% of Western industrial equipment in exchange for food); (4) confirmed Poland's Oder-Neisse western border and ethnic German transfers.",
-    "why": "Huge 4-mark pitfall: candidates memorise Potsdam *disagreements* and freeze when asked 'What was agreed at Potsdam?'"
+    "why": "Candidates memorise Potsdam *disagreements* and freeze when asked 'What was agreed at Potsdam?'"
   },
   {
     "id": "hist_0470_kq4_potsdam_actual_agreements",
@@ -711,7 +711,7 @@
     "type": "flashcard",
     "prompt": "Why was Turkey included alongside Greece in the March 1947 Truman Doctrine ($400 million aid package)?",
     "answer": "Stalin was pressuring Turkey for joint Soviet control of the strategic Dardanelles Straits (linking the Black Sea to the Mediterranean) and eastern Turkish territory. When bankrupt Britain announced in Feb 1947 it could no longer defend Greece or Turkey, Truman stepped in to block Soviet access to the Mediterranean.",
-    "why": "4-mark/6-mark pitfall: students know the Greek Civil War but forget *why* Turkey received Truman Doctrine aid."
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_turkey_dardanelles_truman_doctrine",
@@ -831,6 +831,6 @@
       "It excluded the United Nations from any role in atomic energy"
     ],
     "answer": 2,
-    "why": "Stalin demanded the USA destroy its bombs first; the Baruch Plan's inspection rules and lack of veto looked like a pitfall to preserve US nuclear supremacy."
+    "why": "Stalin demanded the USA destroy its bombs first; the Baruch Plan's inspection rules and lack of veto looked like a detail to preserve US nuclear supremacy."
   }
 ]

@@ -33,7 +33,7 @@
     "type": "flashcard",
     "prompt": "What causes the periodic cycle of the seasons on Earth?",
     "answer": "Earth orbits the Sun once in approximately 365 days while its rotational axis remains tilted at 23.5°.\nWhen a hemisphere tilts towards the Sun, it receives more concentrated sunlight at a higher angle and longer daylight hours (summer); when tilted away, it experiences winter.",
-    "why": "Classic misconception pitfall: seasons are caused by Earth's AXIAL TILT, NOT by Earth being closer to the Sun!"
+    "why": "Seasons are caused by Earth's AXIAL TILT, NOT by Earth being closer to the Sun!"
   },
   {
     "id": "phys_0625_6.1_earth_orbit_seasons",
@@ -527,7 +527,7 @@
     "type": "flashcard",
     "prompt": "How do astronomers determine (a) the recessional speed v and (b) the distance d of a far-away galaxy?",
     "answer": "(a) Speed v: determined from the change in wavelength (redshift) of the galaxy's starlight.\n(b) Distance d: determined using the observed brightness of a supernova in that galaxy.",
-    "why": "Exact CIE 6.2.3 Supplement objective—Avoid confusing 'brightness of a supernova' for distance d."
+    "why": "Exact CIE 6.2.3 Supplement objective—Note the distinction between 'brightness of a supernova' for distance d."
   },
   {
     "id": "phys_0625_6.2_measuring_galaxy_speed_and_distance",
@@ -563,10 +563,10 @@
     "type": "multiple-choice",
     "prompt": "Which equation and accepted value for the Hubble constant H₀ are specified in the CIE 0625 syllabus?",
     "options": [
-      "H₀ = d / v ; 2.2 × 10⁻¹⁸ s",
-      "H₀ = v / d ; 2.2 × 10⁻¹⁸ s⁻¹",
-      "H₀ = v × d ; 9.5 × 10¹⁵ s⁻¹",
-      "H₀ = v / d ; 3.0 × 10⁸ s⁻¹"
+      "H₀ = d / v; 2.2 × 10⁻¹⁸ s",
+      "H₀ = v / d; 2.2 × 10⁻¹⁸ s⁻¹",
+      "H₀ = v × d; 9.5 × 10¹⁵ s⁻¹",
+      "H₀ = v / d; 3.0 × 10⁸ s⁻¹"
     ],
     "answer": 1,
     "why": "H₀ = v / d with SI unit s⁻¹, and the CIE accepted value is 2.2 × 10⁻¹⁸ s⁻¹."
@@ -605,7 +605,7 @@
     "type": "flashcard",
     "prompt": "When calculating a galaxy's recessional speed v = H₀ d given distance d in light-years, what critical unit conversion must you do first?",
     "answer": "Convert distance d from light-years into metres by multiplying by 9.5 × 10¹⁵ m/ly before multiplying by H₀ (2.2 × 10⁻¹⁸ s⁻¹).\nThen v = H₀ × d gives the speed directly in m/s.",
-    "why": "The exam #1 calculation pitfall: forgetting to convert light-years to metres makes the answer off by a factor of 10¹⁶!"
+    "why": "The exam #1 calculation detail: forgetting to convert light-years to metres makes the answer off by a factor of 10¹⁶!"
   },
   {
     "id": "phys_0625_6.2_hubble_law_unit_conversion",

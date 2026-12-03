@@ -28,54 +28,59 @@ POST_FINALS_CHAPTERS = {
 
 def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
     if (subj_code, ch_num) in POST_FINALS_CHAPTERS:
-        return 14 + (ch_num % 7)  # Scheduled naturally starting Dec 15+ (or 1-tap Add Today anytime!)
+        return 14 + (ch_num % 7)  # Post-finals chapters stay tucked under Menu -> Topics until Dec 15+ or 1-tap Add!
     s = str(subtopic)
     if subj_code == "0620":
+        # Weekend mastery targets (Ch 1, 3, 4, 5, 6.4, 7, 11, 12.5) all live by Fri/Sat (Days 0-4)!
         if ch_num == 11: return 0
-        if ch_num in (4, 6): return 1
+        if ch_num == 4: return 1
+        if ch_num == 6: return 1 if s.startswith("6.4") else 2
         if ch_num == 7: return 2 if s.startswith(("7.1", "7.2")) else 3
         if ch_num == 12:
-            if s.startswith("12.5"): return 4 if idx_in_group < total_in_group / 2 else 5
+            if s.startswith("12.5"): return 3
             if s.startswith(("12.3", "12.4")): return 6
             return 7
-        if ch_num in (1, 2): return 8
+        if ch_num == 5: return 3  # Chemical Energetics ready this weekend!
+        if ch_num == 1: return 3  # States of Matter ready this weekend!
+        if ch_num == 3: return 4  # Stoichiometry ready Saturday!
+        if ch_num == 2: return 8
         if ch_num == 8: return 9
-        if ch_num == 3: return 10
-        if ch_num == 5: return 11
         if ch_num == 9: return 12
         return 13
     if subj_code == "0610":
+        # Exact weekend Bio plan: Ch 16 review + Friday (Day 3) Ch 1-2 & Ch 17 basics + Saturday (Day 4) Ch 3-6 & Ch 17.3-17.4!
         if ch_num == 16: return 0
-        if ch_num in (1, 2): return 1
-        if ch_num in (3, 4): return 2
-        if ch_num in (5, 6): return 4
-        if ch_num in (7, 8): return 5
-        if ch_num in (9, 10): return 7
-        if ch_num in (11, 12, 13): return 9
+        if ch_num in (1, 2): return 3
+        if ch_num == 17: return 3 if s.startswith(("17.1", "17.2")) else 4
+        if ch_num in (3, 4, 5, 6): return 4
+        if ch_num in (7, 8): return 6
+        if ch_num in (9, 10): return 8
+        if ch_num in (11, 12, 13): return 10
         if ch_num in (14, 15): return 12
-        if ch_num in (17, 18): return 13
+        if ch_num == 18: return 13
         return 14
     if subj_code == "0625":
+        # Phys Ch 1, 3, 4 active for weekend mastery!
         if ch_num == 4: return 0
         if ch_num == 1: return 3
-        if ch_num == 2: return 3 if s.startswith("2.1") else 6
-        if ch_num == 3: return 10
+        if ch_num == 3: return 4
+        if ch_num == 2: return 6
         return 14
     if subj_code == "0478":
         if ch_num in (1, 7, 8): return 1
         if ch_num in (2, 3): return 8
         if ch_num in (4, 9, 10): return 11
         return 14
-    if subj_code == "0580":  # Math 0580: paced cleanly across Days 0..13 (priority Completing the Square + Circle Theorems early!)
+    if subj_code == "0580":
         if ch_num == 2: return 0 if idx_in_group < total_in_group / 2 else 4
         if ch_num == 3: return 1 if idx_in_group < total_in_group / 2 else 5
         if ch_num == 1: return 2 if idx_in_group < total_in_group / 2 else 7
         if ch_num == 4: return 6 if idx_in_group < total_in_group / 2 else 10
         return 9 if idx_in_group < total_in_group / 2 else 12
-    if subj_code == "0508":  # Arabic 0544 Reading: low daily cap (2 new words/day) so look-alike roots never interfere!
-        return idx_in_group // 2
-    if subj_code == "0500":  # English 0500/AP/SAT: occasional high-utility drop (1 new word every 3 days!)
-        return idx_in_group * 3
+    if subj_code == "0508":  # Arabic 0544 Reading: ultra-light 1 new word/day!
+        return idx_in_group
+    if subj_code == "0500":  # English 0500/AP/SAT: 2–3 new words per week!
+        return idx_in_group * 2 + (idx_in_group // 3)
     if subj_code == "0470":  # History KQ1-KQ6 ONLY
         if s == "KQ1": return 0
         if s == "KQ2": return 1

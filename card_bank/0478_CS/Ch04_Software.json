@@ -806,7 +806,7 @@
       "prompt": "How does an interpreter respond when it encounters a syntax error?",
       "options": [
         "It finishes translating the whole program and outputs a full error list.",
-        "It automatically rewrites the line and builds an .exe file.",
+        "It automatically rewrites the line and builds an.exe file.",
         "It stops immediately on that line and reports the error.",
         "It skips the line and continues executing the rest of the file."
       ],

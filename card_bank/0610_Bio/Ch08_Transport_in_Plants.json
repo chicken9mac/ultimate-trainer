@@ -1085,7 +1085,7 @@
       "type": "flashcard",
       "prompt": "What does a potometer ACTUALLY measure, and why does this slightly exceed transpiration?",
       "answer": "A potometer measures the rate of WATER UPTAKE — slightly greater than transpiration because ~1–2% of absorbed water is used in photosynthesis and cell turgor.",
-      "why": "The exam and the exam repeatedly test the distinction between water uptake and transpiration, plus airtight potometer setup."
+      "why": "Questions repeatedly test the distinction between water uptake and transpiration, plus airtight potometer setup."
     },
     {
       "id": "bio_0610_8.3_trap_potometer_water_uptake_underwater",
@@ -1131,7 +1131,7 @@
       "type": "flashcard",
       "prompt": "When setting up a potometer, why cut the shoot underwater and seal joints with petroleum jelly?",
       "answer": "To prevent air bubbles from entering the xylem vessels (which would break the continuous water column) and keep the apparatus airtight.",
-      "why": "The exam and the exam repeatedly test the distinction between water uptake and transpiration, plus airtight potometer setup."
+      "why": "Questions repeatedly test the distinction between water uptake and transpiration, plus airtight potometer setup."
     },
     {
       "id": "bio_0610_8.3_trap_potometer_water_uptake_underwater_p2",

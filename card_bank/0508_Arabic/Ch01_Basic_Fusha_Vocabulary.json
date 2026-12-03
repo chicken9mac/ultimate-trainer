@@ -1,247 +1,7 @@
 {
-  "subject": "0544 Arabic (Foreign Language)",
-  "chapter": "Core Paper 2 Reading Vocabulary",
+  "subject": "0544 Arabic (Paper 2 Core)",
+  "chapter": "High-Frequency Paper 2 Vocabulary",
   "cards": [
-    {
-      "id": "ar_0544_mata",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مَتَى؟</span> mean?",
-      "answer": "<b>When?</b><br><span class=\"ar\">مَتَى يَبْدَأُ الفِيلْمُ؟</span><br><i>When does the film start?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mata",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مَتَى؟</span> mean?",
-      "options": [
-        "When?",
-        "Where?",
-        "Why?",
-        "How much?"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">مَتَى يَبْدَأُ الفِيلْمُ؟</span> — When does the film start?"
-    },
-    {
-      "id": "ar_0544_ayna",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">أَيْنَ؟</span> mean?",
-      "answer": "<b>Where?</b><br><span class=\"ar\">أَيْنَ تَسْكُنُ؟</span><br><i>Where do you live?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_ayna",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">أَيْنَ؟</span> mean?",
-      "options": [
-        "When?",
-        "Who?",
-        "How?",
-        "Where?"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">أَيْنَ تَسْكُنُ؟</span> — Where do you live?"
-    },
-    {
-      "id": "ar_0544_limadha",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">لِمَاذَا؟</span> mean?",
-      "answer": "<b>Why?</b><br><span class=\"ar\">لِمَاذَا تَأَخَّرْتَ؟</span><br><i>Why were you late?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_limadha",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">لِمَاذَا؟</span> mean?",
-      "options": [
-        "When?",
-        "What?",
-        "Why?",
-        "Where?"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">لِمَاذَا تَأَخَّرْتَ؟</span> — Why were you late?"
-    },
-    {
-      "id": "ar_0544_kayfa",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">كَيْفَ؟</span> mean?",
-      "answer": "<b>How?</b><br><span class=\"ar\">كَيْفَ تَذْهَبُ إِلَى المَدْرَسَةِ؟</span><br><i>How do you go to school?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_kayfa",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">كَيْفَ؟</span> mean?",
-      "options": [
-        "Who?",
-        "How?",
-        "Why?",
-        "When?"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">كَيْفَ تَذْهَبُ إِلَى المَدْرَسَةِ؟</span> — How do you go to school?"
-    },
-    {
-      "id": "ar_0544_kam",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">كَمْ؟</span> mean?",
-      "answer": "<b>How many? / How much?</b><br><span class=\"ar\">كَمْ سِعْرُ التَّذْكِرَةِ؟</span><br><i>How much is the ticket?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_kam",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">كَمْ؟</span> mean?",
-      "options": [
-        "How many? / How much?",
-        "Where?",
-        "Why?",
-        "Which?"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">كَمْ سِعْرُ التَّذْكِرَةِ؟</span> — How much is the ticket?"
-    },
-    {
-      "id": "ar_0544_man",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مَنْ؟</span> mean?",
-      "answer": "<b>Who?</b><br><span class=\"ar\">مَنْ كَتَبَ الرِّسَالَةَ؟</span><br><i>Who wrote the letter?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_man",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مَنْ؟</span> mean?",
-      "options": [
-        "What?",
-        "Where?",
-        "When?",
-        "Who?"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">مَنْ كَتَبَ الرِّسَالَةَ؟</span> — Who wrote the letter?"
-    },
-    {
-      "id": "ar_0544_madha",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مَاذَا؟</span> mean?",
-      "answer": "<b>What?</b><br><span class=\"ar\">مَاذَا تَفْعَلُ فِي العُطْلَةِ؟</span><br><i>What do you do in the holiday?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_madha",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مَاذَا؟</span> mean?",
-      "options": [
-        "Where?",
-        "How?",
-        "What?",
-        "Who?"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">مَاذَا تَفْعَلُ فِي العُطْلَةِ؟</span> — What do you do in the holiday?"
-    },
-    {
-      "id": "ar_0544_hal",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">هَلْ...؟</span> mean?",
-      "answer": "<b>Is / Do / Does...? (yes/no question)</b><br><span class=\"ar\">هَلْ تُحِبُّ الرِّيَاضَةَ؟</span><br><i>Do you like sports?</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_hal",
-      "subject": "0508",
-      "subtopic": "Question Words",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">هَلْ...؟</span> mean?",
-      "options": [
-        "How many...?",
-        "Is / Do / Does...? (yes/no question)",
-        "Why...?",
-        "Where...?"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">هَلْ تُحِبُّ الرِّيَاضَةَ؟</span> — Do you like sports?"
-    },
-    {
-      "id": "ar_0544_lianna",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">لِأَنَّ</span> mean?",
-      "answer": "<b>Because</b><br><span class=\"ar\">بَقِيتُ فِي البَيْتِ لِأَنَّ الجَوَّ مُمْطِرٌ.</span><br><i>I stayed home because the weather was rainy.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_lianna",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">لِأَنَّ</span> mean?",
-      "options": [
-        "Because",
-        "Although",
-        "Therefore",
-        "Before"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">بَقِيتُ فِي البَيْتِ لِأَنَّ الجَوَّ مُمْطِرٌ.</span> — I stayed home because the weather was rainy."
-    },
-    {
-      "id": "ar_0544_lakin",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">لٰكِنْ</span> mean?",
-      "answer": "<b>But / however</b><br><span class=\"ar\">الفُنْدُقُ جَمِيلٌ لٰكِنَّهُ غَالٍ.</span><br><i>The hotel is nice, but it is expensive.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_lakin",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">لٰكِنْ</span> mean?",
-      "options": [
-        "Because",
-        "Also",
-        "Therefore",
-        "But / however"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">الفُنْدُقُ جَمِيلٌ لٰكِنَّهُ غَالٍ.</span> — The hotel is nice, but it is expensive."
-    },
     {
       "id": "ar_0544_lidhalika",
       "subject": "0508",
@@ -258,13 +18,37 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">لِذٰلِكَ</span> mean?",
       "options": [
-        "However",
-        "Before",
         "Therefore / so",
-        "Despite"
+        "Despite",
+        "However",
+        "Instead"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "<span class=\"ar\">الطَّرِيقُ مُزْدَحِمٌ لِذٰلِكَ تَأَخَّرْتُ.</span> — The road is crowded, so I was late."
+    },
+    {
+      "id": "ar_0544_raghma",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">عَلَى الرَّغْمِ مِنْ / رَغْمَ</span> mean?",
+      "answer": "<b>Despite / although</b><br><span class=\"ar\">خَرَجْنَا رَغْمَ البَرْدِ.</span><br><i>We went out despite the cold.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_raghma",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">عَلَى الرَّغْمِ مِنْ / رَغْمَ</span> mean?",
+      "options": [
+        "Because of",
+        "Therefore",
+        "Until",
+        "Despite / although"
+      ],
+      "answer": 3,
+      "why": "<span class=\"ar\">خَرَجْنَا رَغْمَ البَرْدِ.</span> — We went out despite the cold."
     },
     {
       "id": "ar_0544_bisababi",
@@ -282,181 +66,13 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">بِسَبَبِ</span> mean?",
       "options": [
-        "After",
+        "Instead of",
+        "Despite",
         "Because of / due to",
-        "In addition to",
-        "Instead of"
+        "In addition to"
       ],
-      "answer": 1,
+      "answer": 2,
       "why": "<span class=\"ar\">أُلْغِيَتِ الرِّحْلَةُ بِسَبَبِ العَاصِفَةِ.</span> — The trip was cancelled because of the storm."
-    },
-    {
-      "id": "ar_0544_raghma",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">رَغْمَ / عَلَى الرَّغْمِ مِنْ</span> mean?",
-      "answer": "<b>Despite / although</b><br><span class=\"ar\">خَرَجْنَا رَغْمَ البَرْدِ.</span><br><i>We went out despite the cold.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_raghma",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">رَغْمَ / عَلَى الرَّغْمِ مِنْ</span> mean?",
-      "options": [
-        "Despite / although",
-        "Because of",
-        "Therefore",
-        "Until"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">خَرَجْنَا رَغْمَ البَرْدِ.</span> — We went out despite the cold."
-    },
-    {
-      "id": "ar_0544_aydan",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">أَيْضًا</span> mean?",
-      "answer": "<b>Also / too</b><br><span class=\"ar\">أُحِبُّ السِّبَاحَةَ وَأُحِبُّ الجَرْيَ أَيْضًا.</span><br><i>I like swimming and I like running too.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_aydan",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">أَيْضًا</span> mean?",
-      "options": [
-        "Only",
-        "Never",
-        "Instead",
-        "Also / too"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">أُحِبُّ السِّبَاحَةَ وَأُحِبُّ الجَرْيَ أَيْضًا.</span> — I like swimming and I like running too."
-    },
-    {
-      "id": "ar_0544_thumma",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">ثُمَّ</span> mean?",
-      "answer": "<b>Then / next</b><br><span class=\"ar\">تَنَاوَلْتُ الفَطُورَ ثُمَّ ذَهَبْتُ لِلْمَدْرَسَةِ.</span><br><i>I ate breakfast then went to school.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_thumma",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">ثُمَّ</span> mean?",
-      "options": [
-        "Because",
-        "Although",
-        "Then / next",
-        "Before"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">تَنَاوَلْتُ الفَطُورَ ثُمَّ ذَهَبْتُ لِلْمَدْرَسَةِ.</span> — I ate breakfast then went to school."
-    },
-    {
-      "id": "ar_0544_indama",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">عِنْدَمَا</span> mean?",
-      "answer": "<b>When (at the time that)</b><br><span class=\"ar\">أَفْرَحُ عِنْدَمَا أَزُورُ جَدِّي.</span><br><i>I am happy when I visit my grandfather.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_indama",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">عِنْدَمَا</span> mean?",
-      "options": [
-        "Instead of",
-        "When (at the time that)",
-        "Until",
-        "Without"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">أَفْرَحُ عِنْدَمَا أَزُورُ جَدِّي.</span> — I am happy when I visit my grandfather."
-    },
-    {
-      "id": "ar_0544_baynama",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">بَيْنَمَا</span> mean?",
-      "answer": "<b>While / whereas</b><br><span class=\"ar\">أَقْرَأُ كِتَابًا بَيْنَمَا تَطْبُخُ أُمِّي.</span><br><i>I read a book while my mum cooks.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_baynama",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">بَيْنَمَا</span> mean?",
-      "options": [
-        "While / whereas",
-        "Because",
-        "Therefore",
-        "Only"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">أَقْرَأُ كِتَابًا بَيْنَمَا تَطْبُخُ أُمِّي.</span> — I read a book while my mum cooks."
-    },
-    {
-      "id": "ar_0544_min_ajli",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مِنْ أَجْلِ</span> mean?",
-      "answer": "<b>In order to / for</b><br><span class=\"ar\">أَدْرُسُ مِنْ أَجْلِ النَّجَاحِ.</span><br><i>I study in order to succeed.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_min_ajli",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مِنْ أَجْلِ</span> mean?",
-      "options": [
-        "Because of",
-        "Without",
-        "Against",
-        "In order to / for"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">أَدْرُسُ مِنْ أَجْلِ النَّجَاحِ.</span> — I study in order to succeed."
-    },
-    {
-      "id": "ar_0544_hatta",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">حَتَّى</span> mean?",
-      "answer": "<b>Until / even</b><br><span class=\"ar\">اِنْتَظَرْتُ حَتَّى السَّاعَةِ السَّادِسَةِ.</span><br><i>I waited until six o'clock.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_hatta",
-      "subject": "0508",
-      "subtopic": "Connectors",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">حَتَّى</span> mean?",
-      "options": [
-        "Before",
-        "Instead of",
-        "Until / even",
-        "Since"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">اِنْتَظَرْتُ حَتَّى السَّاعَةِ السَّادِسَةِ.</span> — I waited until six o'clock."
     },
     {
       "id": "ar_0544_bil_idafati_ila",
@@ -483,57 +99,105 @@
       "why": "<span class=\"ar\">بِالإِضَافَةِ إِلَى الرِّيَاضَةِ، أُحِبُّ الرَّسْمَ.</span> — In addition to sport, I like drawing."
     },
     {
-      "id": "ar_0544_qabla",
+      "id": "ar_0544_baynama",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">قَبْلَ</span> mean?",
-      "answer": "<b>Before</b><br><span class=\"ar\">أَغْسِلُ يَدَيَّ قَبْلَ الأَكْلِ.</span><br><i>I wash my hands before eating.</i>",
+      "prompt": "What does <span class=\"ar\">بَيْنَمَا</span> mean?",
+      "answer": "<b>While / whereas</b><br><span class=\"ar\">أَقْرَأُ كِتَابًا بَيْنَمَا تَطْبُخُ أُمِّي.</span><br><i>I read a book while my mum cooks.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_qabla",
+      "id": "ar_0544_baynama",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">قَبْلَ</span> mean?",
+      "prompt": "What does <span class=\"ar\">بَيْنَمَا</span> mean?",
       "options": [
-        "Before",
-        "After",
-        "During",
-        "Between"
+        "While / whereas",
+        "Because",
+        "Therefore",
+        "Until"
       ],
       "answer": 0,
-      "why": "<span class=\"ar\">أَغْسِلُ يَدَيَّ قَبْلَ الأَكْلِ.</span> — I wash my hands before eating."
+      "why": "<span class=\"ar\">أَقْرَأُ كِتَابًا بَيْنَمَا تَطْبُخُ أُمِّي.</span> — I read a book while my mum cooks."
     },
     {
-      "id": "ar_0544_bada",
+      "id": "ar_0544_min_ajli",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">بَعْدَ</span> mean?",
-      "answer": "<b>After</b><br><span class=\"ar\">نَلْعَبُ كُرَةَ القَدَمِ بَعْدَ المَدْرَسَةِ.</span><br><i>We play football after school.</i>",
+      "prompt": "What does <span class=\"ar\">مِنْ أَجْلِ</span> mean?",
+      "answer": "<b>In order to / for the sake of</b><br><span class=\"ar\">أَدْرُسُ مِنْ أَجْلِ النَّجَاحِ.</span><br><i>I study in order to succeed.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_bada",
+      "id": "ar_0544_min_ajli",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">بَعْدَ</span> mean?",
+      "prompt": "What does <span class=\"ar\">مِنْ أَجْلِ</span> mean?",
       "options": [
-        "Before",
+        "Because of",
         "Without",
-        "Near",
-        "After"
+        "Against",
+        "In order to / for the sake of"
       ],
       "answer": 3,
-      "why": "<span class=\"ar\">نَلْعَبُ كُرَةَ القَدَمِ بَعْدَ المَدْرَسَةِ.</span> — We play football after school."
+      "why": "<span class=\"ar\">أَدْرُسُ مِنْ أَجْلِ النَّجَاحِ.</span> — I study in order to succeed."
+    },
+    {
+      "id": "ar_0544_min_nahiya",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">مِنْ نَاحِيَةٍ أُخْرَى</span> mean?",
+      "answer": "<b>On the other hand</b><br><span class=\"ar\">السَّفَرُ مُمْتِعٌ، وَمِنْ نَاحِيَةٍ أُخْرَى هُوَ مُكَلِّفٌ.</span><br><i>Travel is fun; on the other hand it is costly.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_min_nahiya",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">مِنْ نَاحِيَةٍ أُخْرَى</span> mean?",
+      "options": [
+        "In general",
+        "Because of",
+        "On the other hand",
+        "For example"
+      ],
+      "answer": 2,
+      "why": "<span class=\"ar\">السَّفَرُ مُمْتِعٌ، وَمِنْ نَاحِيَةٍ أُخْرَى هُوَ مُكَلِّفٌ.</span> — Travel is fun; on the other hand it is costly."
+    },
+    {
+      "id": "ar_0544_bishaklin_aam",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">بِشَكْلٍ عَامٍّ</span> mean?",
+      "answer": "<b>In general / generally</b><br><span class=\"ar\">بِشَكْلٍ عَامٍّ، أُفَضِّلُ العَيْشَ فِي القَرْيَةِ.</span><br><i>In general, I prefer living in the village.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_bishaklin_aam",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">بِشَكْلٍ عَامٍّ</span> mean?",
+      "options": [
+        "Instead",
+        "In general / generally",
+        "Suddenly",
+        "Rarely"
+      ],
+      "answer": 1,
+      "why": "<span class=\"ar\">بِشَكْلٍ عَامٍّ، أُفَضِّلُ العَيْشَ فِي القَرْيَةِ.</span> — In general, I prefer living in the village."
     },
     {
       "id": "ar_0544_khilala",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">خِلَالَ</span> mean?",
       "answer": "<b>During</b><br><span class=\"ar\">سَافَرْنَا خِلَالَ العُطْلَةِ الصَّيْفِيَّةِ.</span><br><i>We travelled during the summer holiday.</i>",
@@ -542,64 +206,88 @@
     {
       "id": "ar_0544_khilala",
       "subject": "0508",
-      "subtopic": "Time & Place",
+      "subtopic": "Connectors",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">خِلَالَ</span> mean?",
       "options": [
-        "Without",
-        "Outside",
         "During",
-        "Before"
+        "Without",
+        "Instead of",
+        "Outside"
       ],
-      "answer": 2,
+      "answer": 0,
       "why": "<span class=\"ar\">سَافَرْنَا خِلَالَ العُطْلَةِ الصَّيْفِيَّةِ.</span> — We travelled during the summer holiday."
     },
     {
-      "id": "ar_0544_faqat",
+      "id": "ar_0544_hatta",
       "subject": "0508",
-      "subtopic": "Quantifiers",
+      "subtopic": "Connectors",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">فَقَطْ</span> mean?",
-      "answer": "<b>Only</b><br><span class=\"ar\">المَتْحَفُ مَفْتُوحٌ يَوْمَ السَّبْتِ فَقَطْ.</span><br><i>The museum is open on Saturday only.</i>",
+      "prompt": "What does <span class=\"ar\">حَتَّى</span> mean?",
+      "answer": "<b>Until / even</b><br><span class=\"ar\">اِنْتَظَرْتُ حَتَّى السَّاعَةِ السَّادِسَةِ.</span><br><i>I waited until six o'clock.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_faqat",
+      "id": "ar_0544_hatta",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">حَتَّى</span> mean?",
+      "options": [
+        "Since",
+        "Instead of",
+        "Without",
+        "Until / even"
+      ],
+      "answer": 3,
+      "why": "<span class=\"ar\">اِنْتَظَرْتُ حَتَّى السَّاعَةِ السَّادِسَةِ.</span> — I waited until six o'clock."
+    },
+    {
+      "id": "ar_0544_badalan_min",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">بَدَلًا مِنْ</span> mean?",
+      "answer": "<b>Instead of</b><br><span class=\"ar\">ذَهَبْتُ بِالقِطَارِ بَدَلًا مِنَ السَّيَّارَةِ.</span><br><i>I went by train instead of by car.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_badalan_min",
+      "subject": "0508",
+      "subtopic": "Connectors",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">بَدَلًا مِنْ</span> mean?",
+      "options": [
+        "In addition to",
+        "During",
+        "Instead of",
+        "Because of"
+      ],
+      "answer": 2,
+      "why": "<span class=\"ar\">ذَهَبْتُ بِالقِطَارِ بَدَلًا مِنَ السَّيَّارَةِ.</span> — I went by train instead of by car."
+    },
+    {
+      "id": "ar_0544_taqriban",
+      "subject": "0508",
+      "subtopic": "Quantifiers",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">تَقْرِيبًا</span> mean?",
+      "answer": "<b>Approximately / about</b><br><span class=\"ar\">المَدْرَسَةُ تَبْعُدُ عَشْرَ دَقَائِقَ تَقْرِيبًا.</span><br><i>School is about ten minutes away.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_taqriban",
       "subject": "0508",
       "subtopic": "Quantifiers",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">فَقَطْ</span> mean?",
+      "prompt": "What does <span class=\"ar\">تَقْرِيبًا</span> mean?",
       "options": [
-        "Also",
-        "Only",
-        "Always",
-        "Almost"
+        "Rarely",
+        "Approximately / about",
+        "Exactly",
+        "Never"
       ],
       "answer": 1,
-      "why": "<span class=\"ar\">المَتْحَفُ مَفْتُوحٌ يَوْمَ السَّبْتِ فَقَطْ.</span> — The museum is open on Saturday only."
-    },
-    {
-      "id": "ar_0544_taqriban",
-      "subject": "0508",
-      "subtopic": "Quantifiers",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">تَقْرِيبًا</span> mean?",
-      "answer": "<b>Approximately / almost</b><br><span class=\"ar\">المَدْرَسَةُ تَبْعُدُ عَشْرَ دَقَائِقَ تَقْرِيبًا.</span><br><i>School is about ten minutes away.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_taqriban",
-      "subject": "0508",
-      "subtopic": "Quantifiers",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">تَقْرِيبًا</span> mean?",
-      "options": [
-        "Approximately / almost",
-        "Exactly",
-        "Never",
-        "Only"
-      ],
-      "answer": 0,
       "why": "<span class=\"ar\">المَدْرَسَةُ تَبْعُدُ عَشْرَ دَقَائِقَ تَقْرِيبًا.</span> — School is about ten minutes away."
     },
     {
@@ -618,12 +306,12 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">أَكْثَرُ مِنْ</span> mean?",
       "options": [
+        "More than",
         "Less than",
         "Equal to",
-        "Without",
-        "More than"
+        "Instead of"
       ],
-      "answer": 3,
+      "answer": 0,
       "why": "<span class=\"ar\">شَارَكَ أَكْثَرُ مِنْ مِئَةِ طَالِبٍ.</span> — More than 100 students took part."
     },
     {
@@ -642,162 +330,42 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">أَقَلُّ مِنْ</span> mean?",
       "options": [
+        "More than",
         "At least",
-        "Instead of",
-        "Less than",
-        "More than"
+        "Nearly",
+        "Less than"
       ],
-      "answer": 2,
+      "answer": 3,
       "why": "<span class=\"ar\">يَسْتَغْرِقُ الطَّرِيقُ أَقَلَّ مِنْ سَاعَةٍ.</span> — The journey takes less than an hour."
     },
     {
-      "id": "ar_0544_daiman",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">دَائِمًا</span> mean?",
-      "answer": "<b>Always</b><br><span class=\"ar\">أَسْتَيْقِظُ مُبَكِّرًا دَائِمًا.</span><br><i>I always wake up early.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_daiman",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">دَائِمًا</span> mean?",
-      "options": [
-        "Rarely",
-        "Always",
-        "Sometimes",
-        "Never"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">أَسْتَيْقِظُ مُبَكِّرًا دَائِمًا.</span> — I always wake up early."
-    },
-    {
-      "id": "ar_0544_ahyanan",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">أَحْيَانًا</span> mean?",
-      "answer": "<b>Sometimes</b><br><span class=\"ar\">أَذْهَبُ إِلَى المَكْتَبَةِ أَحْيَانًا.</span><br><i>I sometimes go to the library.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_ahyanan",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">أَحْيَانًا</span> mean?",
-      "options": [
-        "Sometimes",
-        "Always",
-        "Never",
-        "Daily"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">أَذْهَبُ إِلَى المَكْتَبَةِ أَحْيَانًا.</span> — I sometimes go to the library."
-    },
-    {
-      "id": "ar_0544_abadan",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">أَبَدًا</span> mean?",
-      "answer": "<b>Never (with negative)</b><br><span class=\"ar\">لَا أَشْرَبُ القَهْوَةَ أَبَدًا.</span><br><i>I never drink coffee.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_abadan",
-      "subject": "0508",
-      "subtopic": "Time & Place",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">أَبَدًا</span> mean?",
-      "options": [
-        "Always",
-        "Often",
-        "Quickly",
-        "Never (with negative)"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">لَا أَشْرَبُ القَهْوَةَ أَبَدًا.</span> — I never drink coffee."
-    },
-    {
       "id": "ar_0544_majjanan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">مَجَّانًا</span> mean?",
-      "answer": "<b>For free / free of charge</b><br><span class=\"ar\">الدُّخُولُ مَجَّانًا لِلْأَطْفَالِ.</span><br><i>Entry is free for children.</i>",
+      "answer": "<b>Free of charge / for free</b><br><span class=\"ar\">الدُّخُولُ مَجَّانًا لِلْأَطْفَالِ.</span><br><i>Entry is free for children.</i>",
       "why": ""
     },
     {
       "id": "ar_0544_majjanan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">مَجَّانًا</span> mean?",
       "options": [
-        "Closed",
         "Required",
-        "For free / free of charge",
+        "Closed",
+        "Free of charge / for free",
         "Expensive"
       ],
       "answer": 2,
       "why": "<span class=\"ar\">الدُّخُولُ مَجَّانًا لِلْأَطْفَالِ.</span> — Entry is free for children."
     },
     {
-      "id": "ar_0544_maftuh",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مَفْتُوحٌ</span> mean?",
-      "answer": "<b>Open</b><br><span class=\"ar\">المَتْجَرُ مَفْتُوحٌ كُلَّ يَوْمٍ.</span><br><i>The shop is open every day.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_maftuh",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مَفْتُوحٌ</span> mean?",
-      "options": [
-        "Forbidden",
-        "Open",
-        "Closed",
-        "Full"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">المَتْجَرُ مَفْتُوحٌ كُلَّ يَوْمٍ.</span> — The shop is open every day."
-    },
-    {
-      "id": "ar_0544_mughlaq",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مُغْلَقٌ</span> mean?",
-      "answer": "<b>Closed</b><br><span class=\"ar\">المَكْتَبَةُ مُغْلَقَةٌ يَوْمَ الأَحَدِ.</span><br><i>The library is closed on Sunday.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mughlaq",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مُغْلَقٌ</span> mean?",
-      "options": [
-        "Closed",
-        "Open",
-        "Free",
-        "Nearby"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">المَكْتَبَةُ مُغْلَقَةٌ يَوْمَ الأَحَدِ.</span> — The library is closed on Sunday."
-    },
-    {
       "id": "ar_0544_mamnu",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">مَمْنُوعٌ</span> mean?",
       "answer": "<b>Forbidden / not allowed</b><br><span class=\"ar\">التَّصْوِيرُ مَمْنُوعٌ هُنَا.</span><br><i>Photography is forbidden here.</i>",
@@ -806,142 +374,94 @@
     {
       "id": "ar_0544_mamnu",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">مَمْنُوعٌ</span> mean?",
       "options": [
+        "Available",
+        "Forbidden / not allowed",
         "Allowed",
-        "Free",
-        "Open",
-        "Forbidden / not allowed"
+        "Free"
       ],
-      "answer": 3,
+      "answer": 1,
       "why": "<span class=\"ar\">التَّصْوِيرُ مَمْنُوعٌ هُنَا.</span> — Photography is forbidden here."
     },
     {
-      "id": "ar_0544_sir",
+      "id": "ar_0544_mawid",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">السِّعْرُ</span> mean?",
-      "answer": "<b>The price</b><br><span class=\"ar\">السِّعْرُ رَخِيصٌ جِدًّا.</span><br><i>The price is very cheap.</i>",
+      "prompt": "What does <span class=\"ar\">المَوْعِدُ</span> mean?",
+      "answer": "<b>Appointment / scheduled time / deadline</b><br><span class=\"ar\">مَوْعِدُ الرِّحْلَةِ السَّاعَةُ الثَّامِنَةُ.</span><br><i>The trip time is eight o'clock.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_sir",
+      "id": "ar_0544_mawid",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">السِّعْرُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">المَوْعِدُ</span> mean?",
       "options": [
+        "Appointment / scheduled time / deadline",
+        "The price",
         "The address",
-        "The age",
-        "The price",
-        "The time"
+        "The reason"
       ],
-      "answer": 2,
-      "why": "<span class=\"ar\">السِّعْرُ رَخِيصٌ جِدًّا.</span> — The price is very cheap."
-    },
-    {
-      "id": "ar_0544_mawid",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">المَوْعِدُ</span> mean?",
-      "answer": "<b>The appointment / date / deadline</b><br><span class=\"ar\">مَوْعِدُ الرِّحْلَةِ السَّاعَةُ الثَّامِنَةُ.</span><br><i>The trip time is eight o'clock.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mawid",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">المَوْعِدُ</span> mean?",
-      "options": [
-        "The weather",
-        "The appointment / date / deadline",
-        "The price",
-        "The street"
-      ],
-      "answer": 1,
+      "answer": 0,
       "why": "<span class=\"ar\">مَوْعِدُ الرِّحْلَةِ السَّاعَةُ الثَّامِنَةُ.</span> — The trip time is eight o'clock."
     },
     {
-      "id": "ar_0544_unwan",
+      "id": "ar_0544_sir",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">العُنْوَانُ</span> mean?",
-      "answer": "<b>The address / title</b><br><span class=\"ar\">اُكْتُبْ عُنْوَانَ بَيْتِكَ.</span><br><i>Write your home address.</i>",
+      "prompt": "What does <span class=\"ar\">السِّعْرُ</span> mean?",
+      "answer": "<b>The price</b><br><span class=\"ar\">السِّعْرُ مُنَاسِبٌ جِدًّا.</span><br><i>The price is very reasonable.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_unwan",
+      "id": "ar_0544_sir",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">العُنْوَانُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">السِّعْرُ</span> mean?",
       "options": [
-        "The address / title",
-        "The ticket",
-        "The price",
-        "The holiday"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">اُكْتُبْ عُنْوَانَ بَيْتِكَ.</span> — Write your home address."
-    },
-    {
-      "id": "ar_0544_makan",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">المَكَانُ</span> mean?",
-      "answer": "<b>The place / location</b><br><span class=\"ar\">هٰذَا مَكَانٌ هَادِئٌ لِلدِّرَاسَةِ.</span><br><i>This is a quiet place to study.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_makan",
-      "subject": "0508",
-      "subtopic": "Notices & Daily",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">المَكَانُ</span> mean?",
-      "options": [
-        "The time",
-        "The food",
-        "The reason",
-        "The place / location"
+        "The deadline",
+        "The address",
+        "The age",
+        "The price"
       ],
       "answer": 3,
-      "why": "<span class=\"ar\">هٰذَا مَكَانٌ هَادِئٌ لِلدِّرَاسَةِ.</span> — This is a quiet place to study."
+      "why": "<span class=\"ar\">السِّعْرُ مُنَاسِبٌ جِدًّا.</span> — The price is very reasonable."
     },
     {
-      "id": "ar_0544_waqt",
+      "id": "ar_0544_unwan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">الوَقْتُ</span> mean?",
-      "answer": "<b>The time</b><br><span class=\"ar\">لَا يُوجَدُ وَقْتٌ كَافٍ.</span><br><i>There is not enough time.</i>",
+      "prompt": "What does <span class=\"ar\">العُنْوَانُ</span> mean?",
+      "answer": "<b>The address / title</b><br><span class=\"ar\">اُكْتُبْ عُنْوَانَ البَرِيدِ الإِلِكْتُرُونِيِّ.</span><br><i>Write the email address.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_waqt",
+      "id": "ar_0544_unwan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">الوَقْتُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">العُنْوَانُ</span> mean?",
       "options": [
         "The price",
-        "The weather",
-        "The time",
-        "The place"
+        "The result",
+        "The address / title",
+        "The ticket"
       ],
       "answer": 2,
-      "why": "<span class=\"ar\">لَا يُوجَدُ وَقْتٌ كَافٍ.</span> — There is not enough time."
+      "why": "<span class=\"ar\">اُكْتُبْ عُنْوَانَ البَرِيدِ الإِلِكْتُرُونِيِّ.</span> — Write the email address."
     },
     {
       "id": "ar_0544_yawmiyan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">يَوْمِيًّا</span> mean?",
       "answer": "<b>Daily / every day</b><br><span class=\"ar\">أَتَدَرَّبُ يَوْمِيًّا لِمُدَّةِ نِصْفِ سَاعَةٍ.</span><br><i>I train daily for half an hour.</i>",
@@ -950,7 +470,7 @@
     {
       "id": "ar_0544_yawmiyan",
       "subject": "0508",
-      "subtopic": "Notices & Daily",
+      "subtopic": "Notices",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">يَوْمِيًّا</span> mean?",
       "options": [
@@ -963,156 +483,60 @@
       "why": "<span class=\"ar\">أَتَدَرَّبُ يَوْمِيًّا لِمُدَّةِ نِصْفِ سَاعَةٍ.</span> — I train daily for half an hour."
     },
     {
-      "id": "ar_0544_yurid",
+      "id": "ar_0544_yastati",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يُرِيدُ</span> mean?",
-      "answer": "<b>He wants</b><br><span class=\"ar\">يُرِيدُ أَنْ يَسَافِرَ إِلَى مِصْرَ.</span><br><i>He wants to travel to Egypt.</i>",
+      "prompt": "What does <span class=\"ar\">يَسْتَطِيعُ</span> mean?",
+      "answer": "<b>Is able to / can</b><br><span class=\"ar\">يَسْتَطِيعُ التَّحَدُّثَ بِثَلَاثِ لُغَاتٍ.</span><br><i>He can speak three languages.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_yurid",
+      "id": "ar_0544_yastati",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يُرِيدُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يَسْتَطِيعُ</span> mean?",
       "options": [
-        "He wants",
-        "He forgets",
-        "He closes",
-        "He buys"
+        "Is able to / can",
+        "Refuses to",
+        "Forgets to",
+        "Decides to"
       ],
       "answer": 0,
-      "why": "<span class=\"ar\">يُرِيدُ أَنْ يَسَافِرَ إِلَى مِصْرَ.</span> — He wants to travel to Egypt."
+      "why": "<span class=\"ar\">يَسْتَطِيعُ التَّحَدُّثَ بِثَلَاثِ لُغَاتٍ.</span> — He can speak three languages."
     },
     {
-      "id": "ar_0544_yastati",
+      "id": "ar_0544_yajib",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَسْتَطِيعُ</span> mean?",
-      "answer": "<b>He can / is able to</b><br><span class=\"ar\">يَسْتَطِيعُ السِّبَاحَةَ جَيِّدًا.</span><br><i>He can swim well.</i>",
+      "prompt": "What does <span class=\"ar\">يَجِبُ أَنْ</span> mean?",
+      "answer": "<b>Must / ought to</b><br><span class=\"ar\">يَجِبُ أَنْ نَحْمِيَ البِيئَةَ.</span><br><i>We must protect the environment.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_yastati",
+      "id": "ar_0544_yajib",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَسْتَطِيعُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يَجِبُ أَنْ</span> mean?",
       "options": [
-        "He refuses",
-        "He waits",
-        "He sells",
-        "He can / is able to"
+        "Maybe",
+        "Used to",
+        "Hardly",
+        "Must / ought to"
       ],
       "answer": 3,
-      "why": "<span class=\"ar\">يَسْتَطِيعُ السِّبَاحَةَ جَيِّدًا.</span> — He can swim well."
-    },
-    {
-      "id": "ar_0544_yajib",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَجِبُ أَنْ</span> mean?",
-      "answer": "<b>Must / should / have to</b><br><span class=\"ar\">يَجِبُ أَنْ نَحْمِيَ البِيئَةَ.</span><br><i>We must protect the environment.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yajib",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَجِبُ أَنْ</span> mean?",
-      "options": [
-        "Never",
-        "Used to",
-        "Must / should / have to",
-        "Maybe"
-      ],
-      "answer": 2,
       "why": "<span class=\"ar\">يَجِبُ أَنْ نَحْمِيَ البِيئَةَ.</span> — We must protect the environment."
     },
     {
-      "id": "ar_0544_yadhab",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَذْهَبُ</span> mean?",
-      "answer": "<b>He goes</b><br><span class=\"ar\">يَذْهَبُ إِلَى العَمَلِ بِالحَافِلَةِ.</span><br><i>He goes to work by bus.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yadhab",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَذْهَبُ</span> mean?",
-      "options": [
-        "He reads",
-        "He goes",
-        "He returns",
-        "He sleeps"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">يَذْهَبُ إِلَى العَمَلِ بِالحَافِلَةِ.</span> — He goes to work by bus."
-    },
-    {
-      "id": "ar_0544_yasil",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَصِلُ</span> mean?",
-      "answer": "<b>He arrives</b><br><span class=\"ar\">يَصِلُ القِطَارُ فِي الوَقْتِ المُحَدَّدِ.</span><br><i>The train arrives on time.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yasil",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَصِلُ</span> mean?",
-      "options": [
-        "He arrives",
-        "He leaves",
-        "He forgets",
-        "He pays"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">يَصِلُ القِطَارُ فِي الوَقْتِ المُحَدَّدِ.</span> — The train arrives on time."
-    },
-    {
-      "id": "ar_0544_yashtari",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَشْتَرِي</span> mean?",
-      "answer": "<b>He buys</b><br><span class=\"ar\">يَشْتَرِي خُضَارًا طَازَجَةً مِنَ السُّوقِ.</span><br><i>He buys fresh vegetables from the market.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yashtari",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَشْتَرِي</span> mean?",
-      "options": [
-        "He sells",
-        "He cooks",
-        "He writes",
-        "He buys"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">يَشْتَرِي خُضَارًا طَازَجَةً مِنَ السُّوقِ.</span> — He buys fresh vegetables from the market."
-    },
-    {
       "id": "ar_0544_yabhath_an",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">يَبْحَثُ عَنْ</span> mean?",
-      "answer": "<b>He looks for / searches for</b><br><span class=\"ar\">يَبْحَثُ عَنْ عَمَلٍ جَدِيدٍ.</span><br><i>He is looking for a new job.</i>",
+      "answer": "<b>Looks for / searches for</b><br><span class=\"ar\">يَبْحَثُ عَنْ عَمَلٍ جَدِيدٍ.</span><br><i>He is looking for a new job.</i>",
       "why": ""
     },
     {
@@ -1122,117 +546,45 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">يَبْحَثُ عَنْ</span> mean?",
       "options": [
-        "He pays for",
-        "He moves to",
-        "He looks for / searches for",
-        "He talks about"
+        "Pays for",
+        "Complains about",
+        "Looks for / searches for",
+        "Talks about"
       ],
       "answer": 2,
       "why": "<span class=\"ar\">يَبْحَثُ عَنْ عَمَلٍ جَدِيدٍ.</span> — He is looking for a new job."
     },
     {
-      "id": "ar_0544_yusaid",
+      "id": "ar_0544_yusharik",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يُسَاعِدُ</span> mean?",
-      "answer": "<b>He helps</b><br><span class=\"ar\">يُسَاعِدُ أُمَّهُ فِي المَطْبَخِ.</span><br><i>He helps his mum in the kitchen.</i>",
+      "prompt": "What does <span class=\"ar\">يُشَارِكُ فِي</span> mean?",
+      "answer": "<b>Participates in / takes part in</b><br><span class=\"ar\">يُشَارِكُ فِي مُسَابَقَةِ الرَّسْمِ.</span><br><i>He takes part in the drawing competition.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_yusaid",
+      "id": "ar_0544_yusharik",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يُسَاعِدُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يُشَارِكُ فِي</span> mean?",
       "options": [
-        "He leaves",
-        "He helps",
-        "He visits",
-        "He asks"
+        "Forgets",
+        "Participates in / takes part in",
+        "Cancels",
+        "Lives in"
       ],
       "answer": 1,
-      "why": "<span class=\"ar\">يُسَاعِدُ أُمَّهُ فِي المَطْبَخِ.</span> — He helps his mum in the kitchen."
-    },
-    {
-      "id": "ar_0544_yusharik",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يُشَارِكُ فِي</span> mean?",
-      "answer": "<b>He participates in / takes part in</b><br><span class=\"ar\">يُشَارِكُ فِي مُسَابَقَةِ الرَّسْمِ.</span><br><i>He takes part in the drawing competition.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yusharik",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يُشَارِكُ فِي</span> mean?",
-      "options": [
-        "He participates in / takes part in",
-        "He cancels",
-        "He lives in",
-        "He forgets"
-      ],
-      "answer": 0,
       "why": "<span class=\"ar\">يُشَارِكُ فِي مُسَابَقَةِ الرَّسْمِ.</span> — He takes part in the drawing competition."
     },
     {
-      "id": "ar_0544_yazur",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَزُورُ</span> mean?",
-      "answer": "<b>He visits</b><br><span class=\"ar\">يَزُورُ أَقَارِبَهُ فِي العِيدِ.</span><br><i>He visits his relatives on Eid.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yazur",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَزُورُ</span> mean?",
-      "options": [
-        "He calls",
-        "He draws",
-        "He cleans",
-        "He visits"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">يَزُورُ أَقَارِبَهُ فِي العِيدِ.</span> — He visits his relatives on Eid."
-    },
-    {
-      "id": "ar_0544_yashur",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَشْعُرُ بِـ</span> mean?",
-      "answer": "<b>He feels</b><br><span class=\"ar\">يَشْعُرُ بِالتَّعَبِ بَعْدَ المُبَارَاةِ.</span><br><i>He feels tired after the match.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yashur",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَشْعُرُ بِـ</span> mean?",
-      "options": [
-        "He arrives at",
-        "He pays for",
-        "He feels",
-        "He works in"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">يَشْعُرُ بِالتَّعَبِ بَعْدَ المُبَارَاةِ.</span> — He feels tired after the match."
-    },
-    {
       "id": "ar_0544_yataqid",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">يَعْتَقِدُ أَنَّ</span> mean?",
-      "answer": "<b>He believes / thinks that</b><br><span class=\"ar\">يَعْتَقِدُ أَنَّ القِرَاءَةَ مُفِيدَةٌ.</span><br><i>He thinks that reading is useful.</i>",
+      "answer": "<b>Believes / thinks that</b><br><span class=\"ar\">يَعْتَقِدُ أَنَّ القِرَاءَةَ مُفِيدَةٌ.</span><br><i>He believes that reading is useful.</i>",
       "why": ""
     },
     {
@@ -1242,69 +594,45 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">يَعْتَقِدُ أَنَّ</span> mean?",
       "options": [
-        "He refuses that",
-        "He believes / thinks that",
-        "He forgets that",
-        "He fears that"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">يَعْتَقِدُ أَنَّ القِرَاءَةَ مُفِيدَةٌ.</span> — He thinks that reading is useful."
-    },
-    {
-      "id": "ar_0544_yuqarrir",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يُقَرِّرُ</span> mean?",
-      "answer": "<b>He decides</b><br><span class=\"ar\">يُقَرِّرُ البَقَاءَ فِي المَدِينَةِ.</span><br><i>He decides to stay in the city.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yuqarrir",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يُقَرِّرُ</span> mean?",
-      "options": [
-        "He decides",
-        "He waits",
-        "He travels",
-        "He remembers"
+        "Believes / thinks that",
+        "Fears that",
+        "Refuses that",
+        "Forgets that"
       ],
       "answer": 0,
+      "why": "<span class=\"ar\">يَعْتَقِدُ أَنَّ القِرَاءَةَ مُفِيدَةٌ.</span> — He believes that reading is useful."
+    },
+    {
+      "id": "ar_0544_yuqarrir",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">يُقَرِّرُ</span> mean?",
+      "answer": "<b>Decides</b><br><span class=\"ar\">يُقَرِّرُ البَقَاءَ فِي المَدِينَةِ.</span><br><i>He decides to stay in the city.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_yuqarrir",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">يُقَرِّرُ</span> mean?",
+      "options": [
+        "Waits",
+        "Suggests",
+        "Remembers",
+        "Decides"
+      ],
+      "answer": 3,
       "why": "<span class=\"ar\">يُقَرِّرُ البَقَاءَ فِي المَدِينَةِ.</span> — He decides to stay in the city."
     },
     {
-      "id": "ar_0544_yantazir",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَنْتَظِرُ</span> mean?",
-      "answer": "<b>He waits</b><br><span class=\"ar\">يَنْتَظِرُ الحَافِلَةَ عِنْدَ المَحَطَّةِ.</span><br><i>He waits for the bus at the station.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_yantazir",
-      "subject": "0508",
-      "subtopic": "Core Verbs",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَنْتَظِرُ</span> mean?",
-      "options": [
-        "He catches",
-        "He buys",
-        "He visits",
-        "He waits"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">يَنْتَظِرُ الحَافِلَةَ عِنْدَ المَحَطَّةِ.</span> — He waits for the bus at the station."
-    },
-    {
       "id": "ar_0544_yahtaj_ila",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">يَحْتَاجُ إِلَى</span> mean?",
-      "answer": "<b>He needs</b><br><span class=\"ar\">يَحْتَاجُ إِلَى رَاحَةٍ قَصِيرَةٍ.</span><br><i>He needs a short rest.</i>",
+      "answer": "<b>Needs</b><br><span class=\"ar\">يَحْتَاجُ إِلَى رَاحَةٍ قَصِيرَةٍ.</span><br><i>He needs a short rest.</i>",
       "why": ""
     },
     {
@@ -1314,114 +642,234 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">يَحْتَاجُ إِلَى</span> mean?",
       "options": [
-        "He belongs to",
-        "He listens to",
-        "He needs",
-        "He goes to"
+        "Listens to",
+        "Arrives at",
+        "Needs",
+        "Belongs to"
       ],
       "answer": 2,
       "why": "<span class=\"ar\">يَحْتَاجُ إِلَى رَاحَةٍ قَصِيرَةٍ.</span> — He needs a short rest."
     },
     {
-      "id": "ar_0544_yataallam",
+      "id": "ar_0544_yaqtarih",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">يَتَعَلَّمُ</span> mean?",
-      "answer": "<b>He learns</b><br><span class=\"ar\">يَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ.</span><br><i>He learns the Arabic language.</i>",
+      "prompt": "What does <span class=\"ar\">يَقْتَرِحُ</span> mean?",
+      "answer": "<b>Suggests / proposes</b><br><span class=\"ar\">يَقْتَرِحُ زِيَارَةَ المَتْحَفِ غَدًا.</span><br><i>He suggests visiting the museum tomorrow.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_yataallam",
+      "id": "ar_0544_yaqtarih",
       "subject": "0508",
       "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">يَتَعَلَّمُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يَقْتَرِحُ</span> mean?",
       "options": [
-        "He writes",
-        "He learns",
-        "He teaches",
-        "He forgets"
+        "Cancels",
+        "Suggests / proposes",
+        "Refuses",
+        "Forgets"
       ],
       "answer": 1,
-      "why": "<span class=\"ar\">يَتَعَلَّمُ اللُّغَةَ العَرَبِيَّةَ.</span> — He learns the Arabic language."
+      "why": "<span class=\"ar\">يَقْتَرِحُ زِيَارَةَ المَتْحَفِ غَدًا.</span> — He suggests visiting the museum tomorrow."
     },
     {
-      "id": "ar_0544_utla",
+      "id": "ar_0544_yufaddil",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">العُطْلَةُ</span> mean?",
-      "answer": "<b>The holiday / vacation</b><br><span class=\"ar\">نُسَافِرُ إِلَى البَحْرِ فِي العُطْلَةِ.</span><br><i>We travel to the sea in the holiday.</i>",
+      "prompt": "What does <span class=\"ar\">يُفَضِّلُ</span> mean?",
+      "answer": "<b>Prefers</b><br><span class=\"ar\">أُفَضِّلُ القِطَارَ عَلَى الحَافِلَةِ.</span><br><i>I prefer the train to the bus.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_utla",
+      "id": "ar_0544_yufaddil",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">العُطْلَةُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يُفَضِّلُ</span> mean?",
       "options": [
-        "The holiday / vacation",
-        "The exam",
-        "The homework",
-        "The street"
+        "Prefers",
+        "Dislikes",
+        "Avoids",
+        "Expects"
       ],
       "answer": 0,
-      "why": "<span class=\"ar\">نُسَافِرُ إِلَى البَحْرِ فِي العُطْلَةِ.</span> — We travel to the sea in the holiday."
+      "why": "<span class=\"ar\">أُفَضِّلُ القِطَارَ عَلَى الحَافِلَةِ.</span> — I prefer the train to the bus."
     },
     {
-      "id": "ar_0544_taqs",
+      "id": "ar_0544_yashur",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">الطَّقْسُ</span> mean?",
-      "answer": "<b>The weather</b><br><span class=\"ar\">الطَّقْسُ مُشْمِسٌ وَدَافِئٌ اليَوْمَ.</span><br><i>The weather is sunny and warm today.</i>",
+      "prompt": "What does <span class=\"ar\">يَشْعُرُ بِـ</span> mean?",
+      "answer": "<b>Feels</b><br><span class=\"ar\">يَشْعُرُ بِالتَّعَبِ بَعْدَ المُبَارَاةِ.</span><br><i>He feels tired after the match.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_taqs",
+      "id": "ar_0544_yashur",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">الطَّقْسُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يَشْعُرُ بِـ</span> mean?",
       "options": [
-        "The food",
-        "The city",
-        "The transport",
-        "The weather"
+        "Works in",
+        "Arrives at",
+        "Pays for",
+        "Feels"
       ],
       "answer": 3,
-      "why": "<span class=\"ar\">الطَّقْسُ مُشْمِسٌ وَدَافِئٌ اليَوْمَ.</span> — The weather is sunny and warm today."
+      "why": "<span class=\"ar\">يَشْعُرُ بِالتَّعَبِ بَعْدَ المُبَارَاةِ.</span> — He feels tired after the match."
     },
     {
-      "id": "ar_0544_sihha",
+      "id": "ar_0544_yantazir",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">الصِّحَّةُ</span> mean?",
-      "answer": "<b>Health</b><br><span class=\"ar\">الرِّيَاضَةُ مُهِمَّةٌ لِلصِّحَّةِ.</span><br><i>Sport is important for health.</i>",
+      "prompt": "What does <span class=\"ar\">يَنْتَظِرُ</span> mean?",
+      "answer": "<b>Waits for</b><br><span class=\"ar\">يَنْتَظِرُ الحَافِلَةَ عِنْدَ المَحَطَّةِ.</span><br><i>He waits for the bus at the station.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_sihha",
+      "id": "ar_0544_yantazir",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Core Verbs",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">الصِّحَّةُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">يَنْتَظِرُ</span> mean?",
       "options": [
-        "Music",
-        "Shopping",
-        "Health",
-        "Travel"
+        "Suggests",
+        "Visits",
+        "Waits for",
+        "Misses"
       ],
       "answer": 2,
-      "why": "<span class=\"ar\">الرِّيَاضَةُ مُهِمَّةٌ لِلصِّحَّةِ.</span> — Sport is important for health."
+      "why": "<span class=\"ar\">يَنْتَظِرُ الحَافِلَةَ عِنْدَ المَحَطَّةِ.</span> — He waits for the bus at the station."
+    },
+    {
+      "id": "ar_0544_yastaghriq",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">يَسْتَغْرِقُ</span> mean?",
+      "answer": "<b>Takes (an amount of time)</b><br><span class=\"ar\">تَسْتَغْرِقُ الرِّحْلَةُ سَاعَتَيْنِ.</span><br><i>The journey takes two hours.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_yastaghriq",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">يَسْتَغْرِقُ</span> mean?",
+      "options": [
+        "Ends in",
+        "Takes (an amount of time)",
+        "Costs",
+        "Starts at"
+      ],
+      "answer": 1,
+      "why": "<span class=\"ar\">تَسْتَغْرِقُ الرِّحْلَةُ سَاعَتَيْنِ.</span> — The journey takes two hours."
+    },
+    {
+      "id": "ar_0544_yasil",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">يَصِلُ إِلَى</span> mean?",
+      "answer": "<b>Arrives at / reaches</b><br><span class=\"ar\">يَصِلُ القِطَارُ فِي الوَقْتِ المُحَدَّدِ.</span><br><i>The train arrives on time.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_yasil",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">يَصِلُ إِلَى</span> mean?",
+      "options": [
+        "Arrives at / reaches",
+        "Leaves from",
+        "Searches for",
+        "Waits for"
+      ],
+      "answer": 0,
+      "why": "<span class=\"ar\">يَصِلُ القِطَارُ فِي الوَقْتِ المُحَدَّدِ.</span> — The train arrives on time."
+    },
+    {
+      "id": "ar_0544_yuaddi_ila",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">يُؤَدِّي إِلَى</span> mean?",
+      "answer": "<b>Leads to / causes</b><br><span class=\"ar\">التَّدْخِينُ يُؤَدِّي إِلَى أَمْرَاضٍ خَطِيرَةٍ.</span><br><i>Smoking leads to serious diseases.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_yuaddi_ila",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">يُؤَدِّي إِلَى</span> mean?",
+      "options": [
+        "Prevents",
+        "Depends on",
+        "Differs from",
+        "Leads to / causes"
+      ],
+      "answer": 3,
+      "why": "<span class=\"ar\">التَّدْخِينُ يُؤَدِّي إِلَى أَمْرَاضٍ خَطِيرَةٍ.</span> — Smoking leads to serious diseases."
+    },
+    {
+      "id": "ar_0544_yusahim",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">يُسَاهِمُ فِي</span> mean?",
+      "answer": "<b>Contributes to</b><br><span class=\"ar\">النَّقْلُ العَامُّ يُسَاهِمُ فِي تَقْلِيلِ التَّلَوُّثِ.</span><br><i>Public transport contributes to reducing pollution.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_yusahim",
+      "subject": "0508",
+      "subtopic": "Core Verbs",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">يُسَاهِمُ فِي</span> mean?",
+      "options": [
+        "Depends on",
+        "Results from",
+        "Contributes to",
+        "Objects to"
+      ],
+      "answer": 2,
+      "why": "<span class=\"ar\">النَّقْلُ العَامُّ يُسَاهِمُ فِي تَقْلِيلِ التَّلَوُّثِ.</span> — Public transport contributes to reducing pollution."
+    },
+    {
+      "id": "ar_0544_muwasalat",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">المُوَاصَلَاتُ</span> mean?",
+      "answer": "<b>Public transport / transport</b><br><span class=\"ar\">المُوَاصَلَاتُ العَامَّةُ مُرِيحَةٌ.</span><br><i>Public transport is comfortable.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_muwasalat",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">المُوَاصَلَاتُ</span> mean?",
+      "options": [
+        "Buildings",
+        "Public transport / transport",
+        "Restaurants",
+        "Subjects"
+      ],
+      "answer": 1,
+      "why": "<span class=\"ar\">المُوَاصَلَاتُ العَامَّةُ مُرِيحَةٌ.</span> — Public transport is comfortable."
     },
     {
       "id": "ar_0544_bia",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">البِيئَةُ</span> mean?",
       "answer": "<b>The environment</b><br><span class=\"ar\">تَلَوُّثُ الهَوَاءِ يَضُرُّ بِالبِيئَةِ.</span><br><i>Air pollution harms the environment.</i>",
@@ -1430,22 +878,46 @@
     {
       "id": "ar_0544_bia",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">البِيئَةُ</span> mean?",
       "options": [
-        "The kitchen",
         "The environment",
+        "The neighbourhood",
         "The school",
-        "The family"
+        "The economy"
       ],
-      "answer": 1,
+      "answer": 0,
       "why": "<span class=\"ar\">تَلَوُّثُ الهَوَاءِ يَضُرُّ بِالبِيئَةِ.</span> — Air pollution harms the environment."
+    },
+    {
+      "id": "ar_0544_talawwuth",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">التَّلَوُّثُ</span> mean?",
+      "answer": "<b>Pollution</b><br><span class=\"ar\">نَعْمَلُ عَلَى تَقْلِيلِ التَّلَوُّثِ.</span><br><i>We work to reduce pollution.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_talawwuth",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">التَّلَوُّثُ</span> mean?",
+      "options": [
+        "Tourism",
+        "Exercise",
+        "Traffic",
+        "Pollution"
+      ],
+      "answer": 3,
+      "why": "<span class=\"ar\">نَعْمَلُ عَلَى تَقْلِيلِ التَّلَوُّثِ.</span> — We work to reduce pollution."
     },
     {
       "id": "ar_0544_mushkila",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">المُشْكِلَةُ</span> mean?",
       "answer": "<b>The problem</b><br><span class=\"ar\">المُشْكِلَةُ هِيَ الزِّحَامُ المُرُورِيُّ.</span><br><i>The problem is traffic congestion.</i>",
@@ -1454,329 +926,89 @@
     {
       "id": "ar_0544_mushkila",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">المُشْكِلَةُ</span> mean?",
       "options": [
+        "The opportunity",
+        "The result",
         "The problem",
-        "The solution",
-        "The prize",
-        "The hobby"
+        "The solution"
       ],
-      "answer": 0,
+      "answer": 2,
       "why": "<span class=\"ar\">المُشْكِلَةُ هِيَ الزِّحَامُ المُرُورِيُّ.</span> — The problem is traffic congestion."
     },
     {
       "id": "ar_0544_hall",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "flashcard",
       "prompt": "What does <span class=\"ar\">الحَلُّ</span> mean?",
-      "answer": "<b>The solution</b><br><span class=\"ar\">اِسْتِخْدَامُ القِطَارِ هُوَ الحَلُّ.</span><br><i>Using the train is the solution.</i>",
+      "answer": "<b>The solution</b><br><span class=\"ar\">اِسْتِخْدَامُ الدَّرَّاجَةِ هُوَ الحَلُّ.</span><br><i>Using a bicycle is the solution.</i>",
       "why": ""
     },
     {
       "id": "ar_0544_hall",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">الحَلُّ</span> mean?",
       "options": [
+        "The price",
+        "The solution",
         "The problem",
-        "The trip",
-        "The weather",
-        "The solution"
+        "The reason"
       ],
-      "answer": 3,
-      "why": "<span class=\"ar\">اِسْتِخْدَامُ القِطَارِ هُوَ الحَلُّ.</span> — Using the train is the solution."
+      "answer": 1,
+      "why": "<span class=\"ar\">اِسْتِخْدَامُ الدَّرَّاجَةِ هُوَ الحَلُّ.</span> — Using a bicycle is the solution."
     },
     {
-      "id": "ar_0544_mustaqbal",
+      "id": "ar_0544_natija",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">المُسْتَقْبَلُ</span> mean?",
-      "answer": "<b>The future</b><br><span class=\"ar\">أُرِيدُ أَنْ أُصْبِحَ طَبِيبًا فِي المُسْتَقْبَلِ.</span><br><i>I want to become a doctor in the future.</i>",
+      "prompt": "What does <span class=\"ar\">النَّتِيجَةُ</span> mean?",
+      "answer": "<b>The result / outcome</b><br><span class=\"ar\">كَانَتِ النَّتِيجَةُ مُمْتَازَةً.</span><br><i>The result was excellent.</i>",
       "why": ""
     },
     {
-      "id": "ar_0544_mustaqbal",
+      "id": "ar_0544_natija",
       "subject": "0508",
-      "subtopic": "Topic Nouns",
+      "subtopic": "Topics",
       "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">المُسْتَقْبَلُ</span> mean?",
+      "prompt": "What does <span class=\"ar\">النَّتِيجَةُ</span> mean?",
       "options": [
-        "Yesterday",
+        "The result / outcome",
+        "The reason",
+        "The start",
+        "The question"
+      ],
+      "answer": 0,
+      "why": "<span class=\"ar\">كَانَتِ النَّتِيجَةُ مُمْتَازَةً.</span> — The result was excellent."
+    },
+    {
+      "id": "ar_0544_fursa",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">الفُرْصَةُ</span> mean?",
+      "answer": "<b>The opportunity / chance</b><br><span class=\"ar\">هٰذِهِ فُرْصَةٌ جَيِّدَةٌ لِلتَّعَلُّمِ.</span><br><i>This is a good opportunity to learn.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_fursa",
+      "subject": "0508",
+      "subtopic": "Topics",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">الفُرْصَةُ</span> mean?",
+      "options": [
+        "The problem",
         "The holiday",
-        "The future",
-        "The past"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">أُرِيدُ أَنْ أُصْبِحَ طَبِيبًا فِي المُسْتَقْبَلِ.</span> — I want to become a doctor in the future."
-    },
-    {
-      "id": "ar_0544_muwasalat",
-      "subject": "0508",
-      "subtopic": "Topic Nouns",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">المُوَاصَلَاتُ</span> mean?",
-      "answer": "<b>Transport / public transport</b><br><span class=\"ar\">المُوَاصَلَاتُ العَامَّةُ رَخِيصَةٌ.</span><br><i>Public transport is cheap.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_muwasalat",
-      "subject": "0508",
-      "subtopic": "Topic Nouns",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">المُوَاصَلَاتُ</span> mean?",
-      "options": [
-        "Buildings",
-        "Transport / public transport",
-        "Restaurants",
-        "Subjects"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">المُوَاصَلَاتُ العَامَّةُ رَخِيصَةٌ.</span> — Public transport is cheap."
-    },
-    {
-      "id": "ar_0544_said",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">سَعِيدٌ</span> mean?",
-      "answer": "<b>Happy</b><br><span class=\"ar\">أَنَا سَعِيدٌ بِهٰذِهِ النَّتِيجَةِ.</span><br><i>I am happy with this result.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_said",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">سَعِيدٌ</span> mean?",
-      "options": [
-        "Happy",
-        "Sad",
-        "Tired",
-        "Angry"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">أَنَا سَعِيدٌ بِهٰذِهِ النَّتِيجَةِ.</span> — I am happy with this result."
-    },
-    {
-      "id": "ar_0544_hazin",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">حَزِينٌ</span> mean?",
-      "answer": "<b>Sad</b><br><span class=\"ar\">كَانَ حَزِينًا لِأَنَّ صَدِيقَهُ سَافَرَ.</span><br><i>He was sad because his friend travelled.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_hazin",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">حَزِينٌ</span> mean?",
-      "options": [
-        "Happy",
-        "Excited",
-        "Busy",
-        "Sad"
+        "The deadline",
+        "The opportunity / chance"
       ],
       "answer": 3,
-      "why": "<span class=\"ar\">كَانَ حَزِينًا لِأَنَّ صَدِيقَهُ سَافَرَ.</span> — He was sad because his friend travelled."
-    },
-    {
-      "id": "ar_0544_mutab",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مُتْعَبٌ</span> mean?",
-      "answer": "<b>Tired</b><br><span class=\"ar\">أَنَا مُتْعَبٌ بَعْدَ يَوْمٍ طَوِيلٍ.</span><br><i>I am tired after a long day.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mutab",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مُتْعَبٌ</span> mean?",
-      "options": [
-        "Happy",
-        "Ready",
-        "Tired",
-        "Hungry"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">أَنَا مُتْعَبٌ بَعْدَ يَوْمٍ طَوِيلٍ.</span> — I am tired after a long day."
-    },
-    {
-      "id": "ar_0544_mumti",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مُمْتِعٌ</span> mean?",
-      "answer": "<b>Enjoyable / fun</b><br><span class=\"ar\">كَانَتِ الرِّحْلَةُ مُمْتِعَةً جِدًّا.</span><br><i>The trip was very enjoyable.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mumti",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مُمْتِعٌ</span> mean?",
-      "options": [
-        "Expensive",
-        "Enjoyable / fun",
-        "Boring",
-        "Difficult"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">كَانَتِ الرِّحْلَةُ مُمْتِعَةً جِدًّا.</span> — The trip was very enjoyable."
-    },
-    {
-      "id": "ar_0544_mumill",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مُمِلٌّ</span> mean?",
-      "answer": "<b>Boring</b><br><span class=\"ar\">الفِيلْمُ طَوِيلٌ وَمُمِلٌّ.</span><br><i>The film is long and boring.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mumill",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مُمِلٌّ</span> mean?",
-      "options": [
-        "Boring",
-        "Fun",
-        "Short",
-        "Useful"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">الفِيلْمُ طَوِيلٌ وَمُمِلٌّ.</span> — The film is long and boring."
-    },
-    {
-      "id": "ar_0544_rakhis",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">رَخِيصٌ</span> mean?",
-      "answer": "<b>Cheap</b><br><span class=\"ar\">الطَّعَامُ فِي هٰذَا المَطْعَمِ رَخِيصٌ.</span><br><i>Food in this restaurant is cheap.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_rakhis",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">رَخِيصٌ</span> mean?",
-      "options": [
-        "Expensive",
-        "Delicious",
-        "Far",
-        "Cheap"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">الطَّعَامُ فِي هٰذَا المَطْعَمِ رَخِيصٌ.</span> — Food in this restaurant is cheap."
-    },
-    {
-      "id": "ar_0544_ghalin",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">غَالٍ</span> mean?",
-      "answer": "<b>Expensive</b><br><span class=\"ar\">التَّذْكِرَةُ غَالِيَةٌ جِدًّا.</span><br><i>The ticket is very expensive.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_ghalin",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">غَالٍ</span> mean?",
-      "options": [
-        "Free",
-        "Near",
-        "Expensive",
-        "Cheap"
-      ],
-      "answer": 2,
-      "why": "<span class=\"ar\">التَّذْكِرَةُ غَالِيَةٌ جِدًّا.</span> — The ticket is very expensive."
-    },
-    {
-      "id": "ar_0544_qarib",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">قَرِيبٌ مِنْ</span> mean?",
-      "answer": "<b>Near to / close to</b><br><span class=\"ar\">البَيْتُ قَرِيبٌ مِنَ المَحَطَّةِ.</span><br><i>The house is near the station.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_qarib",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">قَرِيبٌ مِنْ</span> mean?",
-      "options": [
-        "Behind",
-        "Near to / close to",
-        "Far from",
-        "Inside"
-      ],
-      "answer": 1,
-      "why": "<span class=\"ar\">البَيْتُ قَرِيبٌ مِنَ المَحَطَّةِ.</span> — The house is near the station."
-    },
-    {
-      "id": "ar_0544_baid",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">بَعِيدٌ عَنْ</span> mean?",
-      "answer": "<b>Far from</b><br><span class=\"ar\">المَطَارُ بَعِيدٌ عَنْ وَسَطِ المَدِينَةِ.</span><br><i>The airport is far from the city centre.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_baid",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">بَعِيدٌ عَنْ</span> mean?",
-      "options": [
-        "Far from",
-        "Near to",
-        "Next to",
-        "Opposite"
-      ],
-      "answer": 0,
-      "why": "<span class=\"ar\">المَطَارُ بَعِيدٌ عَنْ وَسَطِ المَدِينَةِ.</span> — The airport is far from the city centre."
-    },
-    {
-      "id": "ar_0544_mufid",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "flashcard",
-      "prompt": "What does <span class=\"ar\">مُفِيدٌ</span> mean?",
-      "answer": "<b>Useful / helpful</b><br><span class=\"ar\">هٰذَا المَوْقِعُ مُفِيدٌ لِلطُّلَّابِ.</span><br><i>This website is useful for students.</i>",
-      "why": ""
-    },
-    {
-      "id": "ar_0544_mufid",
-      "subject": "0508",
-      "subtopic": "Adjectives",
-      "type": "multiple-choice",
-      "prompt": "What does <span class=\"ar\">مُفِيدٌ</span> mean?",
-      "options": [
-        "Harmful",
-        "Boring",
-        "Crowded",
-        "Useful / helpful"
-      ],
-      "answer": 3,
-      "why": "<span class=\"ar\">هٰذَا المَوْقِعُ مُفِيدٌ لِلطُّلَّابِ.</span> — This website is useful for students."
+      "why": "<span class=\"ar\">هٰذِهِ فُرْصَةٌ جَيِّدَةٌ لِلتَّعَلُّمِ.</span> — This is a good opportunity to learn."
     },
     {
       "id": "ar_0544_muzdahim",
@@ -1794,13 +1026,61 @@
       "type": "multiple-choice",
       "prompt": "What does <span class=\"ar\">مُزْدَحِمٌ</span> mean?",
       "options": [
-        "Clean",
         "Empty",
+        "Suitable",
         "Crowded / busy",
         "Quiet"
       ],
       "answer": 2,
       "why": "<span class=\"ar\">الشَّارِعُ مُزْدَحِمٌ فِي الصَّبَاحِ.</span> — The street is crowded in the morning."
+    },
+    {
+      "id": "ar_0544_mufid",
+      "subject": "0508",
+      "subtopic": "Adjectives",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">مُفِيدٌ</span> mean?",
+      "answer": "<b>Useful / beneficial</b><br><span class=\"ar\">هٰذَا التَّطْبِيقُ مُفِيدٌ لِلطُّلَّابِ.</span><br><i>This app is useful for students.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_mufid",
+      "subject": "0508",
+      "subtopic": "Adjectives",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">مُفِيدٌ</span> mean?",
+      "options": [
+        "Crowded",
+        "Useful / beneficial",
+        "Harmful",
+        "Boring"
+      ],
+      "answer": 1,
+      "why": "<span class=\"ar\">هٰذَا التَّطْبِيقُ مُفِيدٌ لِلطُّلَّابِ.</span> — This app is useful for students."
+    },
+    {
+      "id": "ar_0544_munasib",
+      "subject": "0508",
+      "subtopic": "Adjectives",
+      "type": "flashcard",
+      "prompt": "What does <span class=\"ar\">مُنَاسِبٌ</span> mean?",
+      "answer": "<b>Suitable / appropriate</b><br><span class=\"ar\">الوَقْتُ مُنَاسِبٌ لِلْجَمِيعِ.</span><br><i>The time is suitable for everyone.</i>",
+      "why": ""
+    },
+    {
+      "id": "ar_0544_munasib",
+      "subject": "0508",
+      "subtopic": "Adjectives",
+      "type": "multiple-choice",
+      "prompt": "What does <span class=\"ar\">مُنَاسِبٌ</span> mean?",
+      "options": [
+        "Suitable / appropriate",
+        "Impossible",
+        "Crowded",
+        "Expensive"
+      ],
+      "answer": 0,
+      "why": "<span class=\"ar\">الوَقْتُ مُنَاسِبٌ لِلْجَمِيعِ.</span> — The time is suitable for everyone."
     }
   ]
 }

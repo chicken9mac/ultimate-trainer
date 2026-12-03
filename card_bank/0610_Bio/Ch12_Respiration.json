@@ -797,7 +797,7 @@
       "type": "flashcard",
       "prompt": "In a respirometer with germinating seeds, what is the role of soda lime (or KOH), and why must the dead-seed control be sterilised?",
       "answer": "Soda lime absorbs CO2 released by respiration, so any drop in gas volume (droplet moving towards seeds) measures O2 uptake alone. Control uses boiled + disinfected dead seeds so respiring bacteria/fungi do not cause oxygen uptake.",
-      "why": "Respirometer questions appear repeatedly and the exam; Avoid confusing why soda lime is needed."
+      "why": "Respirometer questions appear repeatedly; Note the distinction between why soda lime is needed."
     },
     {
       "id": "bio_0610_12.1_trap_respirometer_soda_lime_control",

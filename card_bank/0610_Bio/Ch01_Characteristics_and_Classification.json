@@ -14,8 +14,8 @@
       "subject": "0610",
       "subtopic": "1.1",
       "type": "flashcard",
-      "prompt": "List the seven characteristics of living organisms (MRS GREN).",
-      "answer": "Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.",
+      "prompt": "List the seven characteristics of living organisms.",
+      "answer": "Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, and Nutrition.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1983,7 +1983,7 @@
       "variantId": "bio_0610_1.3_trap_cell_walls_and_viruses_p2_v1",
       "type": "flashcard",
       "prompt": "Why are viruses excluded from the five kingdoms of living organisms?",
-      "answer": "Viruses are non-cellular (only a protein coat and DNA/RNA) and cannot carry out MRS GREN without a host cell.",
+      "answer": "Viruses are non-cellular (only a protein coat and genetic material) and cannot carry out life processes such as respiration, growth, or reproduction without a host cell.",
       "why": "The exam classification tables frequently test that bacterial/fungal cell walls are NOT made of cellulose."
     },
     {

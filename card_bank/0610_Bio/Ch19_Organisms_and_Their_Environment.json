@@ -163,7 +163,7 @@
     "type": "flashcard",
     "prompt": "What is a pyramid of numbers, and why can it be inverted or non-pyramid shaped?",
     "answer": "A pyramid of numbers shows the number of individual organisms at each trophic level (producers at the bottom).\nIt ignores organism SIZE: e.g. 1 huge oak tree (narrow base) can feed thousands of caterpillars (wide bar), or 1 fox can host hundreds of parasitic fleas (inverted top).",
-    "why": "Classic the exam diagram pitfall: recognise a tiny bottom bar as '1 large tree' and a wide top bar as 'many tiny parasites'."
+    "why": "Recognise a tiny bottom bar as '1 large tree' and a wide top bar as 'many tiny parasites'."
   },
   {
     "id": "bio_0610_19.2_pyramid_of_numbers_limitations",
@@ -241,7 +241,7 @@
     "type": "flashcard",
     "prompt": "By which exact biological process do decomposers return carbon from dead organisms to the atmosphere as CO₂?",
     "answer": "By RESPIRATION (aerobic respiration of bacteria and fungi breaking down organic compounds in dead matter and releasing CO₂).",
-    "why": "Mark schemes pitfall: saying 'decomposition releases CO₂' without naming RESPIRATION often loses the mark!"
+    "why": "Mark schemes detail: saying 'decomposition releases CO₂' without naming RESPIRATION often loses the mark!"
   },
   {
     "id": "bio_0610_19.3_carbon_cycle_decomposers_trap",
@@ -397,7 +397,7 @@
     "type": "flashcard",
     "prompt": "Define population, community, and ecosystem in exact CIE 0610 wording.",
     "answer": "Population: a group of organisms of ONE SPECIES living in the same area, at the same time.\nCommunity: all of the populations of DIFFERENT SPECIES in an ecosystem.\nEcosystem: a unit containing the community of organisms and their ENVIRONMENT, interacting together.",
-    "why": "Classic 3-mark definition pitfall: Population = ONE species + same area + same time; Ecosystem MUST include 'environment'."
+    "why": "Population = ONE species + same area + same time; Ecosystem MUST include 'environment'."
   },
   {
     "id": "bio_0610_19.4_population_community_ecosystem_defs",
@@ -475,7 +475,7 @@
     "type": "flashcard",
     "prompt": "Explain what happens during the stationary phase of a sigmoid population growth curve.",
     "answer": "The population size levels off (remains constant) because limiting factors—such as food/nutrient shortage, competition, predation, disease, or waste build-up—cause the BIRTH RATE to EQUAL the DEATH RATE.",
-    "why": "Major mark schemes pitfall: NEVER write 'organisms stop reproducing'—write 'birth rate equals death rate' due to limiting factors!"
+    "why": "NEVER write 'organisms stop reproducing'—write 'birth rate equals death rate' due to limiting factors!"
   },
   {
     "id": "bio_0610_19.4_sigmoid_stationary_phase",

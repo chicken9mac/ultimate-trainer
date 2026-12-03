@@ -631,7 +631,7 @@
     "type": "flashcard",
     "prompt": "How do you find the nth term of a quadratic sequence (an² + bn + c) from its second differences?",
     "answer": "1. Constant 2nd difference = 2a → so a = ½(2nd difference).\n2. Subtract an² from every term of the sequence.\n3. The remaining sequence is linear (bn + c); add it to an².",
-    "why": "Setting a equal to the 2nd difference instead of HALF the 2nd difference is the #1 quadratic sequence pitfall."
+    "why": "Setting a equal to the 2nd difference instead of HALF the 2nd difference is the #1 quadratic sequence detail."
   },
   {
     "id": "math_0580_2.7_nth_term_quadratic_exponential",

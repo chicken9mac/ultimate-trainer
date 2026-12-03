@@ -884,9 +884,9 @@
       "imageOn": null,
       "variantId": "chem_0620_5.1_trap_double_bond_counting_v1",
       "type": "flashcard",
-      "prompt": "List the exact bonds broken and formed in C₂H₄ + H₂ → C₂H₆ ().",
+      "prompt": "List the exact bonds broken and formed in C₂H₄ + H₂ → C₂H₆.",
       "answer": "Broken: 1 C=C, 4 C−H, 1 H−H (or just 1 C=C + 1 H−H).<br>Formed: 1 C−C, 6 C−H (or just 1 C−C + 2 C−H).",
-      "why": "Avoid confusing that C₂H₄ has 4 C−H bonds + 1 C=C (NOT 2 C−C bonds) and CO₂ has 2 C=O bonds."
+      "why": "Note the distinction between that C₂H₄ has 4 C−H bonds + 1 C=C (NOT 2 C−C bonds) and CO₂ has 2 C=O bonds."
     },
     {
       "id": "chem_0620_5.1_trap_double_bond_counting",
@@ -913,6 +913,54 @@
       ],
       "answer": 1,
       "why": "Each CO₂ (O=C=O) has 2 C=O bonds (2×2 = 4) and each H₂O (H−O−H) has 2 O−H bonds (2×2 = 4)."
+    },
+    {
+      "id": "chem_0620_5.1_exo_examples",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "Give three common examples of exothermic reactions.",
+      "answer": "Combustion of fuels, neutralisation (acid + alkali), and respiration.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_5.1_exo_examples",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "multiple-choice",
+      "prompt": "Which process is exothermic?",
+      "options": [
+        "Neutralisation of HCl with NaOH",
+        "Thermal decomposition of CaCO₃",
+        "Photosynthesis",
+        "Electrolysis of molten PbBr₂"
+      ],
+      "answer": 0,
+      "why": ""
+    },
+    {
+      "id": "chem_0620_5.1_endo_examples",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "Give three common examples of endothermic reactions.",
+      "answer": "Thermal decomposition of carbonates, photosynthesis, and citric acid reacting with sodium hydrogencarbonate.",
+      "why": ""
+    },
+    {
+      "id": "chem_0620_5.1_endo_examples",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "multiple-choice",
+      "prompt": "Which process is endothermic (absorbs thermal energy from surroundings)?",
+      "options": [
+        "Thermal decomposition of calcium carbonate",
+        "Combustion of methane",
+        "Respiration in cells",
+        "Reaction of sodium with water"
+      ],
+      "answer": 0,
+      "why": ""
     }
   ]
 }

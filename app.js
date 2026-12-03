@@ -29,23 +29,23 @@
     cuba_map:       { src: 'assets/cuba_map.jpg',       cap: 'Cuban Missile Crisis Map (1962)' }
   };
 
-  // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Day-by-Day Mastery Sprint)
+  // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Weekend Mastery Targets)
   const SCHEDULE_DAYS = [
-    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 (low S) + Hist KQ1 + Arabic (1–9) + Eng #1' },
-    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6 + Bio Ch 1–2 + CS Ch 1, 7–8 + Hist KQ2 + Arabic (10–17)' },
-    { day: 2,  date: 'Dec 3',  label: 'Chem 7.1–7.2 + Bio Ch 3–4 + Hist KQ3 + Arabic (18–25) + Eng #2 + Reviews' },
-    { day: 3,  date: 'Dec 4',  label: 'Chem 7.3 Salts + Phys Ch 1 & 2.1 + Hist KQ4 Pt 1 + Arabic (26–34) + Day+3 Revision' },
-    { day: 4,  date: 'Dec 5',  label: 'Chem 12.5 Cations + Bio Ch 5–6 + Hist KQ4 Pt 2 + Arabic (35–42) + Eng #3' },
-    { day: 5,  date: 'Dec 6',  label: 'Chem 12.5 Anions/Gases + Bio Ch 7–8 + Hist KQ4 Lock + Arabic (43–51)' },
-    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Phys Ch 2 Pt 2 + Hist KQ5 Korea + Arabic (52–60) + Eng #4' },
-    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Bio Ch 9–10 + Hist KQ5 Cuba 1959–61 + Arabic (61–68) + Day+7 Revision' },
-    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 1–2 + CS Ch 2–3 + Hist KQ5 Missile Crisis + Arabic (69–77) + Eng #5' },
-    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + Bio Ch 11–13 + Hist KQ5 Vietnam + Arabic (78–85)' },
-    { day: 10, date: 'Dec 11', label: 'Chem Ch 3 Stoichiometry + Phys Ch 3 Waves + Hist KQ5 Tet/Exit + Arabic (86–94) + Eng #6' },
-    { day: 11, date: 'Dec 12', label: 'Chem Ch 5 Energetics + CS Ch 4, 9–10 + Hist KQ5 Eval + Arabic (95–102)' },
-    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + Hist KQ6 (1948–89) + Arabic (103–111) + Eng #7' },
-    { day: 13, date: 'Dec 14', label: 'Bio Ch 17–18 + Red-Zone Revision Sweep + Arabic (112–120 — Full 0544 Core!)' },
-    { day: 14, date: 'Dec 15+', label: 'Perpetual Mode: Real FSRS multi-day spaced reviews + ongoing English vocab + any new/imported chapters forever.' }
+    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 + Hist KQ1 + 1 Arabic + 1 Eng' },
+    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6.4 + CS Ch 1, 7–8 + Hist KQ2 + 1 Arabic' },
+    { day: 2,  date: 'Dec 3',  label: 'Chem 6.1–6.3 & 7.1–7.2 + Hist KQ3 + 1 Arabic + 1 Eng + Reviews' },
+    { day: 3,  date: 'Dec 4 (Fri)', label: 'Chem Ch 1, 5 (Energetics), 7.3, 12.5 + Bio Ch 1–2, Ch 16 review & Ch 17.1–17.2 basics + Phys Ch 1 + Hist KQ4 + 1 Arabic' },
+    { day: 4,  date: 'Dec 5 (Sat)', label: 'Chem Ch 3 (Stoichiometry) + Bio Ch 3–6, Ch 16 review & Ch 17.3–17.4 + Phys Ch 3 + Hist KQ4 + 1 Arabic + 1 Eng' },
+    { day: 5,  date: 'Dec 6',  label: 'Weekend Consolidation & Weak-Card Sweep + Hist KQ4 Lock + 1 Arabic' },
+    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Bio Ch 7–8 + Phys Ch 2 + Hist KQ5 Korea + 1 Arabic' },
+    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Hist KQ5 Cuba + 1 Arabic + 1 Eng + Day+7 Reviews' },
+    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 2 + Bio Ch 9–10 + CS Ch 2–3 + Hist KQ5 Missile Crisis + 1 Arabic' },
+    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + Hist KQ5 Vietnam + 1 Arabic + 1 Eng' },
+    { day: 10, date: 'Dec 11', label: 'Bio Ch 11–13 + Hist KQ5 Tet/Exit + 1 Arabic' },
+    { day: 11, date: 'Dec 12', label: 'CS Ch 4, 9–10 + Hist KQ5 Eval + 1 Arabic + 1 Eng' },
+    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + Hist KQ6 (1948–89) + 1 Arabic' },
+    { day: 13, date: 'Dec 14', label: 'Bio Ch 18 + Full Weak-Card Revision Sweep + 1 Arabic' },
+    { day: 14, date: 'Dec 15+', label: 'Perpetual Mode: Real spaced reviews + 1 Arabic/day + Eng 3×/week + post-finals chapters.' }
   ];
 
   // Dynamic Computational Generators (randomized numbers every rep)
@@ -126,10 +126,10 @@
       dayKey: '',
       activeDay: 0,      // Uncapped! Dec 1 = 0, Dec 14 = 13, Dec 15 = 14, Jan 1 = 31...
       doneRound: 1,
-      dailyPace: 30,     // Manageable default new-concepts/day (adjustable 15..All)
-      extraNewToday: 0,  // Incremented by "+ Load 15 More"
+      dailyPace: 18,     // Manageable default new-concepts/day (adjustable 10..All)
+      extraNewToday: 0,  // Incremented by "+ Load 10 More"
       todayQueueIds: [], // Stable locked list of concept IDs for today's manageable session
-      drillIds: null,    // Temporary drill subset (Weakest 10 / Past-Paper Traps)
+      drillIds: null,    // Temporary drill subset (Weakest 15 / Topic Drill)
       drillLabel: '',
       combo: 0,
       bestCombo: 0,
@@ -370,6 +370,7 @@
           state.customCards = Array.isArray(state.customCards) ? state.customCards : [];
           state.todayQueueIds = Array.isArray(state.todayQueueIds) ? state.todayQueueIds : [];
           state.redemptionQueue = Array.isArray(state.redemptionQueue) ? state.redemptionQueue : [];
+          if (state.dailyPace === 30) state.dailyPace = 18; // Gently migrate legacy 30/day default to faster 18/day pace
           if (typeof state.soundOn !== 'boolean') state.soundOn = true;
         }
       }
@@ -521,13 +522,36 @@
     return state.cards[card.id];
   }
 
+  function getLangCaps() {
+    const dow = (state.activeDay || 0) % 7;
+    return {
+      maxArab: 1, // Ultra-light 1 new Paper 2 Arabic word/day (prevents root interference)
+      maxEng: (dow === 0 || dow === 2 || dow === 4) ? 1 : 0 // 3x/week high-utility English vocab
+    };
+  }
+
+  function computeNewBudget(dueCount) {
+    const pace = state.dailyPace || 18;
+    if (pace >= 999) return 9999;
+    const base = pace + (state.extraNewToday || 0);
+    // Inversely throttle new concepts when overdue/due reviews are present so sessions stay fast & manageable!
+    return Math.max(6, base - Math.floor(dueCount * 0.5));
+  }
+
   // Non-destructive queue reconciliation: preserves 100% of touched/answered cards & progress,
-  // while pruning orphaned IDs or excess unseen language cards left over from older versions!
+  // while pruning orphaned IDs, excess unseen language cards, or untouched overflow beyond daily pace!
   function reconcileTodayQueue() {
     if (!Array.isArray(state.todayQueueIds) || !state.todayQueueIds.length) return;
-    const maxArab = 2;
-    const maxEng  = (state.activeDay % 3 === 0) ? 1 : 0;
-    let unseenArab = 0, unseenEng = 0;
+    const { maxArab, maxEng } = getLangCaps();
+
+    let touchedDueCount = 0;
+    for (const id of state.todayQueueIds) {
+      const cs = state.cards[id];
+      if (cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0) && !cs.dn) touchedDueCount++;
+    }
+    const maxUnseen = computeNewBudget(touchedDueCount);
+
+    let unseenArab = 0, unseenEng = 0, unseenTotal = 0;
     let changed = false;
     const kept = [];
 
@@ -540,14 +564,16 @@
         kept.push(id);
         continue;
       }
+      if (unseenTotal >= maxUnseen) { changed = true; continue; }
       if (card.tag === 'arab') {
-        if (unseenArab < maxArab) { kept.push(id); unseenArab++; }
+        if (unseenArab < maxArab) { kept.push(id); unseenArab++; unseenTotal++; }
         else { changed = true; }
       } else if (card.tag === 'eng') {
-        if (unseenEng < maxEng) { kept.push(id); unseenEng++; }
+        if (unseenEng < maxEng) { kept.push(id); unseenEng++; unseenTotal++; }
         else { changed = true; }
       } else {
         kept.push(id);
+        unseenTotal++;
       }
     }
     if (changed) {
@@ -558,7 +584,7 @@
     }
   }
 
-  // Build today's queue: weak 1–3d reviews first, then core subjects prioritized with strict daily language caps!
+  // Build today's queue: weakest overdue reviews first (capped at 20), then fast core concepts with strict language caps!
   function ensureTodayQueue(forceTopUp) {
     if (state.todayQueueIds.length && !forceTopUp) {
       reconcileTodayQueue();
@@ -569,10 +595,12 @@
     const eligible = allCards.filter(c => {
       if (isPaused(c)) return false;
       if (isExplicitlyAdded(c)) return true;
+      const cs = state.cards[c.id];
+      if (cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0)) return true; // Never drop already-studied cards from spaced review!
       return (c.day ?? 0) <= state.activeDay;
     });
 
-    // 1) Due previously-seen cards (weak / 1–3 day recovery reviews ALWAYS come first!)
+    // 1) Due previously-seen cards (weak / 1–3 day recovery & missed-day reviews ALWAYS come first, capped at 20 per session!)
     const dueReviews = [];
     const unseenBySubj = new Map();
 
@@ -589,38 +617,67 @@
       }
     }
 
-    // Prioritize weak recently-missed cards (low EMA / higher failures) at top of due reviews
+    // Prioritize weak recently-missed & overdue cards (low EMA / overdue days / higher failures) at top of due reviews
     dueReviews.sort((a, b) => {
       const sa = ensureCardState(a), sb = ensureCardState(b);
-      const wa = scoreCard(sa, 1, a).score + (1 - (sa.ema ?? 0.5)) * 1.4 + (sa.fa > 0 ? 0.6 : 0);
-      const wb = scoreCard(sb, 1, b).score + (1 - (sb.ema ?? 0.5)) * 1.4 + (sb.fa > 0 ? 0.6 : 0);
+      const ovA = Math.max(0, state.activeDay - (typeof sa.dd === 'number' ? sa.dd : state.activeDay));
+      const ovB = Math.max(0, state.activeDay - (typeof sb.dd === 'number' ? sb.dd : state.activeDay));
+      const wa = scoreCard(sa, 1, a).score + (1 - (sa.ema ?? 0.5)) * 1.4 + (sa.fa > 0 ? 0.6 : 0) + Math.min(2, ovA * 0.25);
+      const wb = scoreCard(sb, 1, b).score + (1 - (sb.ema ?? 0.5)) * 1.4 + (sb.fa > 0 ? 0.6 : 0) + Math.min(2, ovB * 0.25);
       return wb - wa;
     });
-    for (const c of dueReviews.slice(0, 45)) {
-      if (!existingSet.has(c.id)) { state.todayQueueIds.push(c.id); existingSet.add(c.id); }
+    const DUE_CAP = (state.dailyPace || 18) >= 999 ? 60 : 20;
+    const existingDueCount = state.todayQueueIds.filter(id => {
+      const cs = state.cards[id];
+      return cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0) && !cs.dn;
+    }).length;
+    const dueSlots = Math.max(0, DUE_CAP - existingDueCount);
+    let dueAdded = 0;
+    for (const c of dueReviews.slice(0, dueSlots)) {
+      if (!existingSet.has(c.id)) { state.todayQueueIds.push(c.id); existingSet.add(c.id); dueAdded++; }
     }
 
-    // 2) Interleave fresh unseen concepts: core subjects dominate; strict daily caps on Arabic (2/day) & English (1 every 3 days)
-    const budget = (state.dailyPace || 30) + (state.extraNewToday || 0);
+    // 2) Interleave fresh unseen concepts: inversely throttled by due reviews; strict caps on Arabic (1/day) & English (3x/week)
+    const totalDueInQueue = existingDueCount + dueAdded;
+    const budget = computeNewBudget(totalDueInQueue);
     const isUnseenId = (id) => {
       const cs = state.cards[id];
       return !cs || (cs.su === 0 && cs.fa === 0 && !cs.t);
     };
-    const alreadyNewIds = state.todayQueueIds.filter(isUnseenId);
+    // If adding overdue reviews lowered our new-concept budget, gently trim untouched non-explicitly-added overflow!
+    if (budget < 999) {
+      let seenNewCount = 0;
+      state.todayQueueIds = state.todayQueueIds.filter(id => {
+        const c = cardById.get(id);
+        if (!c) return false;
+        if (!isUnseenId(id) || isExplicitlyAdded(c)) return true;
+        if (seenNewCount < budget) { seenNewCount++; return true; }
+        return false;
+      });
+    }
+    const alreadyNewIds = state.todayQueueIds.filter(id => {
+      const c = cardById.get(id);
+      return c && !isExplicitlyAdded(c) && isUnseenId(id);
+    });
     let remainingBudget = Math.max(0, budget - alreadyNewIds.length);
 
     let newArabToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'arab').length;
     let newEngToday  = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'eng').length;
-    const MAX_NEW_ARAB = 2; // Prevents look-alike Arabic root interference!
-    const MAX_NEW_ENG  = (state.activeDay % 3 === 0) ? 1 : 0; // Occasional high-utility English drop (1 every 3 days)
+    const { maxArab: MAX_NEW_ARAB, maxEng: MAX_NEW_ENG } = getLangCaps();
 
-    // Order each subject's unseen list: today's rollout day first, then chronological chapter order
+    // Order each subject's unseen list: today's rollout day first, then chronological chapter order,
+    // with crisp fast-recall foundational cards (<=105 chars) first for smooth flow!
+    const promptLen = (c) => stripHtmlLen((c.fc && c.fc.q) || (c.mcq && c.mcq.q) || '');
     for (const [subj, list] of unseenBySubj.entries()) {
       list.sort((a, b) => {
         const aToday = (a.day === state.activeDay) ? 0 : 1;
         const bToday = (b.day === state.activeDay) ? 0 : 1;
         if (aToday !== bToday) return aToday - bToday;
-        return (a.day ?? 0) - (b.day ?? 0);
+        const dDiff = (a.day ?? 0) - (b.day ?? 0);
+        if (dDiff !== 0) return dDiff;
+        const aQuick = promptLen(a) <= 105 ? 0 : 1;
+        const bQuick = promptLen(b) <= 105 ? 0 : 1;
+        return aQuick - bQuick;
       });
     }
 
@@ -1369,13 +1426,27 @@
     if (!text) return [];
     const results = [];
 
-    // 1) Try full JSON first if text starts with '{'
-    if (text.startsWith('{')) {
+    // 1) Try full JSON first if text starts with '{' or '['
+    if (text.startsWith('{') || text.startsWith('[')) {
       try {
         const parsed = JSON.parse(text);
-        const norm = normalizeIncomingSave(parsed);
-        if (norm) return [norm];
-      } catch {}
+        const arr = Array.isArray(parsed) ? parsed : [parsed];
+        for (const item of arr) {
+          const norm = normalizeIncomingSave(item);
+          if (norm) results.push(norm);
+        }
+        if (results.length) return results;
+      } catch {
+        // Support multiple newline-separated JSON saves pasted together!
+        for (const line of text.split(/\r?\n/)) {
+          const t = line.trim();
+          if (!t.startsWith('{')) continue;
+          try {
+            const norm = normalizeIncomingSave(JSON.parse(t));
+            if (norm) results.push(norm);
+          } catch {}
+        }
+      }
     }
 
     // 2) Extract all UT2./UT1. tokens (works whether wrapped in full https://...#sync= URLs or bare codes, 1 per line or space-separated!)
@@ -2043,7 +2114,7 @@
 
   function renderTopicsPanel() {
     document.querySelectorAll('.pace-pill').forEach(p => {
-      p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 30));
+      p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 18));
     });
     renderTopicCrumbs();
 
@@ -2271,7 +2342,7 @@
     }
     hm.innerHTML = cells.join('');
 
-    // Full-syllabus mastery per subject across all 1,879 concepts
+    // Full-syllabus mastery per subject across all atomic concepts
     const bySubj = new Map();
     for (const c of allCards) {
       if (!bySubj.has(c.subj)) bySubj.set(c.subj, { total: 0, locked: 0, seen: 0 });
@@ -2377,9 +2448,12 @@
   document.querySelectorAll('.pace-pill').forEach(p => {
     p.onclick = () => {
       state.dailyPace = Number(p.dataset.pace);
+      reconcileTodayQueue();
       ensureTodayQueue(true);
       safeSave();
       renderTopicsPanel();
+      if (!views.study.classList.contains('hidden')) updateHudProgress();
+      else renderStart();
       toast(`Daily pace set to ${state.dailyPace > 999 ? 'All Due' : state.dailyPace + '/day'}`);
     };
   });
@@ -2547,7 +2621,7 @@
   // Done Screen Actions
   document.getElementById('loadMoreBtn').onclick = () => {
     state.drillIds = null; state.drillLabel = '';
-    state.extraNewToday = (state.extraNewToday || 0) + 15;
+    state.extraNewToday = (state.extraNewToday || 0) + 10;
     ensureTodayQueue(true);
     safeSave();
     renderStudy();

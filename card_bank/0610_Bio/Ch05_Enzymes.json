@@ -698,7 +698,7 @@
       "type": "flashcard",
       "prompt": "Why does writing 'high temperature kills enzymes' score ZERO marks in CIE 0610?",
       "answer": "Enzymes are non-living protein molecules, so they cannot be killed — high temperature DENATURES them by changing the shape of the active site.",
-      "why": "The #1 enzyme wording pitfall in 2020–2025 mark schemes reports: 'killed' is strictly rejected on every mark scheme."
+      "why": ""
     },
     {
       "id": "bio_0610_5.1_trap_denatured_not_killed",
@@ -744,7 +744,7 @@
       "type": "flashcard",
       "prompt": "Does a low temperature (e.g. 0 °C) denature an enzyme? What happens when warmed back to 37 °C?",
       "answer": "NO — low temperature only lowers kinetic energy and slows collisions; the active site is unchanged, so warming to 37 °C restores full activity.",
-      "why": "The #1 enzyme wording pitfall in 2020–2025 mark schemes reports: 'killed' is strictly rejected on every mark scheme."
+      "why": ""
     },
     {
       "id": "bio_0610_5.1_trap_denatured_not_killed_p2",
@@ -954,7 +954,7 @@
         "Control experiment measures the DV; controlled variable removes anomalies"
       ],
       "answer": 1,
-      "why": "Mark schemes reports flag confusing controlled variables (fair test constants) with a control setup (baseline comparison)."
+      "why": "Mark schemes flag confusing controlled variables (fair test constants) with a control setup (baseline comparison)."
     },
     {
       "id": "bio_0610_5.1_trap_paper6_planning_fair_test_p2",
@@ -1000,7 +1000,7 @@
         "Do one trial per value and ignore safety precautions"
       ],
       "answer": 1,
-      "why": "Mark schemes reports flag confusing controlled variables (fair test constants) with a control setup (baseline comparison)."
+      "why": "Mark schemes flag confusing controlled variables (fair test constants) with a control setup (baseline comparison)."
     },
     {
       "id": "bio_0610_5.1_trap_paper6_graph_plotting",
@@ -1020,7 +1020,7 @@
       "type": "flashcard",
       "prompt": "State the CIE rules for graph axes and scales.",
       "answer": "Independent variable on x-axis, dependent on y-axis; both fully labelled WITH units; even linear scale filling ≥50% of the grid in both directions.",
-      "why": "2022–2024 mark schemes reports repeatedly deduct marks for cramped scales (<50% grid), thick blobs, missing units, and extrapolation."
+      "why": "2022–2024 mark schemes repeatedly deduct marks for cramped scales (<50% grid), thick blobs, missing units, and extrapolation."
     },
     {
       "id": "bio_0610_5.1_trap_paper6_graph_plotting",
@@ -1066,7 +1066,7 @@
       "type": "flashcard",
       "prompt": "State the CIE rules for plotting points and drawing the line on a graph.",
       "answer": "Plot neat small crosses (×) or circled dots; draw a smooth curve/line of best fit (or ruled point-to-point if told); NEVER extrapolate past plotted points or force through (0,0).",
-      "why": "2022–2024 mark schemes reports repeatedly deduct marks for cramped scales (<50% grid), thick blobs, missing units, and extrapolation."
+      "why": "2022–2024 mark schemes repeatedly deduct marks for cramped scales (<50% grid), thick blobs, missing units, and extrapolation."
     },
     {
       "id": "bio_0610_5.1_trap_paper6_graph_plotting_p2",

@@ -267,7 +267,7 @@
     "type": "flashcard",
     "prompt": "Explain how a Distributed Denial of Service (DDoS) attack works and state its aim.",
     "answer": "An attacker infects many computers with malware to form a botnet (zombie computers) and commands them simultaneously to flood a target server with vast numbers of requests.\nAim: to overload the server/network so legitimate users are denied access (NOT to steal data).",
-    "why": "Major 0478 pitfall: DDoS aims to disrupt availability (denial of service), NOT to steal files; 'Distributed' = multiple bots."
+    "why": "DDoS aims to disrupt availability (denial of service), NOT to steal files; 'Distributed' = multiple bots."
   },
   {
     "id": "cs_0478_5.3_ddos_attack",
@@ -397,7 +397,7 @@
     "type": "flashcard",
     "prompt": "Distinguish sharply between phishing and pharming (CIE 0478).",
     "answer": "Phishing: attacker sends fraudulent emails/messages pretending to be a legitimate organisation to trick the user into clicking a link to a fake site and entering sensitive data.\nPharming: malicious code installed on the user's computer or DNS server automatically redirects the user to a fake website even when they type the CORRECT URL.",
-    "why": "#1 the exam confusion pitfall: phishing = deceptive message + link click; pharming = hidden code/DNS redirect despite typing correct URL."
+    "why": "phishing = deceptive message + link click; pharming = hidden code/DNS redirect despite typing correct URL."
   },
   {
     "id": "cs_0478_5.3_phishing_vs_pharming",

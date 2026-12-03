@@ -1895,7 +1895,7 @@
       "type": "flashcard",
       "prompt": "How do you calculate heart rate (beats per minute) from an ECG trace?",
       "answer": "Measure the time interval (T, in seconds) between two consecutive identical peaks (one heartbeat), then calculate: Heart rate = 60 / T. Shorter peak-to-peak distance = faster heart rate.",
-      "why": "ECG heart-rate calculations appear frequently and the exam; students often divide T by 60 by mistake."
+      "why": "ECG heart-rate calculations appear frequently; students often divide T by 60 by mistake."
     },
     {
       "id": "bio_0610_9.2_trap_ecg_heart_rate_calculation",

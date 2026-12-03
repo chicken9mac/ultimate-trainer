@@ -1702,7 +1702,7 @@
       "type": "flashcard",
       "prompt": "What happens if an iron sheet coated with a LESS reactive metal (e.g. copper or tin) is scratched in moist air, compared with zinc?",
       "answer": "Iron rusts FASTER when scratched, because iron is more reactive than Cu/Sn and loses electrons preferentially.<br>Only a MORE reactive metal (Zn/Mg) protects sacrificially.",
-      "why": "Classic the exam/4 pitfall contrasting tin/copper plating (barrier ONLY) with zinc galvanising (barrier + sacrificial)."
+      "why": ""
     },
     {
       "id": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial",
