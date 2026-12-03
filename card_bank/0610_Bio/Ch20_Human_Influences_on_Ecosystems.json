@@ -5,7 +5,7 @@
     "subject": "0610",
     "subtopic": "20.1",
     "type": "flashcard",
-    "prompt": "State five modern farming methods used to increase food production (CIE 0610 20.1).",
+    "prompt": "State five modern farming methods used to increase food production.",
     "answer": "1) Agricultural machinery (use larger areas of land and improve efficiency).\n2) Chemical fertilisers (supply mineral ions like nitrates to boost yield).\n3) Insecticides (kill insect pests to improve quality and yield).\n4) Herbicides (kill weeds to reduce competition with crops).\n5) Selective breeding (produce higher-yielding, disease-resistant crops and livestock).",
     "why": "Directly covers all five exact CIE 20.1 methods for increasing agricultural food production."
   },
@@ -83,7 +83,7 @@
     "subject": "0610",
     "subtopic": "20.2",
     "type": "flashcard",
-    "prompt": "Define biodiversity and state three main reasons humans destroy natural habitats (CIE 0610 20.2).",
+    "prompt": "Define biodiversity and state three main reasons humans destroy natural habitats.",
     "answer": "Biodiversity: the number of different species that live in an area.\nMain reasons for habitat destruction: 1) Increased area needed for food crop growth, livestock production, and housing; 2) Extraction of natural resources (mining, timber, oil); 3) Freshwater and marine pollution.",
     "why": "Exact CIE 20.2 definition of biodiversity and the three official causes of habitat destruction."
   },
@@ -161,7 +161,7 @@
     "subject": "0610",
     "subtopic": "20.3",
     "type": "flashcard",
-    "prompt": "State the FIRST THREE steps of eutrophication when fertilisers enter a lake or river (Supplement).",
+    "prompt": "State the FIRST THREE steps of eutrophication when fertilisers enter a lake or river.",
     "answer": "1) Increased availability of nitrate and other mineral ions (leached from excess fertilisers or untreated sewage).\n2) Increased growth of producers — algae multiply rapidly on the surface (algal bloom).\n3) Algae block sunlight from reaching submerged aquatic plants, which cannot photosynthesise and die.",
     "why": "Specify NITRATES/mineral ions (never pesticides!) and explain that algae block LIGHT so submerged plants die."
   },
@@ -187,7 +187,7 @@
     "subject": "0610",
     "subtopic": "20.3",
     "type": "flashcard",
-    "prompt": "State the FINAL THREE steps of eutrophication after aquatic plants and algae die (Supplement).",
+    "prompt": "State the FINAL THREE steps of eutrophication after aquatic plants and algae die.",
     "answer": "4) Increased decomposition of dead plants/algae by aerobic decomposer bacteria, whose population increases rapidly.\n5) Increased AEROBIC RESPIRATION by these decomposers uses up dissolved oxygen in the water.\n6) Dissolved oxygen concentration drops sharply, causing fish and other aerobic aquatic organisms to suffocate and die.",
     "why": "#1 CIE Biology mark-scheme pitfall: fish die because DECOMPOSER BACTERIA RESPIRE AEROBICALLY and deplete O₂—never skip the bacteria!"
   },
@@ -343,7 +343,7 @@
     "subject": "0610",
     "subtopic": "20.4",
     "type": "flashcard",
-    "prompt": "State four ways forests can be conserved and managed sustainably (Supplement).",
+    "prompt": "State four ways forests can be conserved and managed sustainably.",
     "answer": "1) Education (raising awareness of forest value and sustainable timber).\n2) Protected areas / national parks / nature reserves.\n3) Quotas (legal limits on the number/volume of trees felled).\n4) Replanting (reforestation to replace felled trees, and selective felling instead of clear-cutting).",
     "why": "Exact four CIE 20.4 Supplement measures for sustainable forestry: education, protected areas, quotas, replanting."
   },
@@ -369,7 +369,7 @@
     "subject": "0610",
     "subtopic": "20.4",
     "type": "flashcard",
-    "prompt": "State five measures used to conserve and manage marine fish stocks sustainably (Supplement).",
+    "prompt": "State five measures used to conserve and manage marine fish stocks sustainably.",
     "answer": "1) Education of fishers and consumers.\n2) Closed seasons (banning fishing during breeding/spawning periods).\n3) Protected areas (marine no-take reserves).\n4) Controlled net types and LARGER mesh sizes (so young/juvenile fish escape, grow, and reproduce).\n5) Quotas (maximum catch limits) and monitoring/policing.",
     "why": "Classic mark schemes: explain WHY larger mesh sizes help—juvenile fish escape to reach maturity and breed!"
   },
@@ -421,7 +421,7 @@
     "subject": "0610",
     "subtopic": "20.4",
     "type": "flashcard",
-    "prompt": "Explain why a species whose population drops to very small numbers is at high risk of extinction even if hunting stops (Supplement).",
+    "prompt": "Explain why a species whose population drops to very small numbers is at high risk of extinction even if hunting stops.",
     "answer": "A very small population has severely REDUCED GENETIC VARIATION (increased inbreeding and loss of alleles).\nWith fewer alleles in the gene pool, the population is far less able to adapt by natural selection to environmental changes, climate shifts, or new diseases.",
     "why": "High-value CIE 20.4 Supplement pitfall—always link small population → reduced genetic variation → inability to adapt to disease/change."
   },
@@ -447,7 +447,7 @@
     "subject": "0610",
     "subtopic": "20.4",
     "type": "flashcard",
-    "prompt": "How are AI and IVF used in captive breeding programmes, and what are four reasons for conservation programmes (Supplement)?",
+    "prompt": "How are AI and IVF used in captive breeding programmes, and what are four reasons for conservation programmes?",
     "answer": "Artificial insemination (AI) and in vitro fertilisation (IVF) allow endangered animals in distant zoos to breed without risky transport, maintaining genetic variation.\nReasons to conserve: maintaining/increasing biodiversity, reducing extinction, protecting vulnerable ecosystems, and maintaining ecosystem functions (nutrient cycling, food, drugs/medicines, fuel, genes).",
     "why": "Exact CIE 20.4 Supplement objectives covering AI/IVF and reasons for conservation."
   },

@@ -447,7 +447,7 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State the role of a catalytic converter in a car exhaust and write the balanced symbol equation for removing CO and NO (Supplement).",
+    "prompt": "State the role of a catalytic converter in a car exhaust and write the balanced symbol equation for removing CO and NO.",
     "answer": "A catalytic converter uses a transition-metal catalyst (e.g. platinum/rhodium) to convert toxic CO and NOₓ into harmless N₂ and CO₂.\nEquation: 2CO + 2NO → 2CO₂ + N₂",
     "why": "Exact Supplement symbol equation tested repeatedly; note that CO₂ is still produced!"
   },
@@ -499,7 +499,7 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Define photosynthesis and write its word equation (CIE 0620 10.3).",
+    "prompt": "Define photosynthesis and write its word equation.",
     "answer": "Photosynthesis is the reaction between carbon dioxide and water to produce glucose and oxygen in the presence of chlorophyll and using energy from light.\nWord equation: carbon dioxide + water → glucose + oxygen",
     "why": "CIE 10.3 explicitly tests both the definition (must include chlorophyll and light energy) and word equation."
   },
@@ -525,7 +525,7 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Write the balanced symbol equation for photosynthesis (Supplement) and state whether it is endothermic or exothermic.",
+    "prompt": "Write the balanced symbol equation for photosynthesis and state whether it is endothermic or exothermic.",
     "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\nIt is an endothermic reaction (absorbs light energy from the surroundings).",
     "why": "Avoid confusing the '6' in front of O₂ or write C₆H₁₂O₆ wrongly; remember 6-6-1-6."
   },

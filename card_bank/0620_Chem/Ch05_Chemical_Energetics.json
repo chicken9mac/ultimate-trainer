@@ -884,7 +884,7 @@
       "imageOn": null,
       "variantId": "chem_0620_5.1_trap_double_bond_counting_v1",
       "type": "flashcard",
-      "prompt": "List the exact bonds broken and formed in C₂H₄ + H₂ → C₂H₆ (watch out for C=C vs C−C!).",
+      "prompt": "List the exact bonds broken and formed in C₂H₄ + H₂ → C₂H₆ ().",
       "answer": "Broken: 1 C=C, 4 C−H, 1 H−H (or just 1 C=C + 1 H−H).<br>Formed: 1 C−C, 6 C−H (or just 1 C−C + 2 C−H).",
       "why": "Avoid confusing that C₂H₄ has 4 C−H bonds + 1 C=C (NOT 2 C−C bonds) and CO₂ has 2 C=O bonds."
     },

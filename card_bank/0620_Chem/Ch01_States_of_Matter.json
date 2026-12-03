@@ -934,7 +934,7 @@
       "imageOn": null,
       "variantId": "chem_0620_1.1_trap_state_from_mp_bp_v1",
       "type": "flashcard",
-      "prompt": "How do you determine the state of a substance at temperature T from its melting point (m.p.) and boiling point (b.p.)? Watch out for negative temperatures!",
+      "prompt": "How do you determine the state of a substance at temperature T from its melting point (m.p.) and boiling point (b.p.)?",
       "answer": "T < m.p. → solid.<br>m.p. < T < b.p. → liquid.<br>T > b.p. → gas. (Careful: −110 °C is colder than −100 °C!)",
       "why": "The exam & 4 frequently use negative m.p./b.p. values where students reverse the number line."
     },

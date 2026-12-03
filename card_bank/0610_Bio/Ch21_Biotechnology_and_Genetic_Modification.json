@@ -5,7 +5,7 @@
     "subject": "0610",
     "subtopic": "21.1",
     "type": "flashcard",
-    "prompt": "State two Core reasons why bacteria are especially useful in biotechnology and genetic modification (CIE 0610 21.1).",
+    "prompt": "State two Core reasons why bacteria are especially useful in biotechnology and genetic modification.",
     "answer": "1) Rapid reproduction rate (multiply very quickly to produce large yields in a short time).\n2) Ability to make complex molecules (such as enzymes and human proteins like insulin).",
     "why": "Verbatim CIE 21.1 Core syllabus points."
   },
@@ -31,7 +31,7 @@
     "subject": "0610",
     "subtopic": "21.1",
     "type": "flashcard",
-    "prompt": "State TWO Supplement (Extended) reasons why bacteria are ideal for biotechnology and genetic modification.",
+    "prompt": "State TWO Supplement reasons why bacteria are ideal for biotechnology and genetic modification.",
     "answer": "1) Few ethical concerns over their manipulation and growth.\n2) Presence of PLASMIDS (small circular loops of DNA that can easily be removed, cut, modified with foreign genes, and reinserted) — plus the same universal genetic code as other organisms.",
     "why": "The exam often asks for 'two FURTHER reasons' beyond fast reproduction—always state 'few ethical concerns' and 'presence of plasmids'!"
   },
@@ -161,7 +161,7 @@
     "subject": "0610",
     "subtopic": "21.2",
     "type": "flashcard",
-    "prompt": "Explain the use of the enzyme lactase to produce lactose-free milk (Supplement).",
+    "prompt": "Explain the use of the enzyme lactase to produce lactose-free milk.",
     "answer": "Lactase breaks down the disaccharide sugar LACTOSE in milk into two soluble monosaccharides: GLUCOSE and GALACTOSE.\nThis allows lactose-intolerant people (who lack lactase in their small intestine) to drink milk without digestive symptoms (cramping/diarrhoea).",
     "why": "Memorise the exact products of lactase: glucose + galactose (not two glucoses—that is maltase!)."
   },
@@ -187,7 +187,7 @@
     "subject": "0610",
     "subtopic": "21.2",
     "type": "flashcard",
-    "prompt": "Describe how the antibiotic penicillin is mass-produced using a fermenter (Supplement).",
+    "prompt": "Describe how the antibiotic penicillin is mass-produced using a fermenter.",
     "answer": "The fungus Penicillium is grown in a large sterile fermenter containing a liquid nutrient medium (sugars and amino acids/nitrogen source) with sterile air bubbled in for aerobic respiration.\nPenicillin is secreted into the liquid medium as the fungus grows, then filtered and purified.",
     "why": "Penicillin is made by a FUNGUS (Penicillium), NOT by bacteria!"
   },
@@ -249,7 +249,7 @@
     "subject": "0610",
     "subtopic": "21.2",
     "type": "flashcard",
-    "prompt": "What is mycoprotein and how is it produced in a fermenter (Supplement)?",
+    "prompt": "What is mycoprotein and how is it produced in a fermenter?",
     "answer": "Mycoprotein is a high-protein, low-fat vegetarian meat substitute.\nIt is produced by growing the fungus Fusarium aerobically in a fermenter supplied with glucose syrup (energy source), ammonia/minerals (nitrogen for amino acids/proteins), and sterile oxygen; the fungal biomass is then harvested and purified.",
     "why": "CIE 21.2 Supplement lists three fermenter products: insulin, penicillin, and mycoprotein."
   },
@@ -327,7 +327,7 @@
     "subject": "0610",
     "subtopic": "21.3",
     "type": "flashcard",
-    "prompt": "Describe steps 1 and 2 of bacterial genetic modification (isolating the gene and cutting the plasmid) (Supplement).",
+    "prompt": "Describe steps 1 and 2 of bacterial genetic modification (isolating the gene and cutting the plasmid).",
     "answer": "1) Isolate the DNA making up a human gene (e.g. insulin gene) using RESTRICTION ENZYMES, forming STICKY ENDS (short overhanging single-stranded base sequences).\n2) Cut open bacterial plasmid DNA using the SAME restriction enzyme to form COMPLEMENTARY sticky ends.",
     "why": "Mark schemes strictly require: 'restriction enzymes', 'sticky ends', and 'same restriction enzyme' on the plasmid."
   },
@@ -353,7 +353,7 @@
     "subject": "0610",
     "subtopic": "21.3",
     "type": "flashcard",
-    "prompt": "Describe steps 3, 4, and 5 of bacterial genetic modification to mass-produce a human protein like insulin (Supplement).",
+    "prompt": "Describe steps 3, 4, and 5 of bacterial genetic modification to mass-produce a human protein like insulin.",
     "answer": "3) Insert the human DNA into the cut plasmid using DNA LIGASE to join the sugar-phosphate backbones, forming a RECOMBINANT PLASMID.\n4) Insert the recombinant plasmid into host bacteria.\n5) Culture/multiply the GM bacteria in a fermenter so they express the inserted gene and synthesise large quantities of the human protein (insulin).",
     "why": "Don't stop at inserting the plasmid—include DNA ligase, 'recombinant plasmid', and multiplying bacteria in a fermenter!"
   },
@@ -379,7 +379,7 @@
     "subject": "0610",
     "subtopic": "21.3",
     "type": "flashcard",
-    "prompt": "Why MUST the SAME restriction enzyme be used to cut both the human DNA and the bacterial plasmid (Supplement)?",
+    "prompt": "Why MUST the SAME restriction enzyme be used to cut both the human DNA and the bacterial plasmid?",
     "answer": "So that both DNA fragments are cut at the same base sequence and form COMPLEMENTARY STICKY ENDS.\nThe exposed unpaired bases can then pair up by complementary base pairing (A–T, C–G) before DNA ligase seals the recombinant plasmid.",
     "why": "Classic 2-mark the exam explanation: 'complementary sticky ends' + 'complementary base pairing'."
   },
@@ -431,7 +431,7 @@
     "subject": "0610",
     "subtopic": "21.3",
     "type": "flashcard",
-    "prompt": "State four advantages of genetically modifying crop plants such as soya, maize, and rice (Supplement).",
+    "prompt": "State four advantages of genetically modifying crop plants such as soya, maize, and rice.",
     "answer": "1) Higher crop yields and reduced crop losses to pests/weeds.\n2) Reduced need to spray chemical insecticides (pest-resistant crops), lowering environmental pollution.\n3) Herbicide-resistant crops allow easy weed control without harming the crop.\n4) Improved nutritional value (e.g. extra Vitamin A in Golden Rice) and tolerance to drought/salinity.",
     "why": "CIE 21.3 Supplement expects balanced discussion of advantages AND disadvantages of GM crops."
   },
@@ -457,7 +457,7 @@
     "subject": "0610",
     "subtopic": "21.3",
     "type": "flashcard",
-    "prompt": "State four disadvantages or ethical/ecological concerns of genetically modifying crop plants (Supplement).",
+    "prompt": "State four disadvantages or ethical/ecological concerns of genetically modifying crop plants.",
     "answer": "1) GM seeds are expensive and often patented, forcing poor farmers to buy new seeds every year.\n2) Risk of cross-pollination transferring herbicide-resistance genes to wild weeds, creating 'superweeds'.\n3) Reduced biodiversity (e.g. herbicide overuse kills wildflowers; pest toxins may harm non-target insects).\n4) Concerns over unknown long-term human health/allergen effects.",
     "why": "Completes the balanced CIE 21.3 Supplement evaluation of GM crops."
   },

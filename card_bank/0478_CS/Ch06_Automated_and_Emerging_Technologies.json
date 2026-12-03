@@ -57,7 +57,7 @@
     "subject": "0478",
     "subtopic": "6.1",
     "type": "flashcard",
-    "prompt": "Give specific examples of automated systems in industry and transport (CIE 0478 6.1).",
+    "prompt": "Give specific examples of automated systems in industry and transport.",
     "answer": "Industry: nuclear reactor control, automated paracetamol/chemical manufacture (pH/temp/flow sensors), factory assembly lines.\nTransport: self-parking cars, adaptive cruise control, autonomous vehicles (LiDAR/radar/cameras), automated railway signalling.",
     "why": "CIE 6.1 scenario questions ask you to match appropriate sensors and actuators to industry and transport contexts."
   },

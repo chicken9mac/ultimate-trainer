@@ -31,7 +31,7 @@
     "subject": "0625",
     "subtopic": "5.1",
     "type": "flashcard",
-    "prompt": "State the three observations from Rutherford's alpha-particle gold-foil scattering experiment and the nuclear conclusion from each (Supplement).",
+    "prompt": "State the three observations from Rutherford's alpha-particle gold-foil scattering experiment and the nuclear conclusion from each.",
     "answer": "1) Most α-particles pass straight through → the atom is mostly empty space (nucleus is very small).\n2) A small fraction deflect through large angles → the nucleus is positively charged (repels +α).\n3) Very few bounce straight back (>90°) → almost all the atom's mass is concentrated in a tiny, dense nucleus.",
     "why": "High-frequency the exam 4-mark question; you must link each exact observation to its matching conclusion."
   },
@@ -317,7 +317,7 @@
     "subject": "0625",
     "subtopic": "5.2",
     "type": "flashcard",
-    "prompt": "Explain why alpha particles are much more strongly ionising (and less penetrating) than beta particles (Supplement).",
+    "prompt": "Explain why alpha particles are much more strongly ionising (and less penetrating) than beta particles.",
     "answer": "Alpha particles have a much greater mass, a larger charge (+2 vs −1), and move more slowly than beta particles.\nThey therefore interact far more strongly and frequently with nearby atoms, knocking off electrons rapidly and losing all their kinetic energy over a very short distance.",
     "why": "CIE Supplement objective 5.2.3 specifically links mass, charge, and kinetic energy to ionising power."
   },
@@ -343,7 +343,7 @@
     "subject": "0625",
     "subtopic": "5.2",
     "type": "flashcard",
-    "prompt": "Describe how α, β⁻, and γ radiation are deflected when passing perpendicularly through a uniform electric field (Supplement).",
+    "prompt": "Describe how α, β⁻, and γ radiation are deflected when passing perpendicularly through a uniform electric field.",
     "answer": "α (+2) deflects slightly towards the negative plate.\nβ⁻ (−1) deflects strongly towards the positive plate (much greater deflection because its mass is tiny).\nγ (uncharged) passes straight through undeflected.",
     "why": "Even though α has twice the charge of β⁻, β⁻ deflects far more because its mass is ~7300× smaller!"
   },
@@ -369,7 +369,7 @@
     "subject": "0625",
     "subtopic": "5.2",
     "type": "flashcard",
-    "prompt": "Describe how α, β⁻, and γ behave in a perpendicular magnetic field and how to determine the direction of deflection (Supplement).",
+    "prompt": "Describe how α, β⁻, and γ behave in a perpendicular magnetic field and how to determine the direction of deflection.",
     "answer": "Use Fleming's Left-Hand Rule: α and β⁻ experience forces perpendicular to their motion and deflect in opposite directions (β⁻ curves much more tightly due to tiny mass); γ is undeflected.\nCrucial rule: for β⁻ (negative charge), point the second finger (conventional current) OPPOSITE to the particle's direction of motion.",
     "why": "Forgetting to reverse conventional current for β⁻ is the #1 Fleming's Left-Hand Rule mistake."
   },
@@ -421,7 +421,7 @@
     "subject": "0625",
     "subtopic": "5.2",
     "type": "flashcard",
-    "prompt": "Explain what happens inside the nucleus during beta (β⁻) decay and write the general decay equation (Supplement).",
+    "prompt": "Explain what happens inside the nucleus during beta (β⁻) decay and write the general decay equation.",
     "answer": "A neutron inside the nucleus changes into a proton and an electron (¹₀n → ¹₁p + ⁰₋₁e); the electron is ejected as a β⁻ particle.\nEquation: ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁β (A stays constant, Z INCREASES by 1).",
     "why": "Major pitfall: students subtract 1 from Z instead of adding 1 (remember Z = (Z + 1) + (−1))."
   },

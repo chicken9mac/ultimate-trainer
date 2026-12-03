@@ -83,7 +83,7 @@
     "subject": "0625",
     "subtopic": "6.1",
     "type": "flashcard",
-    "prompt": "State the equation for the average orbital speed v of a planet or satellite (Supplement).",
+    "prompt": "State the equation for the average orbital speed v of a planet or satellite.",
     "answer": "v = 2πr / T\nwhere r is the average radius of the orbit and T is the orbital period (time for one complete orbit).",
     "why": "2πr is the circumference of a circular orbit; always ensure r and T are in consistent units (e.g. m and s for m/s)."
   },
@@ -135,7 +135,7 @@
     "subject": "0625",
     "subtopic": "6.1",
     "type": "flashcard",
-    "prompt": "Explain the accretion model for the formation of the Solar System and why inner planets are rocky while outer planets are gaseous (Supplement).",
+    "prompt": "Explain the accretion model for the formation of the Solar System and why inner planets are rocky while outer planets are gaseous.",
     "answer": "Gravity pulled a spinning nebula of gas and dust together to form the Sun surrounded by a flat rotating accretion disc.\nNear the hot Sun, only heavy elements with high melting points remained solid (forming rocky inner planets); in the cooler outer disc, light gases and ices condensed to form large gas giants.",
     "why": "CIE 2026–2028 6.1 explicitly tests the accretion disc model explaining rocky inner vs gaseous outer planets."
   },
@@ -187,7 +187,7 @@
     "subject": "0625",
     "subtopic": "6.1",
     "type": "flashcard",
-    "prompt": "Describe the shape of a comet's orbit and explain, in terms of conservation of energy, how its speed changes as it orbits the Sun (Supplement).",
+    "prompt": "Describe the shape of a comet's orbit and explain, in terms of conservation of energy, how its speed changes as it orbits the Sun.",
     "answer": "Comets follow highly elliptical orbits with the Sun at one focus (not the centre).\nAs a comet moves closer to the Sun, gravitational potential energy transfers into kinetic energy, so it travels FASTEST when closest to the Sun and SLOWEST when furthest away.",
     "why": "CIE 6.1.2 Supplement explicitly requires explaining speed variation using conservation of energy (GPE ↔ KE)."
   },
@@ -499,7 +499,7 @@
     "subject": "0625",
     "subtopic": "6.2",
     "type": "flashcard",
-    "prompt": "What is Cosmic Microwave Background Radiation (CMBR) and how was it produced (Supplement)?",
+    "prompt": "What is Cosmic Microwave Background Radiation (CMBR) and how was it produced?",
     "answer": "CMBR is microwave radiation of a specific frequency observed uniformly at all points in space around us.\nIt was produced shortly after the Big Bang as high-energy, short-wavelength radiation; as the Universe expanded over billions of years, its wavelength was stretched (redshifted) into the microwave region.",
     "why": "CIE mark schemes require: produced shortly after the Big Bang + stretched/redshifted into microwaves by expansion of space."
   },
@@ -525,7 +525,7 @@
     "subject": "0625",
     "subtopic": "6.2",
     "type": "flashcard",
-    "prompt": "How do astronomers determine (a) the recessional speed v and (b) the distance d of a far-away galaxy (Supplement)?",
+    "prompt": "How do astronomers determine (a) the recessional speed v and (b) the distance d of a far-away galaxy?",
     "answer": "(a) Speed v: determined from the change in wavelength (redshift) of the galaxy's starlight.\n(b) Distance d: determined using the observed brightness of a supernova in that galaxy.",
     "why": "Exact CIE 6.2.3 Supplement objective—Avoid confusing 'brightness of a supernova' for distance d."
   },
@@ -551,7 +551,7 @@
     "subject": "0625",
     "subtopic": "6.2",
     "type": "flashcard",
-    "prompt": "Define the Hubble constant H₀, write its equation, and state its accepted CIE value with units (Supplement).",
+    "prompt": "Define the Hubble constant H₀, write its equation, and state its accepted CIE value with units.",
     "answer": "H₀ is the ratio of the speed at which a galaxy is moving away from Earth to its distance from Earth: H₀ = v / d.\nCurrent accepted CIE value: H₀ = 2.2 × 10⁻¹⁸ s⁻¹ (per second).",
     "why": "Memorise H₀ = 2.2 × 10⁻¹⁸ s⁻¹ and check that v (m/s) ÷ d (m) gives units of s⁻¹."
   },
@@ -577,7 +577,7 @@
     "subject": "0625",
     "subtopic": "6.2",
     "type": "flashcard",
-    "prompt": "Explain how the equation d / v = 1 / H₀ gives an estimate for the age of the Universe and calculate its value in seconds (Supplement).",
+    "prompt": "Explain how the equation d / v = 1 / H₀ gives an estimate for the age of the Universe and calculate its value in seconds.",
     "answer": "Assuming constant expansion speed v since all matter started at one point, time elapsed = distance / speed = d / v = 1 / H₀.\nAge ≈ 1 / (2.2 × 10⁻¹⁸ s⁻¹) ≈ 4.5 × 10¹⁷ s (~1.4 × 10¹⁰ years).",
     "why": "Students often compute H₀ instead of 1/H₀; check units: 1 / (s⁻¹) = s (time!)."
   },

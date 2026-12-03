@@ -16,65 +16,17 @@
     [2800, 'Distinction'], [4800, 'A* Contender'], [7500, 'Master'], [12000, 'Grandmaster']
   ];
 
-  // Complete 51-file Cambridge IGCSE textbook diagram registry (all stored locally in assets/)
+  // Clean raster textbook/exam diagrams only (shown post-answer so they reinforce visually without ever spoiling or crowding questions!)
   const MEDIA_META = {
-    // Biology 0610
-    bio_ch02_cells:          { src: 'assets/bio_ch02_cells.svg',          cap: 'Plant vs Animal vs Bacterial Cell' },
-    bio_ch03_osmosis:        { src: 'assets/bio_ch03_osmosis.svg',        cap: 'Osmosis: Turgid, Flaccid & Plasmolysed' },
-    bio_ch05_enzymes:        { src: 'assets/bio_ch05_enzymes.svg',        cap: 'Enzyme Active Site, Temp & pH Graphs' },
-    bio_ch06_leaf:           { src: 'assets/bio_ch06_leaf.svg',           cap: 'Dicot Leaf Cross-Section' },
-    bio_ch07_villus:         { src: 'assets/bio_ch07_villus.svg',         cap: 'Small Intestine Villus Absorption' },
-    bio_ch08_xylem_phloem:   { src: 'assets/bio_ch08_xylem_phloem.svg',   cap: 'Xylem vs Phloem & Vascular Bundles' },
-    bio_ch09_heart:          { src: 'assets/bio_ch09_heart.svg',          cap: 'Mammalian Heart & Double Circulation' },
-    bio_ch11_alveoli:        { src: 'assets/bio_ch11_alveoli.svg',        cap: 'Alveolus Gas Exchange & Ventilation' },
-    bio_ch13_nephron:        { src: 'assets/bio_ch13_nephron.svg',        cap: 'Kidney Nephron Filtration & Reabsorption' },
-    bio_ch14_reflex_eye:     { src: 'assets/bio_ch14_reflex_eye.svg',     cap: 'Reflex Arc & Human Eye Anatomy' },
-    flower:                  { src: 'assets/flower.jpg',                  cap: 'Insect-Pollinated Flower Anatomy' },
-    placenta:                { src: 'assets/placenta.jpg',                cap: 'Placental Exchange (Mother ↔ Fetus)' },
-    bio_ch16_menstrual:      { src: 'assets/bio_ch16_menstrual.svg',      cap: 'Menstrual Cycle Hormone Graph' },
-    meiosis:                 { src: 'assets/meiosis.jpg',                 cap: 'Meiosis: 2n → 4 Haploid (n) Gametes' },
-    bio_ch17_punnett:        { src: 'assets/bio_ch17_punnett.svg',        cap: 'DNA Base Pairing & Genetic Crosses' },
-    // Chemistry 0620
-    chem_ch01_heating_curve: { src: 'assets/chem_ch01_heating_curve.svg', cap: 'Heating Curve & NH₃/HCl Diffusion' },
-    chem_ch02_bonding:       { src: 'assets/chem_ch02_bonding.svg',       cap: 'Ionic, Molecular, Giant Covalent & Metallic' },
-    chem_ch04_electrolysis:  { src: 'assets/chem_ch04_electrolysis.svg',  cap: 'Electrolysis Cell & Discharge Rules' },
-    chem_ch05_energetics:    { src: 'assets/chem_ch05_energetics.svg',    cap: 'Exothermic vs Endothermic Pathways' },
-    chem_ch06_rates_equil:   { src: 'assets/chem_ch06_rates_equil.svg',   cap: 'Reaction Rate Curves & Haber/Contact' },
-    chem_ch07_salt_prep:     { src: 'assets/chem_ch07_salt_prep.svg',     cap: 'CIE Salt Preparation Flowchart' },
-    chem_ch08_periodic:      { src: 'assets/chem_ch08_periodic.svg',      cap: 'Periodic Table Group Trends' },
-    chem_ch09_blast_furnace: { src: 'assets/chem_ch09_blast_furnace.svg', cap: 'Blast Furnace & 3-Tube Rusting' },
-    distillation:            { src: 'assets/distillation.jpg',            cap: 'Fractional Distillation of Petroleum' },
-    chem_ch11_polymers:      { src: 'assets/chem_ch11_polymers.svg',      cap: 'Addition vs Condensation Polymers (PET/Nylon)' },
-    chromatography:          { src: 'assets/chromatography.jpg',          cap: 'Paper Chromatography & Rf Value' },
-    chem_ch12_qa_chart:      { src: 'assets/chem_ch12_qa_chart.svg',      cap: 'CIE 2026–2028 Ion, Gas & Flame Tests' },
-    // Physics 0625
-    phys_ch01_graphs:        { src: 'assets/phys_ch01_graphs.svg',        cap: 'Distance–Time & Speed–Time Graphs' },
-    phys_ch01_moments:       { src: 'assets/phys_ch01_moments.svg',       cap: 'Moments, Hooke’s Law & Pressure' },
-    phys_ch02_thermal:       { src: 'assets/phys_ch02_thermal.svg',       cap: 'Conduction, Convection & Radiation' },
-    phys_ch03_waves_optics:  { src: 'assets/phys_ch03_waves_optics.svg',  cap: 'Refraction, TIR & Lens Ray Diagrams' },
-    phys_ch03_em_spectrum:   { src: 'assets/phys_ch03_em_spectrum.svg',   cap: 'Electromagnetic Spectrum Uses & Dangers' },
-    phys_ch04_circuits_iv:   { src: 'assets/phys_ch04_circuits_iv.svg',   cap: 'I–V Graphs & Potential Divider' },
-    motor:                   { src: 'assets/motor.jpg',                   cap: 'Simple DC Motor & Split-Ring Commutator' },
-    fleming:                 { src: 'assets/fleming.jpg',                 cap: "Fleming's Left-Hand Rule (All at 90°)" },
-    transformer:             { src: 'assets/transformer.jpg',             cap: 'Step-Up Transformer & Turns Ratio' },
-    phys_ch04_ac_gen:        { src: 'assets/phys_ch04_ac_gen.svg',        cap: 'AC Generator Slip Rings & Waveform' },
-    // CS 0478
-    cs_ch01_binary_units:    { src: 'assets/cs_ch01_binary_units.svg',    cap: "Two's Complement, Shifts & IEC 1024 Units" },
-    cs_ch02_packets:         { src: 'assets/cs_ch02_packets.svg',         cap: 'Data Packet Structure & Parity Block' },
-    cs_ch03_von_neumann:     { src: 'assets/cs_ch03_von_neumann.svg',     cap: 'Von Neumann CPU & Bus Architecture' },
-    cs_ch07_flowchart:       { src: 'assets/cs_ch07_flowchart.svg',       cap: 'CIE Flowcharts & Test Data Boundaries' },
-    cs_ch10_logic_gates:     { src: 'assets/cs_ch10_logic_gates.svg',     cap: 'All 6 CIE Logic Gates & Truth Tables' },
-    // History 0470 (KQ1–KQ6)
-    hist_kq1_versailles:     { src: 'assets/hist_kq1_versailles.svg',     cap: '1919 Treaty of Versailles & Big Three' },
-    hist_kq2_league:         { src: 'assets/hist_kq2_league.svg',         cap: 'League of Nations Structure & 1920s–30s' },
-    hist_kq3_road_ww2:       { src: 'assets/hist_kq3_road_ww2.svg',       cap: 'Road to WWII Timeline (1933–1939)' },
-    hist_kq4_iron_curtain:   { src: 'assets/hist_kq4_iron_curtain.svg',   cap: 'Cold War Europe: NATO vs Warsaw Pact' },
-    cuba_map:                { src: 'assets/cuba_map.jpg',                cap: 'Cuban Missile Crisis (Oct 1962) Map' },
-    hist_kq5_korea_vietnam:  { src: 'assets/hist_kq5_korea_vietnam.svg',  cap: 'Containment: Korea (38th) vs Vietnam (17th)' },
-    hist_kq6_soviet_control: { src: 'assets/hist_kq6_soviet_control.svg', cap: 'Soviet Control of Eastern Europe (1948–89)' },
-    // Math 0580
-    math_circle_theorems:    { src: 'assets/math_circle_theorems.svg',    cap: 'All 8 IGCSE Circle Theorems' },
-    math_completing_square:  { src: 'assets/math_completing_square.svg',  cap: 'Completing the Square & Exact Trig Values' }
+    flower:         { src: 'assets/flower.jpg',         cap: 'Insect-Pollinated Flower' },
+    placenta:       { src: 'assets/placenta.jpg',       cap: 'Placental Exchange' },
+    meiosis:        { src: 'assets/meiosis.jpg',        cap: 'Meiosis: 2n → 4 Haploid Gametes' },
+    distillation:   { src: 'assets/distillation.jpg',   cap: 'Fractional Distillation of Petroleum' },
+    chromatography: { src: 'assets/chromatography.jpg', cap: 'Paper Chromatography & Rf' },
+    motor:          { src: 'assets/motor.jpg',          cap: 'DC Motor & Split-Ring Commutator' },
+    fleming:        { src: 'assets/fleming.jpg',        cap: "Fleming's Left-Hand Rule" },
+    transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-Up Transformer' },
+    cuba_map:       { src: 'assets/cuba_map.jpg',       cap: 'Cuban Missile Crisis Map (1962)' }
   };
 
   // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Day-by-Day Mastery Sprint)
@@ -208,6 +160,7 @@
   let cardById = new Map();
   let currentCard = null;
   let lastShownCard = null;
+  let lastCardWasHard = false;
   let currentMode = 'fc';
   let revealed = false;
   let cardShownAt = 0;
@@ -217,54 +170,161 @@
   let undoStack = [];
   const MAX_UNDO = 25;
 
-  // === SUBTLE TACTILE MICRO-AUDIO & HAPTICS (0 KB external files, 1-tap mutable) ===
+  // === STUDIO-GRADE ACOUSTIC KALIMBA & CARDSTOCK AUDIO ENGINE (0 KB external files, warm low-pass master) ===
   let audioCtx = null;
-  function getAudioCtx() {
+  let masterBus = null;
+  let noiseBuf = null;
+
+  function getAudioBus() {
     if (!state.soundOn) return null;
     const AC = typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext);
     if (!AC) return null;
     try {
-      if (!audioCtx) audioCtx = new AC();
+      if (!audioCtx) {
+        audioCtx = new AC();
+        const lp = audioCtx.createBiquadFilter();
+        lp.type = 'lowpass';
+        lp.frequency.value = 3200;
+        lp.Q.value = 0.6;
+        const mg = audioCtx.createGain();
+        mg.gain.value = 0.9;
+        lp.connect(mg);
+        mg.connect(audioCtx.destination);
+        masterBus = lp;
+      }
       if (audioCtx.state === 'suspended') audioCtx.resume();
-      return audioCtx;
+      return { ctx: audioCtx, out: masterBus };
     } catch { return null; }
   }
 
-  function playTone(freq, dur, vol, type, endFreq, delay) {
-    const ctx = getAudioCtx();
-    if (!ctx) return;
+  function playKalimba(freq, dur, vol, delay) {
+    const bus = getAudioBus();
+    if (!bus) return;
     try {
+      const { ctx, out } = bus;
+      const now = ctx.currentTime + (delay || 0);
+      const v = vol || 0.055;
+
+      // Fundamental warm body
+      const o1 = ctx.createOscillator();
+      const g1 = ctx.createGain();
+      o1.type = 'sine';
+      o1.frequency.setValueAtTime(freq, now);
+      g1.gain.setValueAtTime(0.0001, now);
+      g1.gain.linearRampToValueAtTime(v, now + 0.006);
+      g1.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      o1.connect(g1); g1.connect(out);
+      o1.start(now); o1.stop(now + dur + 0.02);
+
+      // Soft 2nd harmonic woody warmth (decays faster)
+      const o2 = ctx.createOscillator();
+      const g2 = ctx.createGain();
+      o2.type = 'triangle';
+      o2.frequency.setValueAtTime(freq * 2, now);
+      g2.gain.setValueAtTime(0.0001, now);
+      g2.gain.linearRampToValueAtTime(v * 0.18, now + 0.004);
+      g2.gain.exponentialRampToValueAtTime(0.0001, now + dur * 0.45);
+      o2.connect(g2); g2.connect(out);
+      o2.start(now); o2.stop(now + dur * 0.5);
+
+      // Subtle 3rd harmonic pluck attack transient
+      const o3 = ctx.createOscillator();
+      const g3 = ctx.createGain();
+      o3.type = 'sine';
+      o3.frequency.setValueAtTime(freq * 3, now);
+      g3.gain.setValueAtTime(0.0001, now);
+      g3.gain.linearRampToValueAtTime(v * 0.06, now + 0.002);
+      g3.gain.exponentialRampToValueAtTime(0.0001, now + 0.035);
+      o3.connect(g3); g3.connect(out);
+      o3.start(now); o3.stop(now + 0.045);
+    } catch {}
+  }
+
+  function playCardBrush() {
+    const bus = getAudioBus();
+    if (!bus) return;
+    try {
+      const { ctx, out } = bus;
+      const now = ctx.currentTime;
+      if (!noiseBuf) {
+        const len = Math.floor(ctx.sampleRate * 0.04);
+        noiseBuf = ctx.createBuffer(1, len, ctx.sampleRate);
+        const data = noiseBuf.getChannelData(0);
+        for (let i = 0; i < len; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / len);
+      }
+      const src = ctx.createBufferSource();
+      src.buffer = noiseBuf;
+      const bp = ctx.createBiquadFilter();
+      bp.type = 'bandpass';
+      bp.frequency.setValueAtTime(1650, now);
+      bp.Q.value = 1.4;
+      const ng = ctx.createGain();
+      ng.gain.setValueAtTime(0.0001, now);
+      ng.gain.linearRampToValueAtTime(0.032, now + 0.005);
+      ng.gain.exponentialRampToValueAtTime(0.0001, now + 0.034);
+      src.connect(bp); bp.connect(ng); ng.connect(out);
+      src.start(now);
+    } catch {}
+  }
+
+  function playWoodKnock(startFreq, endFreq, dur, vol, delay) {
+    const bus = getAudioBus();
+    if (!bus) return;
+    try {
+      const { ctx, out } = bus;
       const now = ctx.currentTime + (delay || 0);
       const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = type || 'sine';
-      osc.frequency.setValueAtTime(freq, now);
-      if (endFreq) osc.frequency.exponentialRampToValueAtTime(endFreq, now + dur);
-      gain.gain.setValueAtTime(0.0001, now);
-      gain.gain.linearRampToValueAtTime(vol || 0.045, now + 0.008);
-      gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(now);
-      osc.stop(now + dur + 0.01);
+      const lp = ctx.createBiquadFilter();
+      const g = ctx.createGain();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(startFreq, now);
+      osc.frequency.exponentialRampToValueAtTime(endFreq, now + dur);
+      lp.type = 'lowpass';
+      lp.frequency.value = 650;
+      g.gain.setValueAtTime(0.0001, now);
+      g.gain.linearRampToValueAtTime(vol || 0.042, now + 0.005);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+      osc.connect(lp); lp.connect(g); g.connect(out);
+      osc.start(now); osc.stop(now + dur + 0.015);
     } catch {}
   }
 
   const SoundFX = {
-    flip() { playTone(430, 0.045, 0.03, 'triangle', 290, 0); },
+    flip() {
+      playCardBrush();
+      playWoodKnock(270, 195, 0.038, 0.024, 0);
+    },
     good(combo) {
-      const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5];
-      const f = scale[Math.min(scale.length - 1, Math.max(0, (combo || 1) - 1))];
-      playTone(f, 0.11, 0.045, 'sine', f * 1.02, 0);
+      const scale = [523.25, 587.33, 659.25, 783.99, 880.0, 1046.5, 1174.66, 1318.51];
+      const c = Math.max(1, combo || 1);
+      const idx = Math.min(scale.length - 1, (c - 1) % scale.length);
+      const f = scale[idx];
+      playKalimba(f, 0.19, 0.055, 0);
+      // Shimmering fifth accent on milestone combos (x5, x10, x15...)
+      if (c >= 5 && c % 5 === 0) {
+        playKalimba(f * 1.498, 0.24, 0.038, 0.048);
+      }
     },
     lock() {
-      playTone(659.25, 0.11, 0.045, 'sine', null, 0);
-      playTone(987.77, 0.16, 0.048, 'sine', null, 0.075);
+      // Warm major-7th chord bloom when a concept locks in
+      playKalimba(659.25, 0.22, 0.052, 0);
+      playKalimba(830.61, 0.22, 0.040, 0.055);
+      playKalimba(987.77, 0.30, 0.054, 0.11);
     },
-    miss() { playTone(185, 0.085, 0.038, 'triangle', 132, 0); },
-    undo() { playTone(350, 0.06, 0.032, 'sine', 470, 0); },
+    miss() {
+      // Soft, non-punishing muted wooden double-tap
+      playWoodKnock(205, 150, 0.065, 0.040, 0);
+      playWoodKnock(165, 128, 0.075, 0.032, 0.055);
+    },
+    undo() {
+      playKalimba(392.0, 0.09, 0.032, 0);
+      playKalimba(523.25, 0.11, 0.034, 0.04);
+    },
     done() {
-      [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.16, 0.045, 'sine', null, i * 0.07));
+      // Serene Peak-End ascending major-9th resolve
+      [523.25, 659.25, 783.99, 987.77, 1174.66, 1046.5].forEach((f, i) => {
+        playKalimba(f, i === 5 ? 0.45 : 0.22, 0.048, i * 0.068);
+      });
     }
   };
 
@@ -436,9 +496,49 @@
     return state.cards[card.id];
   }
 
+  // Non-destructive queue reconciliation: preserves 100% of touched/answered cards & progress,
+  // while pruning orphaned IDs or excess unseen language cards left over from older versions!
+  function reconcileTodayQueue() {
+    if (!Array.isArray(state.todayQueueIds) || !state.todayQueueIds.length) return;
+    const maxArab = 2;
+    const maxEng  = (state.activeDay % 3 === 0) ? 1 : 0;
+    let unseenArab = 0, unseenEng = 0;
+    let changed = false;
+    const kept = [];
+
+    for (const id of state.todayQueueIds) {
+      const card = cardById.get(id);
+      if (!card) { changed = true; continue; }
+      const cs = state.cards[id];
+      const touched = cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0 || cs.dn);
+      if (touched || state.addedSubs[chapterKey(card)]) {
+        kept.push(id);
+        continue;
+      }
+      if (card.tag === 'arab') {
+        if (unseenArab < maxArab) { kept.push(id); unseenArab++; }
+        else { changed = true; }
+      } else if (card.tag === 'eng') {
+        if (unseenEng < maxEng) { kept.push(id); unseenEng++; }
+        else { changed = true; }
+      } else {
+        kept.push(id);
+      }
+    }
+    if (changed) {
+      state.todayQueueIds = kept;
+      if (state.currentCardId && !cardById.has(state.currentCardId)) state.currentCardId = null;
+      ensureTodayQueue(true);
+      safeSave();
+    }
+  }
+
   // Build today's queue: weak 1–3d reviews first, then core subjects prioritized with strict daily language caps!
   function ensureTodayQueue(forceTopUp) {
-    if (state.todayQueueIds.length && !forceTopUp) return;
+    if (state.todayQueueIds.length && !forceTopUp) {
+      reconcileTodayQueue();
+      return;
+    }
 
     const existingSet = new Set(state.todayQueueIds);
     const eligible = allCards.filter(c => {
@@ -893,6 +993,8 @@
     state.repsToday++;
     state.currentCardId = null;
     lastShownCard = card;
+    const qStr = (currentMode === 'mcq' && card.mcq) ? card.mcq.q : (card.fc ? card.fc.q : '');
+    lastCardWasHard = (rating <= 2) || (stripHtmlLen(qStr) > 100);
 
     // Crisp, clutter-free audiovisual + haptic game-feel feedback
     if (!wasDone && cs.dn) {
@@ -934,35 +1036,62 @@
       if (dueRedeem) return pendingById.get(dueRedeem.id);
     }
 
-    // 2) Procedural calculation every 8 reps
-    if (state.repsToday > 0 && state.repsToday % 8 === 0 && !state.drillIds) {
+    // 2) Procedural calculation every 10 reps (kept light for smooth flow)
+    if (state.repsToday > 0 && state.repsToday % 10 === 0 && !state.drillIds) {
       const gen = PROCEDURAL_GENS[Math.floor(seededRand(state.repsToday * 97 + state.activeDay) * PROCEDURAL_GENS.length)];
       return gen();
     }
 
-    // 3) Nunes & Drèze Endowed Progress Warmup: crisp high-clarity opener on fresh day
-    if (state.repsToday === 0 && !state.drillIds) {
-      const crisp = pending.filter(c => {
-        const q = (c.mcq ? c.mcq.q : (c.fc ? c.fc.q : ''));
-        return stripHtmlLen(q) <= 115;
-      });
-      if (crisp.length) {
-        const idx = Math.floor(seededRand(state.activeDay * 131 + 7) * Math.min(crisp.length, 6));
-        return crisp[idx];
-      }
+    // 3) ACTIVE 7-CARD FLOW WORKING POOL (Csikszentmihalyi Flow + Duolingo micro-loop):
+    // Instead of throwing 30 cold cards at once, work through a focused 7-card pool so cards
+    // return every 3–6 reps while still warm, lock cleanly, and pull 1 fresh card in!
+    const FLOW_POOL_SIZE = 7;
+    const inFlight = [];
+    const fresh = [];
+    for (const c of pending) {
+      const cs = ensureCardState(c);
+      if (cs.su > 0 || cs.fa > 0 || cs.t > 0) inFlight.push(c);
+      else fresh.push(c);
+    }
+    // Sort fresh cards so crisp quick-recall cards enter early for immediate momentum
+    fresh.sort((a, b) => {
+      const qa = stripHtmlLen((a.fc ? a.fc.q : (a.mcq ? a.mcq.q : '')));
+      const qb = stripHtmlLen((b.fc ? b.fc.q : (b.mcq ? b.mcq.q : '')));
+      const aShort = qa <= 105 ? 0 : 1;
+      const bShort = qb <= 105 ? 0 : 1;
+      return aShort - bShort;
+    });
+    let working = inFlight.slice(0, FLOW_POOL_SIZE);
+    if (working.length < FLOW_POOL_SIZE) {
+      working = working.concat(fresh.slice(0, FLOW_POOL_SIZE - working.length));
     }
 
-    const pool = pending.length > 1 && currentCard ? pending.filter(c => c.id !== currentCard.id) : pending;
+    // 4) Fresh-day crisp opener (Endowed Progress quick win)
+    if (state.repsToday === 0 && !state.drillIds) {
+      const crisp = working.filter(c => {
+        const q = (c.mcq ? c.mcq.q : (c.fc ? c.fc.q : ''));
+        return stripHtmlLen(q) <= 105;
+      });
+      if (crisp.length) return crisp[0];
+    }
+
+    const pool = working.length > 1 && currentCard ? working.filter(c => c.id !== currentCard.id) : working;
     const prev = lastShownCard || currentCard;
     const hasOtherSubj = prev && pool.some(c => c.subj !== prev.subj);
     const hasOtherCh = prev && pool.some(c => (c.ch || c.sub) !== (prev.ch || prev.sub));
 
-    // 4) Score_and_Chance + Bjork Interleaving (down-weight consecutive same chapter/subject)
+    // 5) Score_and_Chance + Bjork Interleaving + Rhythmic Fast/Hard Flow Wave
     const weights = pool.map(c => {
-      let w = scoreCard(ensureCardState(c), state.doneRound, c).chance;
+      const cs = ensureCardState(c);
+      let w = scoreCard(cs, state.doneRound, c).chance;
       if (prev) {
         if (hasOtherCh && (c.ch || c.sub) === (prev.ch || prev.sub)) w *= 0.35;
         else if (hasOtherSubj && c.subj === prev.subj) w *= 0.65;
+      }
+      // After a hard/long card, boost crisp/familiar cards so user stays in the 70–85% Flow Zone!
+      if (lastCardWasHard) {
+        const qLen = stripHtmlLen(c.fc ? c.fc.q : (c.mcq ? c.mcq.q : ''));
+        if (qLen <= 95 || cs.su >= 1) w *= 1.85;
       }
       return Math.max(0.01, w);
     });
@@ -1329,7 +1458,8 @@
       : `<span class="ok">✓ ${cs.su.toFixed(1).replace(/\.0$/, '')}</span><span class="no">✗ ${cs.fa}</span>`;
 
     document.getElementById('cardPrompt').innerHTML = promptHtml;
-    renderMedia(currentCard.media);
+    // Never show labelled diagrams on the front before answering (avoids spoilers & phone clutter!)
+    renderMedia(null);
 
     const ansWrap = document.getElementById('answerWrap');
     const ansEl = document.getElementById('cardAnswer');
@@ -1396,6 +1526,8 @@
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed');
     cardEl.dataset.clickable = 'false';
+    // Show clean raster diagram ONLY on the answer side to reinforce visual memory!
+    renderMedia(currentCard.media);
 
     const ansEl = document.getElementById('cardAnswer');
     ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
@@ -1448,6 +1580,8 @@
 
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
+    // Show clean raster diagram ONLY after picking an option (zero spoilers, zero phone crowding!)
+    renderMedia(currentCard.media);
 
     // Keep all 4 options IN PLACE (spatial memory + Metcalfe Hypercorrection contrast!)
     const mcqDock = document.getElementById('mcqDock');

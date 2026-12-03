@@ -83,7 +83,7 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why energy transfer between trophic levels is inefficient (~90% lost, only ~10% passed on) (Supplement).",
+    "prompt": "Explain why energy transfer between trophic levels is inefficient (~90% lost, only ~10% passed on).",
     "answer": "About 90% of energy is lost at each trophic level through:\n1) Respiration (lost as heat/thermal energy) and movement/maintaining body temperature.\n2) Undigested food lost as faeces (egestion) and metabolic waste (excretion).\n3) Uneaten parts of organisms (e.g. roots, bones, fur).",
     "why": "High-frequency 3-mark mark schemes—give specific biological mechanisms (respiration/heat, faeces, uneaten parts)."
   },
@@ -109,7 +109,7 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why food chains usually have fewer than five trophic levels (Supplement).",
+    "prompt": "Explain why food chains usually have fewer than five trophic levels.",
     "answer": "Because ~90% of energy is lost to the environment at every trophic level (through respiration/heat, faeces, and uneaten parts).\nAfter four transfers, too little energy remains to support a viable population of organisms at a fifth or higher trophic level.",
     "why": "Directly links 90% energy loss to the short length of real food chains."
   },
@@ -135,7 +135,7 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why there is a greater efficiency in supplying green plants as human food compared to feeding crop plants to livestock and then eating the livestock (Supplement).",
+    "prompt": "Explain why there is a greater efficiency in supplying green plants as human food compared to feeding crop plants to livestock and then eating the livestock.",
     "answer": "Eating crop plants directly creates a shorter food chain (2 trophic levels instead of 3).\nThis avoids the ~90% energy loss that occurs inside livestock via animal respiration (heat), movement, and waste (faeces/urine), so the same land area can feed far more humans.",
     "why": "Exact CIE 19.2 Supplement objective—mention shorter food chain / fewer trophic levels / less energy lost via livestock respiration."
   },
@@ -187,7 +187,7 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain the advantages of using a pyramid of biomass and a pyramid of energy over a pyramid of numbers (Supplement).",
+    "prompt": "Explain the advantages of using a pyramid of biomass and a pyramid of energy over a pyramid of numbers.",
     "answer": "Pyramid of biomass shows total dry mass at each trophic level (accounts for organism size, usually pyramid-shaped, though rarely inverted in rapidly reproducing phytoplankton).\nPyramid of energy shows energy transferred per unit area per year — it is ALWAYS pyramid-shaped because energy is lost at every trophic level.",
     "why": "CIE 19.2 Supplement specifically highlights why a pyramid of energy is the most accurate representation (never inverted!)."
   },
@@ -213,7 +213,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe the six key processes in the carbon cycle (CIE 0610 19.3).",
+    "prompt": "Describe the six key processes in the carbon cycle.",
     "answer": "Removes CO₂ from air: 1) Photosynthesis (plants convert CO₂ to organic compounds).\nTransfers carbon: 2) Feeding (along food chains); 3) Decomposition (by fungi/bacteria); 4) Fossilisation (dead organisms under pressure/no oxygen form fossil fuels).\nReturns CO₂ to air: 5) Respiration (plants, animals, decomposers); 6) Combustion (burning fossil fuels/wood).",
     "why": "Only ONE biological process removes CO₂ from the atmosphere: photosynthesis."
   },
@@ -265,7 +265,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Explain nitrogen fixation in the nitrogen cycle, naming the two natural ways it happens (Supplement).",
+    "prompt": "Explain nitrogen fixation in the nitrogen cycle, naming the two natural ways it happens.",
     "answer": "Nitrogen fixation converts unreactive atmospheric nitrogen gas (N₂) into nitrogen-containing ions (ammonium/nitrates) usable by plants.\nOccurs via: 1) Nitrogen-fixing bacteria (living in root nodules of leguminous plants like peas/clover, or free-living in soil); 2) Lightning (high energy combines N₂ and O₂ into nitrogen oxides → nitrates in rain).",
     "why": "Do NOT confuse nitrogen-fixing bacteria (N₂ → ammonium/nitrates) with denitrifying bacteria (nitrates → N₂)!"
   },
@@ -291,7 +291,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "What is the role of decomposers in the nitrogen cycle (including deamination) (Supplement)?",
+    "prompt": "What is the role of decomposers in the nitrogen cycle (including deamination)?",
     "answer": "Decomposers (bacteria and fungi) break down proteins in dead plants/animals and urea in animal waste.\nThrough decomposition and deamination of amino acids, they release ammonium ions (NH₄⁺) into the soil.",
     "why": "Decomposers produce AMMONIUM IONS (NH₄⁺), NOT nitrates or N₂ gas directly."
   },
@@ -317,7 +317,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe nitrification in the nitrogen cycle, naming the bacteria and the soil condition they require (Supplement).",
+    "prompt": "Describe nitrification in the nitrogen cycle, naming the bacteria and the soil condition they require.",
     "answer": "Nitrifying bacteria convert ammonium ions (NH₄⁺) in the soil into nitrites and then into nitrate ions (NO₃⁻).\nThis is an oxidation process, so nitrifying bacteria require well-aerated (oxygen-rich / aerobic) soil.",
     "why": "Ploughing soil increases aeration → boosts nitrifying bacteria (more NO₃⁻) and suppresses anaerobic denitrifying bacteria."
   },
@@ -343,7 +343,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe denitrification, stating the bacteria involved, the soil conditions that favour it, and its effect on crops (Supplement).",
+    "prompt": "Describe denitrification, stating the bacteria involved, the soil conditions that favour it, and its effect on crops.",
     "answer": "Denitrifying bacteria convert soil nitrate ions (NO₃⁻) back into atmospheric nitrogen gas (N₂).\nThey thrive in waterlogged, anaerobic (oxygen-poor) soils and REDUCE soil fertility by removing nitrates needed by crops.",
     "why": "The exam favourite: draining/ploughing waterlogged fields adds O₂ and stops anaerobic denitrifying bacteria."
   },
@@ -369,7 +369,7 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "How do plants take up nitrate ions from soil and what do they use them to make (Supplement)?",
+    "prompt": "How do plants take up nitrate ions from soil and what do they use them to make?",
     "answer": "Plants absorb nitrate ions (NO₃⁻) through root hair cells by active transport (against a concentration gradient, using energy from respiration).\nThey combine nitrates with carbohydrates to synthesise amino acids and proteins for growth.",
     "why": "Links Ch3 active transport, Ch6 plant nutrition, and Ch19 nitrogen cycle cleanly."
   },
@@ -421,7 +421,7 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "State the four main factors affecting the rate of population growth of an organism (CIE 0610 19.4).",
+    "prompt": "State the four main factors affecting the rate of population growth of an organism.",
     "answer": "1) Food supply (availability of nutrients).\n2) Competition (for food, space, light, mates).\n3) Predation.\n4) Disease.",
     "why": "Exact four CIE 19.4 syllabus factors—memorise all four for list/explain questions."
   },
@@ -447,7 +447,7 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Describe and explain the lag phase and exponential (log) phase of a sigmoid population growth curve (Supplement).",
+    "prompt": "Describe and explain the lag phase and exponential (log) phase of a sigmoid population growth curve.",
     "answer": "Lag phase: slow initial increase in numbers as organisms adapt/acclimatise to the new environment, synthesise enzymes, and only a few individuals are reproducing.\nExponential (log) phase: rapid increase in population size because food/space are abundant, limiting factors are absent, and birth rate is much greater than death rate.",
     "why": "Always state the relative comparison of birth rate vs death rate for full Supplement marks!"
   },
@@ -473,7 +473,7 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Explain what happens during the stationary phase of a sigmoid population growth curve (Supplement).",
+    "prompt": "Explain what happens during the stationary phase of a sigmoid population growth curve.",
     "answer": "The population size levels off (remains constant) because limiting factors—such as food/nutrient shortage, competition, predation, disease, or waste build-up—cause the BIRTH RATE to EQUAL the DEATH RATE.",
     "why": "Major mark schemes pitfall: NEVER write 'organisms stop reproducing'—write 'birth rate equals death rate' due to limiting factors!"
   },
@@ -499,7 +499,7 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Explain why a population enters the death phase at the end of a sigmoid growth curve in a closed environment (Supplement).",
+    "prompt": "Explain why a population enters the death phase at the end of a sigmoid growth curve in a closed environment.",
     "answer": "The population size falls because DEATH RATE EXCEEDS BIRTH RATE.\nCaused by exhaustion of food/nutrients and accumulation of toxic metabolic waste products (e.g. ethanol/CO₂ in yeast) or severe disease.",
     "why": "Remember all 4 sigmoid phases in order: Lag → Exponential (log) → Stationary → Death."
   },

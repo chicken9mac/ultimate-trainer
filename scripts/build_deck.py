@@ -86,70 +86,32 @@ def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
         return 12
     return 0
 
-def infer_media(subj_code, ch_num, subtopic, prompt_text):
-    """Attach a diagram ONLY when visual/spatial inspection genuinely aids THIS specific question (zero diagram clutter!)."""
+def infer_media(subj_code, ch_num, subtopic, prompt_text, ans_len=0):
+    """Attach ONLY our 9 clean raster JPEGs when strictly relevant AND answer is concise (no coded SVGs, no long-answer + photo overload!)."""
+    if ans_len > 240:
+        return None
     t = prompt_text.lower()
     if subj_code == "0610":
-        if ch_num == 2 and any(w in t for w in ("diagram", "structure of", "plant vs animal", "bacterial cell", "organelle", "chloroplast", "plasmid")): return "bio_ch02_cells"
-        if ch_num == 3 and any(w in t for w in ("turgid", "flaccid", "plasmolys", "crenat", "lysis")): return "bio_ch03_osmosis"
-        if ch_num == 5 and any(w in t for w in ("graph", "optimum", "lock and key", "active site shape", "denatur")): return "bio_ch05_enzymes"
-        if ch_num == 6 and any(w in t for w in ("cross-section", "palisade", "spongy mesophyll", "guard cell", "cuticle", "stoma")): return "bio_ch06_leaf"
-        if ch_num == 7 and any(w in t for w in ("villus", "villi", "lacteal", "microvilli")): return "bio_ch07_villus"
-        if ch_num == 8 and any(w in t for w in ("vascular bundle", "xylem", "phloem", "sieve")): return "bio_ch08_xylem_phloem"
-        if ch_num == 9 and any(w in t for w in ("heart diagram", "ventricle", "atrium", "septum", "bicuspid", "tricuspid", "double circulation")): return "bio_ch09_heart"
-        if ch_num == 11 and any(w in t for w in ("alveol", "intercostal", "diaphragm")): return "bio_ch11_alveoli"
-        if ch_num == 13 and any(w in t for w in ("nephron", "glomerulus", "bowman", "ultrafiltration", "tubule")): return "bio_ch13_nephron"
-        if ch_num == 14 and any(w in t for w in ("reflex arc", "synapse", "eye", "retina", "iris", "ciliary", "suspensory", "cornea")): return "bio_ch14_reflex_eye"
         if ch_num == 16:
             if any(w in t for w in ("insect-pollinated", "anther", "stigma", "sepal", "carpel", "stamen")): return "flower"
             if any(w in t for w in ("placenta", "umbilical")): return "placenta"
-            if any(w in t for w in ("menstrual", "fsh", "lh", "oestrogen", "progesterone")): return "bio_ch16_menstrual"
-        if ch_num == 17:
-            if "meiosis" in t: return "meiosis"
-            if any(w in t for w in ("punnett", "pedigree", "base pair")): return "bio_ch17_punnett"
+        if ch_num == 17 and "meiosis" in t: return "meiosis"
     elif subj_code == "0620":
-        if ch_num == 1 and any(w in t for w in ("heating curve", "cooling curve", "plateau", "nh3", "hcl tube")): return "chem_ch01_heating_curve"
-        if ch_num == 2 and any(w in t for w in ("diamond", "graphite", "giant covalent", "silicon(iv)", "metallic lattice")): return "chem_ch02_bonding"
-        if ch_num == 4 and any(w in t for w in ("electrolysis cell", "electroplating", "molten lead", "brine")): return "chem_ch04_electrolysis"
-        if ch_num == 5 and any(w in t for w in ("reaction pathway", "profile", "activation energy")): return "chem_ch05_energetics"
-        if ch_num == 6 and any(w in t for w in ("rate graph", "gradient", "curve")): return "chem_ch06_rates_equil"
-        if ch_num == 9 and any(w in t for w in ("blast furnace", "hematite", "3-tube", "three-tube")): return "chem_ch09_blast_furnace"
-        if ch_num == 11:
-            if any(w in t for w in ("fractionating", "fractional distillation", "bitumen", "refinery gas")): return "distillation"
-            if any(w in t for w in ("ester link", "amide link", "nylon", "pet")): return "chem_ch11_polymers"
-        if ch_num == 12:
-            if any(w in t for w in ("chromatography", "baseline", "solvent front", "rf")): return "chromatography"
+        if ch_num == 11 and any(w in t for w in ("fractionating", "fractional distillation", "bitumen", "refinery gas")): return "distillation"
+        if ch_num == 12 and any(w in t for w in ("chromatography", "baseline", "solvent front", "rf")): return "chromatography"
     elif subj_code == "0625":
-        if ch_num == 1:
-            if any(w in t for w in ("speed-time", "speed–time", "distance-time", "distance–time", "gradient", "area under")): return "phys_ch01_graphs"
-            if any(w in t for w in ("pivot", "moment", "hooke", "centre of gravity")): return "phys_ch01_moments"
-        if ch_num == 3:
-            if any(w in t for w in ("electromagnetic spectrum", "em spectrum")): return "phys_ch03_em_spectrum"
-            if any(w in t for w in ("ray diagram", "converging lens", "diverging lens", "total internal reflection", "critical angle", "optical fibre")): return "phys_ch03_waves_optics"
         if ch_num == 4:
             if any(w in t for w in ("split-ring", "commutator", "d.c. motor", "dc motor")): return "motor"
             if any(w in t for w in ("fleming", "left-hand rule")): return "fleming"
             if any(w in t for w in ("transformer", "step-up", "step-down", "soft iron core")): return "transformer"
-            if any(w in t for w in ("slip ring", "a.c. generator", "ac generator")): return "phys_ch04_ac_gen"
-            if any(w in t for w in ("i-v", "i–v", "filament lamp", "diode", "potential divider")): return "phys_ch04_circuits_iv"
-    elif subj_code == "0478":
-        if ch_num == 2 and any(w in t for w in ("packet structure", "header", "payload", "trailer", "parity block")): return "cs_ch02_packets"
-        if ch_num == 3 and any(w in t for w in ("von neumann", "address bus", "data bus", "control bus", "mar", "mdr", "cir")): return "cs_ch03_von_neumann"
-        if ch_num == 7 and any(w in t for w in ("flowchart", "diamond", "parallelogram")): return "cs_ch07_flowchart"
-        if ch_num == 10 and any(w in t for w in ("logic gate", "nand", "nor", "xor", "truth table")): return "cs_ch10_logic_gates"
     elif subj_code == "0470":
-        if subtopic == "KQ4" and any(w in t for w in ("iron curtain", "nato", "warsaw pact", "berlin blockade", "berlin airlift")): return "hist_kq4_iron_curtain"
-        if subtopic == "KQ5" and any(w in t for w in ("cuba", "quarantine", "blockade", "bay of pigs", "thirteen days", "missile")): return "cuba_map"
-        if subtopic == "KQ5" and any(w in t for w in ("38th parallel", "17th parallel", "inchon", "pusan")): return "hist_kq5_korea_vietnam"
-    elif subj_code == "0580":
-        if ch_num == 3 and any(w in t for w in ("circle theorem", "cyclic quadrilateral", "alternate segment", "tangent", "subtended")): return "math_circle_theorems"
-        if ch_num in (2, 4) and any(w in t for w in ("completing the square", "turning point", "exact trig")): return "math_completing_square"
+        if subtopic == "KQ5" and any(w in t for w in ("quarantine", "blockade", "missile crisis", "bay of pigs", "thirteen days")): return "cuba_map"
     return None
 
-# Verify all available media keys exist in assets/
+# Only raster photo/diagram files (.jpg/.png) — ZERO coded SVG/HTML diagrams!
 ASSET_FILES = {}
 for fn in sorted(os.listdir(ASSETS_DIR)):
-    if fn.endswith((".jpg", ".png", ".svg")):
+    if fn.endswith((".jpg", ".png")):
         ASSET_FILES[os.path.splitext(fn)[0]] = fn
 
 unified = []
@@ -215,7 +177,8 @@ for folder in sorted(SUBJ_META.keys()):
             else:
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], sub_idx, sub_totals[g["sub"]])
             txt = (g["fc"]["q"] if g["fc"] else "") + " " + (g["mcq"]["q"] if g["mcq"] else "")
-            med = infer_media(subj_code, ch_num, g["sub"], txt)
+            ans_len = len(re.sub(r"<[^>]*>", "", g["fc"]["a"])) if g["fc"] else 0
+            med = infer_media(subj_code, ch_num, g["sub"], txt, ans_len)
             if med and med in ASSET_FILES:
                 g["media"] = med
             if not g["init"]: del g["init"]
