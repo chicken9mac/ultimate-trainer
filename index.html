@@ -139,25 +139,42 @@
     </div>
 
     <div class="sheet-body">
-      <!-- TAB: SYNC -->
+      <!-- TAB: SYNC (1-Tap Copy/Paste + Lossless Multi-Save Merger!) -->
       <div class="panel" id="tab-sync">
-        <p style="margin:0;font-size:13px;color:var(--muted);line-height:1.45;">
-          Copies one link holding your full memory state, mid-session card, XP, day streak, and heatmap. Opening it in another browser syncs automatically.
-        </p>
-        <button class="dock-btn primary-blue" style="height:46px;" id="shareLinkBtn">Share Sync Link</button>
-        <button class="btn-soft" id="copyLinkBtn">Copy Sync Link</button>
-        <input class="field" id="syncLinkOut" readonly placeholder="Tap Share or Copy to generate link..." onclick="this.select()" />
-        <div style="display:flex;gap:8px;">
-          <button class="btn-soft" id="exportJsonBtn" style="flex:1;">Download Backup</button>
-          <button class="btn-soft" id="importBackupBtn" style="flex:1;">Restore Backup</button>
+        <div class="sync-sec">
+          <div class="sec-title">Export / Copy Current Save</div>
+          <div class="btn-row-3">
+            <button class="dock-btn primary-blue" style="height:42px;font-size:13.5px;" id="copyLinkBtn">Copy Link</button>
+            <button class="btn-soft" id="copyCodeBtn">Copy Code</button>
+            <button class="btn-soft" id="shareLinkBtn">Share ↗</button>
+          </div>
+          <input class="field" id="syncLinkOut" readonly placeholder="Generating current save link..." onclick="this.select()" />
         </div>
-        <input type="file" id="backupFileInput" accept=".json" class="hidden" />
+
+        <div class="sync-sec">
+          <div class="sec-title">Paste &amp; Merge Saves (1 or Multiple)</div>
+          <textarea class="field field-area" id="pasteSaveInput" rows="3" placeholder="Paste Sync Link(s), UT2 save code(s), or JSON backup text here (one per line to merge multiple devices)..."></textarea>
+          <div class="btn-row-2">
+            <button class="dock-btn primary-blue" style="height:42px;font-size:13.5px;" id="mergePasteBtn">Merge Saves</button>
+            <button class="btn-soft" id="replacePasteBtn">Replace Local</button>
+          </div>
+          <div id="mergeSummaryBox" class="merge-summary hidden"></div>
+        </div>
+
+        <div class="sync-sec">
+          <div class="sec-title">Backup JSON Files</div>
+          <div class="btn-row-2">
+            <button class="btn-soft" id="exportJsonBtn">Download .json</button>
+            <button class="btn-soft" id="importBackupBtn">Merge .json File(s)</button>
+          </div>
+          <input type="file" id="backupFileInput" accept=".json" multiple class="hidden" />
+        </div>
       </div>
 
-      <!-- TAB: TOPICS -->
+      <!-- TAB: TOPICS (4-Level Nested Drill-Down: Subject → Chapter → Subtopic → Concept) -->
       <div class="panel hidden" id="tab-topics">
         <div>
-          <div style="font-size:12px;font-weight:800;color:var(--muted);margin-bottom:6px;">Daily New-Concept Pace</div>
+          <div class="sec-title">Daily New-Concept Pace</div>
           <div class="pace-row" id="paceRow">
             <button class="pace-pill" data-pace="15">15/day</button>
             <button class="pace-pill" data-pace="25">25/day</button>
@@ -167,14 +184,44 @@
             <button class="pace-pill" data-pace="9999">All Due</button>
           </div>
         </div>
-        <div class="preset-grid" id="presetGrid">
-          <button class="preset-btn selected" data-preset="brand_new">Brand New<small>Learn from scratch</small></button>
-          <button class="preset-btn" data-preset="in_class">In Class<small>Freshly taught</small></button>
-          <button class="preset-btn" data-preset="shaky">Shaky<small>High repetition</small></button>
-          <button class="preset-btn" data-preset="refresh">Refresh<small>Light check</small></button>
+
+        <div>
+          <div class="sec-title">Starting Level When Adding</div>
+          <div class="preset-grid" id="presetGrid">
+            <button class="preset-btn selected" data-preset="brand_new">Brand New<small>From scratch</small></button>
+            <button class="preset-btn" data-preset="in_class">In Class<small>Just taught</small></button>
+            <button class="preset-btn" data-preset="shaky">Shaky<small>Extra reps</small></button>
+            <button class="preset-btn" data-preset="refresh">Refresh<small>Light check</small></button>
+          </div>
         </div>
-        <input class="field" id="subtopicSearch" placeholder="Filter subject or chapter (e.g. Chem, Ch 12, KQ4, Arabic, CS)..." />
+
+        <div class="topic-nav-head">
+          <div class="crumbs" id="topicCrumbs"></div>
+          <input class="field field-sm" id="subtopicSearch" placeholder="Quick filter (optional)..." />
+        </div>
         <div class="sub-list" id="subtopicList"></div>
+
+        <details class="custom-adder" id="customAdder">
+          <summary>+ Create 1 Custom Concept</summary>
+          <div class="custom-form">
+            <div class="btn-row-2">
+              <select class="field field-sm" id="custSubj">
+                <option value="Chem 0620|chem">Chem 0620</option>
+                <option value="Bio 0610|bio">Bio 0610</option>
+                <option value="Phys 0625|phys">Phys 0625</option>
+                <option value="CS 0478|cs">CS 0478</option>
+                <option value="Math 0580|math">Math 0580</option>
+                <option value="History 0470|hist">History 0470</option>
+                <option value="Arabic 0544|arab">Arabic 0544</option>
+                <option value="English 0500|eng">English 0500</option>
+              </select>
+              <input class="field field-sm" id="custSub" placeholder="Topic / Subtopic (e.g. 12.5)" />
+            </div>
+            <input class="field field-sm" id="custQ" placeholder="Question (1 clear fact)..." />
+            <input class="field field-sm" id="custA" placeholder="Answer..." />
+            <button class="dock-btn primary-blue" style="height:40px;font-size:13.5px;" id="createCustomBtn">Add Concept to Today</button>
+          </div>
+        </details>
       </div>
 
       <!-- TAB: PROGRESS -->

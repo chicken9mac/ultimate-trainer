@@ -464,14 +464,39 @@
   function chapterKey(card) {
     return `${card.subj}|${card.ch || card.sub}`;
   }
+  function subtopicKey(card) {
+    return `${card.subj}|${card.ch || card.sub}|${card.sub}`;
+  }
+  function cardKey(card) {
+    return `card:${card.id}`;
+  }
 
   function isPaused(card) {
-    return !!state.pausedSubs[chapterKey(card)] || !!state.pausedSubs[`${card.subj}|ALL`];
+    return !!(
+      state.pausedSubs[cardKey(card)] ||
+      state.pausedSubs[subtopicKey(card)] ||
+      state.pausedSubs[chapterKey(card)] ||
+      state.pausedSubs[`${card.subj}|ALL`]
+    );
+  }
+
+  function getAddedPreset(card) {
+    return (
+      state.addedSubs[cardKey(card)] ||
+      state.addedSubs[subtopicKey(card)] ||
+      state.addedSubs[chapterKey(card)] ||
+      state.addedSubs[`${card.subj}|ALL`] ||
+      null
+    );
+  }
+
+  function isExplicitlyAdded(card) {
+    return !!getAddedPreset(card);
   }
 
   function ensureCardState(card) {
     if (!state.cards[card.id]) {
-      const presetKey = state.addedSubs[chapterKey(card)];
+      const presetKey = getAddedPreset(card);
       const p = presetKey ? PRESETS[presetKey] : null;
       const init = card.init || {};
       const isArab = card.tag === 'arab';
@@ -511,7 +536,7 @@
       if (!card) { changed = true; continue; }
       const cs = state.cards[id];
       const touched = cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0 || cs.dn);
-      if (touched || state.addedSubs[chapterKey(card)]) {
+      if (touched || isExplicitlyAdded(card)) {
         kept.push(id);
         continue;
       }
@@ -543,7 +568,7 @@
     const existingSet = new Set(state.todayQueueIds);
     const eligible = allCards.filter(c => {
       if (isPaused(c)) return false;
-      if (state.addedSubs[chapterKey(c)]) return true;
+      if (isExplicitlyAdded(c)) return true;
       return (c.day ?? 0) <= state.activeDay;
     });
 
@@ -1177,6 +1202,197 @@
     return JSON.parse(jsonStr);
   }
 
+  // Normalize either a compact UT1/UT2 sync payload OR a full .json backup into one clean state shape
+  function normalizeIncomingSave(p) {
+    if (!p || typeof p !== 'object') return null;
+    if (p.c && typeof p.c === 'object' && !p.cards) {
+      const cards = {};
+      for (const [id, arr] of Object.entries(p.c)) {
+        if (!Array.isArray(arr) || arr.length < 8) continue;
+        cards[id] = {
+          su: arr[0], fa: arr[1], r: arr[2], lr: arr[3],
+          s: arr[4], d: arr[5], m: arr[6], u: arr[7], dn: !!arr[8],
+          dd: arr.length >= 11 ? arr[9] : (p.ad ?? state.activeDay),
+          t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now()),
+          ema: arr.length >= 12 ? arr[11] : clamp(arr[6] || 0.45, 0.15, 0.85),
+          st:  arr.length >= 13 ? arr[12] : (arr[1] === 0 && arr[0] >= 2 ? Math.floor(arr[0]) : 0)
+        };
+      }
+      return {
+        dayKey: p.dk || '', activeDay: typeof p.ad === 'number' ? p.ad : null,
+        doneRound: typeof p.dr === 'number' ? p.dr : null,
+        dailyPace: typeof p.dp === 'number' ? p.dp : null,
+        extraNewToday: typeof p.en === 'number' ? p.en : 0,
+        todayQueueIds: Array.isArray(p.tq) ? p.tq : [],
+        combo: typeof p.co === 'number' ? p.co : 0,
+        bestCombo: typeof p.bc === 'number' ? p.bc : 0,
+        repsToday: typeof p.rt === 'number' ? p.rt : 0,
+        okToday: typeof p.ot === 'number' ? p.ot : 0,
+        xpTotal: typeof p.xp === 'number' ? p.xp : 0,
+        xpToday: typeof p.xt === 'number' ? p.xt : 0,
+        dayStreak: typeof p.ds === 'number' ? p.ds : 0,
+        bestDayStreak: typeof p.bds === 'number' ? p.bds : 0,
+        lastStudiedKey: p.ls || '',
+        activityLog: p.al && typeof p.al === 'object' ? p.al : {},
+        currentCardId: p.cc || null,
+        addedSubs: p.as && typeof p.as === 'object' ? p.as : {},
+        pausedSubs: p.ps && typeof p.ps === 'object' ? p.ps : {},
+        dayCompleted: p.dc && typeof p.dc === 'object' ? p.dc : {},
+        customCards: [],
+        cards,
+        updatedAt: p.u || Date.now()
+      };
+    }
+    if (p.cards && typeof p.cards === 'object') {
+      const cards = {};
+      for (const [id, cs] of Object.entries(p.cards)) {
+        if (!cs || typeof cs !== 'object') continue;
+        cards[id] = Object.assign({
+          su: 0, fa: 0, r: 0, lr: 2, s: 0.25, d: 0.45, m: 0.25, u: 0.7, dn: false,
+          dd: p.activeDay ?? state.activeDay, t: 0,
+          ema: clamp(cs.m || 0.45, 0.15, 0.85),
+          st: (cs.fa === 0 && cs.su >= 2) ? Math.floor(cs.su) : 0
+        }, cs);
+      }
+      return {
+        dayKey: p.dayKey || '', activeDay: typeof p.activeDay === 'number' ? p.activeDay : null,
+        doneRound: typeof p.doneRound === 'number' ? p.doneRound : null,
+        dailyPace: typeof p.dailyPace === 'number' ? p.dailyPace : null,
+        extraNewToday: typeof p.extraNewToday === 'number' ? p.extraNewToday : 0,
+        todayQueueIds: Array.isArray(p.todayQueueIds) ? p.todayQueueIds : [],
+        combo: typeof p.combo === 'number' ? p.combo : 0,
+        bestCombo: typeof p.bestCombo === 'number' ? p.bestCombo : 0,
+        repsToday: typeof p.repsToday === 'number' ? p.repsToday : 0,
+        okToday: typeof p.okToday === 'number' ? p.okToday : 0,
+        xpTotal: typeof p.xpTotal === 'number' ? p.xpTotal : 0,
+        xpToday: typeof p.xpToday === 'number' ? p.xpToday : 0,
+        dayStreak: typeof p.dayStreak === 'number' ? p.dayStreak : 0,
+        bestDayStreak: typeof p.bestDayStreak === 'number' ? p.bestDayStreak : 0,
+        lastStudiedKey: p.lastStudiedKey || '',
+        activityLog: p.activityLog && typeof p.activityLog === 'object' ? p.activityLog : {},
+        currentCardId: p.currentCardId || null,
+        addedSubs: p.addedSubs && typeof p.addedSubs === 'object' ? p.addedSubs : {},
+        pausedSubs: p.pausedSubs && typeof p.pausedSubs === 'object' ? p.pausedSubs : {},
+        dayCompleted: p.dayCompleted && typeof p.dayCompleted === 'object' ? p.dayCompleted : {},
+        customCards: Array.isArray(p.customCards) ? p.customCards : [],
+        cards,
+        updatedAt: p.updatedAt || Date.now()
+      };
+    }
+    return null;
+  }
+
+  // Lossless smart merge: never drops progress from either save; newer card timestamps win,
+  // touched cards beat untouched cards, heatmaps take per-day max, queues & custom cards union cleanly!
+  function mergeSaveIntoState(inc) {
+    let addedCards = 0, updatedCards = 0;
+    for (const [id, incCs] of Object.entries(inc.cards || {})) {
+      const cur = state.cards[id];
+      const incTouched = (incCs.su > 0 || incCs.fa > 0 || incCs.t > 0 || incCs.dn);
+      if (!cur) {
+        if (incTouched) { state.cards[id] = Object.assign({}, incCs); addedCards++; }
+        continue;
+      }
+      const curTouched = (cur.su > 0 || cur.fa > 0 || cur.t > 0 || cur.dn);
+      if (!curTouched && incTouched) {
+        state.cards[id] = Object.assign({}, incCs);
+        updatedCards++;
+      } else if (curTouched && incTouched) {
+        const curT = cur.t || 0, incT = incCs.t || 0;
+        if (incT > curT || (incT === curT && (incCs.su + incCs.fa) > (cur.su + cur.fa))) {
+          state.cards[id] = Object.assign({}, incCs);
+          updatedCards++;
+        }
+      }
+    }
+
+    const incNewerDay = inc.dayKey && (!state.dayKey || inc.dayKey > state.dayKey);
+    const sameDay = inc.dayKey && inc.dayKey === state.dayKey;
+
+    if (incNewerDay) {
+      state.dayKey = inc.dayKey;
+      if (typeof inc.activeDay === 'number') state.activeDay = inc.activeDay;
+      if (typeof inc.doneRound === 'number') state.doneRound = inc.doneRound;
+      state.repsToday = inc.repsToday || 0;
+      state.okToday = inc.okToday || 0;
+      state.xpToday = inc.xpToday || 0;
+      state.combo = inc.combo || 0;
+      if (inc.todayQueueIds.length) state.todayQueueIds = inc.todayQueueIds.slice();
+      if (inc.currentCardId) state.currentCardId = inc.currentCardId;
+    } else if (sameDay || !state.dayKey) {
+      if (inc.dayKey) state.dayKey = inc.dayKey;
+      if (typeof inc.activeDay === 'number') state.activeDay = Math.max(state.activeDay || 0, inc.activeDay);
+      if (typeof inc.doneRound === 'number') state.doneRound = Math.max(state.doneRound || 1, inc.doneRound);
+      state.repsToday = Math.max(state.repsToday || 0, inc.repsToday || 0);
+      state.okToday = Math.max(state.okToday || 0, inc.okToday || 0);
+      state.xpToday = Math.max(state.xpToday || 0, inc.xpToday || 0);
+      if ((inc.updatedAt || 0) >= (state.updatedAt || 0)) {
+        state.combo = inc.combo || state.combo;
+        if (inc.currentCardId) state.currentCardId = inc.currentCardId;
+      }
+      // Deduplicated union of today's queues
+      const qSet = new Set(state.todayQueueIds || []);
+      for (const id of (inc.todayQueueIds || [])) {
+        if (!qSet.has(id)) { state.todayQueueIds.push(id); qSet.add(id); }
+      }
+    }
+
+    if (typeof inc.dailyPace === 'number' && (inc.updatedAt || 0) >= (state.updatedAt || 0)) state.dailyPace = inc.dailyPace;
+    state.extraNewToday = Math.max(state.extraNewToday || 0, inc.extraNewToday || 0);
+    state.bestCombo = Math.max(state.bestCombo || 0, inc.bestCombo || 0);
+    state.xpTotal = Math.max(state.xpTotal || 0, inc.xpTotal || 0);
+    state.dayStreak = Math.max(state.dayStreak || 0, inc.dayStreak || 0);
+    state.bestDayStreak = Math.max(state.bestDayStreak || 0, inc.bestDayStreak || 0);
+    if (inc.lastStudiedKey && (!state.lastStudiedKey || inc.lastStudiedKey > state.lastStudiedKey)) {
+      state.lastStudiedKey = inc.lastStudiedKey;
+    }
+    for (const [k, v] of Object.entries(inc.activityLog || {})) {
+      state.activityLog[k] = Math.max(state.activityLog[k] || 0, Number(v) || 0);
+    }
+    state.addedSubs = Object.assign({}, state.addedSubs, inc.addedSubs || {});
+    state.pausedSubs = Object.assign({}, state.pausedSubs, inc.pausedSubs || {});
+    state.dayCompleted = Object.assign({}, state.dayCompleted, inc.dayCompleted || {});
+
+    if (Array.isArray(inc.customCards) && inc.customCards.length) {
+      const cm = new Map((state.customCards || []).map(c => [c.id, c]));
+      for (const c of inc.customCards) if (c && c.id) cm.set(c.id, c);
+      state.customCards = Array.from(cm.values());
+    }
+
+    const totalStudied = Object.values(state.cards).filter(cs => cs.su > 0 || cs.fa > 0 || cs.t > 0 || cs.dn).length;
+    return { addedCards, updatedCards, totalStudied };
+  }
+
+  // Parse 1 or MANY pasted saves from text: full URLs (#sync=UT2...), bare UT2/UT1 codes, OR raw JSON backups!
+  async function parseSavesFromText(rawText) {
+    const text = String(rawText || '').trim();
+    if (!text) return [];
+    const results = [];
+
+    // 1) Try full JSON first if text starts with '{'
+    if (text.startsWith('{')) {
+      try {
+        const parsed = JSON.parse(text);
+        const norm = normalizeIncomingSave(parsed);
+        if (norm) return [norm];
+      } catch {}
+    }
+
+    // 2) Extract all UT2./UT1. tokens (works whether wrapped in full https://...#sync= URLs or bare codes, 1 per line or space-separated!)
+    const tokens = text.match(/UT[12]\.[A-Za-z0-9_-]+/g) || [];
+    const seenTok = new Set();
+    for (const tok of tokens) {
+      if (seenTok.has(tok)) continue;
+      seenTok.add(tok);
+      try {
+        const dec = await decodeSyncPayload(tok);
+        const norm = normalizeIncomingSave(dec);
+        if (norm) results.push(norm);
+      } catch {}
+    }
+    return results;
+  }
+
   async function checkIncomingSyncUrl() {
     let token = '';
     const hash = location.hash || '';
@@ -1187,47 +1403,13 @@
 
     try {
       const p = await decodeSyncPayload(token);
-      if (!p || !p.c) return false;
-      for (const [id, arr] of Object.entries(p.c)) {
-        const incoming = {
-          su: arr[0], fa: arr[1], r: arr[2], lr: arr[3],
-          s: arr[4], d: arr[5], m: arr[6], u: arr[7], dn: !!arr[8],
-          dd: arr.length >= 11 ? arr[9] : (p.ad ?? state.activeDay),
-          t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now()),
-          ema: arr.length >= 12 ? arr[11] : clamp(arr[6] || 0.45, 0.15, 0.85),
-          st:  arr.length >= 13 ? arr[12] : (arr[1] === 0 && arr[0] >= 2 ? Math.floor(arr[0]) : 0)
-        };
-        const cur = state.cards[id];
-        if (!cur || incoming.t >= (cur.t || 0)) state.cards[id] = incoming;
-      }
-      if (p.dk) state.dayKey = p.dk;
-      if (typeof p.ad === 'number') state.activeDay = p.ad;
-      if (typeof p.dr === 'number') state.doneRound = p.dr;
-      if (typeof p.dp === 'number') state.dailyPace = p.dp;
-      if (typeof p.en === 'number') state.extraNewToday = p.en;
-      if (Array.isArray(p.tq) && p.tq.length) state.todayQueueIds = p.tq;
-      if (typeof p.co === 'number') state.combo = p.co;
-      if (typeof p.bc === 'number') state.bestCombo = Math.max(state.bestCombo || 0, p.bc);
-      if (typeof p.rt === 'number') state.repsToday = Math.max(state.repsToday || 0, p.rt);
-      if (typeof p.ot === 'number') state.okToday = Math.max(state.okToday || 0, p.ot);
-      if (typeof p.xp === 'number') state.xpTotal = Math.max(state.xpTotal || 0, p.xp);
-      if (typeof p.xt === 'number') state.xpToday = Math.max(state.xpToday || 0, p.xt);
-      if (typeof p.ds === 'number') state.dayStreak = Math.max(state.dayStreak || 0, p.ds);
-      if (typeof p.bds === 'number') state.bestDayStreak = Math.max(state.bestDayStreak || 0, p.bds);
-      if (p.ls) state.lastStudiedKey = p.ls;
-      if (p.al) {
-        for (const [k, v] of Object.entries(p.al)) {
-          state.activityLog[k] = Math.max(state.activityLog[k] || 0, v);
-        }
-      }
-      if (p.cc) state.currentCardId = p.cc;
-      if (p.as) state.addedSubs = Object.assign({}, state.addedSubs, p.as);
-      if (p.ps) state.pausedSubs = Object.assign({}, state.pausedSubs, p.ps);
-      if (p.dc) state.dayCompleted = Object.assign({}, state.dayCompleted, p.dc);
-
+      const norm = normalizeIncomingSave(p);
+      if (!norm) return false;
+      mergeSaveIntoState(norm);
+      rebuildDeck();
       safeSave();
       try { history.replaceState(null, '', location.pathname + (q.has('sync') ? '' : location.search)); } catch {}
-      toast('Synced & saved to this browser!');
+      toast('Synced & merged cleanly!');
       return true;
     } catch (e) {
       console.error('Sync decode failed:', e);
@@ -1242,12 +1424,26 @@
     return `${base}#sync=${token}`;
   }
 
+  async function refreshSyncPreview() {
+    const out = document.getElementById('syncLinkOut');
+    if (!out) return;
+    try { out.value = await buildShareUrl(); } catch {}
+  }
+
+  async function copySaveCode() {
+    const token = await encodeSyncPayload();
+    const out = document.getElementById('syncLinkOut');
+    if (out) out.value = token;
+    try { await navigator.clipboard.writeText(token); toast('Compact save code copied!'); }
+    catch { if (out) { out.focus(); out.select(); } toast('Save code ready in box — tap Copy'); }
+  }
+
   async function shareSyncLink(useNativeShare) {
     const url = await buildShareUrl();
     const out = document.getElementById('syncLinkOut');
     if (out) out.value = url;
     if (useNativeShare && navigator.share) {
-      try { await navigator.share({ title: 'Ultimate Trainer Sync', url }); toast('Sync link shared!'); return; }
+      try { await navigator.share({ title: 'Mastery Trainer Sync', url }); toast('Sync link shared!'); return; }
       catch (e) { if (e.name === 'AbortError') return; }
     }
     try { await navigator.clipboard.writeText(url); toast('Sync link copied!'); }
@@ -1668,84 +1864,390 @@
   }
   function closeMenu() { document.getElementById('menuBackdrop').classList.add('hidden'); }
 
+  // Friendly CIE subtopic labels (so e.g. Chem 12.5 shows "12.5 · Identification of Ions & Gases")
+  const SUBTOPIC_NAMES = {
+    'Chem 0620|12.1': 'Experimental Design', 'Chem 0620|12.2': 'Acid–Base Titrations',
+    'Chem 0620|12.3': 'Chromatography', 'Chem 0620|12.4': 'Separation & Purification',
+    'Chem 0620|12.5': 'Identification of Ions & Gases',
+    'Chem 0620|11.1': 'Formulae & Functional Groups', 'Chem 0620|11.2': 'Naming Organic Compounds',
+    'Chem 0620|11.3': 'Fuels & Petroleum', 'Chem 0620|11.4': 'Alkanes',
+    'Chem 0620|11.5': 'Alkenes', 'Chem 0620|11.6': 'Alcohols',
+    'Chem 0620|11.7': 'Carboxylic Acids', 'Chem 0620|11.8': 'Polymers',
+    'Chem 0620|7.1': 'Properties of Acids & Bases', 'Chem 0620|7.2': 'Oxides', 'Chem 0620|7.3': 'Preparation of Salts',
+    'Phys 0625|4.1': 'Magnetism', 'Phys 0625|4.2': 'Electrical Quantities', 'Phys 0625|4.3': 'Electric Circuits',
+    'Phys 0625|4.4': 'Electrical Safety', 'Phys 0625|4.5': 'Electromagnetic Effects',
+    'CS 0478|1.1': 'Number Systems', 'CS 0478|1.2': 'Text, Sound & Images', 'CS 0478|1.3': 'Data Storage & Compression',
+    'CS 0478|3.1': 'Computer Architecture', 'CS 0478|3.2': 'Input & Output Devices', 'CS 0478|3.3': 'Data Storage', 'CS 0478|3.4': 'Network Hardware'
+  };
+
+  let topicNav = { subj: null, ch: null, sub: null };
+
+  function natCmp(a, b) {
+    return String(a).localeCompare(String(b), undefined, { numeric: true, sensitivity: 'base' });
+  }
+
+  function addCardsToToday(cards, label, scopeKey, limit) {
+    if (!cards.length) { toast('No concepts to add'); return; }
+    const p = PRESETS[selectedPreset] || PRESETS.brand_new;
+    const qSet = new Set(state.todayQueueIds);
+
+    // When adding a partial batch (+1 or +5), pick unseen / unqueued cards first!
+    let chosen = cards;
+    if (typeof limit === 'number' && limit > 0) {
+      const unqueued = cards.filter(c => !qSet.has(c.id) && !(state.cards[c.id] && state.cards[c.id].dn));
+      chosen = (unqueued.length ? unqueued : cards.filter(c => !qSet.has(c.id))).slice(0, limit);
+      if (!chosen.length) {
+        // All already in today's queue: reopen first N so user can study them now
+        chosen = cards.slice(0, limit);
+      }
+      for (const c of chosen) {
+        delete state.pausedSubs[cardKey(c)];
+        state.addedSubs[cardKey(c)] = selectedPreset;
+      }
+    } else if (scopeKey) {
+      delete state.pausedSubs[scopeKey];
+      state.addedSubs[scopeKey] = selectedPreset;
+      for (const c of chosen) delete state.pausedSubs[cardKey(c)];
+    }
+
+    for (const c of chosen) {
+      const cs = ensureCardState(c);
+      // Preserve strong already-studied progress unless user is refreshing; initialize fresh cards with preset
+      if (cs.su === 0 && cs.fa === 0 && !cs.t) {
+        cs.m = p.m; cs.s = p.s; cs.d = p.d; cs.u = p.u; cs.lr = p.lr; cs.ema = p.m;
+      }
+      cs.dn = false;
+      cs.dd = state.activeDay;
+      if (!qSet.has(c.id)) { state.todayQueueIds.push(c.id); qSet.add(c.id); }
+    }
+    state.drillIds = null; state.drillLabel = '';
+    safeSave();
+    toast(`Added ${chosen.length} from ${label} to today!`);
+    renderTopicsPanel();
+  }
+
+  function startTopicDrill(cards, label) {
+    if (!cards.length) { toast('No concepts here'); return; }
+    state.drillIds = cards.map(c => c.id);
+    state.drillLabel = label;
+    for (const c of cards) {
+      delete state.pausedSubs[cardKey(c)];
+      ensureCardState(c).dn = false;
+    }
+    safeSave();
+    closeMenu();
+    renderStudy(cards[0].id);
+  }
+
   function switchTab(name) {
     document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
     ['sync', 'topics', 'progress', 'plan', 'data'].forEach(id => {
       document.getElementById('tab-' + id).classList.toggle('hidden', id !== name);
     });
+    if (name === 'sync') refreshSyncPreview();
     if (name === 'topics') renderTopicsPanel();
     if (name === 'progress') renderProgressPanel();
     if (name === 'plan') renderScheduleList();
     if (name === 'data') {
       document.getElementById('deckStatsNote').textContent =
-        `Full Bank: ${allCards.length} atomic concepts (${(state.customCards || []).length} imported).`;
+        `Full Bank: ${allCards.length} atomic concepts (${(state.customCards || []).length} custom/imported).`;
     }
+  }
+
+  function renderTopicCrumbs() {
+    const el = document.getElementById('topicCrumbs');
+    if (!el) return;
+    el.innerHTML = '';
+    const parts = [{ label: 'All Subjects', onClick: () => { topicNav = { subj: null, ch: null, sub: null }; renderTopicsPanel(); } }];
+    if (topicNav.subj) {
+      parts.push({ label: topicNav.subj, onClick: () => { topicNav = { subj: topicNav.subj, ch: null, sub: null }; renderTopicsPanel(); } });
+    }
+    if (topicNav.ch) {
+      const shortCh = topicNav.ch.length > 26 ? topicNav.ch.slice(0, 25) + '…' : topicNav.ch;
+      parts.push({ label: shortCh, onClick: () => { topicNav = { subj: topicNav.subj, ch: topicNav.ch, sub: null }; renderTopicsPanel(); } });
+    }
+    if (topicNav.sub) {
+      parts.push({ label: topicNav.sub, onClick: null });
+    }
+    parts.forEach((pt, idx) => {
+      if (idx > 0) {
+        const sep = document.createElement('span');
+        sep.className = 'crumb-sep';
+        sep.textContent = '›';
+        el.appendChild(sep);
+      }
+      const btn = document.createElement('button');
+      btn.className = 'crumb-btn' + (idx === parts.length - 1 ? ' is-cur' : '');
+      btn.textContent = pt.label;
+      if (idx < parts.length - 1 && pt.onClick) btn.onclick = pt.onClick;
+      el.appendChild(btn);
+    });
+  }
+
+  function renderConceptRow(list, c) {
+    const qSet = new Set(state.todayQueueIds || []);
+    const cs = state.cards[c.id];
+    const inQ = qSet.has(c.id);
+    const locked = !!(cs && cs.dn);
+    const paused = isPaused(c);
+    const rawQ = (c.fc ? c.fc.q : (c.mcq ? c.mcq.q : c.id)).replace(/<[^>]*>/g, '').trim();
+    const preview = rawQ.length > 88 ? rawQ.slice(0, 86) + '…' : rawQ;
+    const status = paused ? 'Paused' : locked ? 'Locked ✓' : inQ ? 'In Today' : 'Not Queued';
+
+    const row = document.createElement('div');
+    row.className = 'sub-row';
+
+    const main = document.createElement('div');
+    main.className = 'sub-main';
+    main.innerHTML = `<div class="sub-title">${preview}</div><div class="sub-meta">${c.subj} · ${c.sub} · ${status}</div>`;
+
+    const actions = document.createElement('div');
+    actions.className = 'sub-actions';
+
+    const addBtn = document.createElement('button');
+    addBtn.className = 'mini-btn' + (inQ && !locked ? ' ok' : '');
+    addBtn.textContent = inQ && !locked ? 'In Today' : '+ Today';
+    addBtn.onclick = () => addCardsToToday([c], c.sub, cardKey(c));
+
+    const studyBtn = document.createElement('button');
+    studyBtn.className = 'mini-btn drill';
+    studyBtn.textContent = 'Study';
+    studyBtn.onclick = () => {
+      delete state.pausedSubs[cardKey(c)];
+      state.addedSubs[cardKey(c)] = selectedPreset;
+      ensureCardState(c).dn = false;
+      if (!qSet.has(c.id)) state.todayQueueIds.push(c.id);
+      safeSave();
+      closeMenu();
+      renderStudy(c.id, c);
+    };
+
+    const pBtn = document.createElement('button');
+    pBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
+    pBtn.textContent = paused ? 'Paused' : 'Pause';
+    pBtn.onclick = () => {
+      const k = cardKey(c);
+      if (state.pausedSubs[k]) delete state.pausedSubs[k];
+      else state.pausedSubs[k] = true;
+      safeSave();
+      renderTopicsPanel();
+    };
+
+    actions.appendChild(addBtn);
+    actions.appendChild(studyBtn);
+    actions.appendChild(pBtn);
+    row.appendChild(main);
+    row.appendChild(actions);
+    list.appendChild(row);
   }
 
   function renderTopicsPanel() {
     document.querySelectorAll('.pace-pill').forEach(p => {
       p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 30));
     });
+    renderTopicCrumbs();
+
     const q = (document.getElementById('subtopicSearch').value || '').trim().toLowerCase();
-    const groups = new Map();
-    for (const c of allCards) {
-      const key = chapterKey(c);
-      if (!groups.has(key)) groups.set(key, { subj: c.subj, ch: c.ch || c.sub, count: 0, locked: 0 });
-      const g = groups.get(key);
-      g.count++;
-      if (state.cards[c.id] && state.cards[c.id].dn) g.locked++;
-    }
     const list = document.getElementById('subtopicList');
     list.innerHTML = '';
-    for (const [key, g] of groups.entries()) {
-      const text = `${g.subj} ${g.ch}`.toLowerCase();
-      if (q && !text.includes(q)) continue;
-      const paused = !!state.pausedSubs[key];
-      const added = !!state.addedSubs[key];
-      const row = document.createElement('div');
-      row.className = 'sub-row';
-      row.innerHTML = `<span style="min-width:0;overflow:hidden;text-overflow:ellipsis;">${g.subj} · <b>${g.ch}</b> <small style="color:var(--muted)">(${g.locked}/${g.count})</small></span>`;
 
-      const actions = document.createElement('div');
-      actions.className = 'sub-actions';
+    // Filter pool to current drill-down scope
+    const scoped = allCards.filter(c => {
+      if (topicNav.subj && c.subj !== topicNav.subj) return false;
+      if (topicNav.ch && (c.ch || c.sub) !== topicNav.ch) return false;
+      if (topicNav.sub && String(c.sub) !== topicNav.sub) return false;
+      return true;
+    });
 
-      const addBtn = document.createElement('button');
-      addBtn.className = 'mini-btn';
-      addBtn.textContent = added ? 'Active' : '+ Today';
-      if (added) addBtn.style.background = 'var(--green)';
-      addBtn.onclick = () => {
-        delete state.pausedSubs[key];
-        state.addedSubs[key] = selectedPreset;
-        const p = PRESETS[selectedPreset];
-        const qSet = new Set(state.todayQueueIds);
-        for (const c of allCards) {
-          if (chapterKey(c) === key) {
-            const cs = ensureCardState(c);
-            cs.m = p.m; cs.s = p.s; cs.d = p.d; cs.u = p.u; cs.lr = p.lr; cs.dn = false; cs.dd = state.activeDay;
-            if (!qSet.has(c.id)) { state.todayQueueIds.push(c.id); qSet.add(c.id); }
-          }
-        }
-        state.drillIds = null; state.drillLabel = '';
-        safeSave();
-        toast(`Loaded ${g.ch} into today!`);
-        renderTopicsPanel();
-      };
-
-      const pauseBtn = document.createElement('button');
-      pauseBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
-      pauseBtn.textContent = paused ? 'Paused' : 'Pause';
-      pauseBtn.onclick = () => {
-        if (paused) delete state.pausedSubs[key];
-        else state.pausedSubs[key] = true;
-        safeSave();
-        renderTopicsPanel();
-      };
-
-      actions.appendChild(addBtn);
-      actions.appendChild(pauseBtn);
-      row.appendChild(actions);
-      list.appendChild(row);
+    // If user typed a search filter, show matching concepts directly within current scope!
+    if (q) {
+      const hits = scoped.filter(c => {
+        const hay = `${c.subj} ${c.ch || ''} ${c.sub || ''} ${SUBTOPIC_NAMES[`${c.subj}|${c.sub}`] || ''} ${c.fc ? c.fc.q : ''} ${c.mcq ? c.mcq.q : ''}`.toLowerCase();
+        return hay.includes(q);
+      });
+      if (!hits.length) {
+        list.innerHTML = `<div style="font-size:12.5px;color:var(--muted);padding:10px;text-align:center;">No matches for "${q}"</div>`;
+        return;
+      }
+      hits.slice(0, 60).forEach(c => renderConceptRow(list, c));
+      if (hits.length > 60) {
+        const note = document.createElement('div');
+        note.style.cssText = 'font-size:11.5px;color:var(--muted);text-align:center;padding:4px;';
+        note.textContent = `Showing first 60 of ${hits.length} matches — refine filter or drill into a chapter.`;
+        list.appendChild(note);
+      }
+      return;
     }
+
+    // LEVEL 1: ALL SUBJECTS
+    if (!topicNav.subj) {
+      const bySubj = new Map();
+      for (const c of scoped) {
+        if (!bySubj.has(c.subj)) bySubj.set(c.subj, []);
+        bySubj.get(c.subj).push(c);
+      }
+      const order = ['Chem 0620', 'Bio 0610', 'Phys 0625', 'CS 0478', 'Math 0580', 'History 0470', 'Arabic 0544', 'English 0500'];
+      const keys = Array.from(bySubj.keys()).sort((a, b) => {
+        const ia = order.indexOf(a), ib = order.indexOf(b);
+        return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || natCmp(a, b);
+      });
+      for (const subj of keys) {
+        const cards = bySubj.get(subj);
+        const locked = cards.filter(c => state.cards[c.id] && state.cards[c.id].dn).length;
+        const chCount = new Set(cards.map(c => c.ch || c.sub)).size;
+        const sKey = `${subj}|ALL`;
+        const paused = !!state.pausedSubs[sKey];
+
+        const row = document.createElement('div');
+        row.className = 'sub-row';
+        const main = document.createElement('button');
+        main.className = 'sub-main drillable';
+        main.innerHTML = `<div class="sub-title">${subj} ▸</div><div class="sub-meta">${chCount} topic${chCount === 1 ? '' : 's'} · ${locked}/${cards.length} mastered</div>`;
+        main.onclick = () => { topicNav = { subj, ch: null, sub: null }; renderTopicsPanel(); };
+
+        const actions = document.createElement('div');
+        actions.className = 'sub-actions';
+
+        const b1 = document.createElement('button');
+        b1.className = 'mini-btn soft'; b1.textContent = '+1'; b1.title = 'Add 1 concept to today';
+        b1.onclick = () => addCardsToToday(cards, subj, null, 1);
+
+        const b5 = document.createElement('button');
+        b5.className = 'mini-btn'; b5.textContent = '+5'; b5.title = 'Add 5 concepts to today';
+        b5.onclick = () => addCardsToToday(cards, subj, null, 5);
+
+        const pBtn = document.createElement('button');
+        pBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
+        pBtn.textContent = paused ? 'Paused' : 'Pause';
+        pBtn.onclick = () => {
+          if (paused) delete state.pausedSubs[sKey]; else state.pausedSubs[sKey] = true;
+          safeSave(); renderTopicsPanel();
+        };
+
+        actions.appendChild(b1); actions.appendChild(b5); actions.appendChild(pBtn);
+        row.appendChild(main); row.appendChild(actions);
+        list.appendChild(row);
+      }
+      return;
+    }
+
+    // LEVEL 2: CHAPTERS / TOPICS INSIDE SUBJECT
+    if (!topicNav.ch) {
+      const byCh = new Map();
+      for (const c of scoped) {
+        const ch = c.ch || c.sub;
+        if (!byCh.has(ch)) byCh.set(ch, []);
+        byCh.get(ch).push(c);
+      }
+      for (const ch of Array.from(byCh.keys()).sort(natCmp)) {
+        const cards = byCh.get(ch);
+        const locked = cards.filter(c => state.cards[c.id] && state.cards[c.id].dn).length;
+        const subs = new Set(cards.map(c => String(c.sub)));
+        const key = `${topicNav.subj}|${ch}`;
+        const paused = !!state.pausedSubs[key];
+        const added = !!state.addedSubs[key];
+
+        const row = document.createElement('div');
+        row.className = 'sub-row';
+        const main = document.createElement('button');
+        main.className = 'sub-main drillable';
+        const subHint = subs.size > 1 ? `${subs.size} subtopics · ` : '';
+        main.innerHTML = `<div class="sub-title">${ch} ▸</div><div class="sub-meta">${subHint}${locked}/${cards.length} mastered</div>`;
+        main.onclick = () => {
+          // If chapter has only 1 subtopic, skip straight to individual concepts!
+          if (subs.size <= 1) topicNav = { subj: topicNav.subj, ch, sub: Array.from(subs)[0] };
+          else topicNav = { subj: topicNav.subj, ch, sub: null };
+          renderTopicsPanel();
+        };
+
+        const actions = document.createElement('div');
+        actions.className = 'sub-actions';
+
+        const b1 = document.createElement('button');
+        b1.className = 'mini-btn soft'; b1.textContent = '+1'; b1.title = 'Add 1 concept from this topic';
+        b1.onclick = () => addCardsToToday(cards, ch, null, 1);
+
+        const bAll = document.createElement('button');
+        bAll.className = 'mini-btn' + (added ? ' ok' : '');
+        bAll.textContent = added ? 'Active' : '+All';
+        bAll.onclick = () => addCardsToToday(cards, ch, key);
+
+        const bDrill = document.createElement('button');
+        bDrill.className = 'mini-btn drill'; bDrill.textContent = 'Drill';
+        bDrill.onclick = () => startTopicDrill(cards, ch.split(':')[0]);
+
+        const pBtn = document.createElement('button');
+        pBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
+        pBtn.textContent = paused ? 'Paused' : 'Pause';
+        pBtn.onclick = () => {
+          if (paused) delete state.pausedSubs[key]; else state.pausedSubs[key] = true;
+          safeSave(); renderTopicsPanel();
+        };
+
+        actions.appendChild(b1); actions.appendChild(bAll); actions.appendChild(bDrill); actions.appendChild(pBtn);
+        row.appendChild(main); row.appendChild(actions);
+        list.appendChild(row);
+      }
+      return;
+    }
+
+    // LEVEL 3: SUBTOPICS INSIDE CHAPTER
+    if (!topicNav.sub) {
+      const bySub = new Map();
+      for (const c of scoped) {
+        const s = String(c.sub);
+        if (!bySub.has(s)) bySub.set(s, []);
+        bySub.get(s).push(c);
+      }
+      for (const sub of Array.from(bySub.keys()).sort(natCmp)) {
+        const cards = bySub.get(sub);
+        const locked = cards.filter(c => state.cards[c.id] && state.cards[c.id].dn).length;
+        const key = `${topicNav.subj}|${topicNav.ch}|${sub}`;
+        const paused = !!state.pausedSubs[key];
+        const added = !!state.addedSubs[key];
+        const niceName = SUBTOPIC_NAMES[`${topicNav.subj}|${sub}`];
+        const label = niceName ? `${sub} · ${niceName}` : sub;
+
+        const row = document.createElement('div');
+        row.className = 'sub-row';
+        const main = document.createElement('button');
+        main.className = 'sub-main drillable';
+        main.innerHTML = `<div class="sub-title">${label} ▸</div><div class="sub-meta">${locked}/${cards.length} mastered</div>`;
+        main.onclick = () => { topicNav = { subj: topicNav.subj, ch: topicNav.ch, sub }; renderTopicsPanel(); };
+
+        const actions = document.createElement('div');
+        actions.className = 'sub-actions';
+
+        const b1 = document.createElement('button');
+        b1.className = 'mini-btn soft'; b1.textContent = '+1'; b1.title = 'Add 1 concept from this subtopic';
+        b1.onclick = () => addCardsToToday(cards, label, null, 1);
+
+        const bAll = document.createElement('button');
+        bAll.className = 'mini-btn' + (added ? ' ok' : '');
+        bAll.textContent = added ? 'Active' : '+Subtopic';
+        bAll.onclick = () => addCardsToToday(cards, label, key);
+
+        const bDrill = document.createElement('button');
+        bDrill.className = 'mini-btn drill'; bDrill.textContent = 'Drill';
+        bDrill.onclick = () => startTopicDrill(cards, `${topicNav.subj} ${sub}`);
+
+        const pBtn = document.createElement('button');
+        pBtn.className = 'mini-btn ' + (paused ? 'paused' : 'muted');
+        pBtn.textContent = paused ? 'Paused' : 'Pause';
+        pBtn.onclick = () => {
+          if (paused) delete state.pausedSubs[key]; else state.pausedSubs[key] = true;
+          safeSave(); renderTopicsPanel();
+        };
+
+        actions.appendChild(b1); actions.appendChild(bAll); actions.appendChild(bDrill); actions.appendChild(pBtn);
+        row.appendChild(main); row.appendChild(actions);
+        list.appendChild(row);
+      }
+      return;
+    }
+
+    // LEVEL 4: INDIVIDUAL ATOMIC CONCEPTS INSIDE SUBTOPIC
+    scoped.forEach(c => renderConceptRow(list, c));
   }
 
   function renderProgressPanel() {
@@ -1884,25 +2386,122 @@
   document.getElementById('subtopicSearch').oninput = renderTopicsPanel;
   document.getElementById('shareLinkBtn').onclick = () => shareSyncLink(true);
   document.getElementById('copyLinkBtn').onclick = () => shareSyncLink(false);
+  document.getElementById('copyCodeBtn').onclick = () => copySaveCode();
+
+  // Paste & Merge (supports 1 or multiple Sync Links, UT2/UT1 save codes, or JSON backups!)
+  document.getElementById('mergePasteBtn').onclick = async () => {
+    const inp = document.getElementById('pasteSaveInput');
+    const sumBox = document.getElementById('mergeSummaryBox');
+    const raw = (inp && inp.value || '').trim();
+    if (!raw) { toast('Paste a Sync Link, Save Code, or JSON first'); return; }
+    const saves = await parseSavesFromText(raw);
+    if (!saves.length) { toast('No valid save link, UT2 code, or JSON found'); return; }
+    let totAdded = 0, totUpdated = 0, totalStudied = 0;
+    for (const s of saves) {
+      const res = mergeSaveIntoState(s);
+      totAdded += res.addedCards;
+      totUpdated += res.updatedCards;
+      totalStudied = res.totalStudied;
+    }
+    rebuildDeck();
+    reconcileTodayQueue();
+    safeSave();
+    await refreshSyncPreview();
+    if (sumBox) {
+      sumBox.textContent = `Merged ${saves.length} save${saves.length === 1 ? '' : 's'}: +${totAdded} new, ${totUpdated} updated, ${totalStudied} total studied cards preserved (0 lost).`;
+      sumBox.classList.remove('hidden');
+    }
+    if (inp) inp.value = '';
+    if (!views.study.classList.contains('hidden')) updateHudProgress();
+    else renderStart();
+    toast(`Merged ${saves.length} save${saves.length === 1 ? '' : 's'}!`);
+  };
+
+  // Paste & Replace (explicit overwrite with confirmation)
+  document.getElementById('replacePasteBtn').onclick = async () => {
+    const inp = document.getElementById('pasteSaveInput');
+    const raw = (inp && inp.value || '').trim();
+    if (!raw) { toast('Paste a Sync Link, Save Code, or JSON first'); return; }
+    const saves = await parseSavesFromText(raw);
+    if (!saves.length) { toast('No valid save link, UT2 code, or JSON found'); return; }
+    if (!confirm('Replace ALL local progress on this device with the pasted save?')) return;
+    state = defaultState();
+    undoStack = [];
+    for (const s of saves) mergeSaveIntoState(s);
+    rebuildDeck();
+    resolveTodaySchedule();
+    safeSave();
+    await refreshSyncPreview();
+    if (inp) inp.value = '';
+    renderStart();
+    toast('Local progress replaced!');
+  };
 
   document.getElementById('exportJsonBtn').onclick = () => {
     const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `ultimate-trainer-backup-${state.dayKey || 'export'}.json`;
+    a.download = `mastery-trainer-save-${state.dayKey || 'export'}.json`;
     a.click();
-    toast('Backup downloaded');
+    toast('Backup .json downloaded');
   };
   document.getElementById('importBackupBtn').onclick = () => document.getElementById('backupFileInput').click();
   document.getElementById('backupFileInput').onchange = async (e) => {
-    const file = e.target.files[0];
-    if (!file) return;
-    try {
-      state = Object.assign(defaultState(), JSON.parse(await file.text()));
-      safeSave(); rebuildDeck(); renderStart(); closeMenu();
-      toast('Backup restored');
-    } catch { toast('Invalid backup JSON'); }
+    const files = Array.from(e.target.files || []);
+    if (!files.length) return;
+    let mergedCount = 0, totAdded = 0, totUpdated = 0, totalStudied = 0;
+    for (const file of files) {
+      try {
+        const text = await file.text();
+        const saves = await parseSavesFromText(text);
+        for (const s of saves) {
+          const res = mergeSaveIntoState(s);
+          mergedCount++;
+          totAdded += res.addedCards;
+          totUpdated += res.updatedCards;
+          totalStudied = res.totalStudied;
+        }
+      } catch {}
+    }
     e.target.value = '';
+    if (!mergedCount) { toast('No valid backup JSON found'); return; }
+    rebuildDeck();
+    reconcileTodayQueue();
+    safeSave();
+    await refreshSyncPreview();
+    const sumBox = document.getElementById('mergeSummaryBox');
+    if (sumBox) {
+      sumBox.textContent = `Merged ${mergedCount} backup file${mergedCount === 1 ? '' : 's'}: +${totAdded} new, ${totUpdated} updated, ${totalStudied} total studied cards preserved.`;
+      sumBox.classList.remove('hidden');
+    }
+    if (!views.study.classList.contains('hidden')) updateHudProgress();
+    else renderStart();
+    toast(`Merged ${mergedCount} backup file${mergedCount === 1 ? '' : 's'}!`);
+  };
+
+  // Quick "+ Create 1 Custom Concept" handler
+  document.getElementById('createCustomBtn').onclick = () => {
+    const subjVal = (document.getElementById('custSubj').value || 'Chem 0620|chem').split('|');
+    const subj = subjVal[0], tag = subjVal[1] || 'bio';
+    const sub = (document.getElementById('custSub').value || 'Custom').trim();
+    const q = (document.getElementById('custQ').value || '').trim();
+    const a = (document.getElementById('custA').value || '').trim();
+    if (!q || !a) { toast('Enter both a question and answer'); return; }
+    const newCard = {
+      id: 'custom_' + Date.now() + '_' + randInt(10, 99),
+      subj, tag,
+      ch: topicNav.ch || `Custom · ${sub}`,
+      sub,
+      day: state.activeDay,
+      fc: { q, a, why: '' }
+    };
+    state.customCards = state.customCards || [];
+    state.customCards.push(newCard);
+    rebuildDeck();
+    addCardsToToday([newCard], sub, cardKey(newCard));
+    document.getElementById('custQ').value = '';
+    document.getElementById('custA').value = '';
+    toast('Custom concept added to today!');
   };
 
   document.getElementById('importCardsBtn').onclick = () => document.getElementById('cardsFileInput').click();
