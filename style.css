@@ -247,23 +247,32 @@ body.wide-media .wrap { max-width: 880px; }
 .whisper.is-lock { color: var(--orange); }
 .whisper.is-miss { color: var(--muted); }
 
-/* Goal-Gradient Progress Bar */
+/* Dual-Stage Progress Bar: Seen (soft sky-blue) → Done/Locked (vibrant green/orange on top!) */
 .progress-track {
   position: relative;
   width: 100%;
-  height: 6px;
+  height: 7px;
   background: var(--bg-deep);
   border-radius: 999px;
   overflow: hidden;
 }
-.progress-fill {
-  height: 100%;
+.progress-seen {
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
   width: 0%;
-  background: var(--blue);
+  background: rgba(14, 165, 233, 0.38);
+  border-radius: 999px;
+  transition: width .24s cubic-bezier(.22, 1, .36, 1);
+}
+.progress-fill {
+  position: absolute;
+  top: 0; bottom: 0; left: 0;
+  width: 0%;
+  background: var(--green);
   border-radius: 999px;
   transition: width .28s cubic-bezier(.22, 1, .36, 1), background-color .35s ease;
 }
-.progress-fill.near   { background: var(--amber); }
+.progress-fill.near   { background: #10B981; }
 .progress-fill.sprint { background: var(--orange); }
 .p-tick {
   position: absolute;

@@ -527,7 +527,7 @@
     "type": "flashcard",
     "prompt": "What are the 3 strict rules for a Cambridge IGCSE three-figure bearing of B FROM A?",
     "answer": "1. Stand at A (the word AFTER 'from') and draw the North line at A.\n2. Measure CLOCKWISE from North to the line AB.\n3. Always write 3 digits (e.g. 042°, NEVER 42°).",
-    "why": "Measuring from B instead of A, going anticlockwise, or omitting the leading zero are recurring the exam/4 errors."
+    "why": "Measuring from B instead of A, going anticlockwise, or omitting the leading zero are recurring past papers errors."
   },
   {
     "id": "math_0580_4.3_bearings_rules",

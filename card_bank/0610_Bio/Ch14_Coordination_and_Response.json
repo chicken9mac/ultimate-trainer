@@ -2093,7 +2093,7 @@
       "type": "flashcard",
       "prompt": "How do you identify sensory, relay, and motor neurones on a spinal cord diagram, and how does signal type change at a synapse?",
       "answer": "Sensory: cell body on a side branch outside CNS. Relay: short, entirely inside CNS. Motor: cell body at one end inside CNS with long axon to effector. Along a neurone = ELECTRICAL impulse; across a synapse = CHEMICAL diffusion of neurotransmitter.",
-      "why": "The exam/4 diagram questions regularly ask students to label the three neurones and state that electrical impulses do NOT jump across synapses."
+      "why": "past papers diagram questions regularly ask students to label the three neurones and state that electrical impulses do NOT jump across synapses."
     },
     {
       "id": "bio_0610_14.1_trap_neurone_identification_synapse_chemical",
@@ -2184,7 +2184,7 @@
       "variantId": "bio_0610_14.4_skin_structures_arterioles_trap_v1",
       "type": "flashcard",
       "prompt": "In thermoregulation, which blood vessels actually dilate or constrict (arterioles vs capillaries), and how does blood flow near the skin surface change?",
-      "answer": "Skin structures: hairs, hair erector muscles, sweat glands, receptors, sensory neurones, blood vessels (arterioles), and fatty tissue (insulation). Trap: ARTERIOLES widen/narrow — capillaries CANNOT dilate/constrict, and blood vessels NEVER 'move closer to or further from the skin surface'!",
+      "answer": "Skin structures: hairs, hair erector muscles, sweat glands, receptors, sensory neurones, blood vessels (arterioles), and fatty tissue (insulation). ARTERIOLES widen/narrow — capillaries CANNOT dilate/constrict, and blood vessels NEVER 'move closer to or further from the skin surface'!",
       "why": "Mark schemes award zero marks for 'capillaries dilate' or 'blood vessels move up towards the skin'."
     },
     {

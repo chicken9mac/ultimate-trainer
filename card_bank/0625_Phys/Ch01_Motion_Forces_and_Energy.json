@@ -3364,7 +3364,7 @@
       "type": "flashcard",
       "prompt": "In Hooke's law (F = kx), what must x represent when given the total spring length?",
       "answer": "Hooke's law applies to EXTENSION (x = L - L0), NOT total length L.<br>A load vs total-length graph has a non-zero intercept equal to the unstretched length L0.",
-      "why": "Plugging total spring length into F = kx instead of subtracting the unstretched length L0 is a classic the exam/4 blunder."
+      "why": "Plugging total spring length into F = kx instead of subtracting the unstretched length L0 is a classic past papers blunder."
     },
     {
       "id": "phys_0625_1.5_trap_length_vs_extension",

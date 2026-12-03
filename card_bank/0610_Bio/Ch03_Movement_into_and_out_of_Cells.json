@@ -1176,7 +1176,7 @@
       "type": "flashcard",
       "prompt": "In a plasmolysed cell in salt solution, what fills the gap between cell wall and membrane, and why?",
       "answer": "The external salt solution fills the gap, because the cellulose cell wall is FULLY permeable to both water and solutes.",
-      "why": "Classic the exam/4 trick question: students falsely assume the gap contains air or pure water."
+      "why": "Classic past papers trick question: students falsely assume the gap contains air or pure water."
     },
     {
       "id": "bio_0610_3.2_trap_plasmolysis_cell_wall_permeable",
@@ -1360,7 +1360,7 @@
       "type": "flashcard",
       "prompt": "Besides root hair cells, where in humans is active transport used to absorb glucose (Syllabus 3.3)?",
       "answer": "Epithelial cells of small intestine villi (absorbing glucose into blood) and kidney tubules (reabsorbing glucose).",
-      "why": "The exam/4 frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
+      "why": "past papers frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
     },
     {
       "id": "bio_0610_3.3_active_transport_villi_respiration",
@@ -1406,7 +1406,7 @@
       "type": "flashcard",
       "prompt": "How does a lack of oxygen or a respiratory inhibitor (e.g. cyanide) affect active transport vs osmosis?",
       "answer": "It stops aerobic respiration, halting active transport (no energy available), while passive osmosis and diffusion continue.",
-      "why": "The exam/4 frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
+      "why": "past papers frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
     },
     {
       "id": "bio_0610_3.3_active_transport_villi_respiration_p2",

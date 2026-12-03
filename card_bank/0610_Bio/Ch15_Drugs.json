@@ -557,7 +557,7 @@
       "type": "flashcard",
       "prompt": "Why do writing 'antibiotics cause bacteria to mutate' or 'bacteria become immune to antibiotics' lose marks?",
       "answer": "Antibiotics do NOT cause mutations — resistance alleles arise by RANDOM mutation independently; the antibiotic only acts as a selection pressure killing non-resistant bacteria. Always say bacteria are RESISTANT (never 'immune').",
-      "why": "Both 'antibiotic causes mutation' and 'bacteria become immune' are classic the exam/4 zero-mark misconceptions."
+      "why": "Both 'antibiotic causes mutation' and 'bacteria become immune' are classic past papers zero-mark misconceptions."
     },
     {
       "id": "bio_0610_15.1_trap_antibiotic_selection_not_mutation_immune",

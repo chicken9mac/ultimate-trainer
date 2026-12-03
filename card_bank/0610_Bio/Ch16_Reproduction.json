@@ -2043,9 +2043,17 @@
       "imageOn": null,
       "variantId": "bio_0610_16.3_trap_germination_dry_mass_pollination_v1",
       "type": "flashcard",
-      "prompt": "What happens to a germinating seed's dry mass before leaves emerge, and how does pollination differ from fertilisation in plants?",
-      "answer": "Dry mass initially DECREASES because stored starch in cotyledons is broken down and used in respiration (dry mass only rises once green leaves photosynthesise). Pollination = pollen transfer anther → stigma; fertilisation = fusion of gamete nuclei in ovule.",
-      "why": "The exam/4 frequently shows a dry-mass graph dipping during germination and tests pollination vs fertilisation."
+      "prompt": "Why does a germinating seed's dry mass initially decrease before leaves emerge?",
+      "answer": "Stored starch in the cotyledons is broken down and used in respiration; dry mass only rises once green leaves photosynthesise.",
+      "why": "Respiration converts stored solid food into CO₂ and water, reducing dry mass."
+    },
+    {
+      "id": "bio_0610_16.3_pollination_vs_fertilisation",
+      "subtopic": "16.3",
+      "type": "flashcard",
+      "prompt": "What is the difference between pollination and fertilisation in flowering plants?",
+      "answer": "Pollination = transfer of pollen from anther to stigma. Fertilisation = fusion of male and female gamete nuclei inside the ovule.",
+      "why": "Pollination happens first; fertilisation occurs later after the pollen tube grows down the style."
     },
     {
       "id": "bio_0610_16.3_trap_germination_dry_mass_pollination",
@@ -2089,9 +2097,17 @@
       "imageOn": null,
       "variantId": "bio_0610_16.4_placenta_pathogens_toxins_blood_mixing_v1",
       "type": "flashcard",
-      "prompt": "Which harmful agents can cross the placenta (Syllabus 16.4 Supplement), and why must maternal and fetal blood NOT mix directly?",
-      "answer": "Some pathogens (e.g. HIV, rubella virus) and toxins (e.g. nicotine, alcohol) CAN cross the placenta and harm the fetus. Maternal and fetal blood must not mix because high maternal blood pressure would burst delicate fetal capillaries and blood groups may be incompatible.",
-      "why": "Syllabus 16.4 Supplement explicitly requires knowing pathogens/toxins cross the placenta, tests why bloods stay separate."
+      "prompt": "Which harmful agents can cross the placenta to harm the fetus?",
+      "answer": "Some pathogens (e.g. HIV, rubella virus) and toxins (e.g. nicotine, alcohol).",
+      "why": "The placenta acts as a partial barrier, not a complete filter."
+    },
+    {
+      "id": "bio_0610_16.4_why_blood_not_mix",
+      "subtopic": "16.4",
+      "type": "flashcard",
+      "prompt": "Give two reasons why maternal and fetal blood must NOT mix directly in the placenta.",
+      "answer": "High maternal blood pressure would burst delicate fetal capillaries, and their blood groups may be incompatible.",
+      "why": "Exchange happens across thin villi walls by diffusion instead."
     },
     {
       "id": "bio_0610_16.4_placenta_pathogens_toxins_blood_mixing",
@@ -2135,9 +2151,17 @@
       "imageOn": null,
       "variantId": "bio_0610_16.5_trap_menstrual_progesterone_pregnancy_v1",
       "type": "flashcard",
-      "prompt": "Contrast what happens to progesterone concentration and the uterus lining if fertilisation (a) does NOT occur vs (b) DOES occur.",
-      "answer": "(a) No fertilisation: corpus luteum breaks down → progesterone falls → thick uterus lining breaks down (menstruation). (b) Fertilisation occurs: progesterone stays HIGH (from corpus luteum, then placenta), maintaining the thick uterus lining and inhibiting FSH/LH.",
-      "why": "The exam menstrual hormone graphs routinely ask students to predict hormone curves past day 28 if pregnancy occurs."
+      "prompt": "What happens to progesterone and the uterus lining if fertilisation does NOT occur?",
+      "answer": "The corpus luteum breaks down → progesterone falls → the thick uterus lining breaks down (menstruation).",
+      "why": "Falling progesterone removes the hormonal support holding the lining intact."
+    },
+    {
+      "id": "bio_0610_16.5_progesterone_pregnancy",
+      "subtopic": "16.5",
+      "type": "flashcard",
+      "prompt": "What happens to progesterone and the uterus lining if fertilisation DOES occur?",
+      "answer": "Progesterone stays high (from the corpus luteum, then the placenta), maintaining the thick uterus lining and inhibiting FSH/LH.",
+      "why": "Inhibiting FSH/LH prevents any further ovulation during pregnancy."
     },
     {
       "id": "bio_0610_16.5_trap_menstrual_progesterone_pregnancy",

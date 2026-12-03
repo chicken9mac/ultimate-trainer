@@ -2088,7 +2088,7 @@
       "type": "flashcard",
       "prompt": "Does doubling a gas's Celsius temperature (e.g. 20 C to 40 C) double its particle kinetic energy or pressure at constant volume?",
       "answer": "NO — average particle kinetic energy and gas pressure (at constant V) are directly proportional to KELVIN temperature (T = theta + 273), not Celsius.<br>20 C (293 K) to 40 C (313 K) is only a ~7% increase.",
-      "why": "Using Celsius instead of Kelvin in gas pressure/temperature ratios is a classic the exam/4 detail."
+      "why": "Using Celsius instead of Kelvin in gas pressure/temperature ratios is a classic past papers detail."
     },
     {
       "id": "phys_0625_2.1_trap_kelvin_proportionality",

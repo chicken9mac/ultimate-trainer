@@ -2667,9 +2667,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_trap_magnetising_demagnetising_v1",
       "type": "flashcard",
-      "prompt": "What causes magnetic forces, and how do you properly demagnetise a steel bar using a solenoid?",
-      "answer": "Magnetic forces arise from interactions between magnetic fields.<br>Demagnetising: place the steel bar in a solenoid carrying a.c. and SLOWLY WITHDRAW it to a distance BEFORE switching off the a.c. (or heat strongly / hammer E-W).",
-      "why": "Switching off the a.c. while the magnet is still inside the solenoid can leave it magnetised in the final instant's direction."
+      "prompt": "How do you demagnetise a steel bar using an a.c. solenoid?",
+      "answer": "Place it inside an a.c. solenoid and slowly withdraw it to a distance BEFORE switching off the a.c.",
+      "why": "Switching off the a.c. while still inside can leave the bar magnetised in the final instant's direction."
+    },
+    {
+      "id": "phys_0625_4.1_magnetic_force_cause",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What causes magnetic forces between two magnets?",
+      "answer": "Interactions between their magnetic fields.",
+      "why": "Opposite poles attract and like poles repel through overlapping magnetic fields."
     },
     {
       "id": "phys_0625_4.1_trap_magnetising_demagnetising",
@@ -2759,9 +2767,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_trap_neutral_attraction_v1",
       "type": "flashcard",
-      "prompt": "Why does a charged plastic rod attract uncharged (neutral) paper scraps, and what is the only sure test that an object is charged?",
-      "answer": "The rod induces an opposite charge on the nearer side of the paper and like charge on the far side; because the opposite charge is closer, attraction exceeds repulsion.<br>Repulsion is the only sure test that an object carries a net charge.",
-      "why": "Students often assume attraction proves an object has an opposite net charge, forgetting neutral objects are also attracted."
+      "prompt": "Why does a charged plastic rod attract uncharged (neutral) paper scraps?",
+      "answer": "It induces opposite charge on the nearer side of the paper and like charge on the far side; the nearer opposite charge gives a stronger attraction than repulsion.",
+      "why": "Electrostatic force decreases with distance, so net force is attractive."
+    },
+    {
+      "id": "phys_0625_4.2_sure_test_charge",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "What is the only sure test that an object carries a net electric charge?",
+      "answer": "Repulsion by a known charged object.",
+      "why": "Attraction can occur with an uncharged object via electrostatic induction, whereas repulsion requires like net charges."
     },
     {
       "id": "phys_0625_4.2_trap_neutral_attraction",
@@ -2807,7 +2823,7 @@
       "type": "flashcard",
       "prompt": "How does doubling the DIAMETER (or radius) of a uniform metallic wire affect its resistance?",
       "answer": "Cross-sectional area A = pi*r^2 increases by a factor of 4 (2^2).<br>Since R is inversely proportional to A, resistance becomes ONE QUARTER (1/4), not one half.",
-      "why": "Halving resistance instead of quartering it when diameter doubles is a classic the exam/4 detail."
+      "why": "Halving resistance instead of quartering it when diameter doubles is a classic past papers detail."
     },
     {
       "id": "phys_0625_4.2_trap_wire_diameter_squared",
@@ -2945,7 +2961,7 @@
       "type": "flashcard",
       "prompt": "In a potential divider with an LDR (or NTC thermistor) in series with a fixed resistor, how do V_sensor and V_fixed change when R_sensor rises?",
       "answer": "When R_sensor increases (darker for LDR; colder for NTC), V_sensor INCREASES (larger share of supply p.d.) while V_fixed DECREASES (and total current drops).<br>Always check WHICH component V_out is across!",
-      "why": "The exam/4 questions deliberately place V_out across the fixed resistor instead of the sensor to catch memorised answers."
+      "why": "past papers questions deliberately place V_out across the fixed resistor instead of the sensor to catch memorised answers."
     },
     {
       "id": "phys_0625_4.3_trap_potential_divider_sensor",
@@ -2989,9 +3005,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_trap_parallel_branch_meters_v1",
       "type": "flashcard",
-      "prompt": "What happens to total resistance and battery current when you add another parallel branch, and what are ideal ammeter/voltmeter resistances?",
-      "answer": "Adding a parallel branch DECREASES total resistance and INCREASES main battery current (existing branches keep full supply p.d.).<br>Ideal ammeter: ~0 resistance (series); ideal voltmeter: infinite/very high resistance (parallel).",
-      "why": "Students mistakenly think adding more resistors always increases total resistance, or forget a series voltmeter stops current."
+      "prompt": "What happens to total resistance and battery current when you add another parallel branch?",
+      "answer": "Total resistance decreases and main battery current increases (each existing branch keeps the full supply p.d.).",
+      "why": "Adding a parallel path gives charge an extra route to flow."
+    },
+    {
+      "id": "phys_0625_4.3_ideal_meter_resistance",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "What is the resistance of an ideal ammeter vs an ideal voltmeter?",
+      "answer": "Ideal ammeter: ~0 Ω (connected in series). Ideal voltmeter: infinite / very high resistance (connected in parallel).",
+      "why": "This ensures neither meter alters the current or p.d. in the circuit being measured."
     },
     {
       "id": "phys_0625_4.3_trap_parallel_branch_meters",
@@ -3035,9 +3059,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_trap_diode_rectifier_graph_v1",
       "type": "flashcard",
-      "prompt": "Which way does a diode symbol's arrow point, and what output waveform does a single diode produce from an a.c. input?",
-      "answer": "The arrow points in the direction of CONVENTIONAL current (+ to -).<br>With an a.c. input, a single diode blocks alternate half-cycles, producing half-wave rectified d.c. (positive pulses separated by zero-current flat gaps).",
-      "why": "The exam/4 frequently tests recognising half-wave rectified graphs and matching diode orientation to conventional current, not electron flow."
+      "prompt": "Which way does a diode symbol's arrow point?",
+      "answer": "In the direction of conventional current (+ to −).",
+      "why": "A diode conducts only when forward-biased in the arrow's direction."
+    },
+    {
+      "id": "phys_0625_4.3_half_wave_rectifier",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "What output waveform does a single diode produce from an a.c. input?",
+      "answer": "Half-wave rectified d.c.: positive pulses separated by flat zero-current gaps.",
+      "why": "The diode blocks every alternate half-cycle when reverse-biased."
     },
     {
       "id": "phys_0625_4.3_trap_diode_rectifier_graph",
@@ -3081,9 +3113,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_trap_paper6_circuit_precautions_v1",
       "type": "flashcard",
-      "prompt": "In a wire-resistance experiment, why keep current low (or switch off between readings), and what is the role of a variable resistor?",
-      "answer": "Low current / switching off prevents the wire from HEATING UP, keeping its temperature (and thus resistance) constant.<br>A variable resistor varies the current and p.d. so multiple sets of readings can be taken for a graph/average.",
-      "why": "Electricity questions routinely award marks for linking 'switch off / low current' to 'prevent heating / constant resistance'."
+      "prompt": "In a wire-resistance experiment, why keep the current low or switch off between readings?",
+      "answer": "To prevent the wire from heating up, keeping its temperature and resistance constant.",
+      "why": "Metal wire resistance increases as temperature rises."
+    },
+    {
+      "id": "phys_0625_4.3_variable_resistor_role",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "What is the role of a variable resistor in an I–V or resistance experiment?",
+      "answer": "To vary the current and p.d. so multiple sets of readings can be taken for a graph or average.",
+      "why": "Changing its resistance smoothly shifts circuit current across a useful range."
     },
     {
       "id": "phys_0625_4.3_trap_paper6_circuit_precautions",
@@ -3127,9 +3167,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.4_trap_earth_fuse_breaker_v1",
       "type": "flashcard",
-      "prompt": "State the complete two-step CIE explanation of how an earth wire prevents shock, and two advantages of a trip switch (circuit breaker) over a fuse.",
-      "answer": "Earthing: if live touches metal case, low-resistance earth path causes a VERY LARGE current -> MELTS the fuse (disconnecting live supply).<br>Trip switch advantages: acts faster and can be reset (no replacement needed).",
-      "why": "Saying only 'current goes to earth' without mentioning 'large current melts the fuse' loses half the marks."
+      "prompt": "How does an earth wire prevent electric shock if a live wire touches a metal casing?",
+      "answer": "The low-resistance earth path causes a very large current that melts the fuse, disconnecting the live supply.",
+      "why": "Both steps matter: low-resistance path → large surge current → fuse melts."
+    },
+    {
+      "id": "phys_0625_4.4_trip_switch_advantages",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "State two advantages of a trip switch (circuit breaker) over a fuse.",
+      "answer": "It acts faster and can be reset without needing replacement.",
+      "why": "A fuse wire melts permanently and must be replaced after tripping."
     },
     {
       "id": "phys_0625_4.4_trap_earth_fuse_breaker",
@@ -3219,9 +3267,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_trap_motor_vs_generator_v1",
       "type": "flashcard",
-      "prompt": "Contrast a d.c. motor and a simple a.c. generator by ring type, Fleming's rule, and energy transfer.",
-      "answer": "d.c. motor: electrical -> kinetic; SPLIT-RING commutator (reverses coil current every half-turn); Fleming's LEFT-Hand Rule (thumb = force, first finger = field, second finger = current).<br>a.c. generator: kinetic -> electrical; TWO SLIP RINGS; Fleming's RIGHT-Hand Rule.",
-      "why": "Swapping split-ring commutator with slip rings, or Left-Hand Rule with Right-Hand Rule, is a frequent the exam/4 mix-up."
+      "prompt": "State the energy transfer, ring type, and Fleming's rule for a d.c. motor.",
+      "answer": "Electrical → kinetic; split-ring commutator (reverses coil current every half-turn); Fleming's Left-Hand Rule.",
+      "why": "Thumb = force, first finger = magnetic field, second finger = conventional current."
+    },
+    {
+      "id": "phys_0625_4.5_ac_generator_summary",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "State the energy transfer, ring type, and Fleming's rule for a simple a.c. generator.",
+      "answer": "Kinetic → electrical; two slip rings (maintain continuous sliding contact); Fleming's Right-Hand Rule.",
+      "why": "Slip rings allow the alternating induced e.m.f. to reverse direction every half-turn in the external circuit."
     },
     {
       "id": "phys_0625_4.5_trap_motor_vs_generator",
@@ -3265,9 +3321,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_trap_parallel_wire_loudspeaker_v1",
       "type": "flashcard",
-      "prompt": "What magnetic force acts on a wire carrying current PARALLEL to a magnetic field, and how does a moving-coil loudspeaker work?",
-      "answer": "Force is ZERO when current is parallel to the magnetic field.<br>Loudspeaker: a.c. in a coil inside a permanent magnet's field experiences an alternating force (Fleming's Left-Hand Rule: thumb = force, first finger = field, second finger = current), vibrating the cone to make sound.",
-      "why": "Students often apply Fleming's Left-Hand Rule even when current and field are parallel (where force = 0)."
+      "prompt": "What magnetic force acts on a wire carrying current PARALLEL to a magnetic field?",
+      "answer": "Zero — a current-carrying wire only experiences a magnetic force when it cuts across field lines.",
+      "why": "Maximum force occurs at 90° to the field; 0° or 180° gives zero force."
+    },
+    {
+      "id": "phys_0625_4.5_loudspeaker_working",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How does a moving-coil loudspeaker produce sound from an a.c. signal?",
+      "answer": "Alternating current in a coil inside a permanent magnet's field experiences an alternating force (Left-Hand Rule), vibrating the cone to create sound waves.",
+      "why": "The frequency of the a.c. sets the pitch; its amplitude sets the loudness."
     },
     {
       "id": "phys_0625_4.5_trap_parallel_wire_loudspeaker",
@@ -3311,9 +3375,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_trap_lenz_energy_conservation_v1",
       "type": "flashcard",
-      "prompt": "Why is Lenz's law required by conservation of energy, and why does a magnet fall slowly through a copper tube?",
-      "answer": "Work must be done against the opposing magnetic force to convert mechanical energy into electrical energy.<br>In a copper tube, the falling magnet induces currents whose magnetic field opposes its downward motion, giving an upward retarding force.",
-      "why": "The exam regularly asks why a magnet falls much more slowly through a non-magnetic copper tube than through a plastic tube."
+      "prompt": "Why does Lenz's law follow from the conservation of energy?",
+      "answer": "Work must be done against the opposing magnetic force to convert mechanical energy into electrical energy.",
+      "why": "If the induced field aided the motion, kinetic and electrical energy would both grow from nothing."
+    },
+    {
+      "id": "phys_0625_4.5_magnet_copper_tube",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "Why does a magnet fall much more slowly through a copper tube than a plastic tube?",
+      "answer": "The falling magnet induces eddy currents in the copper whose magnetic field opposes its downward motion, producing an upward retarding force.",
+      "why": "Copper is a conductor (allows induced currents); plastic is an insulator."
     },
     {
       "id": "phys_0625_4.5_trap_lenz_energy_conservation",
@@ -3357,9 +3429,17 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_trap_transformer_real_losses_v1",
       "type": "flashcard",
-      "prompt": "In high-voltage cable power-loss calculations, why must you use P_loss = I^2*R (not V_grid^2 / R), and how are real transformer losses reduced?",
-      "answer": "V_grid is the supply voltage, NOT the voltage drop across the cable; find cable current I = P / V_grid first, then P_loss = I^2*R.<br>Real transformer losses: thicker copper coils cut I^2*R heating; a LAMINATED soft-iron core reduces eddy-current heating.",
-      "why": "Plugging grid transmission voltage into V^2/R produces absurdly huge power losses and is a classic the exam error."
+      "prompt": "In high-voltage cable power-loss problems, why must you use P_loss = I²R instead of V_grid² / R?",
+      "answer": "V_grid is the supply voltage, NOT the voltage drop across the cable. Find current I = P / V_grid first, then P_loss = I²R.",
+      "why": "Only the tiny voltage drop ΔV across the cable resistance belongs in ΔV²/R."
+    },
+    {
+      "id": "phys_0625_4.5_transformer_losses_reduced",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How are energy losses reduced in a real transformer?",
+      "answer": "Thick copper coils reduce I²R heating, and a laminated soft-iron core reduces eddy-current heating.",
+      "why": "Thin insulated iron sheets break up eddy-current loops inside the core."
     },
     {
       "id": "phys_0625_4.5_trap_transformer_real_losses",

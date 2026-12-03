@@ -126,9 +126,10 @@
       dayKey: '',
       activeDay: 0,      // Uncapped! Dec 1 = 0, Dec 14 = 13, Dec 15 = 14, Jan 1 = 31...
       doneRound: 1,
-      dailyPace: 18,     // Manageable default new-concepts/day (adjustable 10..All)
-      extraNewToday: 0,  // Incremented by "+ Load 10 More"
-      todayQueueIds: [], // Stable locked list of concept IDs for today's manageable session
+      dailyPace: 25,     // Balanced default pace (adjustable 15..100 or All Due for full-force weekend sprints!)
+      extraNewToday: 0,  // Incremented by "+ Load 15 More"
+      todayQueueIds: [], // Stable locked list of concept IDs for today's session
+      seenTodayIds: [],  // Tracks concepts seen during today's session/round for the Seen → Done dual slider!
       drillIds: null,    // Temporary drill subset (Weakest 15 / Topic Drill)
       drillLabel: '',
       combo: 0,
@@ -369,8 +370,9 @@
           state.dayCompleted = state.dayCompleted || {};
           state.customCards = Array.isArray(state.customCards) ? state.customCards : [];
           state.todayQueueIds = Array.isArray(state.todayQueueIds) ? state.todayQueueIds : [];
+          state.seenTodayIds = Array.isArray(state.seenTodayIds) ? state.seenTodayIds : [];
           state.redemptionQueue = Array.isArray(state.redemptionQueue) ? state.redemptionQueue : [];
-          if (state.dailyPace === 30) state.dailyPace = 18; // Gently migrate legacy 30/day default to faster 18/day pace
+          if (state.dailyPace === 30 || state.dailyPace === 18) state.dailyPace = 25; // Map legacy defaults cleanly to 25/day pill
           if (typeof state.soundOn !== 'boolean') state.soundOn = true;
         }
       }
@@ -443,6 +445,7 @@
       state.drillIds = null;
       state.drillLabel = '';
       state.todayQueueIds = [];
+      state.seenTodayIds = [];
       state.redemptionQueue = [];
 
       // Real multi-day FSRS decay: reopen cards whose dueDay <= today
@@ -531,11 +534,12 @@
   }
 
   function computeNewBudget(dueCount) {
-    const pace = state.dailyPace || 18;
+    const pace = state.dailyPace || 25;
     if (pace >= 999) return 9999;
     const base = pace + (state.extraNewToday || 0);
-    // Inversely throttle new concepts when overdue/due reviews are present so sessions stay fast & manageable!
-    return Math.max(6, base - Math.floor(dueCount * 0.5));
+    // Gentle scaling when overdue reviews exist, without blocking full-force weekend catch-up sprints!
+    const throttle = pace >= 60 ? 0.25 : 0.40;
+    return Math.max(8, base - Math.floor(dueCount * throttle));
   }
 
   // Non-destructive queue reconciliation: preserves 100% of touched/answered cards & progress,
@@ -626,7 +630,8 @@
       const wb = scoreCard(sb, 1, b).score + (1 - (sb.ema ?? 0.5)) * 1.4 + (sb.fa > 0 ? 0.6 : 0) + Math.min(2, ovB * 0.25);
       return wb - wa;
     });
-    const DUE_CAP = (state.dailyPace || 18) >= 999 ? 60 : 20;
+    const paceVal = state.dailyPace || 25;
+    const DUE_CAP = paceVal >= 999 ? 120 : Math.max(20, Math.min(80, Math.round(paceVal * 0.85)));
     const existingDueCount = state.todayQueueIds.filter(id => {
       const cs = state.cards[id];
       return cs && (cs.su > 0 || cs.fa > 0 || cs.t > 0) && !cs.dn;
@@ -950,6 +955,7 @@
       incrementedIds: incrementedIds || [],
       prevCardState: card.isProc ? null : JSON.parse(JSON.stringify(state.cards[card.id] || null)),
       prevRedeem: JSON.parse(JSON.stringify(state.redemptionQueue || [])),
+      prevSeenToday: Array.isArray(state.seenTodayIds) ? state.seenTodayIds.slice() : [],
       meta: {
         combo: state.combo, bestCombo: state.bestCombo,
         repsToday: state.repsToday, okToday: state.okToday,
@@ -979,6 +985,7 @@
       else delete state.cards[snap.cardId];
     }
     state.redemptionQueue = snap.prevRedeem || [];
+    if (Array.isArray(snap.prevSeenToday)) state.seenTodayIds = snap.prevSeenToday;
     state.combo = snap.meta.combo;
     state.bestCombo = snap.meta.bestCombo;
     state.repsToday = snap.meta.repsToday;
@@ -1051,6 +1058,16 @@
     const { next, shielded } = simulateMemoryStep(cs, rating, card);
     Object.assign(cs, next);
     cs.lm = currentMode; // Track last mode so FC ↔ MCQ alternates cleanly for objective verification!
+
+    // Track Seen-Today progress for the Seen → Done dual slider!
+    state.seenTodayIds = Array.isArray(state.seenTodayIds) ? state.seenTodayIds : [];
+    const activeBefore = getActiveCards();
+    const seenBefore = new Set(state.seenTodayIds);
+    const prevSeenCount = activeBefore.filter(c => seenBefore.has(c.id) || (state.cards[c.id] && state.cards[c.id].dn)).length;
+    if (!seenBefore.has(card.id)) state.seenTodayIds.push(card.id);
+    const seenAfter = new Set(state.seenTodayIds);
+    const justSawAll = activeBefore.length > 0 && prevSeenCount < activeBefore.length &&
+      activeBefore.every(c => seenAfter.has(c.id) || (state.cards[c.id] && state.cards[c.id].dn));
     if (rating >= 3) {
       state.okToday++;
       state.combo++;
@@ -1083,8 +1100,11 @@
     const qStr = (currentMode === 'mcq' && card.mcq) ? card.mcq.q : (card.fc ? card.fc.q : '');
     lastCardWasHard = (rating <= 2) || (stripHtmlLen(qStr) > 100);
 
-    // Crisp, clutter-free audiovisual + haptic feedback (rewarding honesty & recovery without punishing Again/Hard)
-    if (!wasDone && cs.dn) {
+    // Crisp, clutter-free audiovisual + haptic feedback (rewarding honesty, Seen milestone & recovery)
+    if (justSawAll && !cs.dn) {
+      SoundFX.good(state.combo + 1); haptic([10, 20, 10]);
+      showWhisper(`All ${activeBefore.length} seen · Locking in!`, 'is-lock');
+    } else if (!wasDone && cs.dn) {
       SoundFX.lock(); haptic([10, 26, 14]);
       showWhisper(`Locked +${nextDays}d ✓`, 'is-lock');
     } else if (wasRedeem && rating >= 2) {
@@ -1126,43 +1146,42 @@
       if (dueRedeem) return pendingById.get(dueRedeem.id);
     }
 
-    // 2) Procedural calculation every 10 reps (kept light for smooth flow)
-    if (state.repsToday > 0 && state.repsToday % 10 === 0 && !state.drillIds) {
+    // 2) Procedural calculation every 12 reps (kept light for smooth flow)
+    if (state.repsToday > 0 && state.repsToday % 12 === 0 && !state.drillIds) {
       const gen = PROCEDURAL_GENS[Math.floor(seededRand(state.repsToday * 97 + state.activeDay) * PROCEDURAL_GENS.length)];
       return gen();
     }
 
-    // 3) ACTIVE 7-CARD FLOW WORKING POOL (Csikszentmihalyi Flow + Duolingo micro-loop):
-    // Instead of throwing 30 cold cards at once, work through a focused 7-card pool so cards
-    // return every 3–6 reps while still warm, lock cleanly, and pull 1 fresh card in!
-    const FLOW_POOL_SIZE = 7;
-    const inFlight = [];
-    const fresh = [];
+    // 3) NATURAL FULL-QUEUE FLOW (NO strict 7-card cage!):
+    // Sweep smoothly across all unseen-today concepts so the Seen slider advances constantly,
+    // while already-seen cards resurface naturally once spaced (r >= 4) for genuine retrieval!
+    const seenSet = new Set(state.seenTodayIds || []);
+    const unseenToday = [];
+    const seenPending = [];
     for (const c of pending) {
-      const cs = ensureCardState(c);
-      if (cs.su > 0 || cs.fa > 0 || cs.t > 0) inFlight.push(c);
-      else fresh.push(c);
-    }
-    // Sort fresh cards so crisp quick-recall cards enter early for immediate momentum
-    fresh.sort((a, b) => {
-      const qa = stripHtmlLen((a.fc ? a.fc.q : (a.mcq ? a.mcq.q : '')));
-      const qb = stripHtmlLen((b.fc ? b.fc.q : (b.mcq ? b.mcq.q : '')));
-      const aShort = qa <= 105 ? 0 : 1;
-      const bShort = qb <= 105 ? 0 : 1;
-      return aShort - bShort;
-    });
-    let working = inFlight.slice(0, FLOW_POOL_SIZE);
-    if (working.length < FLOW_POOL_SIZE) {
-      working = working.concat(fresh.slice(0, FLOW_POOL_SIZE - working.length));
+      if (seenSet.has(c.id)) seenPending.push(c);
+      else unseenToday.push(c);
     }
 
-    // 4) Fresh-day crisp opener (Endowed Progress quick win)
-    if (state.repsToday === 0 && !state.drillIds) {
-      const crisp = working.filter(c => {
+    // Fresh-day crisp opener (quick momentum win)
+    if (state.repsToday === 0 && !state.drillIds && unseenToday.length) {
+      const crisp = unseenToday.filter(c => {
         const q = (c.mcq ? c.mcq.q : (c.fc ? c.fc.q : ''));
         return stripHtmlLen(q) <= 105;
       });
       if (crisp.length) return crisp[0];
+    }
+
+    let working;
+    if (unseenToday.length > 0) {
+      // Only resurface seen cards that have had genuine spacing (r >= 4); blend ~65% unseen / ~35% spaced reinforcement
+      const spacedReady = seenPending.filter(c => (ensureCardState(c).r || 0) >= 4);
+      const roll = seededRand(state.repsToday * 7919 + state.activeDay * 131 + state.doneRound * 37);
+      working = (spacedReady.length > 0 && roll >= 0.65) ? spacedReady : unseenToday;
+    } else {
+      // Phase 2 (All cards seen!): work naturally across all remaining cards, avoiding back-to-back repeats
+      const spaced = seenPending.filter(c => (ensureCardState(c).r || 0) >= 2);
+      working = spaced.length >= 2 ? spaced : seenPending;
     }
 
     const pool = working.length > 1 && currentCard ? working.filter(c => c.id !== currentCard.id) : working;
@@ -1170,7 +1189,7 @@
     const hasOtherSubj = prev && pool.some(c => c.subj !== prev.subj);
     const hasOtherCh = prev && pool.some(c => (c.ch || c.sub) !== (prev.ch || prev.sub));
 
-    // 5) Score_and_Chance + Bjork Interleaving + Rhythmic Fast/Hard Flow Wave
+    // 4) Score_and_Chance + Bjork Interleaving + Smooth Rhythmic Flow
     const weights = pool.map(c => {
       const cs = ensureCardState(c);
       let w = scoreCard(cs, state.doneRound, c).chance;
@@ -1178,10 +1197,9 @@
         if (hasOtherCh && (c.ch || c.sub) === (prev.ch || prev.sub)) w *= 0.35;
         else if (hasOtherSubj && c.subj === prev.subj) w *= 0.65;
       }
-      // After a hard/long card, boost crisp/familiar cards so user stays in the 70–85% Flow Zone!
       if (lastCardWasHard) {
         const qLen = stripHtmlLen(c.fc ? c.fc.q : (c.mcq ? c.mcq.q : ''));
-        if (qLen <= 95 || cs.su >= 1) w *= 1.85;
+        if (qLen <= 95 || cs.su >= 1) w *= 1.65;
       }
       return Math.max(0.01, w);
     });
@@ -1629,13 +1647,23 @@
 
   function updateHudProgress(active) {
     const list = active || getActiveCards();
+    const seenSet = new Set(state.seenTodayIds || []);
     const doneCount = list.filter(c => scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
+    const seenCount = list.filter(c => seenSet.has(c.id) || scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
     const total = list.length;
-    const pct = total ? Math.round((doneCount / total) * 100) : 0;
+    const seenPct = total ? Math.round((seenCount / total) * 100) : 0;
+    const donePct = total ? Math.round((doneCount / total) * 100) : 0;
 
     const dObj = parseDateKey(state.dayKey);
     document.getElementById('hudDay').textContent = state.drillLabel || `Day ${state.activeDay + 1} · ${formatShortDate(dObj)}`;
-    document.getElementById('hudDone').textContent = `${doneCount} / ${total}`;
+
+    // Dual-Stage HUD label: Phase 1 tracks Seen (immediate progress on every card!), Phase 2 tracks Done once all seen!
+    const doneEl = document.getElementById('hudDone');
+    if (seenCount < total) {
+      doneEl.textContent = doneCount > 0 ? `Seen ${seenCount}/${total} · ${doneCount}✓` : `Seen ${seenCount}/${total}`;
+    } else {
+      doneEl.textContent = `Done ${doneCount}/${total}`;
+    }
 
     // Quiet HUD: only display streak/combo/round pills when meaningful (zero clutter!)
     const streakEl = document.getElementById('hudStreak');
@@ -1655,13 +1683,15 @@
     roundEl.textContent = `R${state.doneRound}`;
     roundEl.classList.toggle('hidden', state.doneRound <= 1);
 
-    // Clark Hull Goal Gradient progress fill
+    // Dual-Layer Progress Slider: sky-blue Seen layer underneath + emerald/orange Done layer gliding on top!
+    const seenBar = document.getElementById('progressSeen');
+    if (seenBar) seenBar.style.width = `${seenPct}%`;
     const fill = document.getElementById('progressFill');
-    fill.style.width = `${pct}%`;
-    fill.classList.toggle('near', pct >= 65 && pct < 82);
-    fill.classList.toggle('sprint', pct >= 82);
+    fill.style.width = `${donePct}%`;
+    fill.classList.toggle('near', donePct >= 65 && donePct < 82);
+    fill.classList.toggle('sprint', donePct >= 82);
 
-    return { doneCount, total };
+    return { doneCount, seenCount, total };
   }
 
   function computeCardDensity(promptHtml, answerHtml) {
@@ -2124,7 +2154,7 @@
 
   function renderTopicsPanel() {
     document.querySelectorAll('.pace-pill').forEach(p => {
-      p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 18));
+      p.classList.toggle('active', Number(p.dataset.pace) === (state.dailyPace || 25));
     });
     renderTopicCrumbs();
 
@@ -2631,7 +2661,7 @@
   // Done Screen Actions
   document.getElementById('loadMoreBtn').onclick = () => {
     state.drillIds = null; state.drillLabel = '';
-    state.extraNewToday = (state.extraNewToday || 0) + 10;
+    state.extraNewToday = (state.extraNewToday || 0) + 15;
     ensureTodayQueue(true);
     safeSave();
     renderStudy();
@@ -2639,6 +2669,7 @@
   document.getElementById('nextRoundBtn').onclick = () => {
     state.drillIds = null; state.drillLabel = '';
     state.doneRound++;
+    state.seenTodayIds = [];
     for (const c of getActiveCards()) ensureCardState(c).dn = false;
     safeSave();
     renderStudy();

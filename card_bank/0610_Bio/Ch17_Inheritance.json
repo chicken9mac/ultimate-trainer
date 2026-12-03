@@ -1421,9 +1421,17 @@
       "imageOn": null,
       "variantId": "bio_0610_17.4_pedigree_deduction_rule_v1",
       "type": "flashcard",
-      "prompt": "State the golden pedigree-diagram rule to prove whether an inherited condition is recessive or dominant (Syllabus 17.4 Core).",
-      "answer": "Two UNAFFECTED parents having an AFFECTED child proves the condition is RECESSIVE (both parents are heterozygous carriers, Aa × Aa → aa). Two AFFECTED parents having an UNAFFECTED child proves it is DOMINANT (Aa × Aa → aa).",
-      "why": "Interpreting pedigree diagrams is an explicit Syllabus 17.4 Core bullet tested nearly every year."
+      "prompt": "In a pedigree diagram, how do you prove an inherited condition is RECESSIVE?",
+      "answer": "Two unaffected parents have an affected child (both parents must be heterozygous carriers, Aa × Aa → aa).",
+      "why": "The hidden recessive allele can only appear if both unaffected parents carry it."
+    },
+    {
+      "id": "bio_0610_17.4_pedigree_dominant_rule",
+      "subtopic": "17.4",
+      "type": "flashcard",
+      "prompt": "In a pedigree diagram, how do you prove an inherited condition is DOMINANT?",
+      "answer": "Two affected parents have an unaffected child (both parents must be heterozygous, Aa × Aa → aa).",
+      "why": "If the allele were recessive, two affected (aa) parents could never have an unaffected child."
     },
     {
       "id": "bio_0610_17.4_pedigree_deduction_rule",

@@ -843,7 +843,7 @@
       "type": "flashcard",
       "prompt": "What does the presence of (a) protein or (b) glucose in a patient's urine indicate about nephron function?",
       "answer": "(a) Protein in urine → damaged glomerulus/Bowman's capsule (proteins are normally too large to be filtered). (b) Glucose in urine → untreated diabetes (glucose is always filtered, but blood levels are too high for 100% selective reabsorption in the tubule).",
-      "why": "The exam/4 urine-analysis tables frequently test whether students know glucose IS filtered at the glomerulus while protein is NOT."
+      "why": "past papers urine-analysis tables frequently test whether students know glucose IS filtered at the glomerulus while protein is NOT."
     },
     {
       "id": "bio_0610_13.1_trap_urine_protein_vs_glucose_diagnosis",
@@ -889,7 +889,7 @@
       "type": "flashcard",
       "prompt": "How do the volume and urea concentration of urine change on a hot day or during vigorous exercise (without extra drinking)?",
       "answer": "More water is lost in sweat → kidneys reabsorb MORE water → urine has a SMALLER volume and HIGHER concentration of urea (total mass of urea excreted stays similar, dissolved in less water).",
-      "why": "The exam/4 frequently tricks students into thinking 'more urea is made in hot weather' rather than less water being excreted."
+      "why": "past papers frequently tricks students into thinking 'more urea is made in hot weather' rather than less water being excreted."
     },
     {
       "id": "bio_0610_13.1_trap_urine_volume_concentration_exercise",

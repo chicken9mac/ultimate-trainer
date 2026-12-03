@@ -2040,9 +2040,17 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_trap_graph_lambda_vs_T_v1",
       "type": "flashcard",
-      "prompt": "What is the difference between crest-to-crest distance on a displacement-distance graph vs a displacement-time graph, and how is period T linked to frequency f?",
-      "answer": "Displacement-distance graph: crest-to-crest = wavelength (lambda).<br>Displacement-time graph: crest-to-crest = period T, where f = 1 / T.<br>Trap: N consecutive crests span (N - 1) wavelengths, not N.",
-      "why": "Reading period T as wavelength lambda (or counting 5 crests as 5 wavelengths instead of 4) is a top the exam/4 detail."
+      "prompt": "What does crest-to-crest distance represent on a displacement–distance graph vs a displacement–time graph?",
+      "answer": "Displacement–distance graph: wavelength (λ). Displacement–time graph: period (T), where f = 1 / T.",
+      "why": "Always check the horizontal axis label before reading λ or T."
+    },
+    {
+      "id": "phys_0625_3.1_n_crests_wavelengths",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "How many full wavelengths fit between N consecutive wave crests?",
+      "answer": "(N − 1) wavelengths (for example, 5 consecutive crests span 4 wavelengths).",
+      "why": "Each wavelength is the gap between two adjacent crests."
     },
     {
       "id": "phys_0625_3.1_trap_graph_lambda_vs_T",
@@ -2086,9 +2094,17 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_trap_wavefront_refraction_v1",
       "type": "flashcard",
-      "prompt": "How are rays oriented relative to wavefronts, and how do wavefronts change in reflection vs refraction into shallow water?",
-      "answer": "Rays are always perpendicular (90 deg) to wavefronts.<br>Reflection: speed, wavelength, and frequency unchanged. Shallow water: wavefronts move closer together (smaller lambda) and bend more parallel to the boundary (ray bends towards normal).",
-      "why": "Drawing refracted wavefronts wider in shallow water or bent away from the boundary loses the exam diagram marks."
+      "prompt": "How are wavefronts affected when water waves pass from deep into shallow water at an angle?",
+      "answer": "Wave speed and wavelength decrease (wavefronts get closer together) and bend more parallel to the boundary; frequency stays constant.",
+      "why": "The ray (always 90° to wavefronts) bends towards the normal."
+    },
+    {
+      "id": "phys_0625_3.1_ray_wavefront_angle",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "What is the angle between a wave ray and its wavefronts, and what changes on reflection?",
+      "answer": "Rays are always perpendicular (90°) to wavefronts. On reflection, speed, wavelength, and frequency all stay unchanged.",
+      "why": "Only the direction of travel changes during reflection."
     },
     {
       "id": "phys_0625_3.1_trap_wavefront_refraction",
@@ -2132,9 +2148,17 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_trap_normal_and_zero_incidence_v1",
       "type": "flashcard",
-      "prompt": "State two CIE Snell's law / refraction traps: (a) light exiting glass into air, (b) light hitting at i = 0 degrees.",
-      "answer": "(a) Glass to air: n = sin(angle in air) / sin(angle in glass) — larger angle (air) is ALWAYS on top so n > 1.<br>(b) Along the normal (i = 0 deg): ray does NOT change direction, but speed and wavelength STILL change.",
-      "why": "Using n = sin(i)/sin(r) blindly when light exits glass yields n < 1, and students forget speed still changes at i = 0 deg."
+      "prompt": "When light exits glass into air, how should you write Snell's law so n > 1?",
+      "answer": "n = sin(angle in air) / sin(angle in glass) — the larger angle (in air) goes on top.",
+      "why": "Refractive index n of glass/water is always greater than 1."
+    },
+    {
+      "id": "phys_0625_3.2_normal_incidence",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "What happens to direction, speed, and wavelength when light enters glass along the normal (i = 0°)?",
+      "answer": "Direction does NOT change (passes straight through), but speed and wavelength STILL decrease.",
+      "why": "Frequency remains constant while speed drops in the optically denser medium."
     },
     {
       "id": "phys_0625_3.2_trap_normal_and_zero_incidence",
@@ -2316,9 +2340,17 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_trap_paper6_ray_optics_v1",
       "type": "flashcard",
-      "prompt": "State three precautions for ray-tracing pin experiments and lens focal-length experiments.",
-      "answer": "Pin optics: place pins FAR APART (>= 5 cm), keep pins vertical, and align viewing the BASES of the pins.<br>Lens experiments: darken room, keep object/lens/screen perpendicular to bench at same centre height, and move screen slowly for sharpest image.",
-      "why": "Almost every the exam exam awards 2-3 marks for these exact ray-optics practical precautions."
+      "prompt": "State three precautions for accurate pin ray-tracing experiments.",
+      "answer": "Place pins far apart (≥ 5 cm), keep pins vertical, and align by viewing the bases of the pins.",
+      "why": "Wide pin separation reduces angular error; viewing bases avoids parallax from tilted pins."
+    },
+    {
+      "id": "phys_0625_3.2_lens_experiment_precautions",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "State three precautions for a lens focal-length experiment.",
+      "answer": "Darken the room, keep object/lens/screen perpendicular to the bench at the same centre height, and move the screen slowly for the sharpest image.",
+      "why": "Good contrast and optical alignment give a clean, focused image distance."
     },
     {
       "id": "phys_0625_3.2_trap_paper6_ray_optics",
@@ -2362,9 +2394,25 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_comms_reasons_v1",
       "type": "flashcard",
-      "prompt": "Explain WHY CIE 0625 communication systems use microwaves (mobile/Wi-Fi), radio waves (Bluetooth), and visible/IR light (optical fibres).",
-      "answer": "Mobile/Wi-Fi (microwaves): penetrate some walls and need only a short aerial.<br>Bluetooth (radio waves): pass through walls (though weakened) for short range.<br>Optical fibres (visible/short-wavelength IR): glass is transparent to them and they carry high data rates.",
-      "why": "CIE 3.3.6 Supplement explicitly tests the physical reason each EM wave band is chosen for communications."
+      "prompt": "Why are microwaves used for mobile phones and Wi-Fi?",
+      "answer": "They can penetrate some walls and need only a short aerial.",
+      "why": "Shorter wavelengths than radio waves allow compact antennas inside phones and routers."
+    },
+    {
+      "id": "phys_0625_3.3_bluetooth_radio_reason",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Why does Bluetooth use radio waves for short-range wireless links?",
+      "answer": "Radio waves pass through walls (though weakened), making them reliable over short indoor distances.",
+      "why": "Low power keeps range short and avoids interfering with distant devices."
+    },
+    {
+      "id": "phys_0625_3.3_optical_fibre_reason",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Why do optical fibres use visible light or short-wavelength infrared?",
+      "answer": "Glass is transparent to them and their high frequency carries high rates of data.",
+      "why": "Light stays trapped inside the glass core by total internal reflection."
     },
     {
       "id": "phys_0625_3.3_em_comms_reasons",
@@ -2408,9 +2456,17 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_trap_sound_speed_echo_v1",
       "type": "flashcard",
-      "prompt": "Does increasing a sound's pitch (frequency) or loudness (amplitude) change its speed in air, and how do two-wall echoes work?",
-      "answer": "NO — speed of sound in air (at constant temp) is unchanged by frequency or amplitude; higher f simply means shorter wavelength (v = f*lambda).<br>Standing between two cliffs: 1st echo time = 2*d_near / v; 2nd echo time = 2*d_far / v.",
-      "why": ""
+      "prompt": "Does increasing a sound's pitch (frequency) or loudness (amplitude) change its speed in air?",
+      "answer": "No — speed of sound in air (at constant temperature) is unchanged; higher frequency simply means shorter wavelength (v = fλ).",
+      "why": "Wave speed depends on the medium, not on frequency or amplitude."
+    },
+    {
+      "id": "phys_0625_3.4_two_wall_echo",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "Standing between two cliffs, how do you calculate the times of the first and second echoes?",
+      "answer": "1st echo: t₁ = 2·d_near / v. 2nd echo: t₂ = 2·d_far / v (sound travels to each cliff and back).",
+      "why": "Always double the one-way distance for a round-trip echo."
     },
     {
       "id": "phys_0625_3.4_trap_sound_speed_echo",

@@ -683,7 +683,7 @@
     "type": "flashcard",
     "prompt": "What are the 3 exact steps to find the equation of the perpendicular bisector of segment AB?",
     "answer": "1. Find midpoint M = ((x₁+x₂)/2, (y₁+y₂)/2).\n2. Find gradient m_AB = (y₂−y₁)/(x₂−x₁), then perpendicular gradient m_⊥ = −1 / m_AB (negative reciprocal).\n3. Substitute M and m_⊥ into y = mx + c.",
-    "why": "Using endpoint A instead of midpoint M, or flipping without negating the gradient, are classic the exam/4 slips."
+    "why": "Using endpoint A instead of midpoint M, or flipping without negating the gradient, are classic past papers slips."
   },
   {
     "id": "math_0580_3.6_perpendicular_bisector_gradient",

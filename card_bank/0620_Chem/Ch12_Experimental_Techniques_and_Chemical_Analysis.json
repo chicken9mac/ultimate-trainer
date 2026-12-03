@@ -2182,9 +2182,17 @@
       "imageOn": null,
       "variantId": "chem_0620_12.2_trap_titration_rinsing_v1",
       "type": "flashcard",
-      "prompt": "How should you rinse the (a) burette, (b) pipette, and (c) conical flask before an acid-base titration — and why?",
-      "answer": "Burette & pipette: rinse with distilled water, THEN with the solution they will hold (prevents dilution).<br>Conical flask: rinse with distilled water ONLY (water doesn't change moles of alkali pipetted in; rinsing with alkali adds extra moles!).",
-      "why": "This exact conical-flask rinsing question appears repeatedly."
+      "prompt": "How should you rinse a burette and pipette before a titration, and why?",
+      "answer": "Rinse with distilled water, then with the solution they will hold, so leftover water does not dilute the solution.",
+      "why": "Any dilution changes the concentration delivered from the burette or pipette."
+    },
+    {
+      "id": "chem_0620_12.2_conical_flask_rinsing",
+      "subtopic": "12.2",
+      "type": "flashcard",
+      "prompt": "Why should you rinse a titration conical flask with distilled water ONLY (not the alkali)?",
+      "answer": "Water does not change the number of moles of alkali pipetted in, whereas rinsing with alkali adds extra unmeasured moles.",
+      "why": "The acid titre depends only on the exact moles of alkali inside the flask."
     },
     {
       "id": "chem_0620_12.2_trap_titration_rinsing",

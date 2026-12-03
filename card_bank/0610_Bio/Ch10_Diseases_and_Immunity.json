@@ -1177,7 +1177,7 @@
       "type": "flashcard",
       "prompt": "Distinguish between antibodies and antibiotics.",
       "answer": "Antibodies: specific proteins made by lymphocytes that act against bacteria AND viruses. Antibiotics: medicinal drugs that kill bacteria ONLY (ineffective against viruses).",
-      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic the exam/4 traps."
+      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic past papers traps."
     },
     {
       "id": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes",
@@ -1223,7 +1223,7 @@
       "type": "flashcard",
       "prompt": "Distinguish the immune roles of lymphocytes vs phagocytes (and antigens).",
       "answer": "Antigens are surface proteins on pathogens. Lymphocytes produce complementary antibodies against antigens; phagocytes engulf and digest pathogens (never make antibodies).",
-      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic the exam/4 traps."
+      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic past papers traps."
     },
     {
       "id": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes_p2",
