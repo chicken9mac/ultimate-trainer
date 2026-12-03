@@ -832,16 +832,20 @@
     return 35;
   }
 
-  // Shared memory transition (EMA smoothing + lucky-guess damping + streak misclick shield + Arabic curve)
+  // Shared memory transition (EMA smoothing + honest effort grading + streak misclick shield + Arabic curve)
+  // Key anti-inflation rule: Good and Easy advance today's session progress at the EXACT same rate so there is
+  // zero incentive to click Easy just to "get done with it"; Easy only adjusts long-term stability/difficulty.
   function simulateMemoryStep(src, rating, card) {
     const cs = Object.assign({}, src);
     const isArab = card && card.tag === 'arab';
     const prevEma = typeof cs.ema === 'number' ? cs.ema : clamp(cs.m || 0.45, 0.15, 0.85);
     const prevStreak = cs.st || 0;
-    const outcome = rating === 4 ? 1.0 : rating === 3 ? 0.85 : rating === 2 ? 0.35 : 0.0;
+    const outcome = rating === 4 ? 1.0 : rating === 3 ? 0.88 : rating === 2 ? 0.58 : 0.0;
     cs.ema = +(0.65 * prevEma + 0.35 * outcome).toFixed(3);
 
-    const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
+    // Brand-new cards (su === 0) don't get an artificial spacing jump on Rep 1, preventing 1-tap Easy skip!
+    const isFirstRep = (cs.su || 0) < 0.5 && !cs.t;
+    const spacingBonus = isFirstRep ? 1.0 : (1 + Math.min(1.5, (cs.r || 0) / 3));
     let shielded = false;
 
     if (rating >= 3) {
@@ -849,37 +853,43 @@
       const luckyDamp = (cs.su < 2 || prevEma < 0.55) ? 0.65 : 1.0;
       const arabPace  = isArab ? 0.78 : 1.0;
       const gainMult  = luckyDamp * arabPace;
-      const baseSu    = spacingBonus * (rating === 4 ? 1.25 : 1) * (prevEma < 0.50 ? 0.85 : 1);
+      // Same baseSu for Good & Easy so Easy NEVER shortens today's session relative to Good!
+      const baseSu    = spacingBonus * (prevEma < 0.50 ? 0.85 : 1.0);
 
       cs.su = +(cs.su + baseSu).toFixed(2);
       cs.fa = Math.floor((cs.fa || 0) / 2);
       cs.st = prevStreak + 1;
-      cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.20 : 0.13) * gainMult * (1 - cs.s * 0.4)).toFixed(3);
-      cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.18 : 0.11) * gainMult).toFixed(3);
+      cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.19 : 0.14) * gainMult * (1 - cs.s * 0.4)).toFixed(3);
+      cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.16 : 0.12) * gainMult).toFixed(3);
       cs.d  = +Math.max(0.10, cs.d - (rating === 4 ? 0.07 : 0.04)).toFixed(3);
+    } else if (rating === 2) {
+      // Hard = honest effortful recall (NOT a failure): gentle forward progress + 1-day reinforcement without punishment!
+      cs.su = +(cs.su + 0.55).toFixed(2);
+      cs.s  = +clamp(cs.s + 0.02, 0.12, 0.65).toFixed(3);
+      cs.m  = +clamp(cs.m + 0.02, 0.15, 0.80).toFixed(3);
+      cs.d  = +Math.min(0.95, cs.d + 0.03).toFixed(3);
     } else {
-      // Misclick / Streak protection: an established card (streak >= 3 or strong EMA) takes a gentle buffered dip on 1 miss
+      // Again = forgot: Misclick/streak shield softens 1 slip on established cards; Arabic gets softer decay
       const hasShield = prevStreak >= 3 || (cs.s >= 0.62 && prevEma >= 0.72 && cs.fa === 0);
       cs.fa = (cs.fa || 0) + 1;
       cs.st = 0;
 
       if (hasShield) {
         shielded = true;
-        cs.su = +Math.max(0.5, cs.su * (rating === 1 ? 0.72 : 0.82)).toFixed(2);
-        cs.s  = +Math.max(0.26, cs.s * (rating === 1 ? 0.80 : 0.88)).toFixed(3);
-        cs.m  = +Math.max(0.22, cs.m - (rating === 1 ? 0.07 : 0.04)).toFixed(3);
-        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.05 : 0.03)).toFixed(3);
+        cs.su = +Math.max(0.5, cs.su * 0.72).toFixed(2);
+        cs.s  = +Math.max(0.26, cs.s * 0.80).toFixed(3);
+        cs.m  = +Math.max(0.22, cs.m - 0.07).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + 0.05).toFixed(3);
       } else if (isArab) {
-        // Softer Arabic decay penalty so forgotten look-alike roots don't punish harshly
-        cs.su = +Math.max(0, cs.su * (rating === 1 ? 0.65 : 0.80)).toFixed(2);
-        cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.72 : 0.86)).toFixed(3);
-        cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.10 : 0.05)).toFixed(3);
-        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.07 : 0.04)).toFixed(3);
+        cs.su = +Math.max(0, cs.su * 0.65).toFixed(2);
+        cs.s  = +Math.max(0.08, cs.s * 0.72).toFixed(3);
+        cs.m  = +Math.max(0.10, cs.m - 0.10).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + 0.07).toFixed(3);
       } else {
-        cs.su = rating === 1 ? Math.floor(cs.su / 2) : +Math.max(0, cs.su * 0.72).toFixed(2);
-        cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.55 : 0.80)).toFixed(3);
-        cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.15 : 0.07)).toFixed(3);
-        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.10 : 0.05)).toFixed(3);
+        cs.su = Math.floor(cs.su / 2);
+        cs.s  = +Math.max(0.08, cs.s * 0.55).toFixed(3);
+        cs.m  = +Math.max(0.10, cs.m - 0.15).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + 0.10).toFixed(3);
       }
     }
     cs.lr = rating;
@@ -887,14 +897,12 @@
     return { next: cs, shielded };
   }
 
+  // Calm honesty cues (never dangle "Lock +3d" / "Reset" shortcuts that tempt rating inflation!)
   function previewRatingHint(card, rating) {
-    if (card.isProc) return rating >= 3 ? 'Done' : 'Retry';
-    const cur = Object.assign({}, ensureCardState(card), { dn: false });
-    const { next, shielded } = simulateMemoryStep(cur, rating, card);
-    if (scoreCard(next, state.doneRound, card).isDone) return `Lock +${computeNextIntervalDays(next, card)}d`;
-    if (rating === 1) return shielded ? 'Soft dip' : 'Reset';
-    if (rating === 2) return 'Soon';
-    return rating === 4 ? 'Fast +' : '+Lock';
+    if (rating === 1) return 'Forgot';
+    if (rating === 2) return 'Took effort';
+    if (rating === 3) return 'Recalled';
+    return 'Effortless';
   }
 
   function recordDailyActivity(xpGain) {
@@ -1010,24 +1018,16 @@
     }
     saveUndoSnapshot(card, restoreRevealed, incrementedIds);
 
-    // Track intrinsic recall speed (clamped to 30s to ignore AFK breaks)
-    const elapsedMs = lastRecallMs > 0 ? lastRecallMs : Math.min(30000, Math.max(250, Date.now() - cardShownAt));
-    const elapsedSec = elapsedMs / 1000;
-    state.totalRecallMs = (state.totalRecallMs || 0) + Math.min(30000, elapsedMs);
-    state.recallSamples = (state.recallSamples || 0) + 1;
-
-    // Silent 25s Easy latency gate (prevents overconfidence inflation)
-    if (rating === 4 && elapsedSec > 25) rating = 3;
-
+    // No time-to-flip penalties or stopwatch pressure (external factors shouldn't distort memory ratings!)
     if (card.isProc) {
       state.repsToday++;
       if (rating >= 3) {
         state.okToday++; state.combo++; state.bestCombo = Math.max(state.bestCombo, state.combo);
-        recordDailyActivity(15);
+        recordDailyActivity(12);
         SoundFX.good(state.combo); haptic(10);
-        showWhisper('+15 XP');
+        showWhisper('+12 XP');
       } else {
-        state.combo = 0; recordDailyActivity(3);
+        state.combo = 0; recordDailyActivity(8);
         SoundFX.miss(); haptic([16, 22, 16]);
         showWhisper('Retry soon', 'is-miss');
       }
@@ -1050,16 +1050,18 @@
 
     const { next, shielded } = simulateMemoryStep(cs, rating, card);
     Object.assign(cs, next);
+    cs.lm = currentMode; // Track last mode so FC ↔ MCQ alternates cleanly for objective verification!
     if (rating >= 3) {
       state.okToday++;
       state.combo++;
       state.bestCombo = Math.max(state.bestCombo, state.combo);
+    } else if (rating === 2) {
+      // Hard is honest effortful recall: keep accuracy & combo intact (no punishment for honesty!)
+      state.okToday++;
     } else {
       state.combo = 0;
-      if (rating === 1) {
-        const lag = 3 + (state.repsToday % 3);
-        state.redemptionQueue.push({ id: card.id, at: state.repsToday + 1 + lag });
-      }
+      const lag = 3 + (state.repsToday % 3);
+      state.redemptionQueue.push({ id: card.id, at: state.repsToday + 1 + lag });
     }
 
     cs.t = Date.now();
@@ -1069,8 +1071,11 @@
     if (cs.dn) cs.dd = state.activeDay + nextDays;
     else cs.dd = state.activeDay;
 
-    const redeemBonus = (wasRedeem && rating >= 3) ? 5 : 0;
-    const xp = ((!wasDone && cs.dn) ? 25 : (rating === 4 ? 15 : rating === 3 ? 10 : 3)) + redeemBonus;
+    // Effort-based XP: Easy NEVER pays more than Good; honest Again/Hard earn real credit; Recovery earns a bonus!
+    const redeemBonus = (wasRedeem && rating >= 2) ? 7 : 0;
+    const baseXp = rating >= 3 ? 10 : (rating === 2 ? 9 : 8);
+    const lockBonus = (!wasDone && cs.dn) ? 10 : 0;
+    const xp = baseXp + lockBonus + redeemBonus;
     recordDailyActivity(xp);
     state.repsToday++;
     state.currentCardId = null;
@@ -1078,18 +1083,21 @@
     const qStr = (currentMode === 'mcq' && card.mcq) ? card.mcq.q : (card.fc ? card.fc.q : '');
     lastCardWasHard = (rating <= 2) || (stripHtmlLen(qStr) > 100);
 
-    // Crisp, clutter-free audiovisual + haptic game-feel feedback
+    // Crisp, clutter-free audiovisual + haptic feedback (rewarding honesty & recovery without punishing Again/Hard)
     if (!wasDone && cs.dn) {
       SoundFX.lock(); haptic([10, 26, 14]);
       showWhisper(`Locked +${nextDays}d ✓`, 'is-lock');
-    } else if (wasRedeem && rating >= 3) {
+    } else if (wasRedeem && rating >= 2) {
       SoundFX.good(state.combo + 1); haptic(12);
-      showWhisper('Recovered ✓');
+      showWhisper('Learned it ✓');
     } else if (rating >= 3) {
       SoundFX.good(state.combo); haptic(8);
       showWhisper(`+${xp} XP`);
+    } else if (rating === 2) {
+      SoundFX.flip(); haptic(8);
+      showWhisper('Noted · Reinforcing');
     } else {
-      SoundFX.miss(); haptic([16, 22, 16]);
+      SoundFX.miss(); haptic([14, 18]);
       showWhisper(shielded ? 'Buffered · Back soon' : 'Back in 3–5', 'is-miss');
     }
 
@@ -1687,7 +1695,9 @@
     if (forceMode) currentMode = forceMode;
     else if (currentCard.isProc || !currentCard.fc) currentMode = 'mcq';
     else if (!currentCard.mcq) currentMode = 'fc';
-    else currentMode = ((state.repsToday + Math.floor(cs.su)) % 2 === 0) ? 'mcq' : 'fc';
+    else if (cs.lm === 'fc') currentMode = 'mcq'; // Verify self-rated flashcards objectively with MCQ!
+    else if (cs.lm === 'mcq') currentMode = 'fc';
+    else currentMode = (state.repsToday % 2 === 0) ? 'fc' : 'mcq';
 
     revealed = false;
     lastRecallMs = 0;
@@ -1810,8 +1820,7 @@
 
     const railHint = document.getElementById('railHint');
     if (railHint) {
-      const secStr = (lastRecallMs / 1000).toFixed(1) + 's';
-      railHint.textContent = silent ? 'Re-rate (1–4)' : `${secStr} · Rate 1–4`;
+      railHint.textContent = silent ? 'Re-rate (1–4)' : 'Rate honestly · 1–4';
     }
 
     const h1 = previewRatingHint(currentCard, 1);
@@ -1886,7 +1895,7 @@
     updateHudProgress();
 
     const railHint = document.getElementById('railHint');
-    if (railHint) railHint.textContent = `${(lastRecallMs / 1000).toFixed(1)}s · Space for Next`;
+    if (railHint) railHint.textContent = 'Space for Next';
 
     // Locked 58px ergonomic Next button right below the utility rail
     const dock = document.getElementById('controlsWrap');
@@ -1910,7 +1919,7 @@
       safeSave();
     }
     const acc = state.repsToday ? Math.round((state.okToday / state.repsToday) * 100) : 100;
-    const avgSec = state.recallSamples ? `${(state.totalRecallMs / state.recallSamples / 1000).toFixed(1)}s` : '—';
+    const lockedCount = getActiveCards().filter(c => state.cards[c.id] && state.cards[c.id].dn).length;
     const rank = getRankInfo(state.xpTotal || 0);
     document.getElementById('doneTitle').textContent = state.drillLabel
       ? `${state.drillLabel} Complete`
@@ -1918,7 +1927,8 @@
     document.getElementById('doneSub').textContent = 'Every active concept locked into spaced review.';
     document.getElementById('dsReps').textContent = state.repsToday;
     document.getElementById('dsAcc').textContent = `${acc}%`;
-    document.getElementById('dsSpeed').textContent = avgSec;
+    const lockedEl = document.getElementById('dsLocked');
+    if (lockedEl) lockedEl.textContent = lockedCount;
     document.getElementById('dsCombo').textContent = `×${state.bestCombo || 0}`;
     const xpLine = document.getElementById('doneXpLine');
     if (xpLine) xpLine.textContent = `+${state.xpToday || 0} XP today · Level ${rank.lvl} ${rank.name}${state.dayStreak ? ` · 🔥 ${state.dayStreak}d` : ''}`;
