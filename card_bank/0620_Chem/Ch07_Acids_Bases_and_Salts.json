@@ -1404,7 +1404,6 @@
       "id": "chem_0620_7.1_trap_strong_weak_same_moles",
       "subject": "0620",
       "subtopic": "7.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1419,13 +1418,12 @@
       "type": "flashcard",
       "prompt": "Compare 25 cm³ of 1.0 mol/dm³ HCl (strong) vs 25 cm³ of 1.0 mol/dm³ CH₃COOH (weak) reacting with excess Mg or titrated with NaOH.",
       "answer": "Different: HCl has lower pH and faster initial rate (higher [H⁺]).<br>SAME: total H₂ gas volume and volume of NaOH needed to neutralise (equal total moles of acid!).",
-      "why": "Top 2020–2025 Paper 2/4 trap: students wrongly think a weak acid needs less NaOH or makes less H₂."
+      "why": "Top 2020–2025 the exam/4 pitfall: students wrongly think a weak acid needs less NaOH or makes less H₂."
     },
     {
       "id": "chem_0620_7.1_trap_strong_weak_same_moles",
       "subject": "0620",
       "subtopic": "7.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1452,7 +1450,6 @@
       "id": "chem_0620_7.3_trap_salt_reagent_choice",
       "subject": "0620",
       "subtopic": "7.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1467,13 +1464,12 @@
       "type": "flashcard",
       "prompt": "Why can't you prepare CuSO₄ from Cu + dilute H₂SO₄, and why can't you prepare NaCl from Na + dilute HCl?",
       "answer": "Cu is below H in the reactivity series so does NOT react with dilute acid (use excess CuO/CuCO₃).<br>Na reacts violently/explosively with acid (use titration with NaOH).",
-      "why": "Examiner reports show students routinely pick 'Cu + H₂SO₄' or 'Na + HCl' in salt-preparation questions."
+      "why": "Routinely pick 'Cu + H₂SO₄' or 'Na + HCl' in salt-preparation questions."
     },
     {
       "id": "chem_0620_7.3_trap_salt_reagent_choice",
       "subject": "0620",
       "subtopic": "7.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1500,7 +1496,6 @@
       "id": "chem_0620_7.3_trap_evaporate_to_dryness",
       "subject": "0620",
       "subtopic": "7.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1515,13 +1510,12 @@
       "type": "flashcard",
       "prompt": "When preparing hydrated salt crystals (e.g. CuSO₄·5H₂O), why must you heat to crystallisation point and cool rather than evaporating to dryness?",
       "answer": "Evaporating to dryness drives off water of crystallisation (giving anhydrous powder) and may thermally decompose the salt.",
-      "why": "Paper 4 & 6 mark schemes penalise 'evaporate all the water' whenever crystals are requested."
+      "why": "The exam & 6 mark schemes penalise 'evaporate all the water' whenever crystals are requested."
     },
     {
       "id": "chem_0620_7.3_trap_evaporate_to_dryness",
       "subject": "0620",
       "subtopic": "7.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

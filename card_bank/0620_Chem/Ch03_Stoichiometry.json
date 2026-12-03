@@ -1260,7 +1260,6 @@
       "id": "chem_0620_3.1_trap_ionic_eq_precip_disp",
       "subject": "0620",
       "subtopic": "3.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1275,13 +1274,12 @@
       "type": "flashcard",
       "prompt": "Write the ionic equations for: (a) AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq), and (b) Zn(s) + CuSO₄(aq) → ZnSO₄(aq) + Cu(s).",
       "answer": "(a) Ag⁺(aq) + Cl⁻(aq) → AgCl(s).<br>(b) Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).<br>(Only split (aq) ionic compounds; keep solids/liquids/gases intact!)",
-      "why": "Students lose Paper 4 marks by splitting precipitates or solid metals into ions."
+      "why": "Students lose the exam marks by splitting precipitates or solid metals into ions."
     },
     {
       "id": "chem_0620_3.1_trap_ionic_eq_precip_disp",
       "subject": "0620",
       "subtopic": "3.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1308,7 +1306,6 @@
       "id": "chem_0620_3.3_trap_water_crystallisation_x",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1323,13 +1320,12 @@
       "type": "flashcard",
       "prompt": "Heating 2.46 g of MgSO₄·xH₂O to constant mass leaves 1.20 g of anhydrous MgSO₄ (Mr = 120). Find x. (Mr of H₂O = 18)",
       "answer": "Mass H₂O = 2.46 − 1.20 = 1.26 g.<br>n(MgSO₄) = 1.20/120 = 0.010 mol; n(H₂O) = 1.26/18 = 0.070 mol.<br>x = 0.070 / 0.010 = 7.",
-      "why": "Finding x in hydrated salts is a recurring 3–4 mark Paper 4 & Paper 6 calculation."
+      "why": "Finding x in hydrated salts is a recurring 3–4 mark the exam & the exam calculation."
     },
     {
       "id": "chem_0620_3.3_trap_water_crystallisation_x",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1350,13 +1346,12 @@
         "5"
       ],
       "answer": 3,
-      "why": "n(CuSO₄) = 3.20/160 = 0.020 mol; n(H₂O) = 1.80/18 = 0.10 mol; x = 0.10 / 0.020 = 5."
+      "why": "N(CuSO₄) = 3.20/160 = 0.020 mol; n(H₂O) = 1.80/18 = 0.10 mol; x = 0.10 / 0.020 = 5."
     },
     {
       "id": "chem_0620_3.3_trap_gas_volume_ratio_excess",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1371,13 +1366,12 @@
       "type": "flashcard",
       "prompt": "In 2CO(g) + O₂(g) → 2CO₂(g), 40 cm³ of CO reacts with 30 cm³ of O₂ at r.t.p. What is the TOTAL volume of gas remaining?",
       "answer": "40 cm³ CO uses 20 cm³ O₂ to make 40 cm³ CO₂.<br>Unreacted excess O₂ = 30 − 20 = 10 cm³.<br>Total gas = 40 + 10 = 50 cm³.",
-      "why": "Paper 2 loves asking for TOTAL remaining gas volume so students who forget the excess unreacted gas pick 40 cm³."
+      "why": "The exam loves asking for TOTAL remaining gas volume so students who forget the excess unreacted gas pick 40 cm³."
     },
     {
       "id": "chem_0620_3.3_trap_gas_volume_ratio_excess",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1404,7 +1398,6 @@
       "id": "chem_0620_3.3_trap_atoms_vs_molecules_avogadro",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1419,13 +1412,12 @@
       "type": "flashcard",
       "prompt": "How many ATOMS are in 1.0 mol of CH₄, and how many IONS are in 1.0 mol of MgCl₂?",
       "answer": "CH₄ has 5 atoms/molecule → 5 × 6.02 × 10²³ = 3.01 × 10²⁴ atoms.<br>MgCl₂ has 3 ions/unit (1 Mg²⁺ + 2 Cl⁻) → 3 × 6.02 × 10²³ ions.",
-      "why": "Paper 2 traps students who answer 6.02 × 10²³ without multiplying by atoms per molecule or ions per formula unit."
+      "why": "Mark schemes students who answer 6.02 × 10²³ without multiplying by atoms per molecule or ions per formula unit."
     },
     {
       "id": "chem_0620_3.3_trap_atoms_vs_molecules_avogadro",
       "subject": "0620",
       "subtopic": "3.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

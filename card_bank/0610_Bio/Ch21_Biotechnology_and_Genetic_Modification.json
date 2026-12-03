@@ -4,7 +4,6 @@
     "variantId": "bio_0610_21.1_bacteria_advantages_core_v1",
     "subject": "0610",
     "subtopic": "21.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State two Core reasons why bacteria are especially useful in biotechnology and genetic modification (CIE 0610 21.1).",
     "answer": "1) Rapid reproduction rate (multiply very quickly to produce large yields in a short time).\n2) Ability to make complex molecules (such as enzymes and human proteins like insulin).",
@@ -15,7 +14,6 @@
     "variantId": "bio_0610_21.1_bacteria_advantages_core_v2",
     "subject": "0610",
     "subtopic": "21.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which pair of features explains why bacteria are widely used in industrial biotechnology?",
     "options": [
@@ -32,18 +30,16 @@
     "variantId": "bio_0610_21.1_bacteria_advantages_extended_v1",
     "subject": "0610",
     "subtopic": "21.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State TWO Supplement (Extended) reasons why bacteria are ideal for biotechnology and genetic modification.",
     "answer": "1) Few ethical concerns over their manipulation and growth.\n2) Presence of PLASMIDS (small circular loops of DNA that can easily be removed, cut, modified with foreign genes, and reinserted) — plus the same universal genetic code as other organisms.",
-    "why": "Paper 4 often asks for 'two FURTHER reasons' beyond fast reproduction—always state 'few ethical concerns' and 'presence of plasmids'!"
+    "why": "The exam often asks for 'two FURTHER reasons' beyond fast reproduction—always state 'few ethical concerns' and 'presence of plasmids'!"
   },
   {
     "id": "bio_0610_21.1_bacteria_advantages_extended",
     "variantId": "bio_0610_21.1_bacteria_advantages_extended_v2",
     "subject": "0610",
     "subtopic": "21.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Beyond rapid reproduction and making complex molecules, which two Supplement advantages make bacteria ideal for genetic modification?",
     "options": [
@@ -60,7 +56,6 @@
     "variantId": "bio_0610_21.2_yeast_biofuel_ethanol_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain the role of anaerobic respiration in yeast during the production of ethanol for biofuels.",
     "answer": "Plant crops (e.g. maize or sugarcane) provide starch/sugars (amylase breaks starch to glucose).\nYeast respires ANAEROBICALLY (glucose → ethanol + carbon dioxide), producing ethanol which is distilled and used as a renewable biofuel (often blended with petrol).",
@@ -71,7 +66,6 @@
     "variantId": "bio_0610_21.2_yeast_biofuel_ethanol_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which biological process is used to produce ethanol biofuel from plant sugars using yeast?",
     "options": [
@@ -88,18 +82,16 @@
     "variantId": "bio_0610_21.2_yeast_bread_making_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain the role of anaerobic respiration in yeast during bread-making (and what happens to the ethanol).",
     "answer": "Yeast respires anaerobically using sugars in the flour dough, producing CARBON DIOXIDE gas bubbles.\nThe CO₂ bubbles are trapped inside the elastic dough, causing it to rise/expand; the small amount of ethanol evaporates and the yeast is killed during baking.",
-    "why": "Trap: it is CARBON DIOXIDE gas (NOT ethanol) that makes bread dough rise!"
+    "why": "It is CARBON DIOXIDE gas (NOT ethanol) that makes bread dough rise!"
   },
   {
     "id": "bio_0610_21.2_yeast_bread_making",
     "variantId": "bio_0610_21.2_yeast_bread_making_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In bread-making, what causes the dough to rise before baking, and what happens to the ethanol formed by yeast?",
     "options": [
@@ -116,7 +108,6 @@
     "variantId": "bio_0610_21.2_pectinase_fruit_juice_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain the role of the enzyme pectinase in commercial fruit juice production.",
     "answer": "Pectinase breaks down PECTIN (a polysaccharide that binds plant cell walls together) in crushed fruit.\nThis releases a larger volume of juice from the fruit cells AND clarifies the juice (making cloudy juice clear).",
@@ -127,7 +118,6 @@
     "variantId": "bio_0610_21.2_pectinase_fruit_juice_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why do fruit-juice manufacturers add pectinase to crushed apples before filtering?",
     "options": [
@@ -144,18 +134,16 @@
     "variantId": "bio_0610_21.2_biological_washing_powders_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain how enzymes work in biological washing powders and why they are used at lower washing temperatures.",
     "answer": "Biological washing powders contain enzymes (e.g. proteases digest insoluble protein stains like blood/egg into soluble amino acids; lipases digest fat/grease stains into soluble fatty acids & glycerol) so they wash away easily.\nUsed at lower temperatures (e.g. 30–40 °C) to save electricity, protect delicate fabrics, and prevent enzymes from DENATURING.",
-    "why": "Trap: always state that enzymes break INSOLUBLE large stain molecules into SOLUBLE small molecules, and high heat denatures them."
+    "why": "Always state that enzymes break INSOLUBLE large stain molecules into SOLUBLE small molecules, and high heat denatures them."
   },
   {
     "id": "bio_0610_21.2_biological_washing_powders",
     "variantId": "bio_0610_21.2_biological_washing_powders_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why does a biological washing powder containing protease and lipase fail to remove an egg-and-butter stain when used in boiling water (95 °C)?",
     "options": [
@@ -172,7 +160,6 @@
     "variantId": "bio_0610_21.2_lactase_lactose_free_milk_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain the use of the enzyme lactase to produce lactose-free milk (Supplement).",
     "answer": "Lactase breaks down the disaccharide sugar LACTOSE in milk into two soluble monosaccharides: GLUCOSE and GALACTOSE.\nThis allows lactose-intolerant people (who lack lactase in their small intestine) to drink milk without digestive symptoms (cramping/diarrhoea).",
@@ -183,7 +170,6 @@
     "variantId": "bio_0610_21.2_lactase_lactose_free_milk_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "When lactase is added to milk to make lactose-free milk, what are the exact products of lactose breakdown?",
     "options": [
@@ -200,18 +186,16 @@
     "variantId": "bio_0610_21.2_penicillin_fermenter_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Describe how the antibiotic penicillin is mass-produced using a fermenter (Supplement).",
     "answer": "The fungus Penicillium is grown in a large sterile fermenter containing a liquid nutrient medium (sugars and amino acids/nitrogen source) with sterile air bubbled in for aerobic respiration.\nPenicillin is secreted into the liquid medium as the fungus grows, then filtered and purified.",
-    "why": "Trap: Penicillin is made by a FUNGUS (Penicillium), NOT by bacteria!"
+    "why": "Penicillin is made by a FUNGUS (Penicillium), NOT by bacteria!"
   },
   {
     "id": "bio_0610_21.2_penicillin_fermenter",
     "variantId": "bio_0610_21.2_penicillin_fermenter_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which microorganism is cultured aerobically in a fermenter to produce the antibiotic penicillin?",
     "options": [
@@ -228,18 +212,26 @@
     "variantId": "bio_0610_21.2_fermenter_conditions_control_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Explain why temperature, pH, oxygen, nutrient supply, stirring, and steam sterilisation must be controlled in a fermenter (Supplement).",
-    "answer": "Temperature (water-cooling jacket): removes heat from microbial respiration so enzymes stay at optimum temp and do not denature.\npH (probe + acid/alkali): maintains optimum pH for enzyme activity.\nOxygen (sterile air supply): enables aerobic respiration; Nutrients: fuel growth/product synthesis; Stirring paddles: mix microbes, O₂, nutrients & heat evenly; Steam sterilisation: kills contaminating microbes that would compete for nutrients.",
-    "why": "High-value Paper 4 5-mark diagram question—always explain the biological REASON (especially cooling jacket for respiration heat!)."
+    "prompt": "Why must temperature and pH be strictly controlled inside an industrial fermenter?",
+    "answer": "Water-cooled jacket removes heat from respiration so enzymes stay at optimum temperature without denaturing; pH probes add acid/alkali so enzymes keep their active-site shape.",
+    "why": ""
+  },
+  {
+    "id": "bio_0610_21.2_fermenter_sterile_oxygen_p2",
+    "variantId": "bio_0610_21.2_fermenter_conditions_control_v1",
+    "subject": "0610",
+    "subtopic": "21.2",
+    "type": "flashcard",
+    "prompt": "Why are steam sterilisation, air/oxygen supply, and paddles needed in a fermenter?",
+    "answer": "Steam kills competing/contaminating microbes; air supplies oxygen for aerobic respiration; paddles mix nutrients, microorganisms, and oxygen evenly and prevent overheating.",
+    "why": ""
   },
   {
     "id": "bio_0610_21.2_fermenter_conditions_control",
     "variantId": "bio_0610_21.2_fermenter_conditions_control_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why is an industrial penicillin fermenter surrounded by a cold-water cooling jacket?",
     "options": [
@@ -256,7 +248,6 @@
     "variantId": "bio_0610_21.2_mycoprotein_fusarium_v1",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is mycoprotein and how is it produced in a fermenter (Supplement)?",
     "answer": "Mycoprotein is a high-protein, low-fat vegetarian meat substitute.\nIt is produced by growing the fungus Fusarium aerobically in a fermenter supplied with glucose syrup (energy source), ammonia/minerals (nitrogen for amino acids/proteins), and sterile oxygen; the fungal biomass is then harvested and purified.",
@@ -267,7 +258,6 @@
     "variantId": "bio_0610_21.2_mycoprotein_fusarium_v2",
     "subject": "0610",
     "subtopic": "21.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which three products are explicitly listed in CIE 0610 Supplement 21.2 as being produced on a large scale using fermenters?",
     "options": [
@@ -284,7 +274,6 @@
     "variantId": "bio_0610_21.3_gm_definition_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define genetic modification in exact CIE 0610 wording.",
     "answer": "Changing the genetic material of an organism by removing, changing, or inserting individual genes.",
@@ -295,7 +284,6 @@
     "variantId": "bio_0610_21.3_gm_definition_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which statement matches the exact CIE 0610 definition of genetic modification?",
     "options": [
@@ -312,7 +300,6 @@
     "variantId": "bio_0610_21.3_gm_examples_insulin_crops_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State four CIE 0610 syllabus examples of genetic modification in medicine and agriculture.",
     "answer": "1) Insertion of human genes into bacteria to produce human proteins (e.g. human insulin for diabetics).\n2) Insertion of genes into crop plants to confer resistance to herbicides.\n3) Insertion of genes into crop plants to confer resistance to insect pests (e.g. Bt toxin).\n4) Insertion of genes into crop plants to provide additional vitamins (e.g. Golden Rice enriched with Vitamin A / beta-carotene).",
@@ -323,7 +310,6 @@
     "variantId": "bio_0610_21.3_gm_examples_insulin_crops_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which of the following is an example of genetically modifying a crop plant specifically to improve human nutritional value?",
     "options": [
@@ -340,18 +326,16 @@
     "variantId": "bio_0610_21.3_gm_steps_restriction_enzymes_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe steps 1 and 2 of bacterial genetic modification (isolating the gene and cutting the plasmid) (Supplement).",
     "answer": "1) Isolate the DNA making up a human gene (e.g. insulin gene) using RESTRICTION ENZYMES, forming STICKY ENDS (short overhanging single-stranded base sequences).\n2) Cut open bacterial plasmid DNA using the SAME restriction enzyme to form COMPLEMENTARY sticky ends.",
-    "why": "Paper 4 mark schemes strictly require: 'restriction enzymes', 'sticky ends', and 'same restriction enzyme' on the plasmid."
+    "why": "Mark schemes strictly require: 'restriction enzymes', 'sticky ends', and 'same restriction enzyme' on the plasmid."
   },
   {
     "id": "bio_0610_21.3_gm_steps_restriction_enzymes",
     "variantId": "bio_0610_21.3_gm_steps_restriction_enzymes_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which enzyme is used to isolate a human gene from DNA and cut open a bacterial plasmid to create sticky ends?",
     "options": [
@@ -368,18 +352,16 @@
     "variantId": "bio_0610_21.3_gm_steps_ligase_recombinant_plasmid_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe steps 3, 4, and 5 of bacterial genetic modification to mass-produce a human protein like insulin (Supplement).",
     "answer": "3) Insert the human DNA into the cut plasmid using DNA LIGASE to join the sugar-phosphate backbones, forming a RECOMBINANT PLASMID.\n4) Insert the recombinant plasmid into host bacteria.\n5) Culture/multiply the GM bacteria in a fermenter so they express the inserted gene and synthesise large quantities of the human protein (insulin).",
-    "why": "Trap: don't stop at inserting the plasmid—include DNA ligase, 'recombinant plasmid', and multiplying bacteria in a fermenter!"
+    "why": "Don't stop at inserting the plasmid—include DNA ligase, 'recombinant plasmid', and multiplying bacteria in a fermenter!"
   },
   {
     "id": "bio_0610_21.3_gm_steps_ligase_recombinant_plasmid",
     "variantId": "bio_0610_21.3_gm_steps_ligase_recombinant_plasmid_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What is the exact role of DNA ligase during the genetic modification of bacteria to produce human insulin?",
     "options": [
@@ -396,18 +378,16 @@
     "variantId": "bio_0610_21.3_same_restriction_enzyme_why_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why MUST the SAME restriction enzyme be used to cut both the human DNA and the bacterial plasmid (Supplement)?",
     "answer": "So that both DNA fragments are cut at the same base sequence and form COMPLEMENTARY STICKY ENDS.\nThe exposed unpaired bases can then pair up by complementary base pairing (A–T, C–G) before DNA ligase seals the recombinant plasmid.",
-    "why": "Classic 2-mark Paper 4 explanation: 'complementary sticky ends' + 'complementary base pairing'."
+    "why": "Classic 2-mark the exam explanation: 'complementary sticky ends' + 'complementary base pairing'."
   },
   {
     "id": "bio_0610_21.3_same_restriction_enzyme_why",
     "variantId": "bio_0610_21.3_same_restriction_enzyme_why_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why is the same restriction enzyme used to cut both the donor human DNA and the bacterial plasmid vector?",
     "options": [
@@ -424,7 +404,6 @@
     "variantId": "bio_0610_21.3_plasmid_vector_role_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is a plasmid, and why is it called a 'vector' in genetic modification?",
     "answer": "A plasmid is a small, circular ring of DNA found in bacteria separate from the main circular chromosome.\nIt acts as a vector (carrier) that transfers the inserted foreign gene into the host bacterium so the gene can be replicated and expressed.",
@@ -435,7 +414,6 @@
     "variantId": "bio_0610_21.3_plasmid_vector_role_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "In genetic modification of bacteria, what is a plasmid?",
     "options": [
@@ -452,7 +430,6 @@
     "variantId": "bio_0610_21.3_gm_crops_advantages_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State four advantages of genetically modifying crop plants such as soya, maize, and rice (Supplement).",
     "answer": "1) Higher crop yields and reduced crop losses to pests/weeds.\n2) Reduced need to spray chemical insecticides (pest-resistant crops), lowering environmental pollution.\n3) Herbicide-resistant crops allow easy weed control without harming the crop.\n4) Improved nutritional value (e.g. extra Vitamin A in Golden Rice) and tolerance to drought/salinity.",
@@ -463,7 +440,6 @@
     "variantId": "bio_0610_21.3_gm_crops_advantages_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What is a major environmental advantage of growing insect-resistant GM maize (Bt maize)?",
     "options": [
@@ -480,7 +456,6 @@
     "variantId": "bio_0610_21.3_gm_crops_disadvantages_v1",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State four disadvantages or ethical/ecological concerns of genetically modifying crop plants (Supplement).",
     "answer": "1) GM seeds are expensive and often patented, forcing poor farmers to buy new seeds every year.\n2) Risk of cross-pollination transferring herbicide-resistance genes to wild weeds, creating 'superweeds'.\n3) Reduced biodiversity (e.g. herbicide overuse kills wildflowers; pest toxins may harm non-target insects).\n4) Concerns over unknown long-term human health/allergen effects.",
@@ -491,7 +466,6 @@
     "variantId": "bio_0610_21.3_gm_crops_disadvantages_v2",
     "subject": "0610",
     "subtopic": "21.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What ecological risk is specifically associated with growing herbicide-resistant GM crops near related wild plants?",
     "options": [

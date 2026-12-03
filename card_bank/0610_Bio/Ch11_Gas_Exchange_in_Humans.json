@@ -879,7 +879,6 @@
       "id": "bio_0610_11.1_trap_expired_air_composition_nitrogen",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -894,13 +893,12 @@
       "type": "flashcard",
       "prompt": "In expired air, which gas is more abundant — oxygen or carbon dioxide — and why does nitrogen stay at ~78%?",
       "answer": "Expired air STILL contains much more OXYGEN (~16%) than carbon dioxide (~4%). Nitrogen (~78%) is unchanged because body cells neither use nor produce nitrogen gas during respiration.",
-      "why": "Paper 2 frequently tests the misconception that expired air contains 'mostly CO2' or '0% oxygen'."
+      "why": "The exam frequently tests the misconception that expired air contains 'mostly CO2' or '0% oxygen'."
     },
     {
       "id": "bio_0610_11.1_trap_expired_air_composition_nitrogen",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -927,7 +925,6 @@
       "id": "bio_0610_11.1_trap_ventilation_vs_respiration_pressure",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -942,13 +939,12 @@
       "type": "flashcard",
       "prompt": "State two major CIE 0610 gas-exchange traps: (a) breathing vs respiration, and (b) cause-and-effect of inhalation.",
       "answer": "(a) Breathing/ventilation = mechanical air movement in/out of lungs; respiration = chemical release of energy in cells. (b) Thorax volume increases FIRST → lung pressure drops BELOW atmospheric pressure → air flows in (air does NOT push the chest open!).",
-      "why": "Examiners explicitly reject 'breathing' for respiration and penalise reversing volume/pressure cause-and-effect."
+      "why": "Mark schemes explicitly reject 'breathing' for respiration and penalise reversing volume/pressure cause-and-effect."
     },
     {
       "id": "bio_0610_11.1_trap_ventilation_vs_respiration_pressure",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -975,7 +971,6 @@
       "id": "bio_0610_11.1_trap_moist_alveoli_hydrogencarbonate",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -990,13 +985,12 @@
       "type": "flashcard",
       "prompt": "Why must the inner surface of alveoli be moist, and how does hydrogencarbonate indicator distinguish inspired vs expired air?",
       "answer": "A thin film of moisture allows O2 and CO2 to dissolve before diffusing across alveolar membranes. Expired air (higher CO2) turns red hydrogencarbonate indicator YELLOW rapidly (inspired air keeps it red/orange).",
-      "why": "Paper 4/6 frequently pairs alveolar moisture with hydrogencarbonate indicator tests alongside limewater."
+      "why": "The exam/6 frequently pairs alveolar moisture with hydrogencarbonate indicator tests alongside limewater."
     },
     {
       "id": "bio_0610_11.1_trap_moist_alveoli_hydrogencarbonate",
       "subject": "0610",
       "subtopic": "11.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

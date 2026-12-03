@@ -783,7 +783,6 @@
       "id": "bio_0610_13.1_trap_urea_made_in_liver_not_kidney",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -798,13 +797,12 @@
       "type": "flashcard",
       "prompt": "Where is urea MADE vs EXCRETED, and which blood vessels have the highest and lowest urea concentrations?",
       "answer": "Urea is MADE in the LIVER by deamination of excess amino acids (NOT in the kidneys!), and only FILTERED/EXCRETED by the kidneys. Highest urea: hepatic vein. Lowest urea: renal vein.",
-      "why": "2023–2025 examiner reports identify 'urea is produced in the kidney/nephron' as the #1 excretion misconception."
+      "why": "2023–2025 mark schemes identify 'urea is produced in the kidney/nephron' as the #1 excretion misconception."
     },
     {
       "id": "bio_0610_13.1_trap_urea_made_in_liver_not_kidney",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -831,7 +829,6 @@
       "id": "bio_0610_13.1_trap_urine_protein_vs_glucose_diagnosis",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -846,13 +843,12 @@
       "type": "flashcard",
       "prompt": "What does the presence of (a) protein or (b) glucose in a patient's urine indicate about nephron function?",
       "answer": "(a) Protein in urine → damaged glomerulus/Bowman's capsule (proteins are normally too large to be filtered). (b) Glucose in urine → untreated diabetes (glucose is always filtered, but blood levels are too high for 100% selective reabsorption in the tubule).",
-      "why": "Paper 2/4 urine-analysis tables frequently test whether students know glucose IS filtered at the glomerulus while protein is NOT."
+      "why": "The exam/4 urine-analysis tables frequently test whether students know glucose IS filtered at the glomerulus while protein is NOT."
     },
     {
       "id": "bio_0610_13.1_trap_urine_protein_vs_glucose_diagnosis",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -879,7 +875,6 @@
       "id": "bio_0610_13.1_trap_urine_volume_concentration_exercise",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -894,13 +889,12 @@
       "type": "flashcard",
       "prompt": "How do the volume and urea concentration of urine change on a hot day or during vigorous exercise (without extra drinking)?",
       "answer": "More water is lost in sweat → kidneys reabsorb MORE water → urine has a SMALLER volume and HIGHER concentration of urea (total mass of urea excreted stays similar, dissolved in less water).",
-      "why": "Paper 2/4 frequently tricks students into thinking 'more urea is made in hot weather' rather than less water being excreted."
+      "why": "The exam/4 frequently tricks students into thinking 'more urea is made in hot weather' rather than less water being excreted."
     },
     {
       "id": "bio_0610_13.1_trap_urine_volume_concentration_exercise",
       "subject": "0610",
       "subtopic": "13.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

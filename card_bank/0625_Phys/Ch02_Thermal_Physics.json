@@ -5,8 +5,8 @@
   "chapterTitle": "Thermal Physics",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 45,
-  "totalVariants": 90,
+  "totalConcepts": 53,
+  "totalVariants": 106,
   "cards": [
     {
       "id": "phys_0625_2.1_solid_particles",
@@ -266,8 +266,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_absolute_zero_kelvin_v1",
       "type": "flashcard",
-      "prompt": "Define absolute zero and state the Celsius-to-kelvin conversion equation.",
-      "answer": "Lowest possible temperature (-273 degrees C or 0 K), where particles have least possible kinetic energy.<br>T (K) = theta (degrees C) + 273."
+      "prompt": "State the equation to convert temperature from degrees Celsius to kelvin.",
+      "answer": "T (in K) = theta (in degrees C) + 273."
     },
     {
       "id": "phys_0625_2.1_absolute_zero_kelvin",
@@ -293,6 +293,54 @@
         "-246 K",
         "273 K",
         "246 K"
+      ],
+      "answer": 0
+    },
+    {
+      "id": "phys_0625_2.1_absolute_zero_def",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.1_absolute_zero_def_v1",
+      "type": "flashcard",
+      "prompt": "Define absolute zero and state its value on both the Celsius and kelvin scales.",
+      "answer": "The lowest possible temperature (-273 degrees C or 0 K), where particles have the least possible kinetic energy."
+    },
+    {
+      "id": "phys_0625_2.1_absolute_zero_def",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.1_absolute_zero_def_v2",
+      "type": "multiple-choice",
+      "prompt": "What is true of particles in a substance at absolute zero (0 K / -273 degrees C)?",
+      "options": [
+        "They have the least possible kinetic energy",
+        "They have maximum kinetic energy",
+        "Their mass drops to zero",
+        "They turn into a gas"
       ],
       "answer": 0
     },
@@ -410,8 +458,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_boyles_law_v1",
       "type": "flashcard",
-      "prompt": "State Boyle's law (equation and conditions) and explain it using particles.",
-      "answer": "For a fixed mass of gas at constant temperature, pV = constant (p1 V1 = p2 V2).<br>Halving volume doubles collision frequency with walls, doubling pressure."
+      "prompt": "State Boyle's law equation and the two conditions required for it to hold.",
+      "answer": "pV = constant (p1 V1 = p2 V2) for a fixed mass of gas at constant temperature."
     },
     {
       "id": "phys_0625_2.1_boyles_law",
@@ -439,6 +487,54 @@
         "400 kPa"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_2.1_boyles_law_particles",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.1_boyles_law_particles_v1",
+      "type": "flashcard",
+      "prompt": "Explain in terms of particles why halving a gas's volume at constant temperature doubles its pressure.",
+      "answer": "At constant temperature, average particle speed stays unchanged.<br>In half the volume, particles hit the walls twice as frequently, doubling force per unit area."
+    },
+    {
+      "id": "phys_0625_2.1_boyles_law_particles",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.1_boyles_law_particles_v2",
+      "type": "multiple-choice",
+      "prompt": "A trapped gas is compressed to half its volume at constant temperature. Why does its pressure double?",
+      "options": [
+        "Particles move at the same average speed but collide with walls twice as often",
+        "Particles move twice as fast",
+        "The number of gas particles doubles",
+        "Particles expand to twice their size"
+      ],
+      "answer": 0
     },
     {
       "id": "phys_0625_2.1_pressure_temperature_const_v",
@@ -746,8 +842,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_shc_experiment_errors_v1",
       "type": "flashcard",
-      "prompt": "In an SHC experiment, why is the measured c often too high, and how do you reduce this error?",
-      "answer": "Thermal energy is lost to the surroundings, so delta theta is smaller than ideal (making c too high).<br>Reduce error by lagging/insulating the block and adding oil in thermometer holes."
+      "prompt": "In a metal-block SHC experiment, why does thermal energy loss to the room make the measured c too high?",
+      "answer": "Heat lost to the surroundings makes the measured temperature rise delta theta smaller than ideal, so c = E / (m * delta theta) comes out too high."
     },
     {
       "id": "phys_0625_2.2_shc_experiment_errors",
@@ -775,6 +871,54 @@
         "Calculated c is too high because delta theta is smaller"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_2.2_shc_reduce_error",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.2_shc_reduce_error_v1",
+      "type": "flashcard",
+      "prompt": "State two practical precautions to improve accuracy in a metal-block specific heat capacity experiment.",
+      "answer": "1. Lag/insulate the metal block to reduce heat loss to the room.<br>2. Add a drop of oil in the thermometer/heater holes for good thermal contact."
+    },
+    {
+      "id": "phys_0625_2.2_shc_reduce_error",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.2_shc_reduce_error_v2",
+      "type": "multiple-choice",
+      "prompt": "In a metal-block SHC experiment, why is the block wrapped in insulating lagging and oil placed in the thermometer hole?",
+      "options": [
+        "To cut heat loss to the room and improve thermal contact with the thermometer",
+        "To increase the block's mass and lower its melting point",
+        "To prevent electrical current flowing in the heater",
+        "To make the temperature rise smaller"
+      ],
+      "answer": 0
     },
     {
       "id": "phys_0625_2.2_melting_boiling_const_temp",
@@ -1247,7 +1391,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_conduction_experiment_v2",
       "type": "multiple-choice",
-      "prompt": "Four metal rods of equal size have wax-attached pins at one end and are heated equally at the other. Which metal is the best conductor?",
+      "prompt": "Four identical-size metal rods have wax-attached pins at one end and are heated equally at the other. Which conducts best?",
       "options": [
         "The shiniest rod",
         "The rod with the greatest mass",
@@ -1487,14 +1631,14 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_radiation_temp_area_v2",
       "type": "multiple-choice",
-      "prompt": "Two identical dull-black cubes are at 80 C and 40 C. Which emits infrared radiation faster?",
+      "prompt": "Which dull-black metal block emits infrared radiation at the FASTEST rate?",
       "options": [
-        "Both emit at the exact same rate",
-        "Neither emits radiation below 100 C",
-        "The 40 C cube, because cooler objects radiate faster",
-        "The 80 C cube, because higher surface temperature increases emission rate"
+        "80 C with a large surface area",
+        "80 C with a small surface area",
+        "40 C with a large surface area",
+        "40 C with a small surface area"
       ],
-      "answer": 3
+      "answer": 0
     },
     {
       "id": "phys_0625_2.3_leslies_cube_exp",
@@ -1610,8 +1754,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_earth_temperature_balance_v1",
       "type": "flashcard",
-      "prompt": "What determines the Earth's average temperature, and how do greenhouse gases affect it?",
-      "answer": "Balance between incoming solar radiation absorbed and outgoing IR radiated to space.<br>Greenhouse gases absorb outgoing IR and re-radiate it back, raising Earth's temperature."
+      "prompt": "How do atmospheric greenhouse gases increase the Earth's average temperature?",
+      "answer": "Greenhouse gases absorb outgoing infrared radiation and re-radiate it back towards Earth, so incoming energy exceeds outgoing until a higher balance temp is reached."
     },
     {
       "id": "phys_0625_2.3_earth_temperature_balance",
@@ -1641,6 +1785,54 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_2.3_earth_radiation_balance",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_earth_radiation_balance_v1",
+      "type": "flashcard",
+      "prompt": "What determines whether the Earth's average temperature stays constant?",
+      "answer": "The balance between incoming solar radiation absorbed by Earth and outgoing infrared radiation emitted back into space."
+    },
+    {
+      "id": "phys_0625_2.3_earth_radiation_balance",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_earth_radiation_balance_v2",
+      "type": "multiple-choice",
+      "prompt": "Under what condition does Earth's average surface temperature stay constant over time?",
+      "options": [
+        "Rate of solar radiation absorbed equals rate of infrared emitted to space",
+        "Earth stops emitting infrared radiation",
+        "Earth absorbs all sunlight and reflects none",
+        "Greenhouse gases block all incoming sunlight"
+      ],
+      "answer": 0
+    },
+    {
       "id": "phys_0625_2.3_vacuum_flask",
       "subject": "0625",
       "subtopic": "2.3",
@@ -1658,8 +1850,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_vacuum_flask_v1",
       "type": "flashcard",
-      "prompt": "How does a vacuum flask reduce conduction, convection, and radiation?",
-      "answer": "Vacuum between walls stops conduction and convection.<br>Silvered glass surfaces reduce radiation; plastic cap/stopper reduces conduction and convection."
+      "prompt": "In a vacuum flask, why are the inner glass walls silvered?",
+      "answer": "Shiny silver surfaces are poor emitters and good reflectors of infrared, reducing heat transfer by thermal radiation."
     },
     {
       "id": "phys_0625_2.3_vacuum_flask",
@@ -1689,6 +1881,54 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_2.3_vacuum_flask_vacuum",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_vacuum_flask_vacuum_v1",
+      "type": "flashcard",
+      "prompt": "In a vacuum flask, what heat-transfer methods are reduced by the vacuum gap and the plastic stopper?",
+      "answer": "Vacuum between double walls stops conduction and convection (no particles).<br>Plastic stopper reduces conduction, convection, and evaporation."
+    },
+    {
+      "id": "phys_0625_2.3_vacuum_flask_vacuum",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_vacuum_flask_vacuum_v2",
+      "type": "multiple-choice",
+      "prompt": "Which heat-transfer methods are prevented by the vacuum between the double glass walls of a vacuum flask?",
+      "options": [
+        "Conduction and convection",
+        "Radiation only",
+        "Radiation and evaporation",
+        "Conduction and radiation"
+      ],
+      "answer": 0
+    },
+    {
       "id": "phys_0625_2.3_everyday_fire_heater",
       "subject": "0625",
       "subtopic": "2.3",
@@ -1706,8 +1946,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_everyday_fire_heater_v1",
       "type": "flashcard",
-      "prompt": "How do conduction, convection, and radiation all act in a wood fire or room radiator?",
-      "answer": "Radiation heats people directly from the side; convection lifts warm air up to heat the room/chimney; conduction heats solids in direct contact (hearth/pipes)."
+      "prompt": "Why does someone sitting to the side of a glowing wood or coal fire feel warmth mainly by radiation?",
+      "answer": "Air is a poor conductor and convection carries hot air upwards, so warmth reaches the side mainly by infrared radiation."
     },
     {
       "id": "phys_0625_2.3_everyday_fire_heater",
@@ -1737,10 +1977,57 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_2.3_everyday_radiator_convection",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_everyday_radiator_convection_v1",
+      "type": "flashcard",
+      "prompt": "How does a hot-water radiator heat the air throughout a whole room?",
+      "answer": "Mainly by convection: air heated by the radiator expands, becomes less dense, and rises; cooler denser air sinks to replace it in a circulating current."
+    },
+    {
+      "id": "phys_0625_2.3_everyday_radiator_convection",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.18,
+      "difficulty": 0.45,
+      "urgency": 5,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 0,
+      "failures": 1,
+      "repsSinceLast": 9,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_everyday_radiator_convection_v2",
+      "type": "multiple-choice",
+      "prompt": "How is thermal energy mainly distributed from a wall radiator to warm all the air in a room?",
+      "options": [
+        "Convection currents of rising warm air and sinking cool air",
+        "Conduction directly through the air molecules",
+        "Evaporation from the metal surface",
+        "Magnetic induction through the walls"
+      ],
+      "answer": 0
+    },
+    {
       "id": "phys_0625_2.1_trap_movable_piston",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1755,13 +2042,12 @@
       "type": "flashcard",
       "prompt": "A gas trapped by a frictionless movable piston is heated slowly. What happens to its volume and final pressure?",
       "answer": "Particles move faster and hit harder, pushing the piston outwards so volume INCREASES.<br>The piston stops when internal gas pressure equals external atmospheric pressure again, so final pressure stays CONSTANT.",
-      "why": "2022-2024 examiner reports highlight that candidates wrongly assume heating always raises pressure even when a piston can move."
+      "why": "2022-2024 mark schemes highlight that candidates wrongly assume heating always raises pressure even when a piston can move."
     },
     {
       "id": "phys_0625_2.1_trap_movable_piston",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1774,7 +2060,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_trap_movable_piston_v2",
       "type": "multiple-choice",
-      "prompt": "Air is trapped in a cylinder by a smooth, freely movable piston. The cylinder is warmed gently. Once steady, how have volume and pressure changed?",
+      "prompt": "Air is trapped by a smooth, freely movable piston and warmed gently. Once steady, how have volume and pressure changed?",
       "options": [
         "Volume stays constant; pressure increases",
         "Volume decreases; pressure stays constant",
@@ -1788,7 +2074,6 @@
       "id": "phys_0625_2.1_trap_kelvin_proportionality",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1803,13 +2088,12 @@
       "type": "flashcard",
       "prompt": "Does doubling a gas's Celsius temperature (e.g. 20 C to 40 C) double its particle kinetic energy or pressure at constant volume?",
       "answer": "NO — average particle kinetic energy and gas pressure (at constant V) are directly proportional to KELVIN temperature (T = theta + 273), not Celsius.<br>20 C (293 K) to 40 C (313 K) is only a ~7% increase.",
-      "why": "Using Celsius instead of Kelvin in gas pressure/temperature ratios is a classic Paper 2/4 trap."
+      "why": "Using Celsius instead of Kelvin in gas pressure/temperature ratios is a classic the exam/4 pitfall."
     },
     {
       "id": "phys_0625_2.1_trap_kelvin_proportionality",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1836,7 +2120,6 @@
       "id": "phys_0625_2.1_trap_brownian_evidence",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1851,13 +2134,12 @@
       "type": "flashcard",
       "prompt": "In a Brownian motion smoke-cell experiment, what particles do you actually see, and what does this prove?",
       "answer": "You see larger microscopic smoke particles (NOT air molecules, which are far too small to see).<br>Their jerky motion proves that much smaller, lighter, fast-moving invisible air molecules bombard them randomly.",
-      "why": "Saying 'we see air molecules moving randomly' immediately loses the Paper 4 mark."
+      "why": "Saying 'we see air molecules moving randomly' immediately loses the the exam mark."
     },
     {
       "id": "phys_0625_2.1_trap_brownian_evidence",
       "subject": "0625",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1884,7 +2166,6 @@
       "id": "phys_0625_2.2_trap_heating_cooling_curve",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1897,15 +2178,14 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_heating_cooling_curve_v1",
       "type": "flashcard",
-      "prompt": "On a cooling curve of a hot liquid (e.g. water in Paper 6), why is the curve steepest at the start and flatter later?",
+      "prompt": "On a cooling curve of a hot liquid, why is the curve steepest at the start and flatter later?",
       "answer": "Rate of cooling is greater when the temperature difference between the liquid and the room is larger.<br>As the liquid nears room temperature, the temperature difference drops so the cooling rate (gradient) decreases.",
-      "why": "Paper 6 regularly asks why the temperature drop in the first 60 s is greater than in the last 60 s."
+      "why": "The exam regularly asks why the temperature drop in the first 60 s is greater than in the last 60 s."
     },
     {
       "id": "phys_0625_2.2_trap_heating_cooling_curve",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1918,7 +2198,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_heating_cooling_curve_v2",
       "type": "multiple-choice",
-      "prompt": "A beaker of 85 C water cools in a 20 C room. Why does its temperature fall faster during the first minute than during the fifth minute?",
+      "prompt": "85 C water cools in a 20 C room. Why does its temperature drop faster in the 1st minute than the 5th minute?",
       "options": [
         "The temperature difference between the water and the room is larger at the start",
         "Water's specific heat capacity increases as it cools",
@@ -1932,7 +2212,6 @@
       "id": "phys_0625_2.2_trap_cooling_precautions",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1945,15 +2224,14 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_cooling_precautions_v1",
       "type": "flashcard",
-      "prompt": "State three CIE Paper 6 precautions for a cooling-rate investigation of hot water in beakers.",
-      "answer": "1. Stir the water before readings for uniform temperature.<br>2. Keep initial temperature, water volume, and room temperature constant (control variables).<br>3. Adding a lid reduces heat loss mainly by convection and evaporation.",
-      "why": "Paper 6 cooling questions test these exact practical controls and why a lid slows cooling."
+      "prompt": "What control variables must be kept constant In a cooling-rate investigation?",
+      "answer": "Keep water volume (mass), initial starting temperature, beaker material/size, and room temperature constant for a fair test.",
+      "why": "The exam fair-test questions require identifying controlled variables like starting temperature and volume."
     },
     {
       "id": "phys_0625_2.2_trap_cooling_precautions",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1966,7 +2244,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_cooling_precautions_v2",
       "type": "multiple-choice",
-      "prompt": "In a Paper 6 experiment comparing two beaker insulators, which two variables MUST be kept the same for a fair test?",
+      "prompt": "In a experiment comparing two beaker insulators, which two variables MUST be kept the same for a fair test?",
       "options": [
         "Final temperature and stopwatch brand",
         "Room humidity and thermometer colour",
@@ -1974,13 +2252,58 @@
         "Volume of water and initial starting temperature"
       ],
       "answer": 3,
-      "why": "Same water mass/volume and same starting temperature ensure any difference in cooling rate is due solely to the insulator."
+      "why": "The exam fair-test questions require identifying controlled variables like starting temperature and volume."
+    },
+    {
+      "id": "phys_0625_2.2_trap_cooling_lid_stir",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.2_trap_cooling_lid_stir_v1",
+      "type": "flashcard",
+      "prompt": "In a hot-water cooling experiment, why stir before readings and how does a lid cut heat loss?",
+      "answer": "Stirring ensures uniform water temperature throughout the beaker.<br>A lid reduces heat loss mainly by preventing convection currents and evaporation.",
+      "why": "A lid traps warm moist air above the water, strongly reducing heat loss by convection and evaporation."
+    },
+    {
+      "id": "phys_0625_2.2_trap_cooling_lid_stir",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.2_trap_cooling_lid_stir_v2",
+      "type": "multiple-choice",
+      "prompt": "In a hot-water cooling experiment, which two heat-loss mechanisms does placing a lid on the beaker mainly reduce?",
+      "options": [
+        "Convection and evaporation",
+        "Conduction through glass and radiation",
+        "Radiation and boiling",
+        "Melting and solidification"
+      ],
+      "answer": 0,
+      "why": "A lid traps warm moist air above the water, strongly reducing heat loss by convection and evaporation."
     },
     {
       "id": "phys_0625_2.2_trap_bimetallic_strip",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2001,7 +2324,6 @@
       "id": "phys_0625_2.2_trap_bimetallic_strip",
       "subject": "0625",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2014,7 +2336,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_bimetallic_strip_v2",
       "type": "multiple-choice",
-      "prompt": "A straight bimetallic strip has brass on top and steel on the bottom. Brass expands more than steel when heated. Which way does it curve when heated?",
+      "prompt": "A bimetallic strip has brass on top and steel below (brass expands more). Which way does it bend when heated?",
       "options": [
         "Upwards (towards the brass)",
         "It stays completely straight",
@@ -2028,7 +2350,6 @@
       "id": "phys_0625_2.3_trap_convection_wording",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2041,15 +2362,14 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_trap_convection_wording_v1",
       "type": "flashcard",
-      "prompt": "What phrasing earns ZERO marks in CIE convection questions, and why is a freezer placed at the top of a fridge?",
-      "answer": "NEVER say 'heat rises' or 'individual particles become less dense' — say the heated FLUID expands, becomes less dense, and rises.<br>Freezer at top: cooled air contracts, becomes denser, and sinks to cool the whole fridge.",
-      "why": "Examiner reports repeatedly cite 'heat rises' and 'hot molecules become less dense' as zero-mark errors."
+      "prompt": "Why is the cooling unit (freezer) placed at the TOP of a refrigerator?",
+      "answer": "Cooled air contracts, becomes denser, and sinks to the bottom while warmer air rises to be cooled, setting up a convection current.",
+      "why": "Top-mounted cooling relies on cold dense air sinking to cool the whole compartment by convection."
     },
     {
       "id": "phys_0625_2.3_trap_convection_wording",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2070,13 +2390,58 @@
         "Cold air is a better electrical conductor"
       ],
       "answer": 1,
-      "why": "Dense cold air sinks from the top while warmer, less dense air rises to be cooled."
+      "why": "Top-mounted cooling relies on cold dense air sinking to cool the whole compartment by convection."
+    },
+    {
+      "id": "phys_0625_2.3_trap_convection_phrasing",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_trap_convection_phrasing_v1",
+      "type": "flashcard",
+      "prompt": "What phrasing earns ZERO marks in CIE convection questions, and what is the correct wording?",
+      "answer": "NEVER say 'heat rises' or 'individual particles become less dense'.<br>Say: the heated FLUID expands, becomes less dense, and rises.",
+      "why": "Mark schemes explicitly penalise 'heat rises' and 'particles become less dense'."
+    },
+    {
+      "id": "phys_0625_2.3_trap_convection_phrasing",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_2.3_trap_convection_phrasing_v2",
+      "type": "multiple-choice",
+      "prompt": "Which explanation of convection in air uses acceptable CIE 0625 mark-scheme wording?",
+      "options": [
+        "Heated air expands, becomes less dense than cooler air, and rises",
+        "Heat naturally rises to the ceiling",
+        "Individual air molecules become less dense and float up",
+        "Warm air loses mass when heated so it rises"
+      ],
+      "answer": 0,
+      "why": "Mark schemes explicitly penalise 'heat rises' and 'particles become less dense'."
     },
     {
       "id": "phys_0625_2.3_trap_metal_feels_colder",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2097,7 +2462,6 @@
       "id": "phys_0625_2.3_trap_metal_feels_colder",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2124,7 +2488,6 @@
       "id": "phys_0625_2.3_trap_black_cools_faster",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2145,7 +2508,6 @@
       "id": "phys_0625_2.3_trap_black_cools_faster",
       "subject": "0625",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2158,7 +2520,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_trap_black_cools_faster_v2",
       "type": "multiple-choice",
-      "prompt": "Two identical metal flasks hold boiling water: Flask X is dull black and Flask Y is shiny silver. Which keeps water hot LONGER and why?",
+      "prompt": "Identical flasks hold boiling water: X is dull black, Y is shiny silver. Which keeps water hot LONGER and why?",
       "options": [
         "Flask X, because dull black absorbs and traps heat",
         "Flask X, because black surfaces reflect infrared back inside",

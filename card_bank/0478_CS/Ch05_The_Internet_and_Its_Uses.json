@@ -4,18 +4,16 @@
     "variantId": "cs_0478_5.1_internet_vs_www_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Distinguish clearly between the Internet and the World Wide Web (WWW) in CIE 0478 wording.",
     "answer": "The Internet is the global physical infrastructure (interconnected network of networks, routers, cables, and servers).\nThe World Wide Web (WWW) is the collection of web pages and multimedia resources hosted on web servers and accessed via the Internet using HTTP/HTTPS.",
-    "why": "Classic 0478 Paper 1 mark-scheme distinction: Internet = infrastructure; WWW = web pages/service running on it."
+    "why": "Classic 0478 the exam mark-scheme distinction: Internet = infrastructure; WWW = web pages/service running on it."
   },
   {
     "id": "cs_0478_5.1_internet_vs_www",
     "variantId": "cs_0478_5.1_internet_vs_www_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which statement accurately differentiates the Internet from the World Wide Web (WWW)?",
     "options": [
@@ -32,7 +30,6 @@
     "variantId": "cs_0478_5.1_url_structure_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is a URL, and what are its three main structural parts?",
     "answer": "A Uniform Resource Locator (URL) is a text-based address for a web page/resource on the Internet.\nThree parts: 1) Protocol (e.g. https://), 2) Domain name / web server name (e.g. www.cie.org.uk), 3) Web page / file path (e.g. /exams/cs.html).",
@@ -43,7 +40,6 @@
     "variantId": "cs_0478_5.1_url_structure_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "In the URL 'https://www.cambridge.org/syllabus/0478.pdf', what is 'www.cambridge.org'?",
     "options": [
@@ -60,7 +56,6 @@
     "variantId": "cs_0478_5.1_http_vs_https_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain the difference between HTTP and HTTPS.",
     "answer": "HTTP (Hypertext Transfer Protocol) is the set of rules for transferring web pages over the Internet in plain text.\nHTTPS (Hypertext Transfer Protocol Secure) uses SSL/TLS encryption and digital certificates to encrypt data in transit and authenticate the web server.",
@@ -71,7 +66,6 @@
     "variantId": "cs_0478_5.1_http_vs_https_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why should an online banking site always use HTTPS instead of HTTP?",
     "options": [
@@ -88,7 +82,6 @@
     "variantId": "cs_0478_5.1_web_browser_purpose_functions_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State the main purpose of a web browser and list four other standard browser functions (CIE 0478).",
     "answer": "Main purpose: render HTML (and CSS/JS) to display web pages.\nOther functions: storing bookmarks/favourites, recording user history, allowing multiple tabs, storing cookies, providing navigation tools (back/forward/refresh), and providing an address bar.",
@@ -99,7 +92,6 @@
     "variantId": "cs_0478_5.1_web_browser_purpose_functions_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What is the primary purpose of web browser software?",
     "options": [
@@ -116,18 +108,16 @@
     "variantId": "cs_0478_5.1_dns_and_page_retrieval_sequence_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe the step-by-step process of how a web page is located, retrieved, and displayed after a user types a URL.",
     "answer": "1) Browser sends the domain name to a DNS (Domain Name System) server.\n2) DNS looks up the domain name in its database and returns the matching IP address (or queries another DNS server).\n3) Browser sends an HTTP/HTTPS request to the web server at that IP address; the server returns HTML/CSS/JS files, which the browser renders.",
-    "why": "High-value 4–6 mark Paper 1 sequence; never forget that the DNS returns the IP address to the BROWSER first."
+    "why": "High-value 4–6 mark the exam sequence; never forget that the DNS returns the IP address to the BROWSER first."
   },
   {
     "id": "cs_0478_5.1_dns_and_page_retrieval_sequence",
     "variantId": "cs_0478_5.1_dns_and_page_retrieval_sequence_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What is the role of a Domain Name System (DNS) server when a user enters a URL into a browser?",
     "options": [
@@ -144,18 +134,16 @@
     "variantId": "cs_0478_5.1_session_vs_persistent_cookies_v1",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain what cookies are and contrast session cookies with persistent cookies.",
     "answer": "Cookies are small text files (not programs) sent by a web server and stored by the browser to save preferences, login states, or shopping baskets.\nSession cookies are stored in temporary memory (RAM) and deleted when the browser closes; persistent cookies are stored on secondary storage (HDD/SSD) until they expire or are manually deleted.",
-    "why": "Examiner trap: cookies are plain text files (cannot execute malware) and differ from cache (which stores page media)."
+    "why": "Cookies are plain text files (cannot execute malware) and differ from cache (which stores page media)."
   },
   {
     "id": "cs_0478_5.1_session_vs_persistent_cookies",
     "variantId": "cs_0478_5.1_session_vs_persistent_cookies_v2",
     "subject": "0478",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which statement correctly contrasts session cookies and persistent cookies?",
     "options": [
@@ -172,7 +160,6 @@
     "variantId": "cs_0478_5.2_digital_currency_and_cryptocurrency_v1",
     "subject": "0478",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define digital currency and explain how cryptocurrency differs from traditional bank-controlled currency.",
     "answer": "Digital currency exists purely in electronic form with no physical coins or banknotes.\nCryptocurrency is a decentralised digital currency that relies on cryptography to secure transactions and operates peer-to-peer without a central bank or government authority.",
@@ -183,7 +170,6 @@
     "variantId": "cs_0478_5.2_digital_currency_and_cryptocurrency_v2",
     "subject": "0478",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which feature is a defining characteristic of a cryptocurrency such as Bitcoin?",
     "options": [
@@ -200,7 +186,6 @@
     "variantId": "cs_0478_5.2_blockchain_digital_ledger_v1",
     "subject": "0478",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain how blockchain acts as a digital ledger to track digital currency transactions and prevent tampering.",
     "answer": "Blockchain is a decentralised digital ledger made of time-stamped blocks linked in a chain.\nEach block stores transaction data, a timestamp, its own cryptographic hash, and the PREVIOUS block's hash. Altering any block changes its hash, breaking the chain across all network copies so tampering is immediately rejected.",
@@ -211,7 +196,6 @@
     "variantId": "cs_0478_5.2_blockchain_digital_ledger_v2",
     "subject": "0478",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why is it virtually impossible to secretly alter a past transaction recorded on a blockchain?",
     "options": [
@@ -228,7 +212,6 @@
     "variantId": "cs_0478_5.3_brute_force_attack_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Describe a brute-force attack and state two ways to defend against it.",
     "answer": "A trial-and-error attack where software systematically tries huge numbers of password/key combinations until the correct one is found to gain unauthorised access.\nDefences: strong, long complex passwords; locking accounts after a set number of failed login attempts; two-step verification (2FA).",
@@ -239,7 +222,6 @@
     "variantId": "cs_0478_5.3_brute_force_attack_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which defence directly stops an automated brute-force attack from trying thousands of passwords per minute?",
     "options": [
@@ -256,7 +238,6 @@
     "variantId": "cs_0478_5.3_data_interception_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What is data interception (packet sniffing), and what is the primary defence that keeps intercepted data safe?",
     "answer": "Data interception is secretly capturing data packets as they are transmitted across a wired or wireless network to steal sensitive information.\nPrimary defence: encryption (e.g. HTTPS / SSL-TLS / WPA3) — it does not stop interception, but makes intercepted data meaningless without the decryption key.",
@@ -267,7 +248,6 @@
     "variantId": "cs_0478_5.3_data_interception_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How does encryption protect sensitive data against a data interception attack?",
     "options": [
@@ -284,18 +264,16 @@
     "variantId": "cs_0478_5.3_ddos_attack_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain how a Distributed Denial of Service (DDoS) attack works and state its aim.",
     "answer": "An attacker infects many computers with malware to form a botnet (zombie computers) and commands them simultaneously to flood a target server with vast numbers of requests.\nAim: to overload the server/network so legitimate users are denied access (NOT to steal data).",
-    "why": "Major 0478 trap: DDoS aims to disrupt availability (denial of service), NOT to steal files; 'Distributed' = multiple bots."
+    "why": "Major 0478 pitfall: DDoS aims to disrupt availability (denial of service), NOT to steal files; 'Distributed' = multiple bots."
   },
   {
     "id": "cs_0478_5.3_ddos_attack",
     "variantId": "cs_0478_5.3_ddos_attack_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What distinguishes a Distributed Denial of Service (DDoS) attack from other cyber threats?",
     "options": [
@@ -312,18 +290,16 @@
     "variantId": "cs_0478_5.3_hacking_definition_vs_interception_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Define hacking and contrast it with data interception.",
     "answer": "Hacking is gaining unauthorised access to a computer system or network to steal, modify, corrupt, or delete stored data.\nWhereas data interception steals data while it is in transit across a network, hacking breaks into the system itself.",
-    "why": "Examiners penalise mixing up hacking (unauthorised system access) with data interception (capturing packets in transit)."
+    "why": "Mark schemes penalise mixing up hacking (unauthorised system access) with data interception (capturing packets in transit)."
   },
   {
     "id": "cs_0478_5.3_hacking_definition_vs_interception",
     "variantId": "cs_0478_5.3_hacking_definition_vs_interception_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which set of security measures best protects a company's server specifically against hacking (unauthorised system access)?",
     "options": [
@@ -340,7 +316,6 @@
     "variantId": "cs_0478_5.3_malware_virus_vs_worm_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Contrast a computer virus with a worm in exact CIE 0478 terms.",
     "answer": "Virus: malicious program code that attaches itself to a host file/program and requires human action (running the host file) to activate, replicate, and corrupt/delete data.\nWorm: standalone self-replicating malware that spreads automatically across networks exploiting vulnerabilities without needing a host file or user action.",
@@ -351,7 +326,6 @@
     "variantId": "cs_0478_5.3_malware_virus_vs_worm_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How does a worm differ from a virus?",
     "options": [
@@ -368,7 +342,6 @@
     "variantId": "cs_0478_5.3_malware_trojan_spyware_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define Trojan horse and spyware as types of malware.",
     "answer": "Trojan horse: malware disguised as legitimate/useful software to trick a user into downloading and running it (does not self-replicate; often opens a backdoor).\nSpyware: secretly monitors and gathers user activity (e.g. keylogger recording keystrokes/passwords) and transmits the data to an attacker.",
@@ -379,7 +352,6 @@
     "variantId": "cs_0478_5.3_malware_trojan_spyware_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A user downloads a free 'game enhancer' that secretly installs a program recording every keystroke and sending passwords to an attacker. Which two malware types are involved?",
     "options": [
@@ -396,7 +368,6 @@
     "variantId": "cs_0478_5.3_malware_adware_ransomware_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define adware and ransomware, and state a key recovery safeguard against ransomware.",
     "answer": "Adware: software that floods a user's screen with unwanted pop-up adverts to generate advertising revenue (and may redirect web traffic).\nRansomware: malware that encrypts a victim's files/system and demands a ransom payment for the decryption key. Best safeguard: regular offline backups.",
@@ -407,7 +378,6 @@
     "variantId": "cs_0478_5.3_malware_adware_ransomware_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A hospital's patient files are suddenly encrypted and a message demands cryptocurrency to restore access. Which malware has struck, and what helps recover data without paying?",
     "options": [
@@ -424,18 +394,16 @@
     "variantId": "cs_0478_5.3_phishing_vs_pharming_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Distinguish sharply between phishing and pharming (CIE 0478).",
     "answer": "Phishing: attacker sends fraudulent emails/messages pretending to be a legitimate organisation to trick the user into clicking a link to a fake site and entering sensitive data.\nPharming: malicious code installed on the user's computer or DNS server automatically redirects the user to a fake website even when they type the CORRECT URL.",
-    "why": "#1 Paper 1 confusion trap: phishing = deceptive message + link click; pharming = hidden code/DNS redirect despite typing correct URL."
+    "why": "#1 the exam confusion pitfall: phishing = deceptive message + link click; pharming = hidden code/DNS redirect despite typing correct URL."
   },
   {
     "id": "cs_0478_5.3_phishing_vs_pharming",
     "variantId": "cs_0478_5.3_phishing_vs_pharming_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A customer manually types their bank's exact, correct URL into their browser, yet is silently sent to a bogus look-alike website. What attack has occurred?",
     "options": [
@@ -452,7 +420,6 @@
     "variantId": "cs_0478_5.3_social_engineering_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define social engineering and give two examples of how attackers exploit human behaviour.",
     "answer": "Social engineering is manipulating people (exploiting trust, fear, curiosity, or urgency) into revealing confidential information or breaking security procedures.\nExamples: phishing emails, pretexting (posing as IT support to ask for a password), baiting (leaving an infected USB drive), shoulder surfing.",
@@ -463,7 +430,6 @@
     "variantId": "cs_0478_5.3_social_engineering_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Someone phones a receptionist pretending to be from IT support and pressures them into reading out their network password. Which threat is this?",
     "options": [
@@ -480,7 +446,6 @@
     "variantId": "cs_0478_5.3_access_levels_and_antimalware_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain how access levels and anti-malware software help keep data safe.",
     "answer": "Access levels restrict each user account to only the files/permissions needed for their role (read-only vs read/write), limiting accidental or malicious damage.\nAnti-malware (antivirus/anti-spyware) scans files against a database of known malware signatures and heuristic behaviour, quarantining or deleting threats (must be updated regularly).",
@@ -491,7 +456,6 @@
     "variantId": "cs_0478_5.3_access_levels_and_antimalware_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why must anti-malware software receive frequent updates to remain effective?",
     "options": [
@@ -508,7 +472,6 @@
     "variantId": "cs_0478_5.3_authentication_2fa_biometrics_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain how biometrics and two-step verification (2FA) strengthen authentication beyond a password alone.",
     "answer": "Biometrics use unique biological characteristics (fingerprint, iris, facial geometry) that cannot be forgotten or easily shared/guessed.\nTwo-step verification (2FA) requires two independent forms of proof—e.g. something you know (password) plus a one-time code sent to a registered device—so a stolen password alone cannot unlock the account.",
@@ -519,7 +482,6 @@
     "variantId": "cs_0478_5.3_authentication_2fa_biometrics_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How does two-step verification (2FA) protect an account even if a hacker steals the user's password?",
     "options": [
@@ -536,7 +498,6 @@
     "variantId": "cs_0478_5.3_automatic_software_updates_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Why are automatic software updates an important cyber security safeguard?",
     "answer": "Software updates patch newly discovered security vulnerabilities (bugs/exploits) in the OS or applications.\nAutomating them ensures fixes are applied promptly without relying on users remembering to check manually, reducing exposure to worms and hackers.",
@@ -547,7 +508,6 @@
     "variantId": "cs_0478_5.3_automatic_software_updates_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What is the main cyber security benefit of enabling automatic software updates?",
     "options": [
@@ -564,7 +524,6 @@
     "variantId": "cs_0478_5.3_checking_urls_and_spelling_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "How do checking spelling/tone of communications and inspecting attached URLs help prevent cyber attacks?",
     "answer": "Phishing emails often contain poor spelling/grammar, generic greetings, urgent threats, and mismatched sender addresses.\nHovering over links to check the true domain name and verifying 'https://' + padlock icon helps users spot fake phishing/pharming sites before entering credentials.",
@@ -575,7 +534,6 @@
     "variantId": "cs_0478_5.3_checking_urls_and_spelling_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Before clicking a link in an email claiming your bank account will be closed in 1 hour, what is the safest check to perform?",
     "options": [
@@ -592,7 +550,6 @@
     "variantId": "cs_0478_5.3_firewall_function_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe how a firewall protects a computer or local network (exact CIE 0478 wording).",
     "answer": "A firewall (hardware or software) sits between the user's computer/LAN and an external network.\nIt inspects incoming and outgoing data traffic against a set of predefined security criteria/rules (IP addresses, ports, protocols), blocks unauthorised traffic, and logs/warns of intrusion attempts.",
@@ -603,7 +560,6 @@
     "variantId": "cs_0478_5.3_firewall_function_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which statement best describes the operation of a firewall?",
     "options": [
@@ -620,7 +576,6 @@
     "variantId": "cs_0478_5.3_proxy_server_function_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State four functions of a proxy server sitting between a local network and the Internet.",
     "answer": "1) Acts as an intermediary, keeping the user's real IP address secret.\n2) Filters/blocks unwanted websites or suspicious requests.\n3) Caches frequently visited web pages to speed up subsequent requests.\n4) Acts as a buffer/firewall layer helping absorb traffic (e.g. DDoS protection).",
@@ -631,7 +586,6 @@
     "variantId": "cs_0478_5.3_proxy_server_function_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which combination of functions is performed by a proxy server?",
     "options": [
@@ -648,18 +602,16 @@
     "variantId": "cs_0478_5.3_ssl_tls_handshake_privacy_v1",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Outline the steps of an SSL/TLS handshake that establishes a secure HTTPS session (CIE 0478).",
     "answer": "1) Browser requests a secure connection and asks the web server to identify itself.\n2) Web server sends a copy of its SSL digital certificate (containing its public key).\n3) Browser verifies the certificate is authentic/trusted (via a Certificate Authority), agrees on session encryption keys with the server, and encrypted data transfer begins.",
-    "why": "Classic 4-mark Paper 1 question—mention browser request, server digital certificate, verification/trust check, and encrypted communication."
+    "why": "Classic 4-mark mark schemes—mention browser request, server digital certificate, verification/trust check, and encrypted communication."
   },
   {
     "id": "cs_0478_5.3_ssl_tls_handshake_privacy",
     "variantId": "cs_0478_5.3_ssl_tls_handshake_privacy_v2",
     "subject": "0478",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "During an SSL/TLS handshake for HTTPS, what does the web server send to the browser to prove its identity?",
     "options": [

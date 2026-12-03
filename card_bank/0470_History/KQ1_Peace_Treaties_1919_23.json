@@ -4,7 +4,6 @@
     "variantId": "hist_0470_kq1_q001_1_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Where did the Big Three meet to discuss the fate of Germany?",
     "answer": "The Palace of Versailles outside Paris.",
@@ -15,7 +14,6 @@
     "variantId": "hist_0470_kq1_q002_2_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Who was the British Prime Minister at the Paris Peace Conference?",
     "answer": "David Lloyd George.",
@@ -26,7 +24,6 @@
     "variantId": "hist_0470_kq1_q003_3_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Who was the President of the USA at the Paris Peace Conference?",
     "answer": "Woodrow Wilson.",
@@ -37,7 +34,6 @@
     "variantId": "hist_0470_kq1_q004_4_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Who was the Prime Minister of France at the Paris Peace Conference?",
     "answer": "Georges Clemenceau.",
@@ -48,7 +44,6 @@
     "variantId": "hist_0470_kq1_q005_5_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What is the name of the harsh treaty that Germany signed with Russia in March 1918?",
     "answer": "The Treaty of Brest-Litovsk (which stripped Russia of roughly 25% of its population and huge amounts of agricultural and industrial land).",
@@ -59,7 +54,6 @@
     "variantId": "hist_0470_kq1_q006_6_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: The British public pressured David Lloyd George to 'squeeze Germany like a…' what?",
     "answer": "A lemon ('until the pips squeak').",
@@ -70,7 +64,6 @@
     "variantId": "hist_0470_kq1_q007_7_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What were David Lloyd George's two key priorities at Versailles?",
     "answer": "Peace and trade (rebuilding Britain's economy by ensuring Germany could still buy British goods, as Germany had been Britain's second-largest pre-war trading partner).",
@@ -81,7 +74,6 @@
     "variantId": "hist_0470_kq1_q008_8_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What did Lloyd George hope to do with Germany's overseas Empire?",
     "answer": "Take some of Germany's overseas colonies and add them to the British Empire, while also restricting Germany's navy so it could not threaten British naval supremacy.",
@@ -92,7 +84,6 @@
     "variantId": "hist_0470_kq1_q009_9_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: In which previous war had France been invaded by – and lost land to – Germany?",
     "answer": "The Franco-Prussian War (1870–71), in which France lost Alsace-Lorraine.",
@@ -103,7 +94,6 @@
     "variantId": "hist_0470_kq1_q010_10_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Roughly what fraction of French soldiers who had served in the French army had been killed or injured in the First World War?",
     "answer": "Over two-thirds (alongside over 9 million combined British and French casualties and massive destruction of French farmland, towns, and industry).",
@@ -114,7 +104,6 @@
     "variantId": "hist_0470_kq1_q011_11_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What was Georges Clemenceau's primary aim at Versailles?",
     "answer": "To make France safe from any possible German attack in the future by weakening Germany as much as possible economically, militarily, and territorially, and securing financial reparations.",
@@ -125,7 +114,6 @@
     "variantId": "hist_0470_kq1_q012_12_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What kind of peace did Woodrow Wilson hope for?",
     "answer": "A just and lasting peace.",
@@ -136,7 +124,6 @@
     "variantId": "hist_0470_kq1_q013_13_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What did Woodrow Wilson fear might happen if Germany was treated too harshly?",
     "answer": "That in the future Germany might recover and seek revenge, leading to another war.",
@@ -147,7 +134,6 @@
     "variantId": "hist_0470_kq1_q014_14_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What policy did the American public want the USA to follow after the First World War?",
     "answer": "To stay out of the world's problems by following a policy of isolationism.",
@@ -158,7 +144,6 @@
     "variantId": "hist_0470_kq1_q015_15_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Woodrow Wilson summarized his war aims in January 1918 in how many points?",
     "answer": "Fourteen Points.",
@@ -169,7 +154,6 @@
     "variantId": "hist_0470_kq1_q016_16_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What term is applied to allowing people who lived in an Empire to have a say in their own government?",
     "answer": "Self-determination.",
@@ -180,7 +164,6 @@
     "variantId": "hist_0470_kq1_q017_17_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What international organization did Wilson propose to sort out future disputes without war?",
     "answer": "The League of Nations.",
@@ -191,7 +174,6 @@
     "variantId": "hist_0470_kq1_q018_18_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What term is applied to reducing the number of weapons and armed forces a country possesses?",
     "answer": "Disarmament.",
@@ -202,9 +184,8 @@
     "variantId": "hist_0470_kq1_q019_19_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why was Lloyd George unhappy about Wilson's Fourteen Points suggestion to give all nations freedom of navigation/access to the seas?",
+    "prompt": "KQ1: Why did Lloyd George oppose Wilson's call for freedom of the seas?",
     "answer": "It would threaten Britain's naval supremacy and its ability to rule and defend the British Empire.",
     "why": ""
   },
@@ -213,7 +194,6 @@
     "variantId": "hist_0470_kq1_q020_20_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why didn't Clemenceau trust Lloyd George during the negotiations?",
     "answer": "Clemenceau felt Lloyd George was hypocritical—willing to go easy on Germany in Europe (leaving France vulnerable on land), while demanding harsh colonial and naval terms internationally to suit Britain.",
@@ -224,7 +204,6 @@
     "variantId": "hist_0470_kq1_q021_21_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What was Wilson's main criticism of Lloyd George and Clemenceau?",
     "answer": "That they were being selfish and trying to get a good deal for their own countries rather than making the world a safer place.",
@@ -235,7 +214,6 @@
     "variantId": "hist_0470_kq1_q022_22_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: When was the Treaty of Versailles signed?",
     "answer": "28th June 1919.",
@@ -246,7 +224,6 @@
     "variantId": "hist_0470_kq1_q023_23_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What was the American Congress's response to the Treaty of Versailles in 1920?",
     "answer": "They voted against ratifying it, meaning the USA never signed the Treaty of Versailles and never joined the League of Nations.",
@@ -257,7 +234,6 @@
     "variantId": "hist_0470_kq1_q024_24_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What mnemonic does Mr Allsop use to remember the terms of the Treaty of Versailles?",
     "answer": "GARGLE: Guilt, Arms, Reparations, German Territory, League of Nations.",
@@ -268,7 +244,6 @@
     "variantId": "hist_0470_kq1_q025_25_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Which countries made up the 'Big Three' at the end of the First World War?",
     "answer": "Britain, France, and the USA.",
@@ -279,7 +254,6 @@
     "variantId": "hist_0470_kq1_q026_26_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What name was given to Article 231 of the Treaty of Versailles that blamed Germany for starting the war?",
     "answer": "The War Guilt Clause.",
@@ -290,7 +264,6 @@
     "variantId": "hist_0470_kq1_q027_27_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Under the Treaty of Versailles, the German army was limited to how many soldiers?",
     "answer": "100,000 soldiers (volunteers only).",
@@ -301,7 +274,6 @@
     "variantId": "hist_0470_kq1_q028_28_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What recruitment system was the German army banned from using?",
     "answer": "Conscription.",
@@ -312,7 +284,6 @@
     "variantId": "hist_0470_kq1_q029_29_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Name the three main types of military equipment the German armed forces were banned from possessing.",
     "answer": "Tanks (armoured vehicles), submarines (U-boats), and military aeroplanes (air force). Additionally, the Navy was limited to 6 battleships and the Rhineland was demilitarised.",
@@ -323,7 +294,6 @@
     "variantId": "hist_0470_kq1_q030_30_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: How much were the reparations that Germany had to pay to the Allies?",
     "answer": "£6,600 million (£6.6 billion).",
@@ -334,7 +304,6 @@
     "variantId": "hist_0470_kq1_q031_31_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: In what year was the final reparations sum of £6,600 million set?",
     "answer": "1921 (under the original 1984 payment schedule, it would have taken 65 years after 1919 to pay off).",
@@ -345,7 +314,6 @@
     "variantId": "hist_0470_kq1_q032_32_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Which border territory gained by Germany in the Franco-Prussian War of 1871 was returned to France?",
     "answer": "Alsace-Lorraine.",
@@ -356,7 +324,6 @@
     "variantId": "hist_0470_kq1_q033_33_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What happened to Germany's overseas colonies under the Treaty of Versailles?",
     "answer": "They were taken away and made League of Nations mandates, mostly put under the control of Britain and France.",
@@ -367,9 +334,8 @@
     "variantId": "hist_0470_kq1_q034_34_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which valuable German coal-mining area was put under the control of the League of Nations for 15 years (with coal mines run by France)?",
+    "prompt": "KQ1: Which German coal-mining region was placed under League control for 15 years (with France running the mines)?",
     "answer": "The Saar Basin.",
     "why": ""
   },
@@ -378,7 +344,6 @@
     "variantId": "hist_0470_kq1_q035_35_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Which German regions were taken away and given to Poland to form the 'Polish Corridor'?",
     "answer": "West Prussia and Upper Silesia (cutting off East Prussia from the rest of Germany).",
@@ -389,7 +354,6 @@
     "variantId": "hist_0470_kq1_q036_36_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What happened to the German port city of Danzig?",
     "answer": "It was made a Free City put under the control of the League of Nations (used by Poland as a seaport).",
@@ -400,7 +364,6 @@
     "variantId": "hist_0470_kq1_q037_37_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Germany was forbidden from uniting (Anschluss) with which neighbouring country of 6.5 million German speakers?",
     "answer": "Austria.",
@@ -411,10 +374,19 @@
     "variantId": "hist_0470_kq1_q038_38_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which international peacekeeping organisation was established by the Treaty of Versailles, and was Germany allowed to join immediately?",
-    "answer": "The League of Nations; Germany was excluded until it proved itself to be a 'peace-loving country' (joining in 1926).",
+    "prompt": "KQ1: Which international peacekeeping organisation was established by the Treaty of Versailles?",
+    "answer": "The League of Nations (its Covenant formed Part I of the Treaty of Versailles).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q038_38_p2",
+    "variantId": "hist_0470_kq1_q038_38_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Was Germany allowed to join the League of Nations immediately in 1919?",
+    "answer": "No; Germany was excluded until it proved itself a 'peace-loving country', finally joining in 1926.",
     "why": ""
   },
   {
@@ -422,10 +394,19 @@
     "variantId": "hist_0470_kq1_q039_39_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why were many French people pleased with the Treaty of Versailles, and why were some still dissatisfied?",
-    "answer": "Many celebrated because the war was over and the immediate threat of another German invasion appeared removed; however, many felt Clemenceau had not punished Germany harshly enough (for example, failing to break Germany into smaller weak states) and voted him out.",
+    "prompt": "KQ1: Why were many French people pleased with the Treaty of Versailles in 1919?",
+    "answer": "They celebrated because the war was over and the immediate threat of another German invasion appeared removed.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q039_39_p2",
+    "variantId": "hist_0470_kq1_q039_39_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Why were many French voters still dissatisfied with Clemenceau after Versailles?",
+    "answer": "They felt Clemenceau had not punished Germany harshly enough—failing to break Germany into smaller weak states—and voted him out.",
     "why": ""
   },
   {
@@ -433,7 +414,6 @@
     "variantId": "hist_0470_kq1_q040_40_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did most British people support the Treaty of Versailles in 1919?",
     "answer": "They felt Germany had been justly punished for the deaths of their family members, and noted that France had recovered within a decade after Germany's harsh terms in 1871.",
@@ -444,7 +424,6 @@
     "variantId": "hist_0470_kq1_q041_41_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did some British people oppose or worry about the Treaty of Versailles?",
     "answer": "They were unsure if it would bring lasting peace because they feared Germany would resent the harsh terms and seek revenge in the future.",
@@ -455,7 +434,6 @@
     "variantId": "hist_0470_kq1_q042_42_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did Germany have no choice over whether to sign the Treaty of Versailles (calling it a 'Diktat')?",
     "answer": "Germany was excluded from negotiations; if they refused to sign, the Allies would have restarted the war and invaded Germany.",
@@ -466,7 +444,6 @@
     "variantId": "hist_0470_kq1_q043_43_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did Germany strongly oppose the War Guilt Clause?",
     "answer": "Germans did not believe they had started the First World War on their own and felt blame should be shared among the Great Powers.",
@@ -477,7 +454,6 @@
     "variantId": "hist_0470_kq1_q044_44_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did critics argue that the Treaty of Versailles punished the wrong people in Germany?",
     "answer": "Kaiser Wilhelm II, who took Germany into the war, had abdicated and fled to the Netherlands in November 1918; the new democratic Weimar Republic had to sign the treaty and bear the humiliation.",
@@ -488,7 +464,6 @@
     "variantId": "hist_0470_kq1_q045_45_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: What percentage of Germany's land and population were lost following the Treaty of Versailles?",
     "answer": "10% of Germany's land and 12.5% of its population were absorbed into other countries.",
@@ -499,7 +474,6 @@
     "variantId": "hist_0470_kq1_q046_46_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why were Germans concerned and humiliated by the reduction of their army to 100,000 men?",
     "answer": "They believed such a small army left a large country humiliated and unable to defend itself against foreign attack or internal unrest.",
@@ -510,10 +484,29 @@
     "variantId": "hist_0470_kq1_q047_47_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What are the three main historical arguments that the Treaty of Versailles WAS fair / justifiable at the time?",
-    "answer": "(1) The Big Three held back from public demands for even harsher punishment (such as France's demand to break Germany into small states); (2) Germany's 1918 Treaty of Brest-Litovsk against Russia was far harsher, showing Germany would have imposed severe reparations and land losses had it won; (3) Economic historians note Germany could have afforded reparations if it chose to, as shown by Gustav Stresemann's rapid economic recovery after 1923.",
+    "prompt": "KQ1: How does public pressure in 1919 support the argument that Versailles was justifiable?",
+    "answer": "The Big Three held back from even harsher public demands, such as France's call to break Germany into small states.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q047_47_p2",
+    "variantId": "hist_0470_kq1_q047_47_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How does the Treaty of Brest-Litovsk (1918) support the argument that Versailles was fair?",
+    "answer": "Germany's 1918 Treaty of Brest-Litovsk against Russia was far harsher, showing Germany would have imposed severe reparations and land losses had it won.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q047_47_p3",
+    "variantId": "hist_0470_kq1_q047_47_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How do economic historians argue Germany could have afforded Versailles reparations?",
+    "answer": "They note Germany could have paid if it chose to, as shown by Gustav Stresemann's rapid economic recovery after 1923.",
     "why": ""
   },
   {
@@ -521,10 +514,19 @@
     "variantId": "hist_0470_kq1_q048_48_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which 1919 peace treaty dealt with Austria, and what was its overall effect on the Habsburg Empire?",
-    "answer": "The Treaty of St Germain (September 1919); it formally broke up the Austro-Hungarian Habsburg Empire, separated Austria from Hungary, reduced Austria to just 25% of its pre-war land area, and turned it into a landlocked state.",
+    "prompt": "KQ1: Which 1919 peace treaty dealt with Austria, and when was it signed?",
+    "answer": "The Treaty of St Germain, signed in September 1919.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q048_48_p2",
+    "variantId": "hist_0470_kq1_q048_48_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What was the overall effect of the Treaty of St Germain (1919) on the Habsburg Empire?",
+    "answer": "It formally broke up the Austro-Hungarian Habsburg Empire, separated Austria from Hungary, reduced Austria to 25% of its pre-war land area, and left it landlocked.",
     "why": ""
   },
   {
@@ -532,7 +534,6 @@
     "variantId": "hist_0470_kq1_q049_49_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Which territories did Austria lose under the Treaty of St Germain (1919)?",
     "answer": "Wealthy industrial regions of Bohemia and Moravia went to the new state of Czechoslovakia; Dalmatia, Bosnia, and Herzegovina joined the new Yugoslavia; Galicia went to Poland; and South Tyrol, Trentino, and Istria were ceded to Italy.",
@@ -543,10 +544,29 @@
     "variantId": "hist_0470_kq1_q050_50_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What military, financial, and political restrictions were placed on Austria in the Treaty of St Germain?",
-    "answer": "Austria's army was limited to 30,000 soldiers, union with Germany (Anschluss) was expressly forbidden, and Austria was required to pay reparations (though its economy collapsed before any money was actually handed over).",
+    "prompt": "KQ1: What military limit did the Treaty of St Germain (1919) place on Austria?",
+    "answer": "Austria's army was limited to 30,000 soldiers.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q050_50_p2",
+    "variantId": "hist_0470_kq1_q050_50_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What political restriction did the Treaty of St Germain (1919) place on Austria?",
+    "answer": "Union with Germany (Anschluss) was expressly forbidden.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q050_50_p3",
+    "variantId": "hist_0470_kq1_q050_50_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What happened regarding reparations imposed on Austria by the Treaty of St Germain?",
+    "answer": "Austria was required to pay reparations, but its economy collapsed before any money was actually handed over.",
     "why": ""
   },
   {
@@ -554,10 +574,19 @@
     "variantId": "hist_0470_kq1_q051_51_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which 1920 peace treaty dealt with Hungary, and what territories did Hungary lose?",
-    "answer": "The Treaty of Trianon (June 1920); Hungary lost Slovakia, Ruthenia, and Bratislava to Czechoslovakia; Croatia and Slovenia to Yugoslavia; and Transylvania and part of the Banat to Romania (losing raw materials and population).",
+    "prompt": "KQ1: Which peace treaty dealt with Hungary, and when was it signed?",
+    "answer": "The Treaty of Trianon, signed in June 1920.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q051_51_p2",
+    "variantId": "hist_0470_kq1_q051_51_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Which territories did Hungary lose under the Treaty of Trianon (1920)?",
+    "answer": "Slovakia, Ruthenia, and Bratislava went to Czechoslovakia; Croatia and Slovenia to Yugoslavia; Transylvania and part of the Banat to Romania (losing raw materials and population).",
     "why": ""
   },
   {
@@ -565,10 +594,19 @@
     "variantId": "hist_0470_kq1_q052_52_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What military and financial terms were imposed on Hungary by the Treaty of Trianon (1920)?",
-    "answer": "Hungary's military was reduced to 35,000 men and it was ordered to pay reparations (though the economy was too weak to pay).",
+    "prompt": "KQ1: What military limit did the Treaty of Trianon (1920) impose on Hungary?",
+    "answer": "Hungary's military was reduced to 35,000 men.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q052_52_p2",
+    "variantId": "hist_0470_kq1_q052_52_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What financial term did the Treaty of Trianon (1920) impose on Hungary?",
+    "answer": "Hungary was ordered to pay reparations, though its economy was too weak to pay.",
     "why": ""
   },
   {
@@ -576,10 +614,39 @@
     "variantId": "hist_0470_kq1_q053_53_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which 1919 peace treaty dealt with Bulgaria, and what were its territorial, military, and financial terms?",
-    "answer": "The Treaty of Neuilly (November 1919); Bulgaria lost its Aegean coastline (Western Thrace) to Greece and territory to Yugoslavia (placing roughly 300,000 Bulgarians under foreign rule), had its army limited to 20,000 men, and had to pay reparations (£100 million).",
+    "prompt": "KQ1: Which peace treaty dealt with Bulgaria, and when was it signed?",
+    "answer": "The Treaty of Neuilly, signed in November 1919.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q053_53_p2",
+    "variantId": "hist_0470_kq1_q053_53_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What territorial losses did Bulgaria suffer under the Treaty of Neuilly (1919)?",
+    "answer": "Bulgaria lost its Aegean coastline (Western Thrace) to Greece and territory to Yugoslavia, placing roughly 300,000 Bulgarians under foreign rule.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q053_53_p3",
+    "variantId": "hist_0470_kq1_q053_53_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What military limit did the Treaty of Neuilly (1919) impose on Bulgaria?",
+    "answer": "Bulgaria's army was limited to 20,000 men.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q053_53_p4",
+    "variantId": "hist_0470_kq1_q053_53_p4_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What financial reparations did the Treaty of Neuilly (1919) impose on Bulgaria?",
+    "answer": "Bulgaria had to pay £100 million in reparations.",
     "why": ""
   },
   {
@@ -587,10 +654,19 @@
     "variantId": "hist_0470_kq1_q054_54_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which August 1920 peace treaty dealt with the Ottoman Empire (Turkey), and what were the competing Allied motives?",
-    "answer": "The Treaty of Sèvres (1920); Italy demanded Turkish land as reward for joining the Entente in 1915, Britain sought control over Middle Eastern oil fields in Iraq and Iran, and US President Wilson hoped for Armenian independence.",
+    "prompt": "KQ1: Which peace treaty dealt with the Ottoman Empire (Turkey), and when was it signed?",
+    "answer": "The Treaty of Sèvres, signed in August 1920.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q054_54_p2",
+    "variantId": "hist_0470_kq1_q054_54_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What competing Allied motives shaped the Treaty of Sèvres (1920)?",
+    "answer": "Italy demanded Turkish land as reward for joining the Entente in 1915; Britain sought Middle Eastern oil fields in Iraq and Iran; US President Wilson hoped for Armenian independence.",
     "why": ""
   },
   {
@@ -598,10 +674,29 @@
     "variantId": "hist_0470_kq1_q055_55_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What were the territorial and financial terms of the Treaty of Sèvres (1920)?",
-    "answer": "Turkey lost all Arab and North African territories (Palestine, Iraq, Transjordan, and Cyprus became British mandates; Syria became a French mandate); Greece gained Eastern Thrace and the Dardanelles area and was allowed to occupy Smyrna for 5 years prior to a plebiscite; Armenia and Kurdistan were to become independent states; and Turkey's finances were placed under Allied control.",
+    "prompt": "KQ1: What happened to Ottoman Arab and North African lands under the Treaty of Sèvres (1920)?",
+    "answer": "Turkey lost all Arab and North African territories: Palestine, Iraq, Transjordan, and Cyprus became British mandates; Syria became a French mandate.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q055_55_p2",
+    "variantId": "hist_0470_kq1_q055_55_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What lands in Europe and Anatolia did Turkey lose under the Treaty of Sèvres (1920)?",
+    "answer": "Greece gained Eastern Thrace and the Dardanelles area and could occupy Smyrna for 5 years before a plebiscite; Armenia and Kurdistan were to become independent states.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q055_55_p3",
+    "variantId": "hist_0470_kq1_q055_55_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What financial term did the Treaty of Sèvres (1920) impose on Turkey?",
+    "answer": "Turkey's finances were placed under Allied control.",
     "why": ""
   },
   {
@@ -609,10 +704,19 @@
     "variantId": "hist_0470_kq1_q056_56_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: How did the Turkish Sultan and the Turkish nationalist movement react to the Treaty of Sèvres?",
-    "answer": "Sultan Mehmed VI was prepared to sign, but the Turkish public and the nationalist movement led by Mustafa Kemal Pasha (Atatürk)—who set up a rival Grand National Assembly at Ankara—fiercely rejected the treaty.",
+    "prompt": "KQ1: How did Sultan Mehmed VI react to the Treaty of Sèvres (1920)?",
+    "answer": "Sultan Mehmed VI was prepared to sign the treaty.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q056_56_p2",
+    "variantId": "hist_0470_kq1_q056_56_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did the Turkish public and nationalists react to the Treaty of Sèvres (1920)?",
+    "answer": "They fiercely rejected it; Mustafa Kemal Pasha (Atatürk) led the nationalist movement and set up a rival Grand National Assembly at Ankara.",
     "why": ""
   },
   {
@@ -620,10 +724,19 @@
     "variantId": "hist_0470_kq1_q057_57_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What happened during the Turkish War of Independence (1920–22) and how was the Treaty of Sèvres replaced?",
-    "answer": "Mustafa Kemal's nationalists forced Greek troops out of Smyrna, negotiated a French withdrawal and a British compromise after the 1922 armistice (while Armenia joined the USSR), and signed the Treaty of Lausanne in July 1923, which recognised Smyrna, Anatolia, and Eastern Thrace as sovereign Turkish territory.",
+    "prompt": "KQ1: What happened during the Turkish War of Independence (1920–22)?",
+    "answer": "Mustafa Kemal's nationalists forced Greek troops out of Smyrna, negotiated a French withdrawal, and reached a British compromise after the 1922 armistice (while Armenia joined the USSR).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q057_57_p2",
+    "variantId": "hist_0470_kq1_q057_57_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Which treaty replaced the Treaty of Sèvres in July 1923, and what lands did it recognise as Turkish?",
+    "answer": "The Treaty of Lausanne (July 1923), which recognised Smyrna, Anatolia, and Eastern Thrace as sovereign Turkish territory.",
     "why": ""
   },
   {
@@ -631,10 +744,19 @@
     "variantId": "hist_0470_kq1_q058_58_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why were many Germans starving and demoralised by 1918–1919, and who became the first President of the Weimar Republic?",
-    "answer": "The British wartime naval blockade stopped food and supplies from entering Germany, and defeat in WWI left Germans bitter; Kaiser Wilhelm II abdicated and Friedrich Ebert became the first President of the Weimar Republic.",
+    "prompt": "KQ1: Why were many Germans starving and demoralised in 1918–1919?",
+    "answer": "The British wartime naval blockade stopped food and supplies from entering Germany, and defeat in WWI left Germans bitter.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q058_58_p2",
+    "variantId": "hist_0470_kq1_q058_58_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Who became the first President of the Weimar Republic after Kaiser Wilhelm II abdicated?",
+    "answer": "Friedrich Ebert.",
     "why": ""
   },
   {
@@ -642,10 +764,19 @@
     "variantId": "hist_0470_kq1_q059_59_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which attempted Communist revolt took place in Berlin in January 1919, and how did Ebert's government crush it?",
-    "answer": "The Spartacist Revolt (led by Rosa Luxemburg and Karl Liebknecht); Ebert's government called on the anti-communist ex-soldier militia, the Freikorps, to put down the rebels and kill its leaders.",
+    "prompt": "KQ1: Which attempted Communist revolt took place in Berlin in January 1919, and who led it?",
+    "answer": "The Spartacist Revolt, led by Rosa Luxemburg and Karl Liebknecht.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q059_59_p2",
+    "variantId": "hist_0470_kq1_q059_59_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did Friedrich Ebert's Weimar government crush the January 1919 Spartacist Revolt?",
+    "answer": "Ebert called on the anti-communist ex-soldier militia, the Freikorps, to put down the rebels and kill its leaders.",
     "why": ""
   },
   {
@@ -653,10 +784,19 @@
     "variantId": "hist_0470_kq1_q060_60_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What name is given to the right-wing Freikorps attempt to seize power in Berlin in March 1920, and who led it?",
-    "answer": "The Kapp Putsch, led by Wolfgang Kapp and assisted by General Lüttwitz (triggered by the government's attempt to disband the Freikorps to comply with Versailles army limits; defeated by a general strike of Berlin workers).",
+    "prompt": "KQ1: What was the March 1920 right-wing Freikorps attempt to seize power in Berlin, and who led it?",
+    "answer": "The Kapp Putsch, led by Wolfgang Kapp and assisted by General Lüttwitz.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q060_60_p2",
+    "variantId": "hist_0470_kq1_q060_60_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What triggered the 1920 Kapp Putsch, and how was it defeated?",
+    "answer": "It was triggered by the government's attempt to disband the Freikorps to comply with Versailles army limits, and was defeated by a general strike of Berlin workers.",
     "why": ""
   },
   {
@@ -664,7 +804,6 @@
     "variantId": "hist_0470_kq1_q061_61_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ1: Why did French and Belgian troops invade and occupy the Ruhr industrial region in January 1923?",
     "answer": "Germany failed to pay its reparations instalment in 1922, so French and Belgian troops occupied the Ruhr to seize coal and manufactured goods by force.",
@@ -675,10 +814,19 @@
     "variantId": "hist_0470_kq1_q062_62_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: How did the Weimar government respond to the 1923 occupation of the Ruhr, and what economic crisis did this trigger?",
-    "answer": "The government ordered German workers in the Ruhr to pursue 'passive resistance' (go on strike) and printed massive amounts of paper money to pay the striking workers, triggering the 1923 hyperinflation crisis.",
+    "prompt": "KQ1: How did the Weimar government tell German workers to respond to the 1923 Ruhr occupation?",
+    "answer": "It ordered workers in the Ruhr to pursue 'passive resistance' (go on strike) against the French and Belgian occupiers.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q062_62_p2",
+    "variantId": "hist_0470_kq1_q062_62_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did Weimar's response to the 1923 Ruhr occupation trigger hyperinflation?",
+    "answer": "The government printed massive amounts of paper money to pay the striking workers, collapsing the currency's value into hyperinflation.",
     "why": ""
   },
   {
@@ -686,10 +834,19 @@
     "variantId": "hist_0470_kq1_q063_63_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: How did Gustav Stresemann (appointed Chancellor in August 1923) resolve the Ruhr crisis and hyperinflation?",
-    "answer": "He called off passive resistance in the Ruhr, burned the worthless old paper marks, introduced a new temporary currency called the Rentenmark (October 1923), and negotiated the 1924 Dawes Plan to secure US loans and restructure reparations.",
+    "prompt": "KQ1: How did Chancellor Gustav Stresemann end the Ruhr crisis and hyperinflation in late 1923?",
+    "answer": "Appointed in August 1923, he called off passive resistance in the Ruhr, burned the worthless old paper marks, and launched a temporary currency called the Rentenmark (October 1923).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q063_63_p2",
+    "variantId": "hist_0470_kq1_q063_63_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Which 1924 agreement did Gustav Stresemann negotiate to secure US loans and restructure reparations?",
+    "answer": "The 1924 Dawes Plan.",
     "why": ""
   },
   {
@@ -697,10 +854,39 @@
     "variantId": "hist_0470_kq1_q064_64_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: According to The History Revision Guy, how did the uneven impact of WWI on the USA, Britain, France, and Germany shape the 1919 negotiations?",
-    "answer": "The USA joined late and suffered minimal battle deaths or physical damage (mainly Atlantic trade disruption such as the Lusitania); Britain suffered nearly 1 million soldiers killed, over 1 million wounded, and heavy war debt; France suffered the highest military and civilian death toll plus catastrophic devastation of its northeast countryside and towns; Germany suffered starvation from the British naval blockade but surrendered before its homeland was invaded or its army destroyed on the battlefield.",
+    "prompt": "KQ1: How did WWI's impact on the USA shape Wilson's stance at the 1919 Paris Peace Conference?",
+    "answer": "The USA joined late and suffered minimal battle deaths or physical damage (mainly Atlantic trade disruption such as the Lusitania), making Wilson more idealistic and moderate.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q064_64_p2",
+    "variantId": "hist_0470_kq1_q064_64_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did WWI's impact on Britain shape British attitudes at Versailles?",
+    "answer": "Britain suffered nearly 1 million soldiers killed, over 1 million wounded, and heavy war debt, fueling public anger alongside Lloyd George's economic concerns.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q064_64_p3",
+    "variantId": "hist_0470_kq1_q064_64_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did WWI's impact on France shape Clemenceau's demands in 1919?",
+    "answer": "France suffered the highest military and civilian death toll plus catastrophic devastation of its northeast countryside and towns, driving demands for harsh security and reparations.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q064_64_p4",
+    "variantId": "hist_0470_kq1_q064_64_p4_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Why did WWI's ending make the Treaty of Versailles so shocking to ordinary Germans?",
+    "answer": "Germany suffered starvation from the British naval blockade, yet surrendered before its homeland was invaded or its army destroyed on the battlefield.",
     "why": ""
   },
   {
@@ -708,10 +894,19 @@
     "variantId": "hist_0470_kq1_q065_65_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What six specific demands did Georges Clemenceau initially push for at Versailles to guarantee French security?",
-    "answer": "(1) Complete dismantling of the German army; (2) crippling reparations to weaken Germany and pay French war debts to the USA; (3) an independent Rhineland buffer state; (4) return of Alsace-Lorraine; (5) ownership of the Saar industrial coalfields; and (6) a share of Germany's colonies (plus ideally breaking Germany up into smaller states).",
+    "prompt": "KQ1: What territorial demands did Georges Clemenceau initially push for at Versailles?",
+    "answer": "An independent Rhineland buffer state, return of Alsace-Lorraine, ownership of the Saar industrial coalfields, a share of Germany's colonies, and ideally breaking Germany into smaller states.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q065_65_p2",
+    "variantId": "hist_0470_kq1_q065_65_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: What military and financial demands did Georges Clemenceau initially push for at Versailles?",
+    "answer": "Complete dismantling of the German army and crippling reparations to weaken Germany and pay French war debts to the USA.",
     "why": ""
   },
   {
@@ -719,10 +914,9 @@
     "variantId": "hist_0470_kq1_q066_66_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why did David Lloyd George adopt a more moderate position in private than his public pledge to 'squeeze the Germans until the pips squeak'?",
-    "answer": "In private, Lloyd George wanted Germany's economy to recover so it could resume its role as a major British trading partner, and he feared that crippling Germany into poverty would spark a communist revolution like Russia's 1917 Bolshevik Revolution.",
+    "prompt": "KQ1: Why was Lloyd George more moderate in private than his 'squeeze Germany' election pledge?",
+    "answer": "He wanted Germany's economy to recover as a major British trading partner, and feared crippling poverty would spark a Bolshevik-style communist revolution (like Russia in 1917).",
     "why": ""
   },
   {
@@ -730,10 +924,9 @@
     "variantId": "hist_0470_kq1_q067_67_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why does The History Revision Guy describe Britain's military demands at Versailles as partly self-interested?",
-    "answer": "While Britain opposed destroying Germany's land army completely, it pushed hard for drastic limits on the German Navy (6 battleships, 0 submarines) and confiscation of German colonies to eliminate Britain's main naval rival and expand the British Empire to its greatest territorial extent.",
+    "prompt": "KQ1: Why are Britain's military and colonial demands at Versailles seen as self-interested?",
+    "answer": "While opposing total destruction of Germany's army, Britain demanded drastic naval limits (6 battleships, 0 submarines) and German colonies to remove its main naval rival and expand its empire to its peak size.",
     "why": ""
   },
   {
@@ -741,10 +934,29 @@
     "variantId": "hist_0470_kq1_q068_68_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: How did the final Treaty of Versailles compromise on Alsace-Lorraine, the Saar, and the Polish Corridor?",
-    "answer": "Alsace-Lorraine (which held 75% of Germany's iron ore resources) returned to France; the Saar was placed under League of Nations control for 15 years (followed by a plebiscite) while France ran its coal mines; and West Prussia was given to Poland to create the Polish Corridor to the sea, splitting East Prussia from the rest of Germany.",
+    "prompt": "KQ1: Why was returning Alsace-Lorraine to France economically costly to Germany under Versailles?",
+    "answer": "Alsace-Lorraine held 75% of Germany's iron ore resources.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q068_68_p2",
+    "variantId": "hist_0470_kq1_q068_68_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did the Treaty of Versailles compromise over the Saar industrial coalfields?",
+    "answer": "The Saar was placed under League of Nations control for 15 years (followed by a plebiscite), while France ran its coal mines.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q068_68_p3",
+    "variantId": "hist_0470_kq1_q068_68_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did the Polish Corridor reshape Germany's eastern border under Versailles?",
+    "answer": "West Prussia was given to Poland to create sea access (the Polish Corridor), splitting East Prussia from the rest of Germany.",
     "why": ""
   },
   {
@@ -752,10 +964,9 @@
     "variantId": "hist_0470_kq1_q069_69_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why did France still feel vulnerable after signing the Treaty of Versailles despite getting Alsace-Lorraine, reparations, and a demilitarised Rhineland?",
-    "answer": "Clemenceau had compromised on an independent Rhineland in exchange for an Anglo-American Treaty of Guarantee promising military aid if Germany attacked France again; when the US Senate refused to ratify the treaty, Britain also withdrew from the guarantee, leaving France without formal military backing.",
+    "prompt": "KQ1: Why did France still feel vulnerable despite Alsace-Lorraine, reparations, and a demilitarised Rhineland?",
+    "answer": "Clemenceau gave up an independent Rhineland for an Anglo-American Treaty of Guarantee; when the US Senate rejected Versailles, Britain also withdrew, leaving France without formal military backing.",
     "why": ""
   },
   {
@@ -763,10 +974,19 @@
     "variantId": "hist_0470_kq1_q070_70_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Which aspects of the Versailles settlement pleased Woodrow Wilson, and which aspects disappointed him most?",
-    "answer": "Wilson was pleased with the creation of the League of Nations, the avoidance of France's most extreme demands to break up Germany, and self-determination for new states in Eastern Europe (Poland, Czechoslovakia, Yugoslavia); he was disappointed that Britain and France seized German colonies as League mandates, that self-determination was denied to Austrians and Sudeten Germans, and that only the defeated nations were forced to disarm.",
+    "prompt": "KQ1: Which aspects of the 1919 peace settlement pleased Woodrow Wilson?",
+    "answer": "Creation of the League of Nations, avoiding France's extreme demand to break up Germany, and self-determination for new Eastern European states (Poland, Czechoslovakia, Yugoslavia).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q070_70_p2",
+    "variantId": "hist_0470_kq1_q070_70_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Which aspects of the 1919 peace settlement disappointed Woodrow Wilson most?",
+    "answer": "Britain and France seizing German colonies as League mandates, denying self-determination to Austrians and Sudeten Germans, and forcing only defeated nations to disarm.",
     "why": ""
   },
   {
@@ -774,10 +994,9 @@
     "variantId": "hist_0470_kq1_q071_71_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: Why did Germans regard the reparations and territorial terms of the Treaty of Versailles as a 'double punishment'?",
-    "answer": "Germany was forced to sign a 'blank cheque' in 1919 (set at £6.6 billion in 1921) while simultaneously losing key industrial regions (Alsace-Lorraine's iron ore, the Saar's coal, and Upper Silesia's industry) needed to generate the wealth to pay those reparations.",
+    "prompt": "KQ1: Why did Germans call Versailles reparations and territorial losses a 'double punishment'?",
+    "answer": "Germany signed a 'blank cheque' in 1919 (set at £6.6 billion in 1921) while losing key industrial regions (Alsace-Lorraine iron ore, Saar coal, Upper Silesia industry) needed to pay.",
     "why": ""
   },
   {
@@ -785,10 +1004,19 @@
     "variantId": "hist_0470_kq1_q072_72_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: How did the Treaty of Versailles directly fuel political violence and right-wing putsches in Germany between 1919 and 1923?",
-    "answer": "Nationalist resentment over the 'stab-in-the-back' myth and 'November Criminals' triggered right-wing assassinations (e.g., Walther Rathenau, Matthias Erzberger) and uprising attempts—specifically the 1920 Kapp Putsch by disbanded Freikorps soldiers and Hitler's November 1923 Munich Putsch—while the 100,000-man army limit left the Weimar government too weak to suppress extremists easily.",
+    "prompt": "KQ1: How did Versailles fuel political assassinations in Weimar Germany (1919–23)?",
+    "answer": "Nationalist rage over the 'stab-in-the-back' myth and 'November Criminals' drove right-wing assassinations of Weimar ministers such as Walther Rathenau and Matthias Erzberger.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q072_72_p2",
+    "variantId": "hist_0470_kq1_q072_72_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: How did Versailles fuel right-wing putsches in Germany between 1920 and 1923?",
+    "answer": "Anger over the treaty sparked the 1920 Kapp Putsch (by disbanded Freikorps) and Hitler's November 1923 Munich Putsch, while the 100,000-man army cap left Weimar too weak to suppress extremists easily.",
     "why": ""
   },
   {
@@ -796,10 +1024,19 @@
     "variantId": "hist_0470_kq1_q073_73_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What happened during the 1923 Ruhr Crisis, and who were the winners and losers of the resulting hyperinflation?",
-    "answer": "After Germany paid its first 1921 instalment (£50 million) but defaulted in 1922, French and Belgian troops occupied the Ruhr in January 1923; the German government ordered passive resistance (during which French forces killed over 100 German workers) and printed money to pay strikers. Hyperinflation wiped out the life savings of middle-class families and pensioners, while big industrialists and debtors profited by paying off loans in worthless currency.",
+    "prompt": "KQ1: What sequence of events unfolded during the 1923 Ruhr Crisis?",
+    "answer": "After paying £50 million in 1921, Germany defaulted in 1922; French and Belgian troops occupied the Ruhr in Jan 1923; Weimar ordered passive resistance (French forces killed >100 workers) and printed money to pay strikers.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q073_73_p2",
+    "variantId": "hist_0470_kq1_q073_73_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: Who were the winners and losers of Germany's 1923 hyperinflation?",
+    "answer": "Losers: middle-class families and pensioners whose life savings were wiped out. Winners: big industrialists and debtors who paid off loans in worthless currency.",
     "why": ""
   },
   {
@@ -807,10 +1044,39 @@
     "variantId": "hist_0470_kq1_q074_74_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ1: What four core arguments does The History Revision Guy recommend for a 10-mark Paper 1 Part (c) essay arguing the Treaty of Versailles WAS fair?",
-    "answer": "(1) Germany conducted the war aggressively and brutally (poison gas, destruction of Belgian and French villages), justifying military restrictions; (2) Germany bore primary responsibility for escalating the July 1914 crisis via the 'Blank Cheque' to Austria-Hungary and the Schlieffen Plan invasion of neutral Belgium; (3) returning Alsace-Lorraine simply restored French territory annexed in 1871; and (4) Germany's March 1918 Treaty of Brest-Litovsk proved Germany would have imposed an even harsher settlement on the Allies.",
+    "prompt": "KQ1: In a 10-mark essay, how does Germany's wartime conduct argue Versailles was fair?",
+    "answer": "Germany fought aggressively and brutally—using poison gas and destroying Belgian and French villages—justifying strict military limits.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q074_74_p2",
+    "variantId": "hist_0470_kq1_q074_74_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: In a 10-mark essay, how does the July 1914 crisis argue Versailles was fair?",
+    "answer": "Germany bore primary responsibility for escalating the July 1914 crisis via its 'Blank Cheque' to Austria-Hungary and the Schlieffen Plan invasion of neutral Belgium.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q074_74_p3",
+    "variantId": "hist_0470_kq1_q074_74_p3_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: In a 10-mark essay, how does Alsace-Lorraine support the argument Versailles was fair?",
+    "answer": "Returning Alsace-Lorraine simply restored French territory that Germany had annexed in 1871.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q074_74_p4",
+    "variantId": "hist_0470_kq1_q074_74_p4_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "KQ1: In a 10-mark essay, how does the March 1918 Treaty of Brest-Litovsk argue Versailles was fair?",
+    "answer": "Brest-Litovsk proved Germany would have imposed an even harsher settlement on the Allies had it won WWI.",
     "why": ""
   },
   {
@@ -818,18 +1084,42 @@
     "variantId": "hist_0470_kq1_fourteen_points_specifics_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Besides the League of Nations, disarmament, and self-determination, what key terms were in Wilson's Fourteen Points (Jan 1918), and why did Germans feel betrayed in 1919?",
-    "answer": "They called for no secret treaties, freedom of the seas, free trade (no tariffs), an independent Poland with sea access, and returning Alsace-Lorraine. Germans signed the November 1918 Armistice expecting peace based on the 14 Points, yet Versailles imposed harsh punitive terms and denied self-determination to Germans.",
-    "why": "0470 Paper 1(a)/(b) frequently tests exact points beyond 'League of Nations' and why Germans called the peace a betrayal."
+    "prompt": "Besides the League, disarmament, and self-determination, what key terms were in Wilson's Fourteen Points (Jan 1918)?",
+    "answer": "No secret treaties, freedom of the seas, free trade (no tariffs), an independent Poland with access to the sea, and returning Alsace-Lorraine to France.",
+    "why": "0470 the exam(a) frequently tests exact Fourteen Points terms beyond the League of Nations."
   },
   {
     "id": "hist_0470_kq1_fourteen_points_specifics",
     "variantId": "hist_0470_kq1_fourteen_points_specifics_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Besides the League of Nations, disarmament, and self-determination, which terms were included in Wilson's Fourteen Points (Jan 1918)?",
+    "options": [
+      "Permanent Allied occupation of the Rhineland and a £6.6 billion reparations bill",
+      "No secret treaties, freedom of the seas, free trade, an independent Poland with sea access, and returning Alsace-Lorraine",
+      "Partitioning Germany into smaller states and banning German merchant shipping",
+      "Assigning all German overseas colonies directly to France and Britain as annexations"
+    ],
+    "answer": 1,
+    "why": "Wilson's 14 Points emphasised open diplomacy, free trade, freedom of the seas, Polish independence with sea access, and Alsace-Lorraine."
+  },
+  {
+    "id": "hist_0470_kq1_fourteen_points_specifics_p2",
+    "variantId": "hist_0470_kq1_fourteen_points_specifics_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "Why did Germans claim the Treaty of Versailles betrayed the November 1918 Armistice?",
+    "answer": "Germans signed the November 1918 Armistice expecting a fair peace based on Wilson's Fourteen Points, yet Versailles imposed a punitive Diktat and denied self-determination to Germans.",
+    "why": "0470 the exam(b) regularly tests why Germans felt cheated by Versailles after agreeing to the Armistice."
+  },
+  {
+    "id": "hist_0470_kq1_fourteen_points_specifics_p2",
+    "variantId": "hist_0470_kq1_fourteen_points_specifics_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
     "type": "multiple-choice",
     "prompt": "Why did many Germans claim the Treaty of Versailles betrayed the November 1918 Armistice?",
     "options": [
@@ -846,10 +1136,9 @@
     "variantId": "hist_0470_kq1_minor_german_territorial_losses_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Besides Alsace-Lorraine, the Saar, and West Prussia, which four smaller European territories did Germany lose under the Treaty of Versailles?",
-    "answer": "Northern Schleswig (to Denmark after a plebiscite), Eupen and Malmédy (to Belgium), Memel (to the League, later Lithuania), and Posen (to Poland, plus Hultschin to Czechoslovakia).",
+    "prompt": "Besides Alsace-Lorraine, the Saar, and West Prussia, which smaller European areas did Germany lose under Versailles?",
+    "answer": "Eupen and Malmédy (to Belgium), Memel (to the League, later Lithuania), Posen (to Poland), Hultschin (to Czechoslovakia), and Northern Schleswig (to Denmark).",
     "why": "4-mark questions asking 'What territory did Germany lose?' award easy extra marks for naming these smaller border losses."
   },
   {
@@ -857,7 +1146,32 @@
     "variantId": "hist_0470_kq1_minor_german_territorial_losses_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which pairing accurately matches Germany's smaller European territorial losses under the Treaty of Versailles?",
+    "options": [
+      "Eupen-Malmédy to Belgium, Memel to the League/Lithuania, Posen to Poland, and Hultschin to Czechoslovakia",
+      "Eupen-Malmédy to France, Memel to Russia, Posen to Austria, and Hultschin to Hungary",
+      "Eupen-Malmédy to the Netherlands, Memel to Denmark, Posen to Belgium, and Hultschin to Poland",
+      "Eupen-Malmédy to Luxembourg, Memel to Sweden, Posen to Lithuania, and Hultschin to Romania"
+    ],
+    "answer": 0,
+    "why": "Eupen-Malmédy went to Belgium, Memel to the League (later Lithuania), Posen to Poland, and Hultschin to Czechoslovakia."
+  },
+  {
+    "id": "hist_0470_kq1_minor_german_territorial_losses_p2",
+    "variantId": "hist_0470_kq1_minor_german_territorial_losses_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "Which territory passed from Germany to Denmark after a 1920 plebiscite under Versailles?",
+    "answer": "Northern Schleswig.",
+    "why": "Shows that plebiscites were used in some border regions under the Treaty of Versailles."
+  },
+  {
+    "id": "hist_0470_kq1_minor_german_territorial_losses_p2",
+    "variantId": "hist_0470_kq1_minor_german_territorial_losses_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
     "type": "multiple-choice",
     "prompt": "Which territory was transferred from Germany to Denmark following a 1920 plebiscite under the Treaty of Versailles?",
     "options": [
@@ -874,18 +1188,16 @@
     "variantId": "hist_0470_kq1_rhineland_exact_terms_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What were the exact terms of the Treaty of Versailles regarding the Rhineland?",
     "answer": "It remained German territory, but the west bank and a 50 km strip east of the Rhine were permanently demilitarised (no German troops or fortifications). Allied troops occupied the west bank for 15 years at Germany's expense.",
-    "why": "Major 4-mark trap: students wrongly say France annexed the Rhineland—it stayed German, demilitarised, and temporarily Allied-occupied."
+    "why": "Major 4-mark pitfall: students wrongly say France annexed the Rhineland—it stayed German, demilitarised, and temporarily Allied-occupied."
   },
   {
     "id": "hist_0470_kq1_rhineland_exact_terms",
     "variantId": "hist_0470_kq1_rhineland_exact_terms_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What happened to the Rhineland under the Treaty of Versailles (1919)?",
     "options": [
@@ -902,18 +1214,42 @@
     "variantId": "hist_0470_kq1_military_fine_print_scapa_flow_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "What specific naval and command limits did Versailles impose on Germany, and what happened at Scapa Flow in June 1919?",
-    "answer": "The German Navy was capped at 15,000 sailors, 6 battleships (under 10,000 tonnes), 6 light cruisers, 12 destroyers, 12 torpedo boats, and zero submarines; the German General Staff was abolished. Rather than hand their interned fleet to Britain, German crews scuttled their ships at Scapa Flow on 21 June 1919.",
-    "why": "Specific naval figures and Scapa Flow strengthen 4-mark answers on military terms and German resentment."
+    "prompt": "What exact naval and command limits did the Treaty of Versailles impose on Germany?",
+    "answer": "The Navy was capped at 15,000 sailors, 6 battleships (<10,000 tonnes), 6 light cruisers, 12 destroyers, 12 torpedo boats, and zero submarines; the German General Staff was abolished.",
+    "why": "Specific naval figures strengthen 4-mark answers on Versailles military terms."
   },
   {
     "id": "hist_0470_kq1_military_fine_print_scapa_flow",
     "variantId": "hist_0470_kq1_military_fine_print_scapa_flow_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "Which exact naval and command restrictions did the Treaty of Versailles impose on Germany?",
+    "options": [
+      "50,000 sailors, 12 battleships, 6 submarines, and an Allied-run General Staff",
+      "15,000 sailors, 6 battleships (<10,000 tonnes), 6 light cruisers, 12 destroyers, 12 torpedo boats, 0 submarines, and no General Staff",
+      "Total abolition of the German Navy with all German ports placed under British Admiralty control",
+      "100,000 sailors, 6 aircraft carriers, and coastal defence submarines only"
+    ],
+    "answer": 1,
+    "why": "Versailles strictly capped the navy at 15,000 men, 6 battleships, 6 light cruisers, 12 destroyers, 12 torpedo boats, 0 U-boats, and abolished the General Staff."
+  },
+  {
+    "id": "hist_0470_kq1_military_fine_print_scapa_flow_p2",
+    "variantId": "hist_0470_kq1_military_fine_print_scapa_flow_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "What happened to Germany's interned High Seas Fleet at Scapa Flow on 21 June 1919?",
+    "answer": "Rather than hand their ships to Britain under Versailles, German crews (ordered by Admiral von Reuter) scuttled—deliberately sank—their own fleet at Scapa Flow.",
+    "why": "Vivid evidence of German military humiliation and defiance toward the Treaty of Versailles."
+  },
+  {
+    "id": "hist_0470_kq1_military_fine_print_scapa_flow_p2",
+    "variantId": "hist_0470_kq1_military_fine_print_scapa_flow_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
     "type": "multiple-choice",
     "prompt": "How did German sailors react on 21 June 1919 when told their interned High Seas Fleet would be handed over to the Allies?",
     "options": [
@@ -930,18 +1266,16 @@
     "variantId": "hist_0470_kq1_fontainebleau_memorandum_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What was David Lloyd George's Fontainebleau Memorandum (March 1919)?",
     "answer": "A secret document written at the Paris Peace Conference warning Clemenceau that an overly harsh treaty would drive a bitter Germany into Communism or a future war of revenge, urging moderate terms so Germany could recover and trade.",
-    "why": "Classic 0470 past-paper 4-mark and 6-mark question showing the clash between British moderation and French security demands."
+    "why": "Classic 0470 past-the exam-mark and 6-mark question showing the clash between British moderation and French security demands."
   },
   {
     "id": "hist_0470_kq1_fontainebleau_memorandum",
     "variantId": "hist_0470_kq1_fontainebleau_memorandum_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What was the main warning in Lloyd George's Fontainebleau Memorandum of March 1919?",
     "options": [
@@ -958,10 +1292,9 @@
     "variantId": "hist_0470_kq1_italy_orlando_mutilated_victory_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Why did Italian Prime Minister Vittorio Orlando walk out of the Paris Peace Conference in April 1919?",
-    "answer": "Britain and France had promised Italy Dalmatia and colonial gains in the secret 1915 Treaty of London, but Wilson applied self-determination and gave Dalmatia and Fiume to Yugoslavia instead. Italians called this a 'mutilated victory', fuelling Mussolini's rise.",
+    "prompt": "Why did Italian PM Vittorio Orlando walk out of Paris in April 1919, sparking 'mutilated victory' anger?",
+    "answer": "Britain and France had promised Italy Dalmatia and colonial gains in the secret 1915 Treaty of London, but Wilson applied self-determination and gave Dalmatia and Fiume to Yugoslavia instead—fuelling Mussolini's rise.",
     "why": "Explains why even a victorious Allied power (Italy) resented the 1919 peace treaties—key for KQ1 and KQ3 links."
   },
   {
@@ -969,9 +1302,8 @@
     "variantId": "hist_0470_kq1_italy_orlando_mutilated_victory_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
-    "prompt": "Why did Italian nationalists denounce the 1919 Paris Peace settlement as a 'mutilated victory'?",
+    "prompt": "Why did Italian PM Vittorio Orlando walk out in April 1919 and Italian nationalists call the peace a 'mutilated victory'?",
     "options": [
       "Italy was banned from joining the League of Nations until 1926",
       "Italy was forced to pay reparations to Austria-Hungary for breaking the Triple Alliance",
@@ -986,18 +1318,16 @@
     "variantId": "hist_0470_kq1_mandate_system_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "What was the League of Nations Mandate System created in 1919, and why did Wilson view it as a disappointment?",
-    "answer": "Confiscated German and Ottoman colonies were assigned to Allied powers (mostly Britain, France, Japan, South Africa, Australia) to govern 'in trust' toward eventual self-rule. Wilson was frustrated because in practice Britain and France ran mandates like additions to their empires.",
-    "why": "Tests understanding of how Britain and France bypassed Wilson's principle of anti-imperialism and self-determination."
+    "prompt": "What was the 1919 League of Nations Mandate System, and why did Wilson accept it as a compromise?",
+    "answer": "Confiscated German and Ottoman colonies were assigned to Allied powers (mostly Britain, France, Japan, South Africa, Australia) to govern 'in trust' toward eventual self-rule, preventing outright annexation.",
+    "why": "Tests how mandates bridged Wilson's anti-imperialism and Anglo-French colonial demands."
   },
   {
     "id": "hist_0470_kq1_mandate_system",
     "variantId": "hist_0470_kq1_mandate_system_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why did Woodrow Wilson compromise by turning Germany's overseas colonies into League of Nations 'mandates'?",
     "options": [
@@ -1010,22 +1340,46 @@
     "why": "Mandates were a compromise between Wilson's anti-imperialism and Anglo-French demands to take over German and Ottoman territories."
   },
   {
+    "id": "hist_0470_kq1_mandate_system_p2",
+    "variantId": "hist_0470_kq1_mandate_system_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "Why was Woodrow Wilson disappointed by how the League Mandate System operated in practice?",
+    "answer": "Britain and France ran the mandates largely as additions to their own empires, undermining Wilson's principles of anti-imperialism and self-determination.",
+    "why": "High-value evidence for evaluating whether Wilson achieved his aims at Versailles."
+  },
+  {
+    "id": "hist_0470_kq1_mandate_system_p2",
+    "variantId": "hist_0470_kq1_mandate_system_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "multiple-choice",
+    "prompt": "Why was Woodrow Wilson disappointed by how the League of Nations Mandate System worked in practice?",
+    "options": [
+      "Germany refused to hand over administrative records for its former African colonies",
+      "Britain and France governed the mandates much like extensions of their own empires",
+      "The mandates immediately declared independence and left the League of Nations",
+      "The USA was forced to fund the administration of all former Ottoman territories"
+    ],
+    "answer": 1,
+    "why": "In practice, Britain and France treated mandates as imperial acquisitions rather than preparing them rapidly for self-rule."
+  },
+  {
     "id": "hist_0470_kq1_st_germain_trianon_minorities",
     "variantId": "hist_0470_kq1_st_germain_trianon_minorities_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why were the Treaties of St Germain (1919) and Trianon (1920) accused of violating Wilson's principle of self-determination?",
     "answer": "St Germain placed 3 million German speakers (Sudeten Germans) inside Czechoslovakia and barred Austria from uniting with Germany; Trianon stripped Hungary of two-thirds of its land and left 3 million ethnic Hungarians under Romanian, Czech, and Yugoslav rule.",
-    "why": "High-scoring Paper 1(c) evidence proving self-determination was applied selectively against the defeated Central Powers."
+    "why": "High-scoring the exam(c) evidence proving self-determination was applied selectively against the defeated Central Powers."
   },
   {
     "id": "hist_0470_kq1_st_germain_trianon_minorities",
     "variantId": "hist_0470_kq1_st_germain_trianon_minorities_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which territorial consequence of the 1919–20 treaties best illustrates the selective application of self-determination?",
     "options": [
@@ -1042,18 +1396,42 @@
     "variantId": "hist_0470_kq1_sevres_vs_lausanne_trap_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "How did the Treaty of Lausanne (July 1923) overturn the Treaty of Sèvres (1920), and why was this a dangerous precedent?",
-    "answer": "Lausanne returned Anatolia, Smyrna, and Eastern Thrace to Turkey, cancelled all reparations, removed all military limits (Sèvres had capped Turkey's army at 50,000), and restored Turkish sovereignty over the Straits. It proved the 1919–20 treaties could be overturned by armed force.",
-    "why": "Frequent 0470 6-mark/10-mark link: Atatürk's success inspired Mussolini and Hitler to believe Allied treaties would crumble under force."
+    "prompt": "How did the Treaty of Lausanne (July 1923) overturn the Treaty of Sèvres (1920)?",
+    "answer": "Lausanne returned Anatolia, Smyrna, and Eastern Thrace to Turkey, cancelled all reparations, removed all military limits (Sèvres had capped Turkey's army at 50,000), and restored Turkish sovereignty over the Straits.",
+    "why": "Tests the exact revisions Turkey won under Mustafa Kemal at Lausanne."
   },
   {
     "id": "hist_0470_kq1_sevres_vs_lausanne_trap",
     "variantId": "hist_0470_kq1_sevres_vs_lausanne_trap_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Which terms of the Treaty of Lausanne (July 1923) overturned the 1920 Treaty of Sèvres?",
+    "options": [
+      "Turkey regained Anatolia, Smyrna, and Eastern Thrace, had reparations and army caps removed, and regained sovereignty over the Straits",
+      "Turkey regained Iraq, Syria, and Palestine while agreeing to keep its army capped at 50,000",
+      "Allied control over Turkish finances was extended for 20 years in exchange for keeping Smyrna",
+      "Armenia and Kurdistan became independent British mandates bordering Turkey"
+    ],
+    "answer": 0,
+    "why": "Lausanne returned Anatolia, Smyrna, and Eastern Thrace, scrapped reparations and the 50,000 army cap, and restored control of the Straits."
+  },
+  {
+    "id": "hist_0470_kq1_sevres_vs_lausanne_trap_p2",
+    "variantId": "hist_0470_kq1_sevres_vs_lausanne_trap_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "Why did the Treaty of Lausanne (1923) set a dangerous precedent for European peace?",
+    "answer": "It proved that the harsh 1919–20 peace treaties could be overturned by armed resistance—inspiring Mussolini and Hitler to believe Allied treaties would crumble under force.",
+    "why": "Frequent 0470 6-mark/10-mark link connecting KQ1 treaties to 1930s aggression in KQ3."
+  },
+  {
+    "id": "hist_0470_kq1_sevres_vs_lausanne_trap_p2",
+    "variantId": "hist_0470_kq1_sevres_vs_lausanne_trap_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
     "type": "multiple-choice",
     "prompt": "What major precedent did the Treaty of Lausanne (1923) set for international relations in the 1920s and 1930s?",
     "options": [
@@ -1070,18 +1448,16 @@
     "variantId": "hist_0470_kq1_dawes_young_plans_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "What were the Dawes Plan (1924) and the Young Plan (1929), and how did they modify Versailles reparations?",
-    "answer": "The Dawes Plan lent Germany 800 million gold marks from US banks, staggered annual reparations payments, and secured French withdrawal from the Ruhr. The Young Plan reduced total reparations by about 75% to £2 billion over 59 years (until 1988).",
-    "why": "Used in 10-mark essays to show reparations were later softened and Germany recovered—until the 1929 US loans collapsed."
+    "prompt": "What did the 1924 Dawes Plan do to resolve the reparations and Ruhr crisis?",
+    "answer": "It lent Germany 800 million gold marks from US banks, staggered annual reparations payments, and secured Franco-Belgian withdrawal from the Ruhr.",
+    "why": "Shows how reparations were restructured (not cancelled) to restart Germany's economy."
   },
   {
     "id": "hist_0470_kq1_dawes_young_plans",
     "variantId": "hist_0470_kq1_dawes_young_plans_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How did the 1924 Dawes Plan help resolve the economic crisis following the 1923 Ruhr occupation?",
     "options": [
@@ -1094,22 +1470,46 @@
     "why": "Dawes restructured (not cancelled) reparations and injected 800 million marks of US loans, restarting the German economy."
   },
   {
+    "id": "hist_0470_kq1_dawes_young_plans_p2",
+    "variantId": "hist_0470_kq1_dawes_young_plans_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "How did the 1929 Young Plan modify Germany's Versailles reparations bill?",
+    "answer": "It reduced total reparations by about 75% to £2 billion and extended the repayment period to 59 years (until 1988).",
+    "why": "Used in 10-mark essays to show reparations were later softened—until US loans collapsed in 1929."
+  },
+  {
+    "id": "hist_0470_kq1_dawes_young_plans_p2",
+    "variantId": "hist_0470_kq1_dawes_young_plans_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "multiple-choice",
+    "prompt": "How did the 1929 Young Plan alter Germany's reparations under the Treaty of Versailles?",
+    "options": [
+      "It increased total reparations to £10 billion to cover inflation after 1923",
+      "It reduced total reparations by roughly 75% to £2 billion over 59 years (until 1988)",
+      "It replaced all cash payments with direct coal deliveries to Britain and Italy",
+      "It forced Germany to pay off the remaining balance within five years using League bonds"
+    ],
+    "answer": 1,
+    "why": "The Young Plan cut the total reparations bill by about 75% to £2 billion and stretched payments to 1988."
+  },
+  {
     "id": "hist_0470_kq1_stab_in_the_back_november_criminals",
     "variantId": "hist_0470_kq1_stab_in_the_back_november_criminals_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "What were the 'Stab-in-the-Back' myth (Dolchstoßlegende) and the 'November Criminals'?",
-    "answer": "German generals like Hindenburg and Ludendorff falsely claimed the German army was undefeated in November 1918 and had been 'stabbed in the back' by socialist and democratic politicians—dubbed the 'November Criminals'—who signed the Armistice and later Versailles.",
-    "why": "Core 0470 term explaining why nationalists blamed the new Weimar democracy rather than the Kaiser or army for Versailles."
+    "prompt": "Who were derisively labelled the 'November Criminals' by German right-wing nationalists?",
+    "answer": "The socialist and democratic Weimar politicians who signed the November 1918 Armistice and later accepted the Treaty of Versailles.",
+    "why": "Right-wing propaganda shifted blame for defeat from the military onto Weimar's democratic politicians."
   },
   {
     "id": "hist_0470_kq1_stab_in_the_back_november_criminals",
     "variantId": "hist_0470_kq1_stab_in_the_back_november_criminals_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Who were derisively labelled the 'November Criminals' by German right-wing nationalists after 1918?",
     "options": [
@@ -1122,22 +1522,46 @@
     "why": "Right-wing propaganda shifted blame for defeat from the military onto Weimar's democratic politicians."
   },
   {
+    "id": "hist_0470_kq1_stab_in_the_back_november_criminals_p2",
+    "variantId": "hist_0470_kq1_stab_in_the_back_november_criminals_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "What was the 'Stab-in-the-Back' myth (Dolchstoßlegende) promoted by German generals after 1918?",
+    "answer": "Generals like Hindenburg and Ludendorff falsely claimed the German army had been undefeated in November 1918 and was betrayed on the home front by politicians signing the Armistice.",
+    "why": "Core 0470 term explaining why nationalists blamed Weimar democracy rather than the Kaiser or army for defeat."
+  },
+  {
+    "id": "hist_0470_kq1_stab_in_the_back_november_criminals_p2",
+    "variantId": "hist_0470_kq1_stab_in_the_back_november_criminals_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "multiple-choice",
+    "prompt": "What did German generals Hindenburg and Ludendorff claim in the 'Stab-in-the-Back' myth (Dolchstoßlegende)?",
+    "options": [
+      "That Austria-Hungary had secretly signed a peace deal with France in 1917",
+      "That the German army was undefeated in November 1918 and had been betrayed by civilian politicians",
+      "That Britain had broken the Armistice by invading Berlin in December 1918",
+      "That Woodrow Wilson had secretly promised Germany it could keep its overseas empire"
+    ],
+    "answer": 1,
+    "why": "The Dolchstoßlegende falsely blamed civilian politicians rather than military defeat for Germany's surrender."
+  },
+  {
     "id": "hist_0470_kq1_keynes_vs_foch_trap",
     "variantId": "hist_0470_kq1_keynes_vs_foch_trap_v1",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Contrast the contemporary verdicts of economist J.M. Keynes and French Marshal Ferdinand Foch on the Treaty of Versailles.",
-    "answer": "British economist J.M. Keynes resigned from the British delegation, warning in 1919 that Versailles was a ruinous 'Carthaginian peace' that would wreck Europe's economy. Conversely, Marshal Foch called it 'an armistice for twenty years' because he thought it was TOO LENIENT and left Germany strong enough to attack again.",
-    "why": "Classic Paper 2 source trap: students routinely misread Foch's famous quote as saying Versailles was too harsh!"
+    "prompt": "Why did French Marshal Ferdinand Foch call Versailles 'an armistice for twenty years'?",
+    "answer": "He believed Versailles was TOO LENIENT—failing to give France permanent control of the Rhineland and leaving Germany united and strong enough to attack France again.",
+    "why": "Classic the exam source pitfall: students routinely misread Foch's quote as saying Versailles was too harsh!"
   },
   {
     "id": "hist_0470_kq1_keynes_vs_foch_trap",
     "variantId": "hist_0470_kq1_keynes_vs_foch_trap_v2",
     "subject": "0470",
     "subtopic": "KQ1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why did French Marshal Ferdinand Foch say in 1919, 'This is not peace. It is an armistice for twenty years'?",
     "options": [
@@ -1148,5 +1572,31 @@
     ],
     "answer": 2,
     "why": "Foch wanted permanent French control of the Rhineland; he felt Versailles left Germany intact to strike back in 20 years."
+  },
+  {
+    "id": "hist_0470_kq1_keynes_vs_foch_trap_p2",
+    "variantId": "hist_0470_kq1_keynes_vs_foch_trap_p2_v1",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "What was British economist J.M. Keynes's verdict on the Treaty of Versailles in 1919?",
+    "answer": "Keynes resigned from the British delegation in protest, warning that Versailles was a ruinous 'Carthaginian peace' whose harsh reparations would wreck Europe's economy.",
+    "why": "Frequently used alongside Foch (c) and the exam to show contemporary criticism from the opposite angle."
+  },
+  {
+    "id": "hist_0470_kq1_keynes_vs_foch_trap_p2",
+    "variantId": "hist_0470_kq1_keynes_vs_foch_trap_p2_v2",
+    "subject": "0470",
+    "subtopic": "KQ1",
+    "type": "multiple-choice",
+    "prompt": "Why did British economist John Maynard Keynes resign from the British delegation in 1919?",
+    "options": [
+      "He argued Versailles was too lenient and should break Germany into separate states",
+      "He warned Versailles was a ruinous 'Carthaginian peace' whose harsh reparations would wreck Europe's economy",
+      "He objected to Britain returning Alsace-Lorraine to France without a plebiscite",
+      "He demanded the League of Nations be headquartered in London instead of Geneva"
+    ],
+    "answer": 1,
+    "why": "Keynes argued that economically crippling Germany with harsh reparations would destroy European trade and prosperity."
   }
 ]

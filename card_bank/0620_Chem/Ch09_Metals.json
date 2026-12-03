@@ -1596,7 +1596,6 @@
       "id": "chem_0620_9.4_trap_mg_cold_water_vs_steam",
       "subject": "0620",
       "subtopic": "9.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1611,13 +1610,12 @@
       "type": "flashcard",
       "prompt": "Contrast the solid product and vigour when magnesium reacts with COLD water versus STEAM.",
       "answer": "Cold water: very slow reaction (few bubbles) → Mg(OH)₂ + H₂.<br>Steam: vigorous with bright white flame → white solid MgO (oxide, NOT hydroxide!) + H₂.",
-      "why": "Examiner reports note students repeatedly write Mg(OH)₂ instead of MgO for the magnesium + steam reaction."
+      "why": "Repeatedly write Mg(OH)₂ instead of MgO for the magnesium + steam reaction."
     },
     {
       "id": "chem_0620_9.4_trap_mg_cold_water_vs_steam",
       "subject": "0620",
       "subtopic": "9.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1644,7 +1642,6 @@
       "id": "chem_0620_9.5_trap_rusting_three_tubes",
       "subject": "0620",
       "subtopic": "9.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1659,13 +1656,12 @@
       "type": "flashcard",
       "prompt": "In the 3-tube rusting experiment, what are the roles of (a) boiled water + oil layer, and (b) anhydrous CaCl₂?",
       "answer": "(a) Boiling removes dissolved O₂; oil stops air re-dissolving (no rust → O₂ needed).<br>(b) Anhydrous CaCl₂ absorbs water vapour (no rust → H₂O needed).<br>(Salt speeds up rusting!)",
-      "why": "Paper 2, 4, and 6 all test why water is boiled AND covered with oil, and what anhydrous CaCl₂ does."
+      "why": "The exam, 4, and 6 all test why water is boiled AND covered with oil, and what anhydrous CaCl₂ does."
     },
     {
       "id": "chem_0620_9.5_trap_rusting_three_tubes",
       "subject": "0620",
       "subtopic": "9.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1692,7 +1688,6 @@
       "id": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial",
       "subject": "0620",
       "subtopic": "9.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1707,13 +1702,12 @@
       "type": "flashcard",
       "prompt": "What happens if an iron sheet coated with a LESS reactive metal (e.g. copper or tin) is scratched in moist air, compared with zinc?",
       "answer": "Iron rusts FASTER when scratched, because iron is more reactive than Cu/Sn and loses electrons preferentially.<br>Only a MORE reactive metal (Zn/Mg) protects sacrificially.",
-      "why": "Classic Paper 2/4 trap contrasting tin/copper plating (barrier ONLY) with zinc galvanising (barrier + sacrificial)."
+      "why": "Classic the exam/4 pitfall contrasting tin/copper plating (barrier ONLY) with zinc galvanising (barrier + sacrificial)."
     },
     {
       "id": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial",
       "subject": "0620",
       "subtopic": "9.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1740,7 +1734,6 @@
       "id": "chem_0620_9.6_trap_blast_furnace_slag_layer",
       "subject": "0620",
       "subtopic": "9.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1755,13 +1748,12 @@
       "type": "flashcard",
       "prompt": "At the bottom of the blast furnace, why does molten slag form a layer ABOVE molten iron, and what useful benefit does this give?",
       "answer": "Molten slag (CaSiO₃) is LESS dense than molten iron so it floats on top, allowing separate tapping and preventing hot iron from re-oxidising in air.",
-      "why": "Frequent Paper 4 diagram question asking students to label the upper (slag) and lower (iron) molten layers."
+      "why": "Frequent the exam diagram question asking students to label the upper (slag) and lower (iron) molten layers."
     },
     {
       "id": "chem_0620_9.6_trap_blast_furnace_slag_layer",
       "subject": "0620",
       "subtopic": "9.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1788,7 +1780,6 @@
       "id": "chem_0620_9.6_trap_aluminium_not_aqueous",
       "subject": "0620",
       "subtopic": "9.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1803,13 +1794,12 @@
       "type": "flashcard",
       "prompt": "Give two reasons why aluminium cannot be extracted by electrolysing an aqueous solution of aluminium oxide or an aluminium salt.",
       "answer": "1. Al₂O₃ is insoluble in water.<br>2. In aqueous solution, H⁺ ions are discharged instead of Al³⁺ (Al is more reactive than H), producing H₂ gas instead of Al.",
-      "why": "Links Topic 4.1 aqueous electrolysis with Topic 9.6 extraction — a favourite Extended Paper 4 question."
+      "why": "Links Topic 4.1 aqueous electrolysis with Topic 9.6 extraction — a favourite Extended mark schemes."
     },
     {
       "id": "chem_0620_9.6_trap_aluminium_not_aqueous",
       "subject": "0620",
       "subtopic": "9.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

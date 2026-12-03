@@ -414,22 +414,29 @@
       const presetKey = state.addedSubs[chapterKey(card)];
       const p = presetKey ? PRESETS[presetKey] : null;
       const init = card.init || {};
+      const isArab = card.tag === 'arab';
       state.cards[card.id] = {
         su: 0, fa: 0, r: 6,
         lr: p ? p.lr : (init.lr ?? 2),
-        s:  p ? p.s  : (init.s  ?? 0.25),
-        d:  p ? p.d  : (init.d  ?? 0.45),
-        m:  p ? p.m  : (init.m  ?? 0.25),
+        s:  p ? p.s  : (init.s  ?? (isArab ? 0.18 : 0.25)),
+        d:  p ? p.d  : (init.d  ?? (isArab ? 0.55 : 0.45)),
+        m:  p ? p.m  : (init.m  ?? (isArab ? 0.20 : 0.25)),
         u:  p ? p.u  : (init.u  ?? 0.70),
+        ema: p ? p.m : (init.m  ?? 0.45), // Exponential Moving Average momentum (0..1)
+        st: 0,                            // Consecutive-correct streak (misclick shield!)
         dn: false,
         dd: state.activeDay,
         t: 0
       };
+    } else {
+      const cs = state.cards[card.id];
+      if (typeof cs.ema !== 'number') cs.ema = clamp(cs.m || 0.45, 0.15, 0.85);
+      if (typeof cs.st !== 'number') cs.st = (cs.fa === 0 && cs.su >= 2) ? Math.floor(cs.su) : 0;
     }
     return state.cards[card.id];
   }
 
-  // Build today's manageable queue: ALL due FSRS reviews + balanced daily new concepts (prioritizing traps & weak topics!)
+  // Build today's queue: weak 1–3d reviews first, then core subjects prioritized with strict daily language caps!
   function ensureTodayQueue(forceTopUp) {
     if (state.todayQueueIds.length && !forceTopUp) return;
 
@@ -440,7 +447,7 @@
       return (c.day ?? 0) <= state.activeDay;
     });
 
-    // 1) Due previously-seen cards (reviews always come first!)
+    // 1) Due previously-seen cards (weak / 1–3 day recovery reviews ALWAYS come first!)
     const dueReviews = [];
     const unseenBySubj = new Map();
 
@@ -457,41 +464,74 @@
       }
     }
 
-    // Add due reviews (up to 45 so revision never snowballs into overwhelm)
-    dueReviews.sort((a, b) => scoreCard(ensureCardState(b), 1).score - scoreCard(ensureCardState(a), 1).score);
+    // Prioritize weak recently-missed cards (low EMA / higher failures) at top of due reviews
+    dueReviews.sort((a, b) => {
+      const sa = ensureCardState(a), sb = ensureCardState(b);
+      const wa = scoreCard(sa, 1, a).score + (1 - (sa.ema ?? 0.5)) * 1.4 + (sa.fa > 0 ? 0.6 : 0);
+      const wb = scoreCard(sb, 1, b).score + (1 - (sb.ema ?? 0.5)) * 1.4 + (sb.fa > 0 ? 0.6 : 0);
+      return wb - wa;
+    });
     for (const c of dueReviews.slice(0, 45)) {
       if (!existingSet.has(c.id)) { state.todayQueueIds.push(c.id); existingSet.add(c.id); }
     }
 
-    // 2) Interleave fresh unseen concepts across today's active subjects up to dailyPace + extraNewToday
+    // 2) Interleave fresh unseen concepts: core subjects dominate; strict daily caps on Arabic (2/day) & English (1 every 3 days)
     const budget = (state.dailyPace || 30) + (state.extraNewToday || 0);
-    const alreadyNew = state.todayQueueIds.filter(id => {
+    const isUnseenId = (id) => {
       const cs = state.cards[id];
       return !cs || (cs.su === 0 && cs.fa === 0 && !cs.t);
-    }).length;
-    let remainingBudget = Math.max(0, budget - alreadyNew);
+    };
+    const alreadyNewIds = state.todayQueueIds.filter(isUnseenId);
+    let remainingBudget = Math.max(0, budget - alreadyNewIds.length);
 
-    // Within each subject, prioritize: today's exact rollout day first -> TRAP cards -> earlier chapters
+    let newArabToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'arab').length;
+    let newEngToday  = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'eng').length;
+    const MAX_NEW_ARAB = 2; // Prevents look-alike Arabic root interference!
+    const MAX_NEW_ENG  = (state.activeDay % 3 === 0) ? 1 : 0; // Occasional high-utility English drop (1 every 3 days)
+
+    // Order each subject's unseen list: today's rollout day first, then chronological chapter order
     for (const [subj, list] of unseenBySubj.entries()) {
       list.sort((a, b) => {
         const aToday = (a.day === state.activeDay) ? 0 : 1;
         const bToday = (b.day === state.activeDay) ? 0 : 1;
         if (aToday !== bToday) return aToday - bToday;
-        const aTrap = a.trap ? 0 : 1;
-        const bTrap = b.trap ? 0 : 1;
-        if (aTrap !== bTrap) return aTrap - bTrap;
         return (a.day ?? 0) - (b.day ?? 0);
       });
     }
 
-    // Round-robin pick across subjects so every active subject gets fair daily coverage!
-    const subjQueues = Array.from(unseenBySubj.values());
+    // Core subjects first, then languages subject to strict daily caps
+    const coreQueues = [];
+    const langQueues = [];
+    for (const [subj, list] of unseenBySubj.entries()) {
+      const tag = list[0] ? list[0].tag : '';
+      if (tag === 'arab' || tag === 'eng') langQueues.push({ tag, list });
+      else coreQueues.push({ tag, list });
+    }
+
     let added = 0;
-    while (remainingBudget > 0 && subjQueues.some(q => q.length > 0)) {
-      for (const q of subjQueues) {
+    // Add capped language cards first (at most 2 Arabic + 0–1 English) so they don't get starved or exceed cap
+    for (const q of langQueues) {
+      while (remainingBudget > 0 && q.list.length > 0) {
+        if (q.tag === 'arab' && newArabToday >= MAX_NEW_ARAB) break;
+        if (q.tag === 'eng'  && newEngToday  >= MAX_NEW_ENG)  break;
+        const pick = q.list.shift();
+        if (!existingSet.has(pick.id)) {
+          state.todayQueueIds.push(pick.id);
+          existingSet.add(pick.id);
+          remainingBudget--;
+          added++;
+          if (q.tag === 'arab') newArabToday++;
+          if (q.tag === 'eng')  newEngToday++;
+        }
+      }
+    }
+
+    // Fill the entire remaining daily budget (>90%) with round-robin Core Subjects (Sciences, Math, CS, History)!
+    while (remainingBudget > 0 && coreQueues.some(q => q.list.length > 0)) {
+      for (const q of coreQueues) {
         if (remainingBudget <= 0) break;
-        if (q.length > 0) {
-          const pick = q.shift();
+        if (q.list.length > 0) {
+          const pick = q.list.shift();
           if (!existingSet.has(pick.id)) {
             state.todayQueueIds.push(pick.id);
             existingSet.add(pick.id);
@@ -512,10 +552,10 @@
     return state.todayQueueIds.map(id => cardById.get(id)).filter(c => c && !isPaused(c));
   }
 
-  // === MALEK'S HANDMADE SCORE_AND_CHANCE ENGINE (from Mastery trainer/basic.js) ===
+  // === MALEK'S SCORE_AND_CHANCE ENGINE + EMA SMOOTHING + ARABIC CURVE + WEAK 1–3d WEIGHTING ===
   function clamp(x, a, b) { return Math.min(b, Math.max(a, x)); }
 
-  function Score_and_Chance(subjectCode, mastery, difficulty, stability, urgency, examUrgency, examTime, success, failures, repsSinceLast, lastRating) {
+  function Score_and_Chance(subjectCode, mastery, difficulty, stability, urgency, examUrgency, examTime, success, failures, repsSinceLast, lastRating, ema) {
     // Malek's rating scale inside Score_and_Chance: 4 = Again (hardest), 3 = Hard, 2 = Good, 1 = Easy (easiest)
     const invRating = clamp(5 - (lastRating || 2), 1, 4);
     const TotalRating = Math.pow(invRating / 2, 1.25);
@@ -530,7 +570,11 @@
       ? Math.max(Math.pow(1.25, 24 - HoursRemaining), 5) + Math.pow(1.05, 24 - HoursRemaining)
       : 1;
 
-    const MasteryRating = clamp(Math.pow(1.01 - mastery, 1.25), 0.05, 2);
+    // Blend mastery with EMA momentum so lucky guesses don't mask weak cards and misclicks don't panic-spike strong cards
+    const smoothEma = typeof ema === 'number' ? ema : clamp(mastery, 0.15, 0.85);
+    const effMastery = clamp(0.60 * mastery + 0.40 * smoothEma, 0.05, 0.99);
+
+    const MasteryRating = clamp(Math.pow(1.01 - effMastery, 1.25), 0.05, 2);
     const StabilityRating = clamp(Math.pow(1.1 - stability, 2), 0.05, 2);
     let TotalUrgency = Math.max(0.15, urgency * 3) * Math.max(0.5, (examUrgency || 2) / 3) * MasteryRating + Math.pow(StabilityRating, 4);
 
@@ -544,26 +588,32 @@
       }
     }
 
+    // Core subjects stay full priority; languages stay gentler so core exam prep dominates
+    const subjWeight = subjectCode === 'eng' ? 0.68 : (subjectCode === 'arab' ? 0.82 : 1.0);
+    // Boost weak / low-EMA cards so they resurface quickly across the next 1–3 days
+    const weakBoost = smoothEma < 0.55 ? 1.28 : (smoothEma < 0.70 ? 1.12 : 1.0);
+
     const Struggle = failures;
     const Importance = clamp((urgency * 3) * MasteryRating * StabilityRating * (1 - difficulty) * TotalRating, 0.5, 2);
     const Solid = (Math.pow(StabilityRating, 1.5) + Math.min(success / 3, 3)) / (Math.max(1, failures) * TotalRating);
     const HighestFactor = Math.max(MasteryRating, StabilityRating, TotalUrgency, examUrgency || 2, AddedExamUrgency, urgency * 3, Importance, Solid, repsSinceLast / 5);
-    const Score = clamp(Importance * TotalUrgency + (MasteryRating * Struggle / 3) * Math.pow(HighestFactor, 2), 0, 3);
+    const Score = clamp((Importance * TotalUrgency + (MasteryRating * Struggle / 3) * Math.pow(HighestFactor, 2)) * weakBoost, 0, 3);
     let Chance = Score * ((repsSinceLast + 1) * Math.max(Math.min(failures, 2), 0.2)) / (Solid + Math.min(success, 3)) * Math.pow(1.1, Math.min(20, repsSinceLast));
-    Chance = Math.pow(Math.max(0.0001, Chance), 1 / 3.5) - 0.1;
+    Chance = (Math.pow(Math.max(0.0001, Chance), 1 / 3.5) - 0.1) * subjWeight;
     Chance += AddedExamUrgency / 5;
     return { score: Score, chance: Math.max(0.05, Chance) };
   }
 
   function scoreCard(cs, round, card) {
     const tag = card ? card.tag : '';
-    const { score, chance } = Score_and_Chance(tag, cs.m, cs.d, cs.s, cs.u, 2, null, cs.su, cs.fa, cs.r || 0, cs.lr || 2);
+    const { score, chance } = Score_and_Chance(tag, cs.m, cs.d, cs.s, cs.u, 2, null, cs.su, cs.fa, cs.r || 0, cs.lr || 2, cs.ema);
     const roundTight = Math.max(0.55, 1 - (round - 1) * 0.16);
-    const minSu = 2.0 + (round - 1) * 1.2;
+    const minSu = (tag === 'arab' ? 2.2 : 2.0) + (round - 1) * 1.2;
 
-    // Malek's exact retirement gate from ScoreCardObject (scaled by doneRound for tighter rounds)
+    // Require minimum EMA momentum (>= 0.52) so a single lucky guess can't retire a weak card prematurely
+    const emaOk = (typeof cs.ema !== 'number') || cs.ema >= 0.52 || cs.su >= 4;
     const isDone = cs.dn || (
-      cs.su >= minSu && (
+      emaOk && cs.su >= minSu && (
         chance < (0.30 * roundTight) ||
         (cs.su > 5 && score < 1) ||
         (cs.su * (1 / Math.max(score, 0.1)) > (5 / roundTight)) ||
@@ -574,35 +624,93 @@
     return { score, chance, isDone };
   }
 
-  function computeNextIntervalDays(cs) {
-    // Sweet-spot FSRS spacing intervals: 1d → 3d → 7d → 16d → 35d
-    if (cs.s < 0.35) return 1;
-    if (cs.s < 0.55) return 3;
-    if (cs.s < 0.72) return 7;
-    if (cs.s < 0.86) return 16;
+  function computeNextIntervalDays(cs, card) {
+    const isArab = card && card.tag === 'arab';
+    const ema = typeof cs.ema === 'number' ? cs.ema : 0.55;
+
+    // Prioritize next 1–3 days for any card with recent struggles or low EMA momentum
+    if (cs.fa >= 2 || cs.lr === 1 || ema < 0.45) return 1;
+    if (cs.fa === 1 || cs.lr === 2 || ema < 0.62) return cs.s < 0.48 ? 1 : 2;
+    if (ema < 0.74) return cs.s < 0.55 ? 2 : 3;
+
+    // Arabic steeper learning curve: slower interval growth (1d → 2d → 4d → 8d → 16d)
+    if (isArab) {
+      if (cs.s < 0.35) return 1;
+      if (cs.s < 0.52) return 2;
+      if (cs.s < 0.70) return 4;
+      if (cs.s < 0.85) return 8;
+      return 16;
+    }
+
+    // Core conceptual subjects: 1d → 3d → 7d → 16d → 35d
+    if (cs.s < 0.38) return 1;
+    if (cs.s < 0.56) return 3;
+    if (cs.s < 0.74) return 7;
+    if (cs.s < 0.87) return 16;
     return 35;
+  }
+
+  // Shared memory transition (EMA smoothing + lucky-guess damping + streak misclick shield + Arabic curve)
+  function simulateMemoryStep(src, rating, card) {
+    const cs = Object.assign({}, src);
+    const isArab = card && card.tag === 'arab';
+    const prevEma = typeof cs.ema === 'number' ? cs.ema : clamp(cs.m || 0.45, 0.15, 0.85);
+    const prevStreak = cs.st || 0;
+    const outcome = rating === 4 ? 1.0 : rating === 3 ? 0.85 : rating === 2 ? 0.35 : 0.0;
+    cs.ema = +(0.65 * prevEma + 0.35 * outcome).toFixed(3);
+
+    const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
+    let shielded = false;
+
+    if (rating >= 3) {
+      // Lucky-guess protection: dampen single-rep jump if card is weak/unproven
+      const luckyDamp = (cs.su < 2 || prevEma < 0.55) ? 0.65 : 1.0;
+      const arabPace  = isArab ? 0.78 : 1.0;
+      const gainMult  = luckyDamp * arabPace;
+      const baseSu    = spacingBonus * (rating === 4 ? 1.25 : 1) * (prevEma < 0.50 ? 0.85 : 1);
+
+      cs.su = +(cs.su + baseSu).toFixed(2);
+      cs.fa = Math.floor((cs.fa || 0) / 2);
+      cs.st = prevStreak + 1;
+      cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.20 : 0.13) * gainMult * (1 - cs.s * 0.4)).toFixed(3);
+      cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.18 : 0.11) * gainMult).toFixed(3);
+      cs.d  = +Math.max(0.10, cs.d - (rating === 4 ? 0.07 : 0.04)).toFixed(3);
+    } else {
+      // Misclick / Streak protection: an established card (streak >= 3 or strong EMA) takes a gentle buffered dip on 1 miss
+      const hasShield = prevStreak >= 3 || (cs.s >= 0.62 && prevEma >= 0.72 && cs.fa === 0);
+      cs.fa = (cs.fa || 0) + 1;
+      cs.st = 0;
+
+      if (hasShield) {
+        shielded = true;
+        cs.su = +Math.max(0.5, cs.su * (rating === 1 ? 0.72 : 0.82)).toFixed(2);
+        cs.s  = +Math.max(0.26, cs.s * (rating === 1 ? 0.80 : 0.88)).toFixed(3);
+        cs.m  = +Math.max(0.22, cs.m - (rating === 1 ? 0.07 : 0.04)).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.05 : 0.03)).toFixed(3);
+      } else if (isArab) {
+        // Softer Arabic decay penalty so forgotten look-alike roots don't punish harshly
+        cs.su = +Math.max(0, cs.su * (rating === 1 ? 0.65 : 0.80)).toFixed(2);
+        cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.72 : 0.86)).toFixed(3);
+        cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.10 : 0.05)).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.07 : 0.04)).toFixed(3);
+      } else {
+        cs.su = rating === 1 ? Math.floor(cs.su / 2) : +Math.max(0, cs.su * 0.72).toFixed(2);
+        cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.55 : 0.80)).toFixed(3);
+        cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.15 : 0.07)).toFixed(3);
+        cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.10 : 0.05)).toFixed(3);
+      }
+    }
+    cs.lr = rating;
+    cs.r = 0;
+    return { next: cs, shielded };
   }
 
   function previewRatingHint(card, rating) {
     if (card.isProc) return rating >= 3 ? 'Done' : 'Retry';
-    const cur = ensureCardState(card);
-    const sim = Object.assign({}, cur, { dn: false });
-    const spacingBonus = 1 + Math.min(1.5, (sim.r || 0) / 3);
-    if (rating >= 3) {
-      sim.su = +(sim.su + spacingBonus * (rating === 4 ? 1.25 : 1)).toFixed(2);
-      sim.s  = +Math.min(0.99, sim.s + (rating === 4 ? 0.22 : 0.14) * (1 - sim.s * 0.4)).toFixed(3);
-      sim.m  = +Math.min(0.99, sim.m + (rating === 4 ? 0.20 : 0.12)).toFixed(3);
-      sim.d  = +Math.max(0.10, sim.d - (rating === 4 ? 0.08 : 0.04)).toFixed(3);
-    } else {
-      sim.fa = (sim.fa || 0) + 1;
-      sim.su = +Math.max(0, sim.su * (rating === 1 ? 0.35 : 0.7)).toFixed(2);
-      sim.s  = +Math.max(0.08, sim.s * (rating === 1 ? 0.5 : 0.78)).toFixed(3);
-      sim.m  = +Math.max(0.10, sim.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
-      sim.d  = +Math.min(0.95, sim.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
-    }
-    sim.lr = rating; sim.r = 0;
-    if (scoreCard(sim, state.doneRound, card).isDone) return `Lock +${computeNextIntervalDays(sim)}d`;
-    if (rating === 1) return 'Reset';
+    const cur = Object.assign({}, ensureCardState(card), { dn: false });
+    const { next, shielded } = simulateMemoryStep(cur, rating, card);
+    if (scoreCard(next, state.doneRound, card).isDone) return `Lock +${computeNextIntervalDays(next, card)}d`;
+    if (rating === 1) return shielded ? 'Soft dip' : 'Reset';
     if (rating === 2) return 'Soon';
     return rating === 4 ? 'Fast +' : '+Lock';
   }
@@ -758,36 +866,24 @@
       state.redemptionQueue = state.redemptionQueue.filter(item => item.id !== card.id);
     }
 
-    const spacingBonus = 1 + Math.min(1.5, (cs.r || 0) / 3);
+    const { next, shielded } = simulateMemoryStep(cs, rating, card);
+    Object.assign(cs, next);
     if (rating >= 3) {
-      // Malek's handmade Answered() success/failure math + smooth FSRS DSR update
-      cs.su = +(cs.su + spacingBonus * (rating === 4 ? 1.25 : 1)).toFixed(2);
-      cs.fa = Math.floor((cs.fa || 0) / 2);
-      cs.s  = +Math.min(0.99, cs.s + (rating === 4 ? 0.22 : 0.14) * (1 - cs.s * 0.4)).toFixed(3);
-      cs.m  = +Math.min(0.99, cs.m + (rating === 4 ? 0.20 : 0.12)).toFixed(3);
-      cs.d  = +Math.max(0.10, cs.d - (rating === 4 ? 0.08 : 0.04)).toFixed(3);
       state.okToday++;
       state.combo++;
       state.bestCombo = Math.max(state.bestCombo, state.combo);
     } else {
-      cs.fa = (cs.fa || 0) + 1;
-      cs.su = rating === 1 ? Math.floor(cs.su / 2) : +Math.max(0, cs.su * 0.7).toFixed(2);
-      cs.s  = +Math.max(0.08, cs.s * (rating === 1 ? 0.5 : 0.78)).toFixed(3);
-      cs.m  = +Math.max(0.10, cs.m - (rating === 1 ? 0.18 : 0.08)).toFixed(3);
-      cs.d  = +Math.min(0.95, cs.d + (rating === 1 ? 0.12 : 0.05)).toFixed(3);
       state.combo = 0;
-      // Schedule short-lag redemption 3–5 cards later (Metcalfe Hypercorrection Effect)
       if (rating === 1) {
         const lag = 3 + (state.repsToday % 3);
         state.redemptionQueue.push({ id: card.id, at: state.repsToday + 1 + lag });
       }
     }
-    cs.lr = rating;
-    cs.r = 0;
+
     cs.t = Date.now();
     const wasDone = cs.dn;
     cs.dn = scoreCard(cs, state.doneRound, card).isDone;
-    const nextDays = computeNextIntervalDays(cs);
+    const nextDays = computeNextIntervalDays(cs, card);
     if (cs.dn) cs.dd = state.activeDay + nextDays;
     else cs.dd = state.activeDay;
 
@@ -804,13 +900,13 @@
       showWhisper(`Locked +${nextDays}d ✓`, 'is-lock');
     } else if (wasRedeem && rating >= 3) {
       SoundFX.good(state.combo + 1); haptic(12);
-      showWhisper('Redeemed ✓');
+      showWhisper('Recovered ✓');
     } else if (rating >= 3) {
       SoundFX.good(state.combo); haptic(8);
       showWhisper(`+${xp} XP`);
     } else {
       SoundFX.miss(); haptic([16, 22, 16]);
-      showWhisper(rating === 1 ? 'Redeem in 3–5' : 'Back soon', 'is-miss');
+      showWhisper(shielded ? 'Buffered · Back soon' : 'Back in 3–5', 'is-miss');
     }
 
     safeSave();
@@ -897,7 +993,12 @@
     const compactCards = {};
     for (const [id, cs] of Object.entries(state.cards)) {
       if (cs.su > 0 || cs.fa > 0 || cs.dn || cs.t > 0) {
-        compactCards[id] = [cs.su, cs.fa, cs.r, cs.lr, cs.s, cs.d, cs.m, cs.u, cs.dn ? 1 : 0, cs.dd ?? state.activeDay, cs.t || 0];
+        compactCards[id] = [
+          cs.su, cs.fa, cs.r, cs.lr, cs.s, cs.d, cs.m, cs.u,
+          cs.dn ? 1 : 0, cs.dd ?? state.activeDay, cs.t || 0,
+          typeof cs.ema === 'number' ? cs.ema : clamp(cs.m || 0.45, 0.15, 0.85),
+          cs.st || 0
+        ];
       }
     }
     // Keep last 60 days of activity heatmap so URL stays super compact
@@ -963,7 +1064,9 @@
           su: arr[0], fa: arr[1], r: arr[2], lr: arr[3],
           s: arr[4], d: arr[5], m: arr[6], u: arr[7], dn: !!arr[8],
           dd: arr.length >= 11 ? arr[9] : (p.ad ?? state.activeDay),
-          t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now())
+          t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now()),
+          ema: arr.length >= 12 ? arr[11] : clamp(arr[6] || 0.45, 0.15, 0.85),
+          st:  arr.length >= 13 ? arr[12] : (arr[1] === 0 && arr[0] >= 2 ? Math.floor(arr[0]) : 0)
         };
         const cur = state.cards[id];
         if (!cur || incoming.t >= (cur.t || 0)) state.cards[id] = incoming;
@@ -1075,9 +1178,11 @@
   function renderMedia(mediaKey) {
     const wrap = document.getElementById('cardMediaWrap');
     const cardEl = document.getElementById('cardEl');
+    const pillBtn = document.getElementById('mediaPillBtn');
     wrap.innerHTML = '';
     if (!mediaKey || !MEDIA_META[mediaKey]) {
       wrap.classList.add('hidden');
+      if (pillBtn) pillBtn.classList.add('hidden');
       cardEl.classList.remove('has-media');
       document.body.classList.remove('wide-media');
       return;
@@ -1100,14 +1205,22 @@
       cap.textContent = m.cap + ' · tap to zoom';
       box.appendChild(cap);
     }
-    box.onclick = (e) => {
+    const openZoom = (e) => {
       if (e && e.stopPropagation) e.stopPropagation();
       openLightbox(box.innerHTML);
     };
+    box.onclick = openZoom;
     wrap.appendChild(box);
     wrap.classList.remove('hidden');
     cardEl.classList.add('has-media');
     document.body.classList.add('wide-media');
+
+    // On narrow phones in MCQ mode, show 1-tap View Diagram pill so the question & all 4 options stay 100% readable!
+    if (pillBtn) {
+      pillBtn.textContent = `🖼 ${m.cap || 'View Diagram'}`;
+      pillBtn.onclick = openZoom;
+      pillBtn.classList.toggle('hidden', currentMode !== 'mcq');
+    }
   }
 
   function updateHudProgress(active) {
@@ -1188,6 +1301,7 @@
     const cardFlow = document.getElementById('cardFlow');
     const cardScroll = document.getElementById('cardScroll');
     cardEl.classList.remove('flash-ok', 'flash-bad', 'is-revealed');
+    cardEl.classList.toggle('is-mcq', currentMode === 'mcq');
 
     const promptHtml = currentMode === 'mcq' ? currentCard.mcq.q : currentCard.fc.q;
     const previewAns = currentMode === 'fc' ? (currentCard.fc.a || '') : '';
@@ -1204,8 +1318,6 @@
     const subjEl = document.getElementById('cardSubj');
     subjEl.className = 'subj-tag ' + (currentCard.tag || '');
     subjEl.textContent = `${currentCard.subj} · ${currentCard.sub}`;
-    // Never show TRAP tag before answering (avoids giving an exam-unrealistic hint!)
-    document.getElementById('cardTrap').classList.add('hidden');
 
     const isRedeem = !currentCard.isProc && (state.redemptionQueue || []).some(item => item.id === currentCard.id);
     const redeemEl = document.getElementById('cardRedeem');
@@ -1284,7 +1396,6 @@
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed');
     cardEl.dataset.clickable = 'false';
-    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
 
     const ansEl = document.getElementById('cardAnswer');
     ansEl.classList.remove('hidden', 'ok-verdict', 'bad-verdict');
@@ -1337,7 +1448,6 @@
 
     const cardEl = document.getElementById('cardEl');
     cardEl.classList.add('is-revealed', isCorrect ? 'flash-ok' : 'flash-bad');
-    document.getElementById('cardTrap').classList.toggle('hidden', !currentCard.trap);
 
     // Keep all 4 options IN PLACE (spatial memory + Metcalfe Hypercorrection contrast!)
     const mcqDock = document.getElementById('mcqDock');
@@ -1356,13 +1466,13 @@
       }
     });
 
-    // Show crisp Why/Trap explanation inside card (only if present — zero duplicate wall of text!)
+    // Show crisp Why explanation inside card (zero fluff labels!)
     const ansWrap = document.getElementById('answerWrap');
     const ansEl = document.getElementById('cardAnswer');
     const whyEl = document.getElementById('cardWhy');
     ansEl.classList.add('hidden');
     if (currentCard.mcq.why) {
-      whyEl.innerHTML = `<b>${isCorrect ? 'Why:' : 'Trap:'}</b> ${currentCard.mcq.why}`;
+      whyEl.innerHTML = `<b>Why:</b> ${currentCard.mcq.why}`;
       whyEl.classList.remove('hidden');
       ansWrap.classList.remove('hidden');
     } else {
@@ -1433,9 +1543,8 @@
     if (name === 'progress') renderProgressPanel();
     if (name === 'plan') renderScheduleList();
     if (name === 'data') {
-      const traps = allCards.filter(c => c.trap).length;
       document.getElementById('deckStatsNote').textContent =
-        `Full Bank: ${allCards.length} atomic concepts (${traps} past-paper traps · ${(state.customCards || []).length} imported).`;
+        `Full Bank: ${allCards.length} atomic concepts (${(state.customCards || []).length} imported).`;
     }
   }
 
@@ -1617,7 +1726,7 @@
   // Fitts's Law: tap anywhere on the unrevealed flashcard face to reveal answer!
   document.getElementById('cardEl').onclick = (e) => {
     if (currentMode === 'fc' && !revealed) {
-      if (e && e.target && e.target.closest && e.target.closest('.media-box')) return;
+      if (e && e.target && e.target.closest && (e.target.closest('.media-box') || e.target.closest('.media-pill'))) return;
       revealFlashcard(false);
     }
   };
@@ -1717,21 +1826,16 @@
     safeSave();
     renderStudy();
   };
-  document.getElementById('trapReviewBtn').onclick = () => {
-    const traps = allCards.filter(c => c.trap && !isPaused(c) && (c.day ?? 0) <= state.activeDay);
-    if (!traps.length) { toast('No traps due yet'); return; }
-    traps.sort((a, b) => scoreCard(ensureCardState(b), 1, b).score - scoreCard(ensureCardState(a), 1, a).score);
-    state.drillIds = traps.slice(0, 15).map(c => c.id);
-    state.drillLabel = 'Past-Paper Traps';
-    for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
-    safeSave();
-    renderStudy();
-  };
   document.getElementById('weakReviewBtn').onclick = () => {
     const active = getActiveCards();
-    const ranked = active.slice().sort((a, b) => scoreCard(ensureCardState(b), 1, b).score - scoreCard(ensureCardState(a), 1, a).score);
-    state.drillIds = ranked.slice(0, 10).map(c => c.id);
-    state.drillLabel = 'Weakest 10';
+    const ranked = active.slice().sort((a, b) => {
+      const sa = ensureCardState(a), sb = ensureCardState(b);
+      const wa = scoreCard(sa, 1, a).score + (1 - (sa.ema ?? 0.5)) * 1.5;
+      const wb = scoreCard(sb, 1, b).score + (1 - (sb.ema ?? 0.5)) * 1.5;
+      return wb - wa;
+    });
+    state.drillIds = ranked.slice(0, 15).map(c => c.id);
+    state.drillLabel = 'Weakest 15';
     for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
     safeSave();
     renderStudy();

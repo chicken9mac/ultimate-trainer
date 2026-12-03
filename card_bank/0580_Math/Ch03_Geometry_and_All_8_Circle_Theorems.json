@@ -4,18 +4,42 @@
     "variantId": "math_0580_4.7_ct1_angle_at_centre_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Circle Theorem 1 (Angle at Centre): State the EXACT CIE mark-scheme wording and the reflex-angle (arrowhead) trap.",
-    "answer": "Wording: 'Angle at the centre is twice the angle at the circumference' (subtended by the same arc).\nTRAP: When the circumference angle is OBTUSE (e.g. 110°), it pairs with the REFLEX angle at the centre (220°), so the interior centre angle is 360° − 220° = 140°.",
-    "why": "Examiners reject vague phrases like 'centre is bigger'; the reflex-arrowhead configuration catches students who mistakenly double onto the wrong side."
+    "prompt": "Circle Theorem 1 (Angle at Centre): State the EXACT CIE mark-scheme wording.",
+    "answer": "'Angle at the centre is twice the angle at the circumference' (subtended by the same arc).\nBoth 'centre' and 'circumference' must appear for the reason mark.",
+    "why": "Omitting 'centre' or 'circumference' (e.g. writing 'double angle rule') scores zero for the geometric reason mark."
   },
   {
     "id": "math_0580_4.7_ct1_angle_at_centre",
     "variantId": "math_0580_4.7_ct1_angle_at_centre_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Points A, B, C lie on a circle with centre O, with B on the major arc AC. If angle ABC = 54°, what is acute/obtuse angle AOC and its exact CIE reason?",
+    "options": [
+      "108°; angle at the centre is twice the angle at the circumference",
+      "27°; angle at the centre is twice the angle at the circumference",
+      "108°; angles in the same segment are equal",
+      "126°; opposite angles of a cyclic quadrilateral sum to 180°"
+    ],
+    "answer": 0,
+    "why": "Angle AOC at the centre subtends the same minor arc AC as angle ABC at the circumference, so AOC = 2 × 54° = 108°."
+  },
+  {
+    "id": "math_0580_4.7_ct1_angle_at_centre_p2",
+    "variantId": "math_0580_4.7_ct1_angle_at_centre_p2_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "In Circle Theorem 1 (arrowhead diagram), how does an OBTUSE angle at the circumference relate to the centre angle?",
+    "answer": "An obtuse angle at the circumference (e.g. 110°) pairs with the REFLEX angle at the centre (2 × 110° = 220°).\nThe interior (non-reflex) centre angle is then 360° − 220° = 140°.",
+    "why": "Always match both angles to the SAME side of the arc: a reflex centre angle pairs with the obtuse circumference angle facing away from it."
+  },
+  {
+    "id": "math_0580_4.7_ct1_angle_at_centre_p2",
+    "variantId": "math_0580_4.7_ct1_angle_at_centre_p2_v2",
+    "subject": "0580",
+    "subtopic": "4.7",
     "type": "multiple-choice",
     "prompt": "Points A, B, C lie on a circle with centre O. Reflex angle AOC = 250° and B lies on the minor arc AC. What is obtuse angle ABC?",
     "options": [
@@ -32,7 +56,6 @@
     "variantId": "math_0580_4.7_ct2_angle_in_semicircle_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Circle Theorem 2 (Semicircle): State the EXACT CIE mark-scheme wording and what you must verify first.",
     "answer": "Wording: 'Angle in a semicircle is 90°' (or 'angle subtended by a diameter is 90°').\nVerify that the chord explicitly passes through the centre O — never assume a chord is a diameter by eye.",
@@ -43,7 +66,6 @@
     "variantId": "math_0580_4.7_ct2_angle_in_semicircle_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "AB is a diameter of a circle and C lies on the circumference. If angle CAB = 34°, what is angle ABC and its primary circle reason?",
     "options": [
@@ -60,7 +82,6 @@
     "variantId": "math_0580_4.7_ct3_same_segment_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Circle Theorem 3 (Same Segment): State the EXACT CIE mark-scheme wording and the forbidden slang.",
     "answer": "Wording: 'Angles in the same segment are equal' (or 'angles subtended by the same arc/chord are equal').\nFORBIDDEN: Never write 'bow-tie theorem' or 'butterfly theorem' — CIE awards ZERO marks for slang.",
@@ -71,7 +92,6 @@
     "variantId": "math_0580_4.7_ct3_same_segment_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A, B, C, D lie in order on a circle. Chords AC and BD intersect at X. Angle CAD = 41° and angle CBD = y. Which answer earns FULL marks?",
     "options": [
@@ -88,18 +108,42 @@
     "variantId": "math_0580_4.7_ct4_cyclic_quad_opposite_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Circle Theorem 4 (Cyclic Quadrilateral): State the EXACT CIE mark-scheme wording and the 'fake cyclic quad' trap.",
-    "answer": "Wording: 'Opposite angles of a cyclic quadrilateral sum to 180°' (must include the word 'cyclic'!).\nTRAP: ALL FOUR vertices must lie on the circumference — if one vertex is at the centre O, it is NOT a cyclic quadrilateral!",
-    "why": "The #1 cyclic-quad mistake in examiner reports is applying 180° − θ to quadrilateral OABC where O is the centre."
+    "prompt": "Circle Theorem 4 (Cyclic Quadrilateral): State the EXACT CIE mark-scheme wording for opposite interior angles.",
+    "answer": "'Opposite angles of a cyclic quadrilateral sum to 180°' (or 'are supplementary').\nYou MUST include the word 'cyclic' to earn the reason mark.",
+    "why": "Writing 'opposite angles of a quadrilateral sum to 180°' without the word 'cyclic' loses the reason mark."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_opposite",
     "variantId": "math_0580_4.7_ct4_cyclic_quad_opposite_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "Points A, B, C, D all lie in order on the circumference of a circle. If angle ABC = 107°, what is angle ADC and its exact CIE reason?",
+    "options": [
+      "107°; opposite angles of a cyclic quadrilateral are equal",
+      "73°; opposite angles of a cyclic quadrilateral sum to 180°",
+      "73°; opposite angles of a quadrilateral sum to 180°",
+      "214°; angle at the centre is twice the angle at the circumference"
+    ],
+    "answer": 1,
+    "why": "All four vertices lie on the circumference, so ABCD is a cyclic quadrilateral: angle ADC = 180° − 107° = 73°."
+  },
+  {
+    "id": "math_0580_4.7_ct4_cyclic_quad_opposite_p2",
+    "variantId": "math_0580_4.7_ct4_cyclic_quad_opposite_p2_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "What condition MUST all four vertices satisfy before you can apply the cyclic quadrilateral opposite-angles theorem?",
+    "answer": "ALL FOUR vertices must lie on the circumference of the circle.\nIf one vertex is at the centre O (like OABC), it is NOT a cyclic quadrilateral — use Angle at Centre instead!",
+    "why": "Treating an arrowhead shape OABC (with vertex O at the centre) as a cyclic quadrilateral is one of the most frequent the exam circle-theorem errors."
+  },
+  {
+    "id": "math_0580_4.7_ct4_cyclic_quad_opposite_p2",
+    "variantId": "math_0580_4.7_ct4_cyclic_quad_opposite_p2_v2",
+    "subject": "0580",
+    "subtopic": "4.7",
     "type": "multiple-choice",
     "prompt": "Points A, B, C lie on a circle with centre O, and angle AOC = 130° (acute/obtuse interior). Why can you NOT say angle ABC = 180° − 130° = 50°?",
     "options": [
@@ -116,18 +160,16 @@
     "variantId": "math_0580_4.7_ct4_cyclic_quad_exterior_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What is the Exterior Angle property of a cyclic quadrilateral, and how does it contrast with opposite interior angles?",
     "answer": "Exterior angle of a cyclic quadrilateral EQUALS the interior opposite angle.\n(Interior opposite angles sum to 180°; straight line sums to 180° → exterior = interior opposite.)",
-    "why": "Students often confuse the two and subtract the exterior angle from 180° instead of setting it equal."
+    "why": "Avoid confusing the two and subtract the exterior angle from 180° instead of setting it equal."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_exterior",
     "variantId": "math_0580_4.7_ct4_cyclic_quad_exterior_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "ABCD is a cyclic quadrilateral. Side BC is extended to E so that exterior angle DCE = 78°. What is angle BAD?",
     "options": [
@@ -144,7 +186,6 @@
     "variantId": "math_0580_4.7_ct5_tangent_radius_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Circle Theorem 5 (Tangent & Radius): State the EXACT CIE mark-scheme wording.",
     "answer": "Wording: 'Tangent is perpendicular to the radius (at the point of contact)' or 'Angle between tangent and radius is 90°'.\nYou MUST mention BOTH 'tangent' and 'radius' (or 'diameter').",
@@ -155,7 +196,6 @@
     "variantId": "math_0580_4.7_ct5_tangent_radius_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "TA is a tangent at A to a circle of centre O and radius 6 cm. If OT = 10 cm, what is the length of tangent TA?",
     "options": [
@@ -172,18 +212,16 @@
     "variantId": "math_0580_4.7_ct6_equal_tangents_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "Circle Theorem 6 (Two Tangents): State the EXACT CIE mark-scheme wording and the two hidden shapes it creates.",
-    "answer": "Wording: 'Tangents from an external point are equal (in length)'.\nCreates: (1) an ISOSCELES triangle TAB with chord AB, and (2) a symmetric KITE OATB where ∠AOB + ∠ATB = 180°.",
-    "why": "Since ∠OAT = ∠OBT = 90°, the remaining two angles in kite OATB automatically sum to 180°."
+    "prompt": "Circle Theorem 6 (Two Tangents): State the EXACT CIE mark-scheme wording and the triangle it creates with chord AB.",
+    "answer": "Wording: 'Tangents from an external point are equal (in length)'.\nBecause TA = TB, triangle TAB is ISOSCELES, so base angles ∠TAB = ∠TBA = (180° − ∠ATB) ÷ 2.",
+    "why": "Spotting TA = TB immediately unlocks the equal base angles of triangle TAB without needing any extra angle information."
   },
   {
     "id": "math_0580_4.7_ct6_equal_tangents",
     "variantId": "math_0580_4.7_ct6_equal_tangents_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Tangents TA and TB meet a circle (centre O) at A and B. If angle ATB = 52°, what is angle TAB?",
     "options": [
@@ -196,11 +234,36 @@
     "why": "TA = TB (tangents from an external point are equal), so triangle TAB is isosceles: TAB = (180° − 52°) ÷ 2 = 64°."
   },
   {
+    "id": "math_0580_4.7_ct6_equal_tangents_p2",
+    "variantId": "math_0580_4.7_ct6_equal_tangents_p2_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "When two tangents TA and TB meet a circle (centre O) at A and B, how are angle AOB and angle ATB related in kite OATB?",
+    "answer": "∠AOB + ∠ATB = 180°.\nBecause tangent ⊥ radius gives ∠OAT = 90° and ∠OBT = 90°, the remaining two angles of quadrilateral OATB must sum to 360° − 180° = 180°.",
+    "why": "Combining Tangent ⊥ Radius (two 90° angles) with quadrilateral angle sum (360°) gives ∠AOB + ∠ATB = 180° in one step."
+  },
+  {
+    "id": "math_0580_4.7_ct6_equal_tangents_p2",
+    "variantId": "math_0580_4.7_ct6_equal_tangents_p2_v2",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "multiple-choice",
+    "prompt": "Tangents TA and TB touch a circle (centre O) at A and B. If angle ATB = 46°, what is angle AOB?",
+    "options": [
+      "46°",
+      "92°",
+      "134°",
+      "67°"
+    ],
+    "answer": 2,
+    "why": "In kite OATB, ∠OAT = ∠OBT = 90°, so ∠AOB = 180° − 46° = 134°."
+  },
+  {
     "id": "math_0580_4.7_ct7_alternate_segment",
     "variantId": "math_0580_4.7_ct7_alternate_segment_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Circle Theorem 7 (Alternate Segment): State the EXACT CIE mark-scheme wording and how to avoid picking the wrong angle.",
     "answer": "Wording: 'Alternate segment theorem' (angle between a tangent and a chord equals the angle subtended by that chord in the alternate segment).\nVisual lock: the matching angle is the vertex OPPOSITE the chord forming the tangent-chord angle (never adjacent to the tangent point!).",
@@ -211,7 +274,6 @@
     "variantId": "math_0580_4.7_ct7_alternate_segment_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Line PTQ is a tangent to circle ABC at T (point A is at T, with triangle TBC inscribed). If angle QTC (between tangent TQ and chord TC) is 63°, which angle equals 63° by the Alternate Segment Theorem?",
     "options": [
@@ -228,7 +290,6 @@
     "variantId": "math_0580_4.7_ct8_perpendicular_bisects_chord_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Circle Theorem 8 (Chord Bisector): State the EXACT CIE mark-scheme wording and its Pythagoras application.",
     "answer": "Wording: 'Perpendicular from the centre to a chord bisects the chord' (and converse: line from centre to midpoint of chord is ⊥ to chord).\nForms right triangle with hypotenuse = radius r, legs = distance d and HALF-chord (c/2): r² = d² + (c/2)².",
@@ -239,7 +300,6 @@
     "variantId": "math_0580_4.7_ct8_perpendicular_bisects_chord_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A circle has radius 13 cm. A chord is at a perpendicular distance of 5 cm from the centre. What is the TOTAL length of the chord?",
     "options": [
@@ -256,9 +316,8 @@
     "variantId": "math_0580_4.7_hidden_isosceles_radii_v1",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "According to CIE examiner reports, what is the #1 hidden geometric feature students miss in multi-step circle theorem diagrams?",
+    "prompt": "Why do any two radii drawn to the ends of a chord always form an isosceles triangle?",
     "answer": "Two radii drawn from centre O to the circumference ALWAYS form an ISOSCELES triangle (OA = OB → equal base angles).\nAlways mark all radii with equal-length ticks immediately on the diagram!",
     "why": "Radii are rarely ticked on exam diagrams, yet equal base angles in triangle OAB frequently unlock the entire question."
   },
@@ -267,7 +326,6 @@
     "variantId": "math_0580_4.7_hidden_isosceles_radii_v2",
     "subject": "0580",
     "subtopic": "4.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A, B, C lie on a circle with centre O. Angle ACB = 52° (on major arc AB). Find angle OAB.",
     "options": [
@@ -284,7 +342,6 @@
     "variantId": "math_0580_4.6_parallel_lines_exact_wording_v1",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What are the 3 EXACT CIE geometric reasons for angles on parallel lines (replacing forbidden Z, F, C slang)?",
     "answer": "• Alternate angles are equal (NOT 'Z-angles').\n• Corresponding angles are equal (NOT 'F-angles').\n• Co-interior / Allied angles sum to 180° (NOT 'C-angles').",
@@ -295,7 +352,6 @@
     "variantId": "math_0580_4.6_parallel_lines_exact_wording_v2",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A transversal crosses two parallel lines, forming two interior angles on the SAME side of the transversal measuring 112° and x. Find x and the acceptable CIE reason.",
     "options": [
@@ -312,18 +368,42 @@
     "variantId": "math_0580_4.6_polygon_interior_sum_v1",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "What is the sum of interior angles of an n-sided polygon, and each interior angle of a regular n-gon?",
-    "answer": "Sum of interior angles = (n − 2) × 180°.\nEach interior angle of a regular n-gon = [(n − 2) × 180°] ÷ n (or 180° − 360°/n).",
-    "why": "An n-gon splits from one vertex into (n − 2) triangles, each contributing 180°."
+    "prompt": "What is the formula for the SUM of the interior angles of any n-sided polygon?",
+    "answer": "Sum of interior angles = (n − 2) × 180°.\n(An n-sided polygon can always be divided from one vertex into n − 2 triangles.)",
+    "why": "This formula applies to ALL polygons (regular or irregular) and is used to find a missing angle when the other interior angles are given."
   },
   {
     "id": "math_0580_4.6_polygon_interior_sum",
     "variantId": "math_0580_4.6_polygon_interior_sum_v2",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": false,
+    "type": "multiple-choice",
+    "prompt": "What is the sum of the interior angles of an 8-sided polygon (octagon)?",
+    "options": [
+      "1440°",
+      "1080°",
+      "720°",
+      "900°"
+    ],
+    "answer": 1,
+    "why": "Substitute n = 8 into (n − 2) × 180°: (8 − 2) × 180° = 6 × 180° = 1080°."
+  },
+  {
+    "id": "math_0580_4.6_polygon_interior_sum_p2",
+    "variantId": "math_0580_4.6_polygon_interior_sum_p2_v1",
+    "subject": "0580",
+    "subtopic": "4.6",
+    "type": "flashcard",
+    "prompt": "How do you calculate the size of ONE interior angle of a REGULAR n-sided polygon?",
+    "answer": "Each interior angle = [(n − 2) × 180°] ÷ n — or faster, find the exterior angle 360°/n and subtract from 180°: 180° − 360°/n.",
+    "why": "Using 180° − 360°/n is faster and less error-prone on non-calculator the exam."
+  },
+  {
+    "id": "math_0580_4.6_polygon_interior_sum_p2",
+    "variantId": "math_0580_4.6_polygon_interior_sum_p2_v2",
+    "subject": "0580",
+    "subtopic": "4.6",
     "type": "multiple-choice",
     "prompt": "What is the size of one interior angle of a regular 12-sided polygon?",
     "options": [
@@ -340,7 +420,6 @@
     "variantId": "math_0580_4.6_polygon_exterior_shortcut_v1",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What is the fastest method to find the number of sides n of a regular polygon given its interior angle (e.g. 162°)?",
     "answer": "1. Find exterior angle = 180° − interior = 180° − 162° = 18°.\n2. Divide 360° by exterior angle: n = 360° ÷ 18° = 20 sides.",
@@ -351,7 +430,6 @@
     "variantId": "math_0580_4.6_polygon_exterior_shortcut_v2",
     "subject": "0580",
     "subtopic": "4.6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "The interior angle of a regular polygon is 4 times its exterior angle. How many sides does the polygon have?",
     "options": [
@@ -368,18 +446,16 @@
     "variantId": "math_0580_4.4_similar_lengths_areas_volumes_v1",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "flashcard",
     "prompt": "For mathematically similar 3D solids, how do length, area, and volume (or mass) scale factors relate?",
     "answer": "Length ratio = k  |  Area ratio = k²  |  Volume (or mass of same material) ratio = k³.\nTRAP: To go from Area → Volume, take √ first to get k, THEN cube k (never cube the area ratio!).",
-    "why": "Examiner reports show candidates routinely multiply volumes by k or k² instead of k³, or jump directly from area to volume."
+    "why": "Routinely multiply volumes by k or k² instead of k³, or jump directly from area to volume."
   },
   {
     "id": "math_0580_4.4_similar_lengths_areas_volumes",
     "variantId": "math_0580_4.4_similar_lengths_areas_volumes_v2",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Two mathematically similar bottles have surface areas 20 cm² and 80 cm². If the smaller bottle holds 150 ml, what is the volume of the larger bottle?",
     "options": [
@@ -396,9 +472,8 @@
     "variantId": "math_0580_4.4_similar_triangles_traps_v1",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "In triangle ABC, DE is parallel to BC (with D on AB and E on AC). What is the classic ratio trap when finding BC?",
+    "prompt": "In triangle ABC, DE is parallel to BC (with D on AB and E on AC). What is the correct side-length ratio equation to find BC, and why must you avoid using DB alone?",
     "answer": "Use the FULL side of the big triangle: AD / AB = DE / BC (where AB = AD + DB).\nNEVER write AD / DB = DE / BC — DB is only a part, not a side of triangle ABC!",
     "why": "Comparing the top segment to the bottom segment instead of the whole side is the #1 nested-similar-triangle mistake."
   },
@@ -407,7 +482,6 @@
     "variantId": "math_0580_4.4_similar_triangles_traps_v2",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In triangle ABC, DE is parallel to BC with D on AB and E on AC. Given AD = 4 cm, DB = 6 cm, and DE = 5 cm, find BC.",
     "options": [
@@ -424,18 +498,16 @@
     "variantId": "math_0580_4.4_congruence_criteria_v1",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "flashcard",
     "prompt": "List the 4 valid triangle congruence conditions and the 2 conditions that DO NOT prove congruence.",
     "answer": "Valid: SSS, SAS (angle MUST be included between the two sides), ASA / AAS, RHS (Right angle, Hypotenuse, Side).\nInvalid: AAA (proves similarity only) and SSA / ASS (ambiguous — two different triangles can fit!).",
-    "why": "Examiners penalise quoting SAS when the equal angle is NOT between the two equal sides."
+    "why": "Mark schemes penalise quoting SAS when the equal angle is NOT between the two equal sides."
   },
   {
     "id": "math_0580_4.4_congruence_criteria",
     "variantId": "math_0580_4.4_congruence_criteria_v2",
     "subject": "0580",
     "subtopic": "4.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which pair of conditions is NOT sufficient to prove two triangles are congruent?",
     "options": [
@@ -452,18 +524,16 @@
     "variantId": "math_0580_4.3_bearings_rules_v1",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What are the 3 strict rules for a Cambridge IGCSE three-figure bearing of B FROM A?",
     "answer": "1. Stand at A (the word AFTER 'from') and draw the North line at A.\n2. Measure CLOCKWISE from North to the line AB.\n3. Always write 3 digits (e.g. 042°, NEVER 42°).",
-    "why": "Measuring from B instead of A, going anticlockwise, or omitting the leading zero are recurring Paper 2/4 errors."
+    "why": "Measuring from B instead of A, going anticlockwise, or omitting the leading zero are recurring the exam/4 errors."
   },
   {
     "id": "math_0580_4.3_bearings_rules",
     "variantId": "math_0580_4.3_bearings_rules_v2",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Point B is 28° west of North when viewed from point A. What is the three-figure bearing of B from A?",
     "options": [
@@ -480,7 +550,6 @@
     "variantId": "math_0580_4.3_back_bearing_rule_v1",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Given the bearing of B from A is θ, how do you immediately calculate the back-bearing (bearing of A from B)?",
     "answer": "• If θ < 180°: back-bearing = θ + 180°.\n• If θ ≥ 180°: back-bearing = θ − 180°.",
@@ -491,7 +560,6 @@
     "variantId": "math_0580_4.3_back_bearing_rule_v2",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "The bearing of town Q from town P is 235°. What is the bearing of P from Q?",
     "options": [
@@ -508,20 +576,18 @@
     "variantId": "math_0580_4.3_map_scale_area_trap_v1",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "A map has scale 1 : 50 000. How many actual km² does 1 cm² on the map represent?",
+    "prompt": "A map has scale 1: 50 000. How many actual km² does 1 cm² on the map represent?",
     "answer": "First convert LINEAR scale to km: 1 cm = 50 000 cm = 500 m = 0.5 km.\nThen SQUARE BOTH SIDES for area: 1 cm² = (0.5 km)² = 0.25 km².",
-    "why": "Convert linear units to km BEFORE squaring — dividing cm² by 100 000 instead of 100 000² (10¹⁰) is a massive Paper 2 trap!"
+    "why": "Convert linear units to km BEFORE squaring — dividing cm² by 100 000 instead of 100 000² (10¹⁰) is a massive mark schemes!"
   },
   {
     "id": "math_0580_4.3_map_scale_area_trap",
     "variantId": "math_0580_4.3_map_scale_area_trap_v2",
     "subject": "0580",
     "subtopic": "4.3",
-    "trap": true,
     "type": "multiple-choice",
-    "prompt": "A map has scale 1 : 20 000. A lake has an actual area of 6 km². What is its area on the map in cm²?",
+    "prompt": "A map has scale 1: 20 000. A lake has an actual area of 6 km². What is its area on the map in cm²?",
     "options": [
       "30 cm²",
       "150 cm²",

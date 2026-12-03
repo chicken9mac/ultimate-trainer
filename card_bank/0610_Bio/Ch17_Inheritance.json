@@ -1407,7 +1407,6 @@
       "id": "bio_0610_17.4_pedigree_deduction_rule",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1422,13 +1421,12 @@
       "type": "flashcard",
       "prompt": "State the golden pedigree-diagram rule to prove whether an inherited condition is recessive or dominant (Syllabus 17.4 Core).",
       "answer": "Two UNAFFECTED parents having an AFFECTED child proves the condition is RECESSIVE (both parents are heterozygous carriers, Aa × Aa → aa). Two AFFECTED parents having an UNAFFECTED child proves it is DOMINANT (Aa × Aa → aa).",
-      "why": "Interpreting pedigree diagrams is an explicit Syllabus 17.4 Core bullet tested nearly every year in Paper 2 and Paper 4."
+      "why": "Interpreting pedigree diagrams is an explicit Syllabus 17.4 Core bullet tested nearly every year and the exam."
     },
     {
       "id": "bio_0610_17.4_pedigree_deduction_rule",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1455,7 +1453,6 @@
       "id": "bio_0610_17.4_trap_sex_linked_notation_father_son",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1470,13 +1467,12 @@
       "type": "flashcard",
       "prompt": "How must X-linked genotypes be written in genetic diagrams, and can a colour-blind father pass colour blindness to his son?",
       "answer": "Write alleles as superscripts on X ONLY, with NO allele on Y (e.g. XᴮXᵇ, XᵇY — never 'bb' or 'XᵇYᵇ'). A colour-blind father (XᵇY) CANNOT pass an X-linked condition to his son (he passes Y to sons and Xᵇ to all daughters).",
-      "why": "Paper 4 sex-linked Punnett squares penalise omitting X/Y symbols or putting alleles on the Y chromosome."
+      "why": "The exam sex-linked Punnett squares penalise omitting X/Y symbols or putting alleles on the Y chromosome."
     },
     {
       "id": "bio_0610_17.4_trap_sex_linked_notation_father_son",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1503,7 +1499,6 @@
       "id": "bio_0610_17.4_trap_genetic_probability_actual_ratios",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1518,13 +1513,12 @@
       "type": "flashcard",
       "prompt": "If parents already have three daughters, what is the probability their fourth child is a boy, and why do actual offspring counts rarely match exact 3:1 or 1:1 ratios?",
       "answer": "Probability is STILL 50% (0.5 / 1 in 2) because each fertilisation is an independent event. Actual counts differ from expected ratios because fertilisation is RANDOM and sample sizes are small.",
-      "why": "Paper 2 and Paper 4 repeatedly ask both the independent-birth probability trick and why observed ratios deviate from predicted ones."
+      "why": "The exam and the exam repeatedly ask both the independent-birth probability trick and why observed ratios deviate from predicted ones."
     },
     {
       "id": "bio_0610_17.4_trap_genetic_probability_actual_ratios",
       "subject": "0610",
       "subtopic": "17.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

@@ -543,7 +543,6 @@
       "id": "bio_0610_15.1_trap_antibiotic_selection_not_mutation_immune",
       "subject": "0610",
       "subtopic": "15.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -558,13 +557,12 @@
       "type": "flashcard",
       "prompt": "Why do writing 'antibiotics cause bacteria to mutate' or 'bacteria become immune to antibiotics' lose marks?",
       "answer": "Antibiotics do NOT cause mutations — resistance alleles arise by RANDOM mutation independently; the antibiotic only acts as a selection pressure killing non-resistant bacteria. Always say bacteria are RESISTANT (never 'immune').",
-      "why": "Both 'antibiotic causes mutation' and 'bacteria become immune' are classic Paper 2/4 zero-mark misconceptions."
+      "why": "Both 'antibiotic causes mutation' and 'bacteria become immune' are classic the exam/4 zero-mark misconceptions."
     },
     {
       "id": "bio_0610_15.1_trap_antibiotic_selection_not_mutation_immune",
       "subject": "0610",
       "subtopic": "15.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -591,7 +589,6 @@
       "id": "bio_0610_15.1_trap_paper6_agar_zone_of_inhibition",
       "subject": "0610",
       "subtopic": "15.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -606,13 +603,12 @@
       "type": "flashcard",
       "prompt": "How do you interpret clear zones (zones of inhibition) around antibiotic paper discs on an agar plate of bacteria?",
       "answer": "Larger clear zone diameter/area = MORE effective antibiotic (kills/inhibits more bacteria). NO clear zone = bacteria are RESISTANT to that antibiotic. A disc soaked in sterile distilled water serves as the control.",
-      "why": "Agar-plate antibiotic disc comparisons are a staple Paper 6 and Paper 4 data-analysis question."
+      "why": "Agar-plate antibiotic disc comparisons are a staple the exam and the exam data-analysis question."
     },
     {
       "id": "bio_0610_15.1_trap_paper6_agar_zone_of_inhibition",
       "subject": "0610",
       "subtopic": "15.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

@@ -1404,7 +1404,6 @@
       "id": "cs_0478_1.1_trap_shift_precision_overflow",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1419,13 +1418,12 @@
       "type": "flashcard",
       "prompt": "What error occurs if a 1-bit is shifted out of the MSB (left shift) vs the LSB (right shift) in an 8-bit register?",
       "answer": "Left shift losing a 1 from the MSB causes overflow (wrong/truncated product). Right shift losing a 1 from the LSB causes loss of precision (remainder discarded).",
-      "why": "Paper 1 regularly tests why shifting 10010011 left or right gives an inaccurate mathematical result."
+      "why": "The exam regularly tests why shifting 10010011 left or right gives an inaccurate mathematical result."
     },
     {
       "id": "cs_0478_1.1_trap_shift_precision_overflow",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1446,13 +1444,12 @@
         "The leftmost 1-bit wraps around to the least significant position."
       ],
       "answer": 0,
-      "why": "Logical right shifts discard the LSB and pad the MSB with 0, so shifting out a 1 loses the .5 precision."
+      "why": "Logical right shifts discard the LSB and pad the MSB with 0, so shifting out a 1 loses the.5 precision."
     },
     {
       "id": "cs_0478_1.1_trap_max_value_vs_combinations",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1467,13 +1464,12 @@
       "type": "flashcard",
       "prompt": "For an n-bit unsigned binary register, distinguish the maximum denary value from the total number of unique values.",
       "answer": "Total unique values = 2^n (includes 0). Maximum denary value = 2^n - 1 (e.g., 8-bit: 256 values, max 255; 16-bit: 65,536 values, max 65,535).",
-      "why": "Examiner reports flag candidates writing 256 as the largest 8-bit unsigned integer instead of 255."
+      "why": "Writing 256 as the largest 8-bit unsigned integer instead of 255."
     },
     {
       "id": "cs_0478_1.1_trap_max_value_vs_combinations",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1500,7 +1496,6 @@
       "id": "cs_0478_1.1_trap_twos_comp_positive_msb",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1515,13 +1510,12 @@
       "type": "flashcard",
       "prompt": "How is a positive integer (e.g. +45) represented in 8-bit two's complement, and what does the MSB signify?",
       "answer": "Write it directly as normal 8-bit binary with MSB = 0 (do NOT invert + 1): +45 = 00101101. MSB = 0 means positive/zero; MSB = 1 means negative (-128).",
-      "why": "A top Paper 1 trap is inverting and adding 1 even when the denary number is positive."
+      "why": "A top mark schemes is inverting and adding 1 even when the denary number is positive."
     },
     {
       "id": "cs_0478_1.1_trap_twos_comp_positive_msb",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1548,7 +1542,6 @@
       "id": "cs_0478_1.1_denary_to_hex_conversion",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1563,13 +1556,12 @@
       "type": "flashcard",
       "prompt": "Convert denary 200 to hexadecimal without a calculator.",
       "answer": "C8 (200 ÷ 16 = 12 remainder 8 → 12 = C, remainder = 8; or 200 = 1100 1000₂ = C8₁₆).",
-      "why": "Direct denary-to-hex conversion is explicitly tested on non-calculator Paper 1."
+      "why": "Direct denary-to-hex conversion is explicitly tested on non-calculator the exam."
     },
     {
       "id": "cs_0478_1.1_denary_to_hex_conversion",
       "subject": "0478",
       "subtopic": "1.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1596,7 +1588,6 @@
       "id": "cs_0478_1.2_trap_ascii_sequential_codes",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1611,13 +1602,12 @@
       "type": "flashcard",
       "prompt": "In ASCII, if 'A' is 65 and 'a' is 97, how do codes progress for consecutive letters and digits?",
       "answer": "Sequential codes increase by 1 ('B'=66, 'C'=67; 'b'=98); uppercase and lowercase have distinct codes (differ by 32); digits '0'–'9' are 48–57, not 0–9.",
-      "why": "Paper 1 frequently gives one ASCII code and asks you to deduce another letter's denary/binary code."
+      "why": "The exam frequently gives one ASCII code and asks you to deduce another letter's denary/binary code."
     },
     {
       "id": "cs_0478_1.2_trap_ascii_sequential_codes",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1644,7 +1634,6 @@
       "id": "cs_0478_1.2_bitmap_vs_vector",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1665,7 +1654,6 @@
       "id": "cs_0478_1.2_bitmap_vs_vector",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1692,7 +1680,6 @@
       "id": "cs_0478_1.2_bitmap_metadata_quality",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1707,13 +1694,12 @@
       "type": "flashcard",
       "prompt": "What metadata is stored in a bitmap image file, and how do resolution and colour depth affect quality?",
       "answer": "Metadata stores dimensions (width, height), colour depth, and file type so pixels are decoded properly. Higher resolution/colour depth gives sharper, more realistic colour but larger files.",
-      "why": "Examiners test both why a bitmap needs header metadata and the quality-vs-size trade-off."
+      "why": "Mark schemes test both why a bitmap needs header metadata and the quality-vs-size trade-off."
     },
     {
       "id": "cs_0478_1.2_bitmap_metadata_quality",
       "subject": "0478",
       "subtopic": "1.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1740,7 +1726,6 @@
       "id": "cs_0478_1.3_trap_iec_bytes_to_mib",
       "subject": "0478",
       "subtopic": "1.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1755,13 +1740,12 @@
       "type": "flashcard",
       "prompt": "How do you convert a calculated file size in bits into MiB (and what changes for stereo audio)?",
       "answer": "Divide bits by 8 (→ bytes), then ÷ 1024 (→ KiB), then ÷ 1024 (→ MiB); never divide by 1000. For stereo sound, multiply by 2 channels.",
-      "why": "The #1 Paper 1 calculation error is dividing by 1000 instead of 1024 or forgetting ÷ 8 or × 2 channels."
+      "why": "The #1 the exam calculation error is dividing by 1000 instead of 1024 or forgetting ÷ 8 or × 2 channels."
     },
     {
       "id": "cs_0478_1.3_trap_iec_bytes_to_mib",
       "subject": "0478",
       "subtopic": "1.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1788,7 +1772,6 @@
       "id": "cs_0478_1.3_lossy_image_audio_methods",
       "subject": "0478",
       "subtopic": "1.3",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1803,13 +1786,12 @@
       "type": "flashcard",
       "prompt": "State how lossy compression specifically shrinks (a) audio files and (b) image files.",
       "answer": "(a) Audio: perceptual music shaping removes frequencies outside human hearing and quieter sounds masked by louder ones (or lowers sample rate/bit depth). (b) Image: reduces colour depth, resolution, or subtle colour differences.",
-      "why": "Paper 1 3-mark questions require specific lossy reduction mechanisms rather than just 'removes data'."
+      "why": "The exam 3-mark questions require specific lossy reduction mechanisms rather than just 'removes data'."
     },
     {
       "id": "cs_0478_1.3_lossy_image_audio_methods",
       "subject": "0478",
       "subtopic": "1.3",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,

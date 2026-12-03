@@ -1740,7 +1740,6 @@
       "id": "chem_0620_6.2_trap_rate_graph_excess_limiting",
       "subject": "0620",
       "subtopic": "6.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1755,13 +1754,12 @@
       "type": "flashcard",
       "prompt": "Excess CaCO₃ reacts with 50 cm³ of 1.0 mol/dm³ HCl (Curve X). How does the CO₂ vs time curve change if you use 50 cm³ of 2.0 mol/dm³ HCl?",
       "answer": "Steeper initial gradient (faster rate) AND DOUBLE the final plateau volume (2× moles of limiting HCl).",
-      "why": "Paper 2 & 4 constantly trap students who keep the same plateau when changing the LIMITING reactant's concentration."
+      "why": "The exam & 4 constantly pitfall students who keep the same plateau when changing the LIMITING reactant's concentration."
     },
     {
       "id": "chem_0620_6.2_trap_rate_graph_excess_limiting",
       "subject": "0620",
       "subtopic": "6.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1788,7 +1786,6 @@
       "id": "chem_0620_6.2_trap_disappearing_cross",
       "subject": "0620",
       "subtopic": "6.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1803,13 +1800,12 @@
       "type": "flashcard",
       "prompt": "In the Na₂S₂O₃ + HCl disappearing-cross experiment, what causes the cloudiness, how is rate calculated, and what must be kept constant?",
       "answer": "Yellow solid sulfur (S) precipitate obscures the cross.<br>Rate ∝ 1/time (shorter time = faster rate).<br>Keep total volume & same conical flask (depth) constant.",
-      "why": "Using a wider flask reduces liquid depth, letting you see the cross longer and ruining fair-test timing in Paper 6."
+      "why": "Using a wider flask reduces liquid depth, letting you see the cross longer and ruining fair-test timing."
     },
     {
       "id": "chem_0620_6.2_trap_disappearing_cross",
       "subject": "0620",
       "subtopic": "6.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1836,7 +1832,6 @@
       "id": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield",
       "subject": "0620",
       "subtopic": "6.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1851,13 +1846,12 @@
       "type": "flashcard",
       "prompt": "In the Haber process, how is ammonia separated from the equilibrium mixture, and what happens to unreacted N₂ and H₂?",
       "answer": "The mixture is cooled so NH₃ condenses to a liquid and is removed; unreacted N₂ and H₂ gases are recycled back over the Fe catalyst.",
-      "why": "Recycling unreacted gases raises overall conversion and prevents raw-material waste (frequent Paper 4 mark point)."
+      "why": "Recycling unreacted gases raises overall conversion and prevents raw-material waste (frequent the exam mark point)."
     },
     {
       "id": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield",
       "subject": "0620",
       "subtopic": "6.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1884,7 +1878,6 @@
       "id": "chem_0620_6.4_trap_non_redox_reactions",
       "subject": "0620",
       "subtopic": "6.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1899,13 +1892,12 @@
       "type": "flashcard",
       "prompt": "Name three common reaction types that are NOT redox reactions, and state how to prove a reaction is NOT redox.",
       "answer": "Neutralisation (acid + base/carbonate), precipitation, and thermal decomposition of carbonates (CaCO₃ → CaO + CO₂).<br>Proof: no element changes oxidation number.",
-      "why": "Paper 2 nearly every year asks 'Which equation does NOT represent a redox reaction?'"
+      "why": "The exam nearly every year asks 'Which equation does NOT represent a redox reaction?'"
     },
     {
       "id": "chem_0620_6.4_trap_non_redox_reactions",
       "subject": "0620",
       "subtopic": "6.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1932,7 +1924,6 @@
       "id": "chem_0620_6.4_trap_catalytic_converter_redox",
       "subject": "0620",
       "subtopic": "6.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1947,13 +1938,12 @@
       "type": "flashcard",
       "prompt": "Write the balanced redox equation for removing CO and NO in a car catalytic converter, and identify which gas is oxidised and which is reduced.",
       "answer": "2CO + 2NO → 2CO₂ + N₂.<br>CO is oxidised (C: +2 → +4); NO is reduced (N: +2 → 0).",
-      "why": "Cross-topic 6.4/10.3 favourite in Paper 2 & 4 testing redox + air-pollutant removal."
+      "why": "Cross-topic 6.4/10.3 favourite & 4 testing redox + air-pollutant removal."
     },
     {
       "id": "chem_0620_6.4_trap_catalytic_converter_redox",
       "subject": "0620",
       "subtopic": "6.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

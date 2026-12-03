@@ -2031,7 +2031,6 @@
       "id": "bio_0610_16.3_trap_germination_dry_mass_pollination",
       "subject": "0610",
       "subtopic": "16.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2046,13 +2045,12 @@
       "type": "flashcard",
       "prompt": "What happens to a germinating seed's dry mass before leaves emerge, and how does pollination differ from fertilisation in plants?",
       "answer": "Dry mass initially DECREASES because stored starch in cotyledons is broken down and used in respiration (dry mass only rises once green leaves photosynthesise). Pollination = pollen transfer anther → stigma; fertilisation = fusion of gamete nuclei in ovule.",
-      "why": "Paper 2/4 frequently shows a dry-mass graph dipping during germination and tests pollination vs fertilisation."
+      "why": "The exam/4 frequently shows a dry-mass graph dipping during germination and tests pollination vs fertilisation."
     },
     {
       "id": "bio_0610_16.3_trap_germination_dry_mass_pollination",
       "subject": "0610",
       "subtopic": "16.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2079,7 +2077,6 @@
       "id": "bio_0610_16.4_placenta_pathogens_toxins_blood_mixing",
       "subject": "0610",
       "subtopic": "16.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2094,13 +2091,12 @@
       "type": "flashcard",
       "prompt": "Which harmful agents can cross the placenta (Syllabus 16.4 Supplement), and why must maternal and fetal blood NOT mix directly?",
       "answer": "Some pathogens (e.g. HIV, rubella virus) and toxins (e.g. nicotine, alcohol) CAN cross the placenta and harm the fetus. Maternal and fetal blood must not mix because high maternal blood pressure would burst delicate fetal capillaries and blood groups may be incompatible.",
-      "why": "Syllabus 16.4 Supplement explicitly requires knowing pathogens/toxins cross the placenta, and Paper 4 tests why bloods stay separate."
+      "why": "Syllabus 16.4 Supplement explicitly requires knowing pathogens/toxins cross the placenta, and the exam tests why bloods stay separate."
     },
     {
       "id": "bio_0610_16.4_placenta_pathogens_toxins_blood_mixing",
       "subject": "0610",
       "subtopic": "16.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2127,7 +2123,6 @@
       "id": "bio_0610_16.5_trap_menstrual_progesterone_pregnancy",
       "subject": "0610",
       "subtopic": "16.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2142,13 +2137,12 @@
       "type": "flashcard",
       "prompt": "Contrast what happens to progesterone concentration and the uterus lining if fertilisation (a) does NOT occur vs (b) DOES occur.",
       "answer": "(a) No fertilisation: corpus luteum breaks down → progesterone falls → thick uterus lining breaks down (menstruation). (b) Fertilisation occurs: progesterone stays HIGH (from corpus luteum, then placenta), maintaining the thick uterus lining and inhibiting FSH/LH.",
-      "why": "Paper 4 menstrual hormone graphs routinely ask students to predict hormone curves past day 28 if pregnancy occurs."
+      "why": "The exam menstrual hormone graphs routinely ask students to predict hormone curves past day 28 if pregnancy occurs."
     },
     {
       "id": "bio_0610_16.5_trap_menstrual_progesterone_pregnancy",
       "subject": "0610",
       "subtopic": "16.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

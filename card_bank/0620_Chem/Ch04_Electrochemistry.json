@@ -1308,7 +1308,6 @@
       "id": "chem_0620_4.1_trap_aqueous_cathode_rule",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1323,13 +1322,12 @@
       "type": "flashcard",
       "prompt": "State the rule for predicting whether a metal or hydrogen gas forms at the cathode during electrolysis of an aqueous salt.",
       "answer": "If the metal is MORE reactive than hydrogen (e.g. K, Na, Ca, Mg, Al, Zn, Fe), H₂ forms.<br>If LESS reactive than hydrogen (Cu, Ag, Au), the metal deposits.",
-      "why": "Examiner reports flag writing 'sodium forms at the cathode' in aqueous NaCl as the #1 electrolysis misconception."
+      "why": "Writing 'sodium forms at the cathode' in aqueous NaCl as the #1 electrolysis misconception."
     },
     {
       "id": "chem_0620_4.1_trap_aqueous_cathode_rule",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1356,7 +1354,6 @@
       "id": "chem_0620_4.1_trap_dilute_h2so4_concentration",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1371,13 +1368,12 @@
       "type": "flashcard",
       "prompt": "During electrolysis of dilute H₂SO₄ with inert electrodes, what happens to the concentration of the sulfuric acid and why?",
       "answer": "It becomes MORE concentrated, because only H⁺ and OH⁻ (water) are discharged; SO₄²⁻ ions are never discharged.",
-      "why": "Paper 2 repeatedly tests that electrolysing dilute H₂SO₄ removes water and concentrates the remaining acid."
+      "why": "The exam repeatedly tests that electrolysing dilute H₂SO₄ removes water and concentrates the remaining acid."
     },
     {
       "id": "chem_0620_4.1_trap_dilute_h2so4_concentration",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1404,7 +1400,6 @@
       "id": "chem_0620_4.1_trap_molten_pbbr2_practical",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1419,13 +1414,12 @@
       "type": "flashcard",
       "prompt": "In the electrolysis of lead(II) bromide (PbBr₂), why must the solid be heated until molten, and why is it done in a fume cupboard?",
       "answer": "Must be molten so Pb²⁺ and Br⁻ ions are free to move and conduct.<br>Fume cupboard prevents inhaling toxic bromine (Br₂) vapour.",
-      "why": "Classic Paper 4 & Paper 6 two-part question linking ionic conductivity with laboratory safety."
+      "why": "Classic the exam & the exam two-part question linking ionic conductivity with laboratory safety."
     },
     {
       "id": "chem_0620_4.1_trap_molten_pbbr2_practical",
       "subject": "0620",
       "subtopic": "4.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

@@ -1212,7 +1212,6 @@
       "id": "chem_0620_8.2_trap_group1_water_eq_alkaline",
       "subject": "0620",
       "subtopic": "8.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1227,13 +1226,12 @@
       "type": "flashcard",
       "prompt": "Write the balanced equation for sodium reacting with cold water and state why the solution turns thymolphthalein blue.",
       "answer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g).<br>NaOH(aq) is a strong alkali containing OH⁻ ions, turning thymolphthalein blue.",
-      "why": "Students often write NaO instead of NaOH or forget to balance with 2Na + 2H₂O."
+      "why": "Avoid confusing NaO instead of NaOH or forget to balance with 2Na + 2H₂O."
     },
     {
       "id": "chem_0620_8.2_trap_group1_water_eq_alkaline",
       "subject": "0620",
       "subtopic": "8.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1260,7 +1258,6 @@
       "id": "chem_0620_8.3_trap_halogen_displacement_redox",
       "subject": "0620",
       "subtopic": "8.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1275,13 +1272,12 @@
       "type": "flashcard",
       "prompt": "Write the ionic equation for Cl₂(aq) + 2KI(aq) → 2KCl(aq) + I₂(aq) and identify the oxidising and reducing agents.",
       "answer": "Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq).<br>Cl₂ gains e⁻ (reduced = oxidising agent); I⁻ loses e⁻ (oxidised = reducing agent).",
-      "why": "Halogen displacement ionic equations + redox agent roles are classic Extended Paper 4 questions."
+      "why": "Halogen displacement ionic equations + redox agent roles are classic Extended mark schemes."
     },
     {
       "id": "chem_0620_8.3_trap_halogen_displacement_redox",
       "subject": "0620",
       "subtopic": "8.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1308,7 +1304,6 @@
       "id": "chem_0620_8.5_trap_noble_gas_bp_density_trend",
       "subject": "0620",
       "subtopic": "8.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1323,13 +1318,12 @@
       "type": "flashcard",
       "prompt": "How do boiling point and density change going DOWN Group VIII (He → Ne → Ar → Kr → Xe)?",
       "answer": "Both boiling point and density INCREASE going down Group VIII (larger atomic mass and stronger intermolecular forces).",
-      "why": "Paper 2 contrasts Group I (m.p. decreases down group) against Group VII & Group VIII (b.p. and density increase down group)."
+      "why": "The exam contrasts Group I (m.p. decreases down group) against Group VII & Group VIII (b.p. and density increase down group)."
     },
     {
       "id": "chem_0620_8.5_trap_noble_gas_bp_density_trend",
       "subject": "0620",
       "subtopic": "8.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

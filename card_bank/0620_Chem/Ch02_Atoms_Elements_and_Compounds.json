@@ -1836,7 +1836,6 @@
       "id": "chem_0620_2.3_trap_isotopes_physical_vs_chemical",
       "subject": "0620",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1851,13 +1850,12 @@
       "type": "flashcard",
       "prompt": "Compare the chemical properties and physical properties of two isotopes of the same element (e.g. ³⁵Cl and ³⁷Cl).",
       "answer": "Chemical properties: identical (same electronic configuration).<br>Physical properties: slightly different (different mass, density, and rate of diffusion).",
-      "why": "Paper 2 traps students who think isotopes have either identical physical properties or different chemical reactions."
+      "why": "Mark schemes students who think isotopes have either identical physical properties or different chemical reactions."
     },
     {
       "id": "chem_0620_2.3_trap_isotopes_physical_vs_chemical",
       "subject": "0620",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1884,7 +1882,6 @@
       "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3",
       "subject": "0620",
       "subtopic": "2.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1905,7 +1902,6 @@
       "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3",
       "subject": "0620",
       "subtopic": "2.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1932,7 +1928,6 @@
       "id": "chem_0620_2.6_trap_structure_bonding_table",
       "subject": "0620",
       "subtopic": "2.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1947,13 +1942,12 @@
       "type": "flashcard",
       "prompt": "How do melting point and electrical conductivity distinguish giant ionic, simple molecular, giant covalent, and metallic substances?",
       "answer": "Giant ionic: high m.p., conducts molten/aq ONLY.<br>Simple molecular: low m.p., never conducts.<br>Giant covalent: high m.p., never conducts (except graphite).<br>Metallic: high m.p., conducts solid & molten.",
-      "why": "Property-table identification appears in almost every Paper 2 exam."
+      "why": "Property-table identification appears in almost every the exam exam."
     },
     {
       "id": "chem_0620_2.6_trap_structure_bonding_table",
       "subject": "0620",
       "subtopic": "2.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

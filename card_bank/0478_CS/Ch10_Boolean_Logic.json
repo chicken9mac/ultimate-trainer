@@ -876,7 +876,6 @@
       "id": "cs_0478_10_trap_truth_table_to_sop_expr",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -891,13 +890,12 @@
       "type": "flashcard",
       "prompt": "How do you write a Boolean logic expression directly from a truth table where multiple rows output X = 1?",
       "answer": "For each row with X = 1, AND all inputs together (applying NOT to any input that is 0), then OR those row terms together.",
-      "why": "Paper 2 2023–2025 questions ask for a logic expression from a 3-input truth table with 2–3 rows outputting 1."
+      "why": "The exam 2023–2025 questions ask for a logic expression from a 3-input truth table with 2–3 rows outputting 1."
     },
     {
       "id": "cs_0478_10_trap_truth_table_to_sop_expr",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -924,7 +922,6 @@
       "id": "cs_0478_10_trap_truth_table_order_working",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -939,13 +936,12 @@
       "type": "flashcard",
       "prompt": "How should inputs and working columns be set up in a 3-input (A, B, C) truth table?",
       "answer": "List all 8 input rows in standard binary order (000 to 111: A=00001111, B=00110011, C=01010101) and evaluate each intermediate gate in labelled working columns before computing X.",
-      "why": "Examiner reports note that skipping working columns causes cascading errors and forfeits partial method marks."
+      "why": "Skipping working columns causes cascading errors and forfeits partial method marks."
     },
     {
       "id": "cs_0478_10_trap_truth_table_order_working",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -972,7 +968,6 @@
       "id": "cs_0478_10_trap_gate_input_limit",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -993,7 +988,6 @@
       "id": "cs_0478_10_trap_gate_input_limit",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1020,7 +1014,6 @@
       "id": "cs_0478_10_trap_brackets_not_precedence",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1035,13 +1028,12 @@
       "type": "flashcard",
       "prompt": "Compare NOT (A AND B) with NOT A AND B when A = 1 and B = 0.",
       "answer": "NOT (1 AND 0) = NOT 0 = 1 (equivalent to A NAND B). (NOT 1) AND 0 = 0 AND 0 = 0. Brackets change which gate is applied last!",
-      "why": "Omitting brackets around a negated compound term is a frequent Paper 2 error."
+      "why": "Omitting brackets around a negated compound term is a frequent the exam error."
     },
     {
       "id": "cs_0478_10_trap_brackets_not_precedence",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1068,7 +1060,6 @@
       "id": "cs_0478_10_trap_problem_statement_conditions",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1083,13 +1074,12 @@
       "type": "flashcard",
       "prompt": "A heater H turns ON (1) if Temp <= 20°C (where T=1 means Temp > 20°C) AND Door is closed (D=1 means open). Write H.",
       "answer": "H = (NOT T) AND (NOT D) — since Temp <= 20°C means T = 0 (NOT T) and Door closed means D = 0 (NOT D).",
-      "why": "Paper 2 problem statements define binary=1 for one state and ask for the opposite condition using NOT."
+      "why": "The exam problem statements define binary=1 for one state and ask for the opposite condition using NOT."
     },
     {
       "id": "cs_0478_10_trap_problem_statement_conditions",
       "subject": "0478",
       "subtopic": "10",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

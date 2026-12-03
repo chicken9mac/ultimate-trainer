@@ -783,7 +783,6 @@
       "id": "bio_0610_12.1_trap_respirometer_soda_lime_control",
       "subject": "0610",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -796,15 +795,14 @@
       "imageOn": null,
       "variantId": "bio_0610_12.1_trap_respirometer_soda_lime_control_v1",
       "type": "flashcard",
-      "prompt": "In a Paper 6 respirometer with germinating seeds, what is the role of soda lime (or KOH), and why must the dead-seed control be sterilised?",
+      "prompt": "In a respirometer with germinating seeds, what is the role of soda lime (or KOH), and why must the dead-seed control be sterilised?",
       "answer": "Soda lime absorbs CO2 released by respiration, so any drop in gas volume (droplet moving towards seeds) measures O2 uptake alone. Control uses boiled + disinfected dead seeds so respiring bacteria/fungi do not cause oxygen uptake.",
-      "why": "Respirometer questions appear repeatedly on Paper 4 and Paper 6; students often forget why soda lime is needed."
+      "why": "Respirometer questions appear repeatedly and the exam; Avoid confusing why soda lime is needed."
     },
     {
       "id": "bio_0610_12.1_trap_respirometer_soda_lime_control",
       "subject": "0610",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -831,7 +829,6 @@
       "id": "bio_0610_12.3_trap_yeast_oil_layer_boil_glucose",
       "subject": "0610",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -844,15 +841,14 @@
       "imageOn": null,
       "variantId": "bio_0610_12.3_trap_yeast_oil_layer_boil_glucose_v1",
       "type": "flashcard",
-      "prompt": "In a Paper 6 anaerobic yeast respiration setup, why boil and cool the glucose solution first, and why add a layer of liquid paraffin (oil) on top?",
+      "prompt": "In a anaerobic yeast respiration setup, why boil and cool the glucose solution first, and why add a layer of liquid paraffin (oil) on top?",
       "answer": "Boiling drives out dissolved oxygen (cooling prevents denaturing yeast enzymes). The layer of liquid paraffin/oil prevents atmospheric oxygen from dissolving back in, ensuring strictly anaerobic respiration.",
-      "why": "Classic 2–3 mark Paper 6 question on anaerobic fermentation setups."
+      "why": "Classic 2–3 mark mark schemes on anaerobic fermentation setups."
     },
     {
       "id": "bio_0610_12.3_trap_yeast_oil_layer_boil_glucose",
       "subject": "0610",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -879,7 +875,6 @@
       "id": "bio_0610_12.3_trap_lactic_acid_liver_blood_ph",
       "subject": "0610",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -894,13 +889,12 @@
       "type": "flashcard",
       "prompt": "Where is lactic acid broken down after vigorous exercise, and how does it affect blood pH?",
       "answer": "Lactic acid builds up in muscles and blood (lowering blood pH, stimulating faster/deeper breathing); it is transported in blood to the LIVER, where it is broken down by aerobic respiration (NOT excreted in urine).",
-      "why": "Paper 2/4 candidates frequently misstate that lactic acid is filtered out by the kidneys or broken down only in muscle."
+      "why": "The exam/4 candidates frequently misstate that lactic acid is filtered out by the kidneys or broken down only in muscle."
     },
     {
       "id": "bio_0610_12.3_trap_lactic_acid_liver_blood_ph",
       "subject": "0610",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

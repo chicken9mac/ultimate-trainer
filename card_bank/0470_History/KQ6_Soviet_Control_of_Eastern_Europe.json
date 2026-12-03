@@ -4,10 +4,9 @@
     "variantId": "hist_0470_kq6_q063_1_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ6: Why did Hungarians rebel against Soviet control in October 1956?",
-    "answer": "1) Brutal political repression under Stalinist dictator Matyas Rakosi and his hated secret police (AVH/AVO), who imprisoned ~387,000 and executed over 2,000 people; 2) Falling living standards as Comecon forced Hungary to sell food and industrial goods cheaply to the USSR; 3) Outrage at Russian cultural domination (compulsory Russian lessons, Soviet street names, and the arrest of Catholic Cardinal Mindszenty); 4) Encouragement from Nikita Khrushchev's February 1956 'Secret Speech' denouncing Stalin's crimes and from successful worker protests in Poznan, Poland (June 1956)",
+    "answer": "Hatred of Stalinist ruler Matyas Rakosi and the AVO secret police, falling living standards and food shortages, suppression of religion/nationality, and hope sparked by Khrushchev’s 1956 \"Secret Speech\" and Polish concessions.",
     "why": ""
   },
   {
@@ -15,10 +14,19 @@
     "variantId": "hist_0470_kq6_q064_2_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: What reforms did Imre Nagy propose in Hungary in October–November 1956, Which reform crossed Khrushchev's ultimate red line?",
-    "answer": "Installed as Prime Minister after massive student demonstrations in Budapest on 23 October 1956 (which toppled Stalin's giant statue), Imre Nagy proposed: 1) Free multi-party democratic elections; 2) Freedom of the press and speech and release of political prisoners like Cardinal Mindszenty; 3) Abolition of the AVH secret police and withdrawal of Red Army troops. Khrushchev initially pulled Soviet tanks out of Budapest, but when Nagy announced on 1 November 1956 that Hungary would leave the Warsaw Pact and become a neutral state, Khrushchev could not tolerate a breach in the Soviet buffer zone",
+    "prompt": "KQ6: What reforms did Imre Nagy propose in Hungary in October–November 1956?",
+    "answer": "Free multi-party elections, an end to the one-party state, release of political prisoners, withdrawal of Soviet troops, and leaving the Warsaw Pact to become neutral.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q064_2_p2",
+    "variantId": "hist_0470_kq6_q064_2_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: Which reform by Imre Nagy crossed Khrushchev’s red line in November 1956?",
+    "answer": "Announcing Hungary’s withdrawal from the Warsaw Pact (1 Nov 1956) and neutrality, which threatened to unravel the entire Soviet Eastern European buffer zone.",
     "why": ""
   },
   {
@@ -26,10 +34,19 @@
     "variantId": "hist_0470_kq6_q065_3_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: How did the USSR crush the Hungarian Uprising in November 1956, and why did the West not intervene militarily?",
-    "answer": "On 4 November 1956, Khrushchev sent 200,000 Soviet troops and ~1,000–6,000 tanks back into Hungary. Despite fierce street fighting by Hungarian citizens (including children with Molotov cocktails), the uprising was crushed within two weeks: ~2,500–3,000 Hungarians (and ~700 Soviet soldiers) were killed, 200,000 refugees fled across the border to Austria, Imre Nagy was arrested and executed in 1958, and Janos Kadar was installed as pro-Soviet leader. The West (despite US-funded Radio Free Europe broadcasts encouraging resistance) sent no military aid because Britain and France were distracted by the simultaneous Suez Crisis and President Eisenhower refused to risk nuclear war over a Soviet sphere of influence",
+    "prompt": "KQ6: How did the USSR crush the Hungarian Uprising in November 1956?",
+    "answer": "On 4 Nov 1956, ~200,000 Soviet troops and ~1,000–2,500 tanks invaded Budapest, killing ~2,500–3,000 Hungarians, driving ~200,000 to flee, installing Janos Kadar, and later executing Imre Nagy (1958).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q065_3_p2",
+    "variantId": "hist_0470_kq6_q065_3_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: Why did the Western powers not intervene militarily in Hungary in 1956?",
+    "answer": "Britain and France were distracted by the Suez Crisis, Hungary lay deep inside the Soviet sphere of influence, and Eisenhower refused to risk a nuclear war with the USSR.",
     "why": ""
   },
   {
@@ -37,10 +54,9 @@
     "variantId": "hist_0470_kq6_q066_4_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: Why did East Germany (GDR) and the USSR build the Berlin Wall on 13 August 1961?",
-    "answer": "Between 1949 and 1961, between 2.6 and 3 million East Germans—disproportionately young, skilled professionals, doctors, engineers, and teachers ('brain drain')—defected to the prosperous capitalist West via the open border in divided Berlin, where West Berlin had been rebuilt with Marshall Aid as a 'window into the West'. Furthermore, West Berlin served as a hub for CIA and Western intelligence agencies spying on the Eastern Bloc. After Kennedy refused Khrushchev's ultimatum to pull Western troops out of West Berlin at the June 1961 Vienna Summit, East German leader Walter Ulbricht and Khrushchev sealed the border overnight on 13 August 1961 with barbed wire and then a concrete wall, guard towers, and a 'death strip' (Mr Allsop — Berlin Wall During the Cold War; March 2025 0470/12 Mark Scheme).",
+    "prompt": "KQ6: Why did East Germany and the USSR build the Berlin Wall on 13 August 1961?",
+    "answer": "To halt the \"brain drain\" of ~2.7–3 million East Germans (especially skilled workers and doctors) fleeing to prosperous West Berlin since 1949, and to stop Western espionage and propaganda embarrassment.",
     "why": ""
   },
   {
@@ -48,10 +64,9 @@
     "variantId": "hist_0470_kq6_q067_5_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: In what ways was the Berlin Wall both a propaganda defeat and a practical success for the USSR and East Germany?",
-    "answer": "Practically, it stopped the crippling brain drain overnight, stabilised the East German economy, and showed that the USA would not risk war to tear it down (despite the tense October 1961 tank standoff at Checkpoint Charlie and JFK's famous June 1963 'Ich bin ein Berliner' speech). However, as a propaganda symbol it was a devastating admission that Communism had to wall its own citizens in and shoot them (over 130–200 people killed trying to escape, such as 18-year-old Peter Fechter in August 1962) to stop them fleeing to capitalism",
+    "prompt": "KQ6: Why was the Berlin Wall both a propaganda defeat and a practical success for the USSR?",
+    "answer": "Propaganda defeat: proved Communism had to wall people in to keep them. Practical success: immediately stopped the refugee haemorrhage, stabilised East Germany’s economy, and defused the 1961 Berlin war crisis.",
     "why": ""
   },
   {
@@ -59,10 +74,9 @@
     "variantId": "hist_0470_kq6_q068_6_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: What caused the 'Prague Spring' in Czechoslovakia in 1968, and what was Alexander Dubcek's 'Socialism with a human face'?",
-    "answer": "Under corrupt hardline Stalinist leader Antonin Novotny, Czechoslovakia suffered severe economic recession in the 1960s (forced by Comecon to produce steel and heavy machinery rather than consumer goods) alongside harsh censorship by the secret police. In January 1968, Alexander Dubcek replaced Novotny as First Secretary and launched the 'Prague Spring' (April 1968 Action Programme) to create 'Socialism with a human face': ending press censorship, allowing freedom of speech and foreign travel, permitting independent trade unions and political clubs, and introducing limited market elements—while repeatedly assuring Moscow that Czechoslovakia would remain Communist and stay inside the Warsaw Pact (Mr Allsop — Czechoslovakia and the Prague Spring 1968; June 2026 0470/13 Mark Scheme).",
+    "prompt": "KQ6: What was Alexander Dubcek’s \"Prague Spring\" (\"Socialism with a Human Face\") in 1968?",
+    "answer": "Reforms relaxing censorship, allowing political criticism and travel abroad, curbing secret police powers, and decentralising parts of the economy—while promising to stay Communist and inside the Warsaw Pact.",
     "why": ""
   },
   {
@@ -70,10 +84,19 @@
     "variantId": "hist_0470_kq6_q069_7_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: How did the USSR respond to the Prague Spring in August 1968, and what was the Brezhnev Doctrine?",
-    "answer": "Alarmed by the 'Two Thousand Words' manifesto (June 1968), Dubcek's talks with Yugoslavia's Tito and Romania's Ceausescu, and fierce pressure from East Germany's Walter Ulbricht and Poland's Wladyslaw Gomulka who feared the 'infection' of reform spreading to their countries, Soviet leader Leonid Brezhnev ordered up to 500,000 Warsaw Pact troops (Soviet, Polish, Hungarian, East German, Bulgarian) into Czechoslovakia on the night of 20–21 August 1968. Dubcek ordered citizens not to resist violently; instead, Czechs used passive resistance (removing street signs, standing in front of tanks, and student Jan Palach self-immolating in January 1969), resulting in fewer than 100 deaths. Dubcek was arrested, taken to Moscow, demoted (not executed, becoming a forestry official), and replaced by hardliner Gustav Husak. In November 1968, Brezhnev proclaimed the <b>Brezhnev Doctrine</b>: no Eastern Bloc country would be allowed to abandon Communism (a one-party state) or leave the Warsaw Pact, and the USSR had the right to intervene militarily whenever socialism was threatened in any satellite state (Mr Allsop Hungary & Czech Transcript PDF; March 2025 0470/12 Mark Scheme).",
+    "prompt": "KQ6: How did the USSR respond to the Prague Spring in August 1968?",
+    "answer": "On 20–21 Aug 1968, ~500,000 Warsaw Pact troops invaded Czechoslovakia. Czechs used passive resistance (student Jan Palach self-immolated in 1969); Dubcek was removed and replaced by hardliner Gustav Husak.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q069_7_p2",
+    "variantId": "hist_0470_kq6_q069_7_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: What was the Brezhnev Doctrine (November 1968)?",
+    "answer": "The Soviet policy declaring that the USSR and Warsaw Pact had the right to invade any Eastern Bloc state whose reforms threatened one-party Communist rule or the wider Socialist bloc.",
     "why": ""
   },
   {
@@ -81,10 +104,19 @@
     "variantId": "hist_0470_kq6_q070_8_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: State four key similarities and four key differences between the Hungarian Uprising (1956) and the Prague Spring (1968).",
-    "answer": "Similarities: 1) Both were driven by resentment of Soviet political repression, secret police censorship, and falling living standards under Comecon; 2) Both were led from within the Communist Party by reformist leaders (Nagy and Dubcek); 3) Both were crushed by massive Soviet/Warsaw Pact tank invasions; 4) In neither case did the USA/West intervene militarily (distracted by Suez in 1956 and Vietnam in 1968). Differences: 1) Aims: Nagy announced Hungary would leave the Warsaw Pact and hold multi-party elections, whereas Dubcek insisted Czechoslovakia would stay loyal to the Warsaw Pact and remain Communist ('Socialism with a human face'); 2) Resistance & Casualties: Hungarians fought armed street battles (~2,500–3,000 killed), whereas Czechs used non-violent passive resistance (<100 killed); 3) Fate of Leaders: Nagy was executed in 1958, whereas Dubcek was merely demoted and expelled from the party; 4) Soviet Leadership: Khrushchev in 1956 vs Brezhnev (and the formal Brezhnev Doctrine) in 1968 (Mr Allsop Hungary & Czech Transcript PDF; June 2025 0470/12 Mark Scheme).",
+    "prompt": "KQ6: State three key similarities between Hungary (1956) and Czechoslovakia (1968).",
+    "answer": "Both grew from resentment of Soviet repression and economic decline, both were crushed by Soviet tanks, and in both cases the West condemned the invasion verbally but did not intervene militarily.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q070_8_p2",
+    "variantId": "hist_0470_kq6_q070_8_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: State three key differences between Hungary (1956) and Czechoslovakia (1968).",
+    "answer": "Nagy tried to leave the Warsaw Pact while Dubcek stayed loyal to it; Hungarians fought back with ~2,500+ dead while Czechs used passive resistance (~100 dead); Nagy was executed while Dubcek was demoted.",
     "why": ""
   },
   {
@@ -92,10 +124,9 @@
     "variantId": "hist_0470_kq6_q071_9_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: How and why did the Solidarity movement emerge in Poland in August 1980?",
-    "answer": "Poland suffered severe economic crisis, heavy foreign debt, meat shortages, and soaring food price rises in the 1970s, while the election of a Polish Pope (Karol Wojtyla / Pope John Paul II) in 1978 and his 1979 visit united Catholic national pride against the Communist regime. In August 1980, shipyard workers at the Lenin Shipyard in Gdansk led by electrician Lech Walesa went on strike and issued 21 Demands (including the right to form free trade unions independent of the Communist Party, the right to strike, an end to censorship, and broadcasting Catholic Sunday Mass). On 31 August 1980, the Polish government signed the Gdansk Agreement legalising <b>Solidarity</b> (*Solidarnosc*), which grew to 9.4–10 million members (over a third of Poland's workforce) by early 1981 (Mr Allsop Collapse of Communism Transcript PDF; Mr Allsop — Solidarity in Poland).",
+    "prompt": "KQ6: How and why did Solidarity emerge in Poland in August 1980?",
+    "answer": "Rising meat prices and economic stagnation triggered strikes at the Lenin Shipyard in Gdansk led by Lech Walesa. The government signed the 21 Demands, legalising Solidarity—the Eastern Bloc’s first independent trade union (~9–10 million members).",
     "why": ""
   },
   {
@@ -103,10 +134,19 @@
     "variantId": "hist_0470_kq6_q072_10_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: How did General Wojciech Jaruzelski suppress Solidarity in December 1981, and why did Solidarity survive underground?",
-    "answer": "Under intense threat of a Soviet military invasion from Leonid Brezhnev, General Wojciech Jaruzelski became Polish Prime Minister and Party leader in 1981 and declared <b>Martial Law</b> on 13 December 1981: suspending Solidarity, deploying the Polish army onto the streets, and arresting Lech Walesa and ~10,000 Solidarity activists. However, Solidarity survived underground because of its massive popular base, the unshakeable backing of the Catholic Church and Pope John Paul II, Western economic sanctions and covert CIA support, and Lech Walesa winning the 1983 Nobel Peace Prize (Mr Allsop Collapse of Communism Transcript PDF; June 2025 0470/12 Mark Scheme).",
+    "prompt": "KQ6: How did General Jaruzelski suppress Solidarity in December 1981?",
+    "answer": "Under intense Soviet pressure, Jaruzelski declared martial law (13 Dec 1981), banned Solidarity, arrested ~10,000 activists including Lech Walesa, and put troops on the streets.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q072_10_p2",
+    "variantId": "hist_0470_kq6_q072_10_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: Why did Solidarity survive underground after 1981?",
+    "answer": "It retained massive grassroots worker support, backing from the Catholic Church (and Polish Pope John Paul II), Western aid, and underground newspapers—forcing the regime back to talks in 1989.",
     "why": ""
   },
   {
@@ -114,10 +154,9 @@
     "variantId": "hist_0470_kq6_q073_11_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: Why did the Soviet Union face a terminal crisis by 1985 when Mikhail Gorbachev became General Secretary, including the impact of the war in Afghanistan?",
-    "answer": "By 1985, following the rapid deaths of geriatric leaders Brezhnev (1982), Andropov (1984), and Chernenko (1985), the USSR faced: 1) Deep economic stagnation, corrupt central planning, alcohol abuse, and grain shortages requiring food imports from the US; 2) The disastrous <b>Soviet-Afghan War (1979–1989)</b>, which became the USSR's 'Vietnam'—draining $8 billion a year and costing ~15,000 Soviet soldiers' lives against US-armed Mujahideen fighters (supplied with Stinger missiles); 3) Renewal of the nuclear arms race under US President Ronald Reagan (who called the USSR an 'Evil Empire' and launched the multi-billion-dollar Strategic Defense Initiative / 'Star Wars' missile shield in 1983); and 4) Heavy subsidies ($3 billion+/year) propping up bankrupt Eastern European regimes",
+    "prompt": "KQ6: Why did the USSR face a severe economic and political crisis by 1985?",
+    "answer": "Stagnant central planning caused chronic consumer shortages; defence spending (~20–25% of GDP) and Reagan’s SDI arms race drained funds; the Afghanistan war (1979–89) was costly; and corruption alienated citizens.",
     "why": ""
   },
   {
@@ -125,10 +164,29 @@
     "variantId": "hist_0470_kq6_q074_12_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: What were Mikhail Gorbachev's three key policies (Perestroika, Glasnost, and abandonment of the Brezhnev Doctrine / 'Sinatra Doctrine') and why did they trigger the collapse of Communism in Eastern Europe in 1989?",
-    "answer": "Gorbachev intended to save and modernise Communism, not destroy it, through: 1) <b>Perestroika</b> ('restructuring'): decentralising economic planning, introducing self-financing enterprises, and allowing limited private cooperatives and market incentives, which initially caused chaos, inflation, and shortages; 2) <b>Glasnost</b> ('openness'): ending censorship, releasing political dissidents like Andrei Sakharov, and allowing open criticism of Stalinist corruption—which unleashed pent-up anti-Communist nationalism across Eastern Europe and the Soviet republics; and 3) <b>Abandoning the Brezhnev Doctrine</b> (the 'Sinatra Doctrine', December 1988 UN speech): Gorbachev told Eastern European leaders that the Red Army would no longer intervene to prop up unpopular regimes and withdrew Soviet troops from Afghanistan (completed February 1989). Once citizens knew Soviet tanks would not roll in as in 1956 or 1968, the regimes collapsed like dominoes (Mr Allsop Collapse of Communism Transcript PDF; March 2025 0470/12 Mark Scheme).",
+    "prompt": "KQ6: What was Gorbachev’s policy of Perestroika (1985–91)?",
+    "answer": "\"Restructuring\"—introducing limited market elements, private co-ops, and decentralised factory management to revive the stagnant Soviet economy (though shortages worsened in the short term).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q074_12_p2",
+    "variantId": "hist_0470_kq6_q074_12_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: What was Gorbachev’s policy of Glasnost (1985–91)?",
+    "answer": "\"Openness\"—relaxing censorship, freeing political prisoners, and allowing open criticism of the Communist Party and Soviet past, which unintentionally unleashed nationalist and anti-Communist protests.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q074_12_p3",
+    "variantId": "hist_0470_kq6_q074_12_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: What was Gorbachev’s \"Sinatra Doctrine\" (abandoning the Brezhnev Doctrine, 1988–89)?",
+    "answer": "Announcing the Red Army would no longer intervene to prop up unpopular Eastern European Communist regimes—letting each country \"do it their way\" and triggering the 1989 collapse.",
     "why": ""
   },
   {
@@ -136,10 +194,29 @@
     "variantId": "hist_0470_kq6_q075_13_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: Trace the chronological domino collapse of Communism across Eastern Europe in 1989 and the dissolution of the USSR in 1991.",
-    "answer": "1) <b>Poland (April–August 1989)</b>: Round Table talks re-legalised Solidarity; in the June 1989 elections Solidarity won 99 of 100 Senate seats and all contested Sejm seats, and Tadeusz Mazowiecki became the Eastern Bloc's first non-Communist Prime Minister in August 1989 (with Lech Walesa elected President in 1990). 2) <b>Hungary (May–Oct 1989)</b>: Opened its barbed-wire border with neutral Austria in May 1989, creating a breach in the Iron Curtain through which tens of thousands of East Germans fled West. 3) <b>East Germany & Fall of the Berlin Wall (Oct–9 Nov 1989)</b>: Mass peaceful marches in Leipzig and East Berlin after Gorbachev told Erich Honecker no Soviet troops would help him; on 9 November 1989, the Berlin Wall was opened and dismantled, leading to German reunification on 3 October 1990. 4) <b>Czechoslovakia (Nov–Dec 1989)</b>: The peaceful 'Velvet Revolution' made playwright Vaclav Havel President and Alexander Dubcek Speaker of Parliament. 5) <b>Bulgaria (Nov 1989)</b> and <b>Romania (Dec 1989)</b>: Unlike the peaceful transitions elsewhere, Romanian dictator Nicolae Ceausescu ordered security forces to shoot protesters in Timisoara and Bucharest before being overthrown and executed with his wife Elena on Christmas Day, 25 December 1989. 6) <b>Collapse of the USSR (1990–25 Dec 1991)</b>: The Baltic states (Lithuania, Latvia, Estonia) declared independence in 1990; after a failed hardline Communist coup against Gorbachev in August 1991 (defeated by Boris Yeltsin in Moscow), Gorbachev resigned on 25 December 1991 and the USSR dissolved into 15 independent republics (Mr Allsop Collapse of Communism Transcript PDF; Mr Allsop — Formal Dissolution of USSR 1991).",
+    "prompt": "KQ6: How did Communism collapse in Poland and Hungary in 1989?",
+    "answer": "Poland: Round Table talks legalised Solidarity, which swept the June 1989 elections (99/100 Senate seats) and formed a non-Communist government. Hungary: dismantled its barbed-wire border with Austria (May 1989), opening the Iron Curtain.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q075_13_p2",
+    "variantId": "hist_0470_kq6_q075_13_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: How did Communism collapse in East Germany in autumn 1989?",
+    "answer": "Thousands fled west via Hungary; mass Monday protests in Leipzig forced Honecker out; and on 9 Nov 1989 a botched travel announcement led crowds to breach and open the Berlin Wall.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q075_13_p3",
+    "variantId": "hist_0470_kq6_q075_13_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: How did Communism collapse in Czechoslovakia and Romania in late 1989?",
+    "answer": "Czechoslovakia: the peaceful \"Velvet Revolution\" (Nov–Dec 1989) brought dissident Vaclav Havel to power. Romania (Dec 1989): dictator Nicolae Ceausescu ordered troops to fire on crowds before the army defected and executed him.",
     "why": ""
   },
   {
@@ -147,10 +224,19 @@
     "variantId": "hist_0470_kq6_q103_14_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: Were events in Hungary in 1956 more serious for the USSR than events in Poland in 1980–81? (Paper 1 10-mark debate summary)",
-    "answer": "<b>Case for Hungary (1956)</b>: Directly threatened the military integrity of the Warsaw Pact when Imre Nagy announced on 1 November 1956 that Hungary was leaving the Pact and becoming neutral, and involved violent armed rebellion that killed secret police officers and required a full-scale invasion by 200,000 Soviet troops and ~3,000 deaths to crush. <b>Case for Poland (1980–81)</b>: Poland was the largest and most strategically vital satellite state (lying between the USSR and East Germany); Solidarity had 10 million members (a third of the workforce) backed by the Catholic Church and Pope John Paul II, proved that the Communist Party had lost the working class it claimed to represent, and unlike the crushed Hungarian uprising, Solidarity survived martial law underground to lead the first non-Communist government in the Eastern Bloc in 1989",
+    "prompt": "KQ6: Why was Hungary (1956) seen as an acute immediate threat to Soviet control?",
+    "answer": "Nagy directly announced withdrawal from the Warsaw Pact and multi-party elections, threatening immediate military collapse of the buffer zone and forcing a bloody Red Army invasion.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq6_q103_14_p2",
+    "variantId": "hist_0470_kq6_q103_14_v1",
+    "subject": "0470",
+    "subtopic": "KQ6",
+    "type": "flashcard",
+    "prompt": "KQ6: Why was Solidarity in Poland (1980–81) arguably a deeper long-term threat to the USSR?",
+    "answer": "It was a 10-million-strong working-class movement challenging the Communist Party’s claim to represent workers—survived martial law underground and sparked the final 1989 domino collapse.",
     "why": ""
   },
   {
@@ -158,7 +244,6 @@
     "variantId": "hist_0470_kq6_q104_15_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
     "prompt": "KQ6: Why did Polish Communist leader Stanislaw Kania lose power to General Wojciech Jaruzelski in October 1981?",
     "answer": "Kania (who replaced Edward Gierek in September 1980) favoured a political compromise with Lech Walesa and Solidarity, whereas Soviet leader Leonid Brezhnev demanded harsh action to crush 'counter-revolution' in Poland. In October 1981, Kania was replaced as Party First Secretary by Defence Minister and Prime Minister General Wojciech Jaruzelski, who imposed martial law on 13 December 1981—claiming later that he acted as a Polish patriot to forestall an even bloodier Soviet military invasion",
@@ -169,10 +254,9 @@
     "variantId": "hist_0470_kq6_q105_16_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
-    "prompt": "KQ6: What summits did Mikhail Gorbachev hold with US President Ronald Reagan between 1985 and 1988, and what did the 1987 INF Treaty achieve?",
-    "answer": "Gorbachev and Reagan held four landmark summits: <b>Geneva (Nov 1985)</b> (establishing personal rapport), <b>Reykjavik (Oct 1986)</b> (nearly agreeing to eliminate all nuclear weapons before stalling over Reagan's SDI 'Star Wars' project), <b>Washington (Dec 1987)</b> (signing the historic <b>Intermediate-Range Nuclear Forces [INF] Treaty</b>, which eliminated an entire class of nuclear and conventional ground-launched missiles with ranges of 500–5,500 km), and <b>Moscow (May–June 1988)</b>",
+    "prompt": "KQ6: What did the Gorbachev–Reagan summits (1985–88) achieve?",
+    "answer": "Geneva (1985) built trust; Reykjavik (1986) came close to deep cuts; Washington (Dec 1987) signed the INF Treaty abolishing all intermediate-range nuclear missiles; Moscow (1988) cemented the end of Cold War hostility.",
     "why": ""
   },
   {
@@ -180,7 +264,6 @@
     "variantId": "hist_0470_kq6_four_pillars_soviet_control_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What four main mechanisms did the USSR use to maintain control over Eastern Europe after 1948?",
     "answer": "(1) Political control via Cominform and loyal one-party Communist regimes; (2) economic tie-in via Comecon; (3) military force via the Warsaw Pact (1955) and permanent Red Army bases; (4) domestic repression via secret police (Stasi, AVH, StB, Securitate), strict censorship, and show trials.",
@@ -191,7 +274,6 @@
     "variantId": "hist_0470_kq6_four_pillars_soviet_control_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which secret police force enforced Communist regime control inside East Germany (GDR)?",
     "options": [
@@ -208,7 +290,6 @@
     "variantId": "hist_0470_kq6_east_german_uprising_1953_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What happened during the East German Uprising of June 1953, and why was it significant?",
     "answer": "Months after Stalin's death (Mar 1953), East Berlin workers struck on 17 June 1953 against raised work quotas and food shortages, sparking nationwide calls for free elections and reunification. Soviet tanks rolled in to crush the uprising (~55–125 killed), proving Moscow would still use brute force after Stalin.",
@@ -219,7 +300,6 @@
     "variantId": "hist_0470_kq6_east_german_uprising_1953_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How did the USSR respond to the June 1953 workers' uprising across East Germany?",
     "options": [
@@ -236,7 +316,6 @@
     "variantId": "hist_0470_kq6_secret_speech_polish_october_1956_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why did Khrushchev's February 1956 'Secret Speech' trigger unrest, and why did he tolerate Wladyslaw Gomulka in Poland (Oct 1956) unlike Nagy in Hungary?",
     "answer": "Khrushchev's denunciation of Stalin's terror ('De-Stalinisation') sparked hopes of freedom and riots in Poznan, Poland (June 1956). Khrushchev accepted reformist Polish leader Wladyslaw Gomulka because Gomulka promised Poland would stay a one-party Communist state INSIDE the Warsaw Pact—whereas Nagy tried to leave the Pact.",
@@ -247,7 +326,6 @@
     "variantId": "hist_0470_kq6_secret_speech_polish_october_1956_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why did Khrushchev allow Wladyslaw Gomulka to take power in Poland in October 1956 without a Soviet invasion, unlike Imre Nagy in Hungary?",
     "options": [
@@ -264,7 +342,6 @@
     "variantId": "hist_0470_kq6_hungary_gero_kadar_goulash_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Who were Erno Gero and Janos Kadar in Hungary (1956–88), and what was 'Goulash Communism'?",
     "answer": "Hardliner Erno Gero replaced Matyas Rakosi in July 1956 and inflamed the 23 October Budapest uprising with an insulting radio speech. After Soviet tanks crushed the revolt, Moscow installed Janos Kadar, who executed Nagy (1958) but later introduced limited consumer freedoms ('Goulash Communism') in exchange for total loyalty to the Warsaw Pact.",
@@ -275,7 +352,6 @@
     "variantId": "hist_0470_kq6_hungary_gero_kadar_goulash_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How did Soviet-installed Hungarian leader Janos Kadar keep Hungary relatively stable after crushing the 1956 uprising?",
     "options": [
@@ -292,7 +368,6 @@
     "variantId": "hist_0470_kq6_berlin_crisis_1958_61_ultimatum_u2_vienna_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What three events between 1958 and June 1961 escalated the Berlin Crisis before the Berlin Wall was built?",
     "answer": "(1) Khrushchev's November 1958 Ultimatum giving Western powers 6 months to leave West Berlin; (2) the May 1960 U-2 Incident (US spy pilot Gary Powers shot down over the USSR, wrecking the Paris Summit); (3) the June 1961 Vienna Summit, where Khrushchev renewed his ultimatum to JFK after Bay of Pigs.",
@@ -303,7 +378,6 @@
     "variantId": "hist_0470_kq6_berlin_crisis_1958_61_ultimatum_u2_vienna_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which May 1960 incident wrecked the Paris Summit between Eisenhower and Khrushchev during the Berlin Crisis?",
     "options": [
@@ -320,18 +394,16 @@
     "variantId": "hist_0470_kq6_why_usa_accepted_berlin_wall_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why did President Kennedy tolerate the building of the Berlin Wall in August 1961 (despite the October 1961 Checkpoint Charlie standoff)?",
     "answer": "The Wall sealed off East Berlin without touching Western access to West Berlin; JFK privately remarked 'A wall is a hell of a lot better than a war' because it ended Khrushchev's threats to seize West Berlin while handing the USA a huge propaganda weapon (highlighted by JFK's June 1963 'Ich bin ein Berliner' speech).",
-    "why": "Classic 6-mark trap: explains why the Berlin Wall paradoxically *reduced* the immediate danger of superpower war in Europe."
+    "why": "Classic 6-mark pitfall: explains why the Berlin Wall paradoxically *reduced* the immediate danger of superpower war in Europe."
   },
   {
     "id": "hist_0470_kq6_why_usa_accepted_berlin_wall",
     "variantId": "hist_0470_kq6_why_usa_accepted_berlin_wall_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why did President Kennedy privately say in August 1961 that 'A wall is a hell of a lot better than a war'?",
     "options": [
@@ -348,7 +420,6 @@
     "variantId": "hist_0470_kq6_prague_spring_fallout_normalisation_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What were the domestic and international consequences of the August 1968 Warsaw Pact invasion of Czechoslovakia?",
     "answer": "Domestically, new leader Gustav Husak enforced 'Normalisation'—restoring censorship and purging ~500,000 party members. Internationally, the USA did not intervene (tied down in Vietnam and seeking détente), but Communist states like China, Yugoslavia, Romania, and Western Communist parties condemned Moscow, fracturing world Communism.",
@@ -359,7 +430,6 @@
     "variantId": "hist_0470_kq6_prague_spring_fallout_normalisation_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How did the 1968 Soviet invasion of Czechoslovakia damage Moscow's standing within the Communist world itself?",
     "options": [
@@ -376,7 +446,6 @@
     "variantId": "hist_0470_kq6_why_poland_legalised_solidarity_1980_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why did Poland's Communist government initially give in and legalise Solidarity in August 1980 instead of crushing it immediately?",
     "answer": "(1) Strikes paralysed key industries (shipyards, coal, transport) threatening economic collapse; (2) Solidarity stayed strictly peaceful, denying Moscow an easy excuse to invade; (3) intense Western media attention and backing from Polish Pope John Paul II; (4) Solidarity's 21 Demands focused on union rights rather than leaving the Warsaw Pact.",
@@ -387,7 +456,6 @@
     "variantId": "hist_0470_kq6_why_poland_legalised_solidarity_1980_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why did the Polish government sign the Gdansk Agreement legalising Solidarity in August 1980 rather than crushing the strikers immediately?",
     "options": [
@@ -404,7 +472,6 @@
     "variantId": "hist_0470_kq6_perestroika_vs_glasnost_backfire_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Why did Mikhail Gorbachev's Perestroika and Glasnost backfire and accelerate the collapse of Communism?",
     "answer": "Perestroika ('restructuring') loosened state economic planning before a functioning market existed, causing worse shortages, inflation, and long queues. Glasnost ('openness') lifted censorship, allowing citizens to openly blame the Communist Party for empty shops, corruption, and Stalin's crimes—destroying all public faith in the regime.",
@@ -415,7 +482,6 @@
     "variantId": "hist_0470_kq6_perestroika_vs_glasnost_backfire_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How did Gorbachev's policy of Glasnost ('openness') unintentionally hasten the end of Soviet Communism?",
     "options": [
@@ -432,7 +498,6 @@
     "variantId": "hist_0470_kq6_chernobyl_disaster_1986_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How did the April 1986 Chernobyl nuclear disaster weaken Soviet authority?",
     "answer": "The explosion at the Chernobyl nuclear plant in Soviet Ukraine—and the Kremlin's initial days-long cover-up until Sweden detected radiation—exposed Soviet technological decay, drained billions in clean-up costs, forced Gorbachev to accelerate Glasnost, and fuelled anti-Moscow nationalism in Ukraine and Eastern Europe.",
@@ -443,7 +508,6 @@
     "variantId": "hist_0470_kq6_chernobyl_disaster_1986_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why did the April 1986 Chernobyl nuclear disaster severely damage the Soviet regime?",
     "options": [
@@ -460,7 +524,6 @@
     "variantId": "hist_0470_kq6_sinatra_doctrine_1988_89_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What was the 'Sinatra Doctrine' (1988–89), and why did it doom Eastern Europe's Communist dictatorships?",
     "answer": "Following Gorbachev's Dec 1988 UN pledge to cut 500,000 Soviet troops, Soviet spokesman Gennady Gerasimov announced in Oct 1989 that Eastern European states could now do things 'their way' (like Frank Sinatra's song)—formally replacing the Brezhnev Doctrine. Without Soviet tanks to save them, unpopular regimes collapsed rapidly.",
@@ -471,7 +534,6 @@
     "variantId": "hist_0470_kq6_sinatra_doctrine_1988_89_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What did Soviet spokesman Gennady Gerasimov mean by the 'Sinatra Doctrine' in October 1989?",
     "options": [
@@ -488,7 +550,6 @@
     "variantId": "hist_0470_kq6_poland_1989_round_table_elections_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Why was Poland the first Eastern Bloc 'domino' to fall in 1989?",
     "answer": "Facing economic bankruptcy and renewed strikes, Jaruzelski held Round Table Talks with Lech Walesa (Feb–Apr 1989), re-legalising Solidarity. In semi-free June 1989 elections, Solidarity won 99/100 Senate seats and every contested Sejm seat; Tadeusz Mazowiecki became the Eastern Bloc's first non-Communist Prime Minister in August—and Gorbachev refused to intervene.",
@@ -499,7 +560,6 @@
     "variantId": "hist_0470_kq6_poland_1989_round_table_elections_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What historic breakthrough occurred in Poland between June and August 1989?",
     "options": [
@@ -516,7 +576,6 @@
     "variantId": "hist_0470_kq6_hungary_opens_iron_curtain_1989_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How did Hungary's decision to open its border with Austria in May–September 1989 trigger the collapse of East Germany?",
     "answer": "Reformist Hungarian leaders began cutting the barbed-wire fence with neutral Austria on 2 May 1989 and fully opened the border on 10 September 1989. Tens of thousands of holidaying East Germans poured through Hungary into West Germany, exposing the futility of the Berlin Wall and sparking mass protests inside East Germany.",
@@ -527,7 +586,6 @@
     "variantId": "hist_0470_kq6_hungary_opens_iron_curtain_1989_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "How did events in Hungary in May–September 1989 directly destabilise East Germany?",
     "options": [
@@ -544,7 +602,6 @@
     "variantId": "hist_0470_kq6_fall_of_berlin_wall_nov_1989_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What exact sequence of events caused the Berlin Wall to fall on 9 November 1989?",
     "answer": "Huge peaceful 'Monday Demonstrations' in Leipzig (chanting 'We are the people') surged after Gorbachev warned Erich Honecker no Soviet troops would rescue him. Honecker was replaced by Egon Krenz; on 9 November 1989, spokesman Günter Schabowski mistakenly announced on live TV that new travel freedoms took effect 'immediately', prompting joyous crowds to flood checkpoints and tear down the Wall.",
@@ -555,7 +612,6 @@
     "variantId": "hist_0470_kq6_fall_of_berlin_wall_nov_1989_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "What immediate trigger caused crowds to swarm the Berlin Wall checkpoints on the night of 9 November 1989?",
     "options": [
@@ -572,7 +628,6 @@
     "variantId": "hist_0470_kq6_velvet_vs_romania_1989_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Contrast Czechoslovakia's 'Velvet Revolution' (Nov–Dec 1989) with Romania's December 1989 revolution.",
     "answer": "In Czechoslovakia, peaceful mass protests and a general strike led by playwright Václav Havel's Civic Forum toppled the Communist government without bloodshed (electing Havel President and Dubček Speaker). In Romania, dictator Nicolae Ceaușescu ordered his Securitate to shoot protesters in Timișoara; the army defected, and Nicolae and Elena Ceaușescu were executed on 25 December 1989.",
@@ -583,7 +638,6 @@
     "variantId": "hist_0470_kq6_velvet_vs_romania_1989_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why was Romania's December 1989 revolution dramatically different from Czechoslovakia's 'Velvet Revolution'?",
     "options": [
@@ -600,7 +654,6 @@
     "variantId": "hist_0470_kq6_august_coup_yeltsin_ussr_dissolution_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How did the Baltic states, the August 1991 Coup, and Boris Yeltsin bring about the final dissolution of the USSR in December 1991?",
     "answer": "Nationalism spread inside the USSR as Lithuania (Mar 1990), Latvia, and Estonia declared independence. In August 1991, hardline Communists staged a coup trapping Gorbachev in Crimea; Russian President Boris Yeltsin stood atop a tank in Moscow to defeat the coup in 3 days, leaving Gorbachev powerless until he resigned and dissolved the USSR on 25 December 1991.",
@@ -611,7 +664,6 @@
     "variantId": "hist_0470_kq6_august_coup_yeltsin_ussr_dissolution_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Who rallied resistance from atop a tank in Moscow to defeat the hardline Communist August 1991 coup against Gorbachev?",
     "options": [
@@ -628,9 +680,8 @@
     "variantId": "hist_0470_kq6_reagan_vs_gorbachev_10mark_v1",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "How should a 10-mark Paper 1(c) essay weigh Gorbachev's role against other causes of the collapse of Soviet control in Eastern Europe (1989)?",
+    "prompt": "How did Gorbachev's policies interact with long-term economic and nationalist pressures to end Soviet control in Eastern Europe (1989)?",
     "answer": "Gorbachev was the decisive catalyst: Glasnost, Perestroika, and abandoning the Brezhnev Doctrine (Sinatra Doctrine) removed the Red Army shield. However, long-term causes forced his hand: Soviet economic bankruptcy, the draining Afghan War (1979–89), Reagan's renewed arms race / SDI ('Star Wars') & INF Treaty (1987), and grassroots 'people power' (Solidarity, Pope John Paul II, Leipzig marchers).",
     "why": "Top-band KQ6 10-mark evaluation weighing Gorbachev against economic decay, Reagan, and Eastern European resistance."
   },
@@ -639,9 +690,8 @@
     "variantId": "hist_0470_kq6_reagan_vs_gorbachev_10mark_v2",
     "subject": "0470",
     "subtopic": "KQ6",
-    "trap": true,
     "type": "multiple-choice",
-    "prompt": "Which combination best represents a balanced Paper 1(c) argument on why Soviet control over Eastern Europe collapsed in 1989?",
+    "prompt": "Which statement best explains why Soviet control over Eastern Europe collapsed in 1989?",
     "options": [
       "It collapsed solely because Ronald Reagan launched a NATO invasion of East Germany",
       "Gorbachev's reforms and refusal to use Red Army force were the immediate trigger, driven by long-term Soviet economic decay, the Afghan War, US arms-race pressure, and Eastern European people power",
@@ -649,6 +699,6 @@
       "Gorbachev deliberately set out in 1985 to abolish the Communist Party and dissolve the USSR"
     ],
     "answer": 1,
-    "why": "Examiners reward balanced judgements linking Gorbachev's unintended catalyst with structural economic collapse, Reagan's pressure, and popular resistance."
+    "why": "Mark schemes reward balanced judgements linking Gorbachev's unintended catalyst with structural economic collapse, Reagan's pressure, and popular resistance."
   }
 ]

@@ -879,7 +879,6 @@
       "id": "bio_0610_18.1_trap_variation_graphs_histogram_vs_bar",
       "subject": "0610",
       "subtopic": "18.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -894,13 +893,12 @@
       "type": "flashcard",
       "prompt": "Which graph type is used to display continuous variation vs discontinuous variation?",
       "answer": "Continuous variation (range of intermediates, e.g. height): HISTOGRAM (touching bars / smooth bell-shaped normal distribution curve, no gaps). Discontinuous variation (distinct categories, e.g. ABO blood group): BAR CHART with gaps between bars.",
-      "why": "Paper 2 and Paper 6 regularly ask candidates to identify continuous vs discontinuous variation solely from graph shape."
+      "why": "The exam and the exam regularly ask candidates to identify continuous vs discontinuous variation solely from graph shape."
     },
     {
       "id": "bio_0610_18.1_trap_variation_graphs_histogram_vs_bar",
       "subject": "0610",
       "subtopic": "18.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -927,7 +925,6 @@
       "id": "bio_0610_18.3_trap_natural_selection_no_lamarckian",
       "subject": "0610",
       "subtopic": "18.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -942,13 +939,12 @@
       "type": "flashcard",
       "prompt": "What wording is strictly REJECTED in CIE 0610 natural selection answers, and what five-step sequence earns full marks?",
       "answer": "NEVER write 'organisms adapt/mutate because they need to survive'. Full-mark sequence: (1) random mutation creates genetic variation/new allele → (2) competition/selection pressure → (3) better-adapted survive & reproduce → (4) pass advantageous alleles to offspring → (5) allele frequency increases over generations.",
-      "why": "Paper 4 4–5 mark natural selection questions strictly penalise purposeful/Lamarckian phrasing and reward mentioning 'alleles'."
+      "why": "The exam 4–5 mark natural selection questions strictly penalise purposeful/Lamarckian phrasing and reward mentioning 'alleles'."
     },
     {
       "id": "bio_0610_18.3_trap_natural_selection_no_lamarckian",
       "subject": "0610",
       "subtopic": "18.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -975,7 +971,6 @@
       "id": "bio_0610_18.3_selective_breeding_disadvantages",
       "subject": "0610",
       "subtopic": "18.3",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -990,13 +985,12 @@
       "type": "flashcard",
       "prompt": "State two major disadvantages of selective breeding (artificial selection) in crops and livestock.",
       "answer": "1. Reduces genetic variation (smaller gene pool), so a new disease or environmental change could wipe out the whole population. 2. Inbreeding increases the chance of inheriting harmful recessive genetic disorders.",
-      "why": "Paper 4 frequently asks for drawbacks of selective breeding alongside its four-step process."
+      "why": "The exam frequently asks for drawbacks of selective breeding alongside its four-step process."
     },
     {
       "id": "bio_0610_18.3_selective_breeding_disadvantages",
       "subject": "0610",
       "subtopic": "18.3",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,

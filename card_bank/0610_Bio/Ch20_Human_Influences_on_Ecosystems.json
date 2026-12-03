@@ -4,7 +4,6 @@
     "variantId": "bio_0610_20.1_increasing_food_production_v1",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State five modern farming methods used to increase food production (CIE 0610 20.1).",
     "answer": "1) Agricultural machinery (use larger areas of land and improve efficiency).\n2) Chemical fertilisers (supply mineral ions like nitrates to boost yield).\n3) Insecticides (kill insect pests to improve quality and yield).\n4) Herbicides (kill weeds to reduce competition with crops).\n5) Selective breeding (produce higher-yielding, disease-resistant crops and livestock).",
@@ -15,7 +14,6 @@
     "variantId": "bio_0610_20.1_increasing_food_production_v2",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How do herbicides specifically help farmers increase crop yield?",
     "options": [
@@ -32,7 +30,6 @@
     "variantId": "bio_0610_20.1_monoculture_negatives_v1",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is a large-scale monoculture, and what are its main ecological disadvantages?",
     "answer": "Monoculture is growing a single crop species over a large area of land.\nDisadvantages: severely reduces biodiversity (clearing hedgerows/habitats); allows pests and plant diseases to spread rapidly across uniform crops; depletes specific soil minerals, requiring heavy chemical fertilisers and pesticides.",
@@ -43,7 +40,6 @@
     "variantId": "bio_0610_20.1_monoculture_negatives_v2",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which statement best describes two major negative impacts of large-scale monoculture crop farming?",
     "options": [
@@ -60,7 +56,6 @@
     "variantId": "bio_0610_20.1_intensive_livestock_pros_cons_v1",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State the advantages and disadvantages of intensive livestock production.",
     "answer": "Advantages: produces high yields of meat, milk, or eggs quickly on small land areas (less energy wasted by animals moving/keeping warm).\nDisadvantages: overcrowded conditions cause rapid disease spread (leading to antibiotic overuse and antibiotic-resistant bacteria); welfare concerns; high methane emissions and slurry/waste pollution of waterways.",
@@ -71,7 +66,6 @@
     "variantId": "bio_0610_20.1_intensive_livestock_pros_cons_v2",
     "subject": "0610",
     "subtopic": "20.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why can intensive indoor livestock farming contribute to the emergence of antibiotic-resistant bacteria?",
     "options": [
@@ -88,7 +82,6 @@
     "variantId": "bio_0610_20.2_biodiversity_and_habitat_destruction_v1",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define biodiversity and state three main reasons humans destroy natural habitats (CIE 0610 20.2).",
     "answer": "Biodiversity: the number of different species that live in an area.\nMain reasons for habitat destruction: 1) Increased area needed for food crop growth, livestock production, and housing; 2) Extraction of natural resources (mining, timber, oil); 3) Freshwater and marine pollution.",
@@ -99,7 +92,6 @@
     "variantId": "bio_0610_20.2_biodiversity_and_habitat_destruction_v2",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which statement matches the exact CIE 0610 definition of 'biodiversity'?",
     "options": [
@@ -116,7 +108,6 @@
     "variantId": "bio_0610_20.2_deforestation_effects_soil_floods_v1",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain four undesirable effects of deforestation on habitats, soil, and water flow.",
     "answer": "1) Reducing biodiversity / extinction (destroys habitats and food sources).\n2) Loss of soil / soil erosion (no tree roots to bind soil together, so rain/wind washes it away).\n3) Flooding (no canopy or roots to absorb rainfall, causing rapid surface runoff into rivers).\n4) Reduced soil fertility (mineral ions are leached away).",
@@ -127,7 +118,6 @@
     "variantId": "bio_0610_20.2_deforestation_effects_soil_floods_v2",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why does large-scale deforestation on hillsides directly increase soil erosion and river flooding?",
     "options": [
@@ -144,18 +134,16 @@
     "variantId": "bio_0610_20.2_deforestation_carbon_dioxide_trap_v1",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Give TWO distinct reasons why deforestation increases the concentration of carbon dioxide in the atmosphere.",
     "answer": "1) Fewer trees remain to absorb CO₂ from the atmosphere by photosynthesis.\n2) Burning the felled trees (combustion) — or aerobic respiration by decomposers breaking down dead wood/roots — releases large amounts of stored carbon as CO₂.",
-    "why": "Classic 2-mark trap: giving only 'less photosynthesis' gets 1/2—always add 'combustion / decomposer respiration releases CO₂'!"
+    "why": "Classic 2-mark pitfall: giving only 'less photosynthesis' gets 1/2—always add 'combustion / decomposer respiration releases CO₂'!"
   },
   {
     "id": "bio_0610_20.2_deforestation_carbon_dioxide_trap",
     "variantId": "bio_0610_20.2_deforestation_carbon_dioxide_trap_v2",
     "subject": "0610",
     "subtopic": "20.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which pair of mechanisms explains why clearing and burning a tropical rainforest raises atmospheric CO₂ levels?",
     "options": [
@@ -172,18 +160,16 @@
     "variantId": "bio_0610_20.3_eutrophication_start_algal_bloom_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the FIRST THREE steps of eutrophication when fertilisers enter a lake or river (Supplement).",
     "answer": "1) Increased availability of nitrate and other mineral ions (leached from excess fertilisers or untreated sewage).\n2) Increased growth of producers — algae multiply rapidly on the surface (algal bloom).\n3) Algae block sunlight from reaching submerged aquatic plants, which cannot photosynthesise and die.",
-    "why": "Trap: specify NITRATES/mineral ions (never pesticides!) and explain that algae block LIGHT so submerged plants die."
+    "why": "Specify NITRATES/mineral ions (never pesticides!) and explain that algae block LIGHT so submerged plants die."
   },
   {
     "id": "bio_0610_20.3_eutrophication_start_algal_bloom",
     "variantId": "bio_0610_20.3_eutrophication_start_algal_bloom_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "During eutrophication in a pond, what directly causes submerged aquatic plants at the bottom to die?",
     "options": [
@@ -200,18 +186,16 @@
     "variantId": "bio_0610_20.3_eutrophication_bacteria_oxygen_depletion_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the FINAL THREE steps of eutrophication after aquatic plants and algae die (Supplement).",
     "answer": "4) Increased decomposition of dead plants/algae by aerobic decomposer bacteria, whose population increases rapidly.\n5) Increased AEROBIC RESPIRATION by these decomposers uses up dissolved oxygen in the water.\n6) Dissolved oxygen concentration drops sharply, causing fish and other aerobic aquatic organisms to suffocate and die.",
-    "why": "#1 CIE Biology mark-scheme trap: fish die because DECOMPOSER BACTERIA RESPIRE AEROBICALLY and deplete O₂—never skip the bacteria!"
+    "why": "#1 CIE Biology mark-scheme pitfall: fish die because DECOMPOSER BACTERIA RESPIRE AEROBICALLY and deplete O₂—never skip the bacteria!"
   },
   {
     "id": "bio_0610_20.3_eutrophication_bacteria_oxygen_depletion",
     "variantId": "bio_0610_20.3_eutrophication_bacteria_oxygen_depletion_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In the final stages of eutrophication, what is the DIRECT cause of the severe drop in dissolved oxygen that kills fish?",
     "options": [
@@ -228,7 +212,6 @@
     "variantId": "bio_0610_20.3_untreated_sewage_pollution_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State two harmful effects of discharging untreated sewage into rivers or lakes.",
     "answer": "1) Spreads waterborne pathogenic microorganisms (e.g. bacteria causing cholera and typhoid).\n2) Rich organic matter and mineral ions feed aerobic decomposer bacteria (and cause eutrophication), depleting dissolved oxygen and killing aquatic animals.",
@@ -239,7 +222,6 @@
     "variantId": "bio_0610_20.3_untreated_sewage_pollution_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Just downstream from an untreated sewage outfall pipe, what happens to the bacterial population and dissolved oxygen concentration?",
     "options": [
@@ -256,7 +238,6 @@
     "variantId": "bio_0610_20.3_non_biodegradable_plastics_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Describe the harmful effects of discarded non-biodegradable plastics on both aquatic and terrestrial ecosystems.",
     "answer": "Non-biodegradable plastics cannot be broken down by decomposers, so they persist for centuries.\nThey trap/entangle wildlife, block digestive tracts when mistaken for food (causing starvation), block light/water drainage, release toxic chemicals, and break down into microplastics that enter food chains.",
@@ -267,7 +248,6 @@
     "variantId": "bio_0610_20.3_non_biodegradable_plastics_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why do discarded non-biodegradable plastics remain a long-term threat to marine food webs?",
     "options": [
@@ -284,7 +264,6 @@
     "variantId": "bio_0610_20.3_greenhouse_gases_climate_change_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Name the two main greenhouse gases in CIE 0610, their human sources, and three ecological effects of climate change.",
     "answer": "Gases & sources: Carbon dioxide (burning fossil fuels, deforestation) and Methane (cattle/livestock farming, rice paddies, rotting landfill waste).\nEffects of enhanced greenhouse effect: rising global temperatures, melting polar ice caps & sea-level rise, extreme weather/droughts, shifting habitats and species extinction.",
@@ -295,7 +274,6 @@
     "variantId": "bio_0610_20.3_greenhouse_gases_climate_change_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which pair of gases are the primary greenhouse gases linked to the enhanced greenhouse effect and climate change in CIE 0610?",
     "options": [
@@ -305,14 +283,13 @@
       "Chlorine and hydrogen"
     ],
     "answer": 2,
-    "why": "CO₂ and CH₄ trap outgoing infrared radiation in Earth's atmosphere, driving global warming and climate change."
+    "why": "CO₂ and CH₄ pitfall outgoing infrared radiation in Earth's atmosphere, driving global warming and climate change."
   },
   {
     "id": "bio_0610_20.3_pesticides_herbicides_food_web_impact",
     "variantId": "bio_0610_20.3_pesticides_herbicides_food_web_impact_v1",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain how overuse of insecticides and herbicides can harm non-target species and disrupt ecosystems.",
     "answer": "Insecticides can kill beneficial non-target insects (such as pollinators like bees and natural pest predators), while herbicides destroy wildflowers that provide food/habitats.\nThis reduces biodiversity, disrupts food webs, and persistent pesticides can accumulate along food chains.",
@@ -323,7 +300,6 @@
     "variantId": "bio_0610_20.3_pesticides_herbicides_food_web_impact_v2",
     "subject": "0610",
     "subtopic": "20.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How can spraying broad-spectrum insecticides on farmland unintentionally reduce populations of insect-eating birds?",
     "options": [
@@ -340,7 +316,6 @@
     "variantId": "bio_0610_20.4_sustainable_resource_definition_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Define a sustainable resource in exact CIE 0610 wording.",
     "answer": "A sustainable resource is one which is produced as rapidly as it is removed from the environment so that it does not run out.",
@@ -351,7 +326,6 @@
     "variantId": "bio_0610_20.4_sustainable_resource_definition_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which statement matches the exact CIE 0610 definition of a sustainable resource?",
     "options": [
@@ -368,7 +342,6 @@
     "variantId": "bio_0610_20.4_sustainable_forests_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State four ways forests can be conserved and managed sustainably (Supplement).",
     "answer": "1) Education (raising awareness of forest value and sustainable timber).\n2) Protected areas / national parks / nature reserves.\n3) Quotas (legal limits on the number/volume of trees felled).\n4) Replanting (reforestation to replace felled trees, and selective felling instead of clear-cutting).",
@@ -379,7 +352,6 @@
     "variantId": "bio_0610_20.4_sustainable_forests_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which set of strategies represents sustainable management of timber forests?",
     "options": [
@@ -396,18 +368,16 @@
     "variantId": "bio_0610_20.4_sustainable_fish_stocks_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State five measures used to conserve and manage marine fish stocks sustainably (Supplement).",
     "answer": "1) Education of fishers and consumers.\n2) Closed seasons (banning fishing during breeding/spawning periods).\n3) Protected areas (marine no-take reserves).\n4) Controlled net types and LARGER mesh sizes (so young/juvenile fish escape, grow, and reproduce).\n5) Quotas (maximum catch limits) and monitoring/policing.",
-    "why": "Classic Paper 4 question: explain WHY larger mesh sizes help—juvenile fish escape to reach maturity and breed!"
+    "why": "Classic mark schemes: explain WHY larger mesh sizes help—juvenile fish escape to reach maturity and breed!"
   },
   {
     "id": "bio_0610_20.4_sustainable_fish_stocks",
     "variantId": "bio_0610_20.4_sustainable_fish_stocks_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why do marine conservation laws enforce a MINIMUM (larger) mesh size on commercial fishing nets?",
     "options": [
@@ -424,7 +394,6 @@
     "variantId": "bio_0610_20.4_endangered_species_causes_conservation_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State five causes of species becoming endangered/extinct and four methods used to conserve endangered species.",
     "answer": "Causes: climate change, habitat destruction, hunting/poaching, overharvesting, pollution, and introduced (invasive) species.\nConservation methods: monitoring and protecting species & habitats; education; captive breeding programmes; seed banks (storing diverse plant seeds at low temperature/humidity).",
@@ -435,7 +404,6 @@
     "variantId": "bio_0610_20.4_endangered_species_causes_conservation_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "What is the primary conservation role of a seed bank?",
     "options": [
@@ -452,18 +420,16 @@
     "variantId": "bio_0610_20.4_small_population_genetic_variation_trap_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain why a species whose population drops to very small numbers is at high risk of extinction even if hunting stops (Supplement).",
     "answer": "A very small population has severely REDUCED GENETIC VARIATION (increased inbreeding and loss of alleles).\nWith fewer alleles in the gene pool, the population is far less able to adapt by natural selection to environmental changes, climate shifts, or new diseases.",
-    "why": "High-value CIE 20.4 Supplement trap—always link small population → reduced genetic variation → inability to adapt to disease/change."
+    "why": "High-value CIE 20.4 Supplement pitfall—always link small population → reduced genetic variation → inability to adapt to disease/change."
   },
   {
     "id": "bio_0610_20.4_small_population_genetic_variation_trap",
     "variantId": "bio_0610_20.4_small_population_genetic_variation_trap_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why does a drastic reduction in the population size of an endangered mammal increase its future risk of extinction?",
     "options": [
@@ -480,7 +446,6 @@
     "variantId": "bio_0610_20.4_assisted_reproduction_reasons_conserve_v1",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "flashcard",
     "prompt": "How are AI and IVF used in captive breeding programmes, and what are four reasons for conservation programmes (Supplement)?",
     "answer": "Artificial insemination (AI) and in vitro fertilisation (IVF) allow endangered animals in distant zoos to breed without risky transport, maintaining genetic variation.\nReasons to conserve: maintaining/increasing biodiversity, reducing extinction, protecting vulnerable ecosystems, and maintaining ecosystem functions (nutrient cycling, food, drugs/medicines, fuel, genes).",
@@ -491,7 +456,6 @@
     "variantId": "bio_0610_20.4_assisted_reproduction_reasons_conserve_v2",
     "subject": "0610",
     "subtopic": "20.4",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why do captive breeding programmes for endangered rhinos often use artificial insemination (AI) and in vitro fertilisation (IVF)?",
     "options": [

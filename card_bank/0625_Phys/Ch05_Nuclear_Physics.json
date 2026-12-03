@@ -4,7 +4,6 @@
     "variantId": "phys_0625_5.1_atom_structure_charges_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Describe the nuclear model of the atom and explain how positive and negative ions are formed.",
     "answer": "An atom has a tiny, dense, positively charged nucleus (protons +1, neutrons 0) surrounded by negatively charged electrons (−1) orbiting in shells.\nPositive ions form when atoms lose electrons; negative ions form when atoms gain electrons (protons never change in ion formation).",
@@ -15,7 +14,6 @@
     "variantId": "phys_0625_5.1_atom_structure_charges_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "How does a neutral atom become a positive ion?",
     "options": [
@@ -32,18 +30,16 @@
     "variantId": "phys_0625_5.1_rutherford_observations_conclusions_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the three observations from Rutherford's alpha-particle gold-foil scattering experiment and the nuclear conclusion from each (Supplement).",
     "answer": "1) Most α-particles pass straight through → the atom is mostly empty space (nucleus is very small).\n2) A small fraction deflect through large angles → the nucleus is positively charged (repels +α).\n3) Very few bounce straight back (>90°) → almost all the atom's mass is concentrated in a tiny, dense nucleus.",
-    "why": "High-frequency Paper 4 4-mark question; you must link each exact observation to its matching conclusion."
+    "why": "High-frequency the exam 4-mark question; you must link each exact observation to its matching conclusion."
   },
   {
     "id": "phys_0625_5.1_rutherford_observations_conclusions",
     "variantId": "phys_0625_5.1_rutherford_observations_conclusions_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In Rutherford's alpha-scattering experiment, what conclusion is drawn from the observation that most alpha particles pass straight through the gold foil undeflected?",
     "options": [
@@ -60,18 +56,16 @@
     "variantId": "phys_0625_5.1_nuclide_notation_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "In nuclide notation ᴬ_Z X, what do A and Z represent, and how do you calculate the number of neutrons?",
     "answer": "A = nucleon number (total number of protons + neutrons in the nucleus).\nZ = proton number (number of protons in the nucleus).\nNumber of neutrons = A − Z.",
-    "why": "Classic trap: students swap A and Z or add A + Z instead of subtracting A − Z to find neutrons."
+    "why": "Students swap A and Z or add A + Z instead of subtracting A − Z to find neutrons."
   },
   {
     "id": "phys_0625_5.1_nuclide_notation",
     "variantId": "phys_0625_5.1_nuclide_notation_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A nuclide of uranium is represented as ²³⁸₉₂U. How many protons, neutrons, and nucleons does one nucleus contain?",
     "options": [
@@ -88,18 +82,16 @@
     "variantId": "phys_0625_5.1_isotopes_definition_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Define isotopes in strict CIE 0625 wording.",
     "answer": "Atoms of the same element that have the same number of protons (proton number Z) but different numbers of neutrons (different nucleon number A).",
-    "why": "Saying 'different masses' alone misses marks—examiners require 'same proton number, different neutron number'."
+    "why": "Saying 'different masses' alone misses marks—mark schemes require 'same proton number, different neutron number'."
   },
   {
     "id": "phys_0625_5.1_isotopes_definition",
     "variantId": "phys_0625_5.1_isotopes_definition_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which pair of nuclides are isotopes of the same element?",
     "options": [
@@ -116,7 +108,6 @@
     "variantId": "phys_0625_5.1_nuclear_fission_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Describe nuclear fission and how a chain reaction occurs in a nuclear reactor.",
     "answer": "A large, unstable nucleus (e.g. U-235) absorbs a neutron and splits into two smaller daughter nuclei, releasing a large amount of energy and 2 or 3 neutrons.\nThose emitted neutrons can strike other U-235 nuclei, causing further fissions (a chain reaction).",
@@ -127,7 +118,6 @@
     "variantId": "phys_0625_5.1_nuclear_fission_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which statement accurately describes nuclear fission of uranium-235?",
     "options": [
@@ -144,18 +134,16 @@
     "variantId": "phys_0625_5.1_nuclear_fusion_v1",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Define nuclear fusion and explain why it requires extremely high temperature and pressure.",
     "answer": "Nuclear fusion is the joining of two light nuclei (e.g. hydrogen isotopes) to form a heavier nucleus (helium), releasing huge amounts of energy.\nExtremely high temperature and pressure are needed so the positively charged nuclei move fast enough to overcome their strong electrostatic repulsion and collide.",
-    "why": "Examiners look for 'overcoming electrostatic repulsion between positively charged nuclei'."
+    "why": "Mark schemes look for 'overcoming electrostatic repulsion between positively charged nuclei'."
   },
   {
     "id": "phys_0625_5.1_nuclear_fusion",
     "variantId": "phys_0625_5.1_nuclear_fusion_v2",
     "subject": "0625",
     "subtopic": "5.1",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why does nuclear fusion inside stars require extremely high temperatures?",
     "options": [
@@ -172,7 +160,6 @@
     "variantId": "phys_0625_5.2_background_radiation_sources_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is background radiation, and what are its four main natural sources (CIE 0625)?",
     "answer": "Background radiation is the low-level ionising radiation always present in our surroundings.\nFour main sources: radon gas (in air), rocks and buildings, food and drink, and cosmic rays.",
@@ -183,7 +170,6 @@
     "variantId": "phys_0625_5.2_background_radiation_sources_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which of the following is the largest single natural contributor to background radiation in most regions?",
     "options": [
@@ -200,7 +186,6 @@
     "variantId": "phys_0625_5.2_detector_and_corrected_count_rate_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How is ionising nuclear radiation detected and measured, and how do you calculate the corrected count rate?",
     "answer": "Detected using a Geiger-Müller (GM) tube connected to a counter; measured in counts/s or counts/min.\nCorrected count rate = Measured count rate − Background count rate (measure background first with no source present).",
@@ -211,7 +196,6 @@
     "variantId": "phys_0625_5.2_detector_and_corrected_count_rate_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A GM counter records 18 counts/min with no radioactive source present. When a source is placed nearby, it records 158 counts/min. What is the corrected count rate of the source?",
     "options": [
@@ -228,18 +212,16 @@
     "variantId": "phys_0625_5.2_random_spontaneous_decay_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain what is meant by radioactive decay being both random and spontaneous.",
     "answer": "Random: it is impossible to predict which unstable nucleus will decay next or exactly when it will decay (explains why GM count rates fluctuate).\nSpontaneous: the decay rate is unaffected by external factors such as temperature, pressure, or chemical reactions.",
-    "why": "Paper 4 often asks why count-rate readings vary slightly over equal time intervals—answer: decay is random."
+    "why": "The exam often asks why count-rate readings vary slightly over equal time intervals—answer: decay is random."
   },
   {
     "id": "phys_0625_5.2_random_spontaneous_decay",
     "variantId": "phys_0625_5.2_random_spontaneous_decay_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A radioactive sample is heated from 20 °C to 600 °C. How does this affect its half-life and decay rate?",
     "options": [
@@ -256,7 +238,6 @@
     "variantId": "phys_0625_5.2_alpha_properties_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State the nature, relative charge, ionising effect, and penetrating power of an alpha (α) particle.",
     "answer": "Nature: helium nucleus (⁴₂He: 2 protons + 2 neutrons); charge +2.\nStrongly ionising; very low penetration — stopped by a sheet of paper, skin, or ~5 cm of air.",
@@ -267,7 +248,6 @@
     "variantId": "phys_0625_5.2_alpha_properties_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "When a thin sheet of paper is placed between a radioactive source and a GM tube, the count rate drops to the background level. Which radiation was the source emitting?",
     "options": [
@@ -284,7 +264,6 @@
     "variantId": "phys_0625_5.2_beta_properties_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State the nature, relative charge, ionising effect, and penetrating power of a beta (β⁻) particle.",
     "answer": "Nature: high-speed electron (⁰₋₁e) emitted from the nucleus (when a neutron turns into a proton + electron); charge −1.\nModerately ionising; moderate penetration — passes through paper, stopped by a few mm of aluminium.",
@@ -295,7 +274,6 @@
     "variantId": "phys_0625_5.2_beta_properties_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A source's count rate is unaffected by paper, drops sharply with 5 mm of aluminium, and drops to background with thick lead. What does it emit?",
     "options": [
@@ -312,18 +290,16 @@
     "variantId": "phys_0625_5.2_gamma_properties_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the nature, charge, ionising effect, and penetrating power of gamma (γ) radiation.",
     "answer": "Nature: high-frequency electromagnetic wave (zero mass, zero charge).\nWeakly ionising; very high penetrating power — greatly reduced (not completely stopped) by several cm of thick lead or metres of concrete.",
-    "why": "Precision trap: gamma is an EM wave (not a particle) and is strongly attenuated by thick lead/concrete."
+    "why": "Precision pitfall: gamma is an EM wave (not a particle) and is strongly attenuated by thick lead/concrete."
   },
   {
     "id": "phys_0625_5.2_gamma_properties",
     "variantId": "phys_0625_5.2_gamma_properties_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which row correctly describes gamma (γ) radiation?",
     "options": [
@@ -340,7 +316,6 @@
     "variantId": "phys_0625_5.2_ionisation_vs_penetration_link_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain why alpha particles are much more strongly ionising (and less penetrating) than beta particles (Supplement).",
     "answer": "Alpha particles have a much greater mass, a larger charge (+2 vs −1), and move more slowly than beta particles.\nThey therefore interact far more strongly and frequently with nearby atoms, knocking off electrons rapidly and losing all their kinetic energy over a very short distance.",
@@ -351,7 +326,6 @@
     "variantId": "phys_0625_5.2_ionisation_vs_penetration_link_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Why do alpha particles have a much shorter range in air than beta particles?",
     "options": [
@@ -368,18 +342,16 @@
     "variantId": "phys_0625_5.2_deflection_electric_field_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe how α, β⁻, and γ radiation are deflected when passing perpendicularly through a uniform electric field (Supplement).",
     "answer": "α (+2) deflects slightly towards the negative plate.\nβ⁻ (−1) deflects strongly towards the positive plate (much greater deflection because its mass is tiny).\nγ (uncharged) passes straight through undeflected.",
-    "why": "Classic trap: even though α has twice the charge of β⁻, β⁻ deflects far more because its mass is ~7300× smaller!"
+    "why": "Even though α has twice the charge of β⁻, β⁻ deflects far more because its mass is ~7300× smaller!"
   },
   {
     "id": "phys_0625_5.2_deflection_electric_field",
     "variantId": "phys_0625_5.2_deflection_electric_field_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A narrow beam containing α, β⁻, and γ radiation enters a uniform electric field between a top positive plate and a bottom negative plate. Which path description is correct?",
     "options": [
@@ -396,18 +368,16 @@
     "variantId": "phys_0625_5.2_deflection_magnetic_field_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Describe how α, β⁻, and γ behave in a perpendicular magnetic field and how to determine the direction of deflection (Supplement).",
     "answer": "Use Fleming's Left-Hand Rule: α and β⁻ experience forces perpendicular to their motion and deflect in opposite directions (β⁻ curves much more tightly due to tiny mass); γ is undeflected.\nCrucial rule: for β⁻ (negative charge), point the second finger (conventional current) OPPOSITE to the particle's direction of motion.",
-    "why": "Forgetting to reverse conventional current for β⁻ is the #1 Fleming's Left-Hand Rule mistake in Paper 4."
+    "why": "Forgetting to reverse conventional current for β⁻ is the #1 Fleming's Left-Hand Rule mistake."
   },
   {
     "id": "phys_0625_5.2_deflection_magnetic_field",
     "variantId": "phys_0625_5.2_deflection_magnetic_field_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "An alpha particle travels left-to-right into a magnetic field directed INTO the page. Using Fleming's Left-Hand Rule, which way is it deflected?",
     "options": [
@@ -424,7 +394,6 @@
     "variantId": "phys_0625_5.2_alpha_decay_equation_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Write the general balanced nuclear decay equation for alpha (α) decay.",
     "answer": "ᴬ_Z X → ᴬ⁻⁴_{Z−2} Y + ⁴₂α\nThe nucleon number A decreases by 4 and the proton number Z decreases by 2 (forming a new element).",
@@ -435,7 +404,6 @@
     "variantId": "phys_0625_5.2_alpha_decay_equation_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Radium-226 (²²⁶₈₈Ra) decays by emitting an alpha particle. What is the daughter nuclide?",
     "options": [
@@ -452,18 +420,16 @@
     "variantId": "phys_0625_5.2_beta_decay_equation_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain what happens inside the nucleus during beta (β⁻) decay and write the general decay equation (Supplement).",
     "answer": "A neutron inside the nucleus changes into a proton and an electron (¹₀n → ¹₁p + ⁰₋₁e); the electron is ejected as a β⁻ particle.\nEquation: ᴬ_Z X → ᴬ_{Z+1} Y + ⁰₋₁β (A stays constant, Z INCREASES by 1).",
-    "why": "Major trap: students subtract 1 from Z instead of adding 1 (remember Z = (Z + 1) + (−1))."
+    "why": "Major pitfall: students subtract 1 from Z instead of adding 1 (remember Z = (Z + 1) + (−1))."
   },
   {
     "id": "phys_0625_5.2_beta_decay_equation",
     "variantId": "phys_0625_5.2_beta_decay_equation_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Carbon-14 (¹⁴₆C) undergoes beta (β⁻) decay. What is the daughter nucleus?",
     "options": [
@@ -480,7 +446,6 @@
     "variantId": "phys_0625_5.2_gamma_decay_effect_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "How does emitting a gamma (γ) ray affect the nucleon number (A) and proton number (Z) of a nucleus?",
     "answer": "Both A and Z remain completely unchanged.\nGamma emission simply releases excess energy from an excited nucleus so it becomes more stable.",
@@ -491,7 +456,6 @@
     "variantId": "phys_0625_5.2_gamma_decay_effect_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A technetium-99m nucleus (⁹⁹₄₃Tc) emits a gamma ray. What are the nucleon number and proton number of the resulting nucleus?",
     "options": [
@@ -508,18 +472,16 @@
     "variantId": "phys_0625_5.2_half_life_definition_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Define the half-life of a radioactive isotope in exact CIE 0625 wording.",
     "answer": "The time taken for half the nuclei of that isotope in any sample to decay (equivalently, the time taken for the activity or corrected count rate to halve).",
-    "why": "Trap: radioactive decay is exponential—after 2 half-lives, 1/4 remains (NOT zero!)."
+    "why": "Radioactive decay is exponential—after 2 half-lives, 1/4 remains (NOT zero!)."
   },
   {
     "id": "phys_0625_5.2_half_life_definition",
     "variantId": "phys_0625_5.2_half_life_definition_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A radioactive sample has a half-life of 6 hours and initially contains 80 mg of the isotope. How much of this isotope remains after 18 hours?",
     "options": [
@@ -536,18 +498,16 @@
     "variantId": "phys_0625_5.2_half_life_calculation_with_background_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the three-step method for solving a half-life problem that includes background radiation.",
     "answer": "1) Subtract background count rate from the initial measured reading to get the true source count rate.\n2) Halve the true source count rate for each elapsed half-life.\n3) If asked for the final detector reading, ADD the background count rate back on.",
-    "why": "One of the most reliable Paper 4 traps—forgetting to subtract background first ruins the halving ratio."
+    "why": "One of the most reliable mark schemes—forgetting to subtract background first ruins the halving ratio."
   },
   {
     "id": "phys_0625_5.2_half_life_calculation_with_background",
     "variantId": "phys_0625_5.2_half_life_calculation_with_background_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A GM counter measures 220 counts/min near a source with a half-life of 10 min. Background radiation is 20 counts/min. What reading will the counter show after 20 min?",
     "options": [
@@ -564,18 +524,16 @@
     "variantId": "phys_0625_5.2_half_life_from_graph_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "How do you determine the half-life of a source accurately from a count-rate vs time graph?",
     "answer": "Check if the curve levels off at a non-zero background count rate and subtract it first.\nRead the time taken for the corrected count rate to halve (e.g. 400 → 200), then confirm with a second halving (200 → 100) and take the average.",
-    "why": "Graphing questions in Paper 4/6 award marks for showing construction lines on the graph and subtracting background."
+    "why": "Graphing questions /6 award marks for showing construction lines on the graph and subtracting background."
   },
   {
     "id": "phys_0625_5.2_half_life_from_graph",
     "variantId": "phys_0625_5.2_half_life_from_graph_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A decay curve of measured count rate vs time starts at 500 counts/s and eventually flattens out permanently at 20 counts/s. At what measured count rate has exactly ONE half-life elapsed?",
     "options": [
@@ -592,7 +550,6 @@
     "variantId": "phys_0625_5.2_uses_smoke_alarm_thickness_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "Explain why alpha radiation is used in smoke alarms and beta radiation is used to monitor sheet/foil thickness.",
     "answer": "Smoke alarms use α (long half-life): strongly ionises air to create a small current; smoke absorbs α, dropping the current and triggering the alarm (safe inside casing).\nThickness gauging uses β⁻ (long half-life): partially absorbed by thin paper/aluminium; if sheet gets thicker, detected count rate drops and rollers tighten.",
@@ -603,7 +560,6 @@
     "variantId": "phys_0625_5.2_uses_smoke_alarm_thickness_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Why would a gamma source be unsuitable for monitoring the thickness of thin sheets of paper in a factory?",
     "options": [
@@ -620,18 +576,16 @@
     "variantId": "phys_0625_5.2_uses_medical_sterilisation_cancer_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Explain the radiation type and half-life required for medical tracers, food/equipment sterilisation, and radiotherapy.",
     "answer": "Medical tracers: γ (weakly ionising, penetrates out of the body to be detected) with a SHORT half-life (long enough for scan, short enough to minimise radiation dose).\nSterilisation & cancer radiotherapy: γ (high penetration kills microbes inside sealed packs or reaches deep tumours) with a relatively long half-life so sources need infrequent replacement.",
-    "why": "Examiners frequently test why tracers must use γ (NOT α, which would cause severe internal cell damage) and a short half-life."
+    "why": ""
   },
   {
     "id": "phys_0625_5.2_uses_medical_sterilisation_cancer",
     "variantId": "phys_0625_5.2_uses_medical_sterilisation_cancer_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Which isotope is best suited as an injectable medical tracer for imaging a patient's kidneys?",
     "options": [
@@ -648,7 +602,6 @@
     "variantId": "phys_0625_5.2_safety_precautions_hazards_v1",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "flashcard",
     "prompt": "State the biological hazards of ionising radiation and the three key principles for safe handling and storage.",
     "answer": "Hazards: ionises atoms in cells, damaging DNA → cell death, genetic mutations, and cancer.\nSafety principles: 1) Minimise exposure time; 2) Maximise distance (use long tongs, never point at people); 3) Use shielding (store in lead-lined boxes, wear monitoring badges).",
@@ -659,7 +612,6 @@
     "variantId": "phys_0625_5.2_safety_precautions_hazards_v2",
     "subject": "0625",
     "subtopic": "5.2",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "Which set of precautions correctly applies the three main principles of radiation safety in a school lab?",
     "options": [

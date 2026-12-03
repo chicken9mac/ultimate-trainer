@@ -1548,7 +1548,6 @@
       "id": "cs_0478_7.1_abstraction_vs_decomposition",
       "subject": "0478",
       "subtopic": "7.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1563,13 +1562,12 @@
       "type": "flashcard",
       "prompt": "Define Abstraction and Decomposition in the Analysis stage of the PDLC.",
       "answer": "Abstraction: keeping only essential details needed to solve the problem and ignoring irrelevant detail. Decomposition: breaking a complex problem into smaller, manageable sub-problems/modules.",
-      "why": "Paper 2 regularly asks for exact definitions distinguishing abstraction from decomposition."
+      "why": "The exam regularly asks for exact definitions distinguishing abstraction from decomposition."
     },
     {
       "id": "cs_0478_7.1_abstraction_vs_decomposition",
       "subject": "0478",
       "subtopic": "7.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1596,7 +1594,6 @@
       "id": "cs_0478_7.2_trap_flowchart_rules",
       "subject": "0478",
       "subtopic": "7.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1611,13 +1608,12 @@
       "type": "flashcard",
       "prompt": "State three essential rules examiners check when marking a flowchart.",
       "answer": "1. Every flow line has an arrowhead showing direction. 2. Every Decision diamond has two clearly labelled exits (Yes/No or True/False). 3. Every path reaches a Stop terminator (no dangling boxes).",
-      "why": "Unlabelled diamond branches and missing arrowheads are among the easiest lost marks in Paper 2."
+      "why": "Unlabelled diamond branches and missing arrowheads are among the easiest lost marks."
     },
     {
       "id": "cs_0478_7.2_trap_flowchart_rules",
       "subject": "0478",
       "subtopic": "7.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1630,7 +1626,7 @@
       "imageOn": null,
       "variantId": "cs_0478_7.2_trap_flowchart_rules_v2",
       "type": "multiple-choice",
-      "prompt": "Which error will lose marks on a CIE Paper 2 flowchart question?",
+      "prompt": "Which feature makes a CIE flowchart invalid?",
       "options": [
         "Leaving the two arrows coming out of a Decision diamond unlabelled.",
         "Using a parallelogram for INPUT and OUTPUT.",
@@ -1644,7 +1640,6 @@
       "id": "cs_0478_7.4_trap_bubble_sort_temp_swap",
       "subject": "0478",
       "subtopic": "7.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1659,13 +1654,12 @@
       "type": "flashcard",
       "prompt": "State two classic bugs when coding a bubble sort of A[1:N] in CIE pseudocode.",
       "answer": "1. Swapping without a Temp variable overwrites A[I] (must do Temp ← A[I]; A[I] ← A[I+1]; A[I+1] ← Temp). 2. Looping I up to N instead of Top - 1 accesses A[N+1] (out of bounds).",
-      "why": "Missing Temp and off-by-one upper bounds are the two top examiner-report errors in bubble sort."
+      "why": "Missing Temp and off-by-one upper bounds are the two top key points in bubble sort."
     },
     {
       "id": "cs_0478_7.4_trap_bubble_sort_temp_swap",
       "subject": "0478",
       "subtopic": "7.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1692,7 +1686,6 @@
       "id": "cs_0478_7.5_trap_validation_not_accuracy",
       "subject": "0478",
       "subtopic": "7.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1707,13 +1700,12 @@
       "type": "flashcard",
       "prompt": "Explain why validation checks CANNOT guarantee that entered data is accurate.",
       "answer": "Validation only checks that data is reasonable/follows rules (e.g., age 1–120). A mistyped value like 52 instead of 25 is still reasonable, so it passes validation despite being wrong.",
-      "why": "Examiners explicitly penalise answers saying 'validation checks data is correct/accurate'."
+      "why": "Mark schemes explicitly penalise answers saying 'validation checks data is correct/accurate'."
     },
     {
       "id": "cs_0478_7.5_trap_validation_not_accuracy",
       "subject": "0478",
       "subtopic": "7.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1740,7 +1732,6 @@
       "id": "cs_0478_7.5_trap_double_entry_vs_visual",
       "subject": "0478",
       "subtopic": "7.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1755,13 +1746,12 @@
       "type": "flashcard",
       "prompt": "Compare the strengths and weaknesses of double entry vs visual check verification.",
       "answer": "Double entry: computer compares two inputs automatically (reliable, but slower and fails if the same typo is made twice). Visual check: human compares screen to source (no retyping, but humans easily overlook errors).",
-      "why": "Paper 2 asks why a verification check can still miss an error or which method suits a given scenario."
+      "why": "The exam asks why a verification check can still miss an error or which method suits a given scenario."
     },
     {
       "id": "cs_0478_7.5_trap_double_entry_vs_visual",
       "subject": "0478",
       "subtopic": "7.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1788,7 +1778,6 @@
       "id": "cs_0478_7.6_trap_extreme_vs_boundary",
       "subject": "0478",
       "subtopic": "7.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1809,7 +1798,6 @@
       "id": "cs_0478_7.6_trap_extreme_vs_boundary",
       "subject": "0478",
       "subtopic": "7.6",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1836,7 +1824,6 @@
       "id": "cs_0478_7.7_trap_trace_table_rules",
       "subject": "0478",
       "subtopic": "7.7",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1849,15 +1836,14 @@
       "imageOn": null,
       "variantId": "cs_0478_7.7_trap_trace_table_rules_v1",
       "type": "flashcard",
-      "prompt": "State three strict rules for completing a CIE Paper 2 trace table accurately.",
+      "prompt": "State three strict rules for completing a CIE trace table accurately.",
       "answer": "1. Record initial values on the first row. 2. Move to a new row whenever a variable is updated on a new iteration (do not overwrite old cells). 3. Record every OUTPUT verbatim in the Output column in exact order.",
-      "why": "Examiner reports show candidates losing easy marks by omitting the Output column or overwriting cells."
+      "why": "Losing easy marks by omitting the Output column or overwriting cells."
     },
     {
       "id": "cs_0478_7.7_trap_trace_table_rules",
       "subject": "0478",
       "subtopic": "7.7",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1884,7 +1870,6 @@
       "id": "cs_0478_7.8_trap_validation_and_or_bug",
       "subject": "0478",
       "subtopic": "7.8",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1899,13 +1884,12 @@
       "type": "flashcard",
       "prompt": "Compare the boolean logic for a range 1–100 validation loop using WHILE vs REPEAT...UNTIL.",
       "answer": "WHILE loops while INVALID → use OR: WHILE X < 1 OR X > 100 DO. REPEAT stops when VALID → use AND: UNTIL X >= 1 AND X <= 100.",
-      "why": "Writing WHILE X < 1 AND X > 100 (impossible!) or UNTIL X >= 1 OR X <= 100 (always true!) is the #1 Paper 2 logic bug."
+      "why": "Writing WHILE X < 1 AND X > 100 (impossible!) or UNTIL X >= 1 OR X <= 100 (always true!) is the #1 the exam logic bug."
     },
     {
       "id": "cs_0478_7.8_trap_validation_and_or_bug",
       "subject": "0478",
       "subtopic": "7.8",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

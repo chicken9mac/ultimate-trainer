@@ -4,18 +4,16 @@
     "variantId": "math_0580_5.3_arc_length_and_sector_perimeter_v1",
     "subject": "0580",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "State the formulas for Arc Length vs TOTAL Perimeter of a sector of radius r and angle θ.",
     "answer": "Arc length = (θ / 360) × 2πr.\nTotal Perimeter of sector = (θ / 360) × 2πr + 2r (curved arc PLUS the two straight radii!).",
-    "why": "Forgetting to add + 2r when asked for the perimeter of a sector is one of the highest-frequency Paper 4 traps."
+    "why": "Forgetting to add + 2r when asked for the perimeter of a sector is one of the highest-frequency mark schemes."
   },
   {
     "id": "math_0580_5.3_arc_length_and_sector_perimeter",
     "variantId": "math_0580_5.3_arc_length_and_sector_perimeter_v2",
     "subject": "0580",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A sector has radius 6 cm and central angle 120°. What is its exact TOTAL perimeter in terms of π?",
     "options": [
@@ -32,7 +30,6 @@
     "variantId": "math_0580_5.3_sector_and_segment_area_v1",
     "subject": "0580",
     "subtopic": "5.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How do you calculate the area of a minor SEGMENT of a circle (radius r, central angle θ)?",
     "answer": "Area of minor segment = Area of sector − Area of triangle\n= (θ / 360) × πr² − ½r² sin θ.",
@@ -43,7 +40,6 @@
     "variantId": "math_0580_5.3_sector_and_segment_area_v2",
     "subject": "0580",
     "subtopic": "5.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Find the exact area of the minor segment of a circle with radius 6 cm and central angle 90°.",
     "options": [
@@ -60,18 +56,16 @@
     "variantId": "math_0580_5.4_cone_slant_height_tsa_v1",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "State the cone CSA, TSA, and Volume formulas, and the Paper 4 'sector rolled into a cone' link.",
-    "answer": "CSA = πrl  |  TSA = πrl + πr²  |  Volume = (1/3)πr²h, where slant height l = √(r² + h²) (NEVER use h in πrl!).\nSector → Cone: sector radius R becomes cone slant height l; sector arc length becomes cone base circumference 2πr.",
-    "why": "Using vertical height h instead of slant height l in πrl, or confusing sector radius with cone base radius, are top Paper 4 errors."
+    "prompt": "State the Curved Surface Area (CSA) and Total Surface Area (TSA) formulas for a solid cone, and how to find slant height l.",
+    "answer": "CSA = πrl  |  TSA = πrl + πr² (curved surface + circular base).\nSlant height l = √(r² + h²) via Pythagoras — NEVER substitute vertical height h into πrl!",
+    "why": "Substituting vertical height h instead of slant height l (or forgetting the flat circular base πr² for TSA) are the top two cone mistakes."
   },
   {
     "id": "math_0580_5.4_cone_slant_height_tsa",
     "variantId": "math_0580_5.4_cone_slant_height_tsa_v2",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A solid cone has base radius 3 cm and vertical height 4 cm. What is its exact TOTAL surface area in terms of π?",
     "options": [
@@ -84,22 +78,72 @@
     "why": "Slant height l = √(3² + 4²) = 5 cm. TSA = πrl + πr² = π(3)(5) + π(3²) = 15π + 9π = 24π cm²."
   },
   {
+    "id": "math_0580_5.4_cone_slant_height_tsa_p2",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_p2_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "State the formula for the VOLUME of a cone, and specify which height must be used.",
+    "answer": "Volume = (1/3)πr²h, where h is the PERPENDICULAR (vertical) height.\nIf only slant height l and radius r are given, find h = √(l² − r²) first!",
+    "why": "Volume always uses perpendicular height h (not slant height l), and carries the 1/3 factor compared with a cylinder."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_p2",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_p2_v2",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "multiple-choice",
+    "prompt": "A cone has base radius 6 cm and slant height 10 cm. What is its exact volume in terms of π?",
+    "options": [
+      "96π cm³",
+      "120π cm³",
+      "288π cm³",
+      "48π cm³"
+    ],
+    "answer": 0,
+    "why": "Perpendicular height h = √(10² − 6²) = 8 cm, so V = (1/3) × π × 6² × 8 = (1/3) × 288π = 96π cm³."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_p3",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_p3_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "When a flat circular sector (radius R, angle θ) is rolled into a hollow cone (base radius r, slant height l), how do their dimensions link?",
+    "answer": "1. Sector radius R becomes the cone's SLANT HEIGHT l (so l = R).\n2. Sector arc length becomes the cone's BASE CIRCUMFERENCE: (θ/360) × 2πR = 2πr → r = (θ/360) × R.",
+    "why": "Setting the sector arc length equal to 2πr immediately gives the cone's base radius r, after which h = √(l² − r²) gives the height."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_p3",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_p3_v2",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "multiple-choice",
+    "prompt": "A sector of radius 12 cm and angle 120° is folded to form a hollow cone. What is the base radius r of the cone?",
+    "options": [
+      "6 cm",
+      "4 cm",
+      "3 cm",
+      "8 cm"
+    ],
+    "answer": 1,
+    "why": "Base circumference = arc length → 2πr = (120/360) × 2π(12) = 8π → r = 4 cm (and slant height l = 12 cm)."
+  },
+  {
     "id": "math_0580_5.4_hemisphere_tsa_trap",
     "variantId": "math_0580_5.4_hemisphere_tsa_trap_v1",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "What is the TOTAL surface area and volume of a SOLID hemisphere of radius r?",
-    "answer": "Total Surface Area = ½(4πr²) + πr² = 2πr² + πr² = 3πr² (curved dome + flat circular base!).\nVolume = ½(4/3 πr³) = (2/3)πr³.",
-    "why": "Halving 4πr² to get 2πr² forgets the newly exposed flat circular face πr² of a solid hemisphere."
+    "prompt": "What is the TOTAL surface area of a SOLID hemisphere of radius r?",
+    "answer": "Total Surface Area = ½(4πr²) + πr² = 2πr² + πr² = 3πr².\nIt includes BOTH the curved dome (2πr²) AND the flat circular base (πr²)!",
+    "why": "Halving 4πr² gives only the curved surface area 2πr²; for a solid hemisphere you must always add the flat circular base πr²."
   },
   {
     "id": "math_0580_5.4_hemisphere_tsa_trap",
     "variantId": "math_0580_5.4_hemisphere_tsa_trap_v2",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A solid hemisphere has radius 4 cm. What is its exact TOTAL surface area?",
     "options": [
@@ -112,13 +156,38 @@
     "why": "Solid hemisphere TSA = 3πr² = 3π(4²) = 48π cm² (curved 32π + flat base 16π)."
   },
   {
+    "id": "math_0580_5.4_hemisphere_tsa_trap_p2",
+    "variantId": "math_0580_5.4_hemisphere_tsa_trap_p2_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "What is the VOLUME formula for a hemisphere of radius r?",
+    "answer": "Volume = ½ × (4/3)πr³ = (2/3)πr³.",
+    "why": "Halve the sphere volume (4/3)πr³ directly to get (2/3)πr³ (unlike surface area, slicing creates no extra volume)."
+  },
+  {
+    "id": "math_0580_5.4_hemisphere_tsa_trap_p2",
+    "variantId": "math_0580_5.4_hemisphere_tsa_trap_p2_v2",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "multiple-choice",
+    "prompt": "A solid hemisphere has radius 3 cm. What is its exact volume in terms of π?",
+    "options": [
+      "36π cm³",
+      "18π cm³",
+      "27π cm³",
+      "9π cm³"
+    ],
+    "answer": 1,
+    "why": "V = (2/3)πr³ = (2/3) × π × 3³ = (2/3) × 27π = 18π cm³."
+  },
+  {
     "id": "math_0580_5.4_frustum_volume_and_csa",
     "variantId": "math_0580_5.4_frustum_volume_and_csa_v1",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "How do you find the volume (and curved surface area) of a cone FRUSTUM (a cone with the top small cone sliced off)?",
+    "prompt": "How do you find the volume of a cone FRUSTUM (a cone with the top small cone sliced off)?",
     "answer": "Volume = V_large_cone − V_small_cone (NEVER average the two radii!).\nUse similar triangles r/R = h_small/h_large to find missing height, or similarity factor k = r/R → V_frustum = V_large × (1 − k³).",
     "why": "Because volume scales as k³, subtracting the removed similar top cone is exact while averaging radii always underestimates."
   },
@@ -127,7 +196,6 @@
     "variantId": "math_0580_5.4_frustum_volume_and_csa_v2",
     "subject": "0580",
     "subtopic": "5.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A cone of volume 80 cm³ is cut parallel to its base halfway up its height (so the top cone has half the height). What is the volume of the bottom FRUSTUM?",
     "options": [
@@ -144,18 +212,16 @@
     "variantId": "math_0580_2.12_diff_power_rule_rewrite_v1",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "Differentiate y = 3x⁴ − 5x + 7 + 4/x² with respect to x, highlighting the negative-index trap.",
+    "prompt": "Differentiate y = 3x⁴ − 5x + 7 + 4/x² with respect to x by rewriting the fraction using a negative index first.",
     "answer": "First rewrite 4/x² as 4x⁻².\ndy/dx = 12x³ − 5 + 0 − 8x⁻³ = 12x³ − 5 − 8/x³.\nTRAP: Subtracting 1 from −2 gives −3 (NOT −1!).",
-    "why": "Examiner reports note students turning x⁻² into −2x⁻¹ instead of −2x⁻³, or forgetting that constants differentiate to 0."
+    "why": "Turning x⁻² into −2x⁻¹ instead of −2x⁻³, or forgetting that constants differentiate to 0."
   },
   {
     "id": "math_0580_2.12_diff_power_rule_rewrite",
     "variantId": "math_0580_2.12_diff_power_rule_rewrite_v2",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Find dy/dx for y = 2x³ − 6/x + 9.",
     "options": [
@@ -172,7 +238,6 @@
     "variantId": "math_0580_2.12_stationary_points_both_coords_v1",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What are the 2 steps to find the COORDINATES of the stationary (turning) points of y = f(x)?",
     "answer": "1. Differentiate, set dy/dx = 0, and solve for x.\n2. Substitute EACH x back into the ORIGINAL y equation (NOT into dy/dx!) to get the full coordinates (x, y).",
@@ -183,7 +248,6 @@
     "variantId": "math_0580_2.12_stationary_points_both_coords_v2",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Find the coordinates of the stationary points of y = x³ − 3x + 2.",
     "options": [
@@ -193,14 +257,13 @@
       "(1, 4) and (−1, 0)"
     ],
     "answer": 1,
-    "why": "dy/dx = 3x² − 3 = 0 → x = ±1. Sub into original y: at x = 1, y = 0; at x = −1, y = −1 + 3 + 2 = 4 → (1, 0) & (−1, 4)."
+    "why": "Dy/dx = 3x² − 3 = 0 → x = ±1. Sub into original y: at x = 1, y = 0; at x = −1, y = −1 + 3 + 2 = 4 → (1, 0) & (−1, 4)."
   },
   {
     "id": "math_0580_2.12_nature_of_stationary_points",
     "variantId": "math_0580_2.12_nature_of_stationary_points_v1",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How do you prove whether a stationary point is a local MAXIMUM or MINIMUM using the second derivative d²y/dx² (or gradient test)?",
     "answer": "• d²y/dx² > 0 (positive) → local MINIMUM (gradient changes − → 0 → +).\n• d²y/dx² < 0 (negative) → local MAXIMUM (gradient changes + → 0 → −).\n(If d²y/dx² = 0, use the gradient sign test slightly left and right of x.)",
@@ -211,7 +274,6 @@
     "variantId": "math_0580_2.12_nature_of_stationary_points_v2",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "For y = x³ − 6x² + 5, there is a stationary point at x = 4. Calculate d²y/dx² at x = 4 and identify its nature.",
     "options": [
@@ -221,25 +283,23 @@
       "d²y/dx² = 0, so it is a point of inflection"
     ],
     "answer": 2,
-    "why": "dy/dx = 3x² − 12x → d²y/dx² = 6x − 12. At x = 4, d²y/dx² = 24 − 12 = 12 > 0 → local MINIMUM."
+    "why": "Dy/dx = 3x² − 12x → d²y/dx² = 6x − 12. At x = 4, d²y/dx² = 24 − 12 = 12 > 0 → local MINIMUM."
   },
   {
     "id": "math_0580_2.12_tangent_and_normal_equations",
     "variantId": "math_0580_2.12_tangent_and_normal_equations_v1",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "How do you find the equation of the TANGENT (and NORMAL) to y = f(x) at x = a?",
-    "answer": "1. Find the point: y₁ = f(a).\n2. Find the NUMERIC gradient: m_T = dy/dx evaluated at x = a (for normal, m_N = −1 / m_T).\n3. Substitute (a, y₁) and m into y − y₁ = m(x − a).",
-    "why": "A common mistake is plugging the ALGEBRAIC formula dy/dx (containing x) into y = mx + c instead of evaluating m as a constant number."
+    "prompt": "What are the 3 steps to find the equation of the TANGENT to y = f(x) at x = a?",
+    "answer": "1. Find the y-coordinate: y₁ = f(a).\n2. Find the NUMERIC gradient: m_T = dy/dx evaluated at x = a (never leave x inside m!).\n3. Substitute (a, y₁) and m_T into y − y₁ = m_T(x − a).",
+    "why": "Leaving the algebraic derivative formula (like 2x − 3) as the gradient instead of evaluating it at x = a is a frequent calculus error."
   },
   {
     "id": "math_0580_2.12_tangent_and_normal_equations",
     "variantId": "math_0580_2.12_tangent_and_normal_equations_v2",
     "subject": "0580",
     "subtopic": "2.12",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "Find the equation of the tangent to the curve y = x² − 3x + 5 at the point where x = 2.",
     "options": [
@@ -252,22 +312,46 @@
     "why": "At x = 2: y = 4 − 6 + 5 = 3; dy/dx = 2x − 3 → m = 2(2) − 3 = 1; y − 3 = 1(x − 2) → y = x + 1."
   },
   {
+    "id": "math_0580_2.12_tangent_and_normal_equations_p2",
+    "variantId": "math_0580_2.12_tangent_and_normal_equations_p2_v1",
+    "subject": "0580",
+    "subtopic": "2.12",
+    "type": "flashcard",
+    "prompt": "How do you find the equation of the NORMAL to y = f(x) at x = a once you know the tangent gradient m_T?",
+    "answer": "The normal is PERPENDICULAR to the tangent at (a, f(a)), so its gradient is the negative reciprocal:\nm_N = −1 / m_T.\nThen substitute (a, y₁) and m_N into y − y₁ = m_N(x − a).",
+    "why": "Remember the normal passes through the exact same curve point (a, f(a)), with gradient −1 / m_T."
+  },
+  {
+    "id": "math_0580_2.12_tangent_and_normal_equations_p2",
+    "variantId": "math_0580_2.12_tangent_and_normal_equations_p2_v2",
+    "subject": "0580",
+    "subtopic": "2.12",
+    "type": "multiple-choice",
+    "prompt": "At the point (2, 3) on a curve, the gradient dy/dx is 2. What is the equation of the NORMAL to the curve at (2, 3)?",
+    "options": [
+      "y = 2x − 1",
+      "y = −½x + 4",
+      "y = ½x + 2",
+      "y = −2x + 7"
+    ],
+    "answer": 1,
+    "why": "Normal gradient m_N = −1/2. Using (2, 3): 3 = (−1/2)(2) + c → c = 4, so y = −½x + 4."
+  },
+  {
     "id": "math_0580_9.7_histogram_frequency_density",
     "variantId": "math_0580_9.7_histogram_frequency_density_v1",
     "subject": "0580",
     "subtopic": "9.7",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What does bar HEIGHT vs bar AREA represent in an IGCSE histogram with unequal class widths?",
     "answer": "• Bar HEIGHT = Frequency Density = Frequency ÷ Class Width.\n• Bar AREA = Frequency = Frequency Density × Class Width.\nAlways label the vertical axis 'Frequency Density' (NEVER plot raw frequency!).",
-    "why": "Plotting frequency on the y-axis or inverting FD = class width ÷ frequency are the #1 histogram errors on Paper 4."
+    "why": "Plotting frequency on the y-axis or inverting FD = class width ÷ frequency are the #1 histogram errors."
   },
   {
     "id": "math_0580_9.7_histogram_frequency_density",
     "variantId": "math_0580_9.7_histogram_frequency_density_v2",
     "subject": "0580",
     "subtopic": "9.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In a grouped table, the class 20 ≤ t < 35 has frequency 45. What is the height (Frequency Density) of its histogram bar?",
     "options": [
@@ -284,7 +368,6 @@
     "variantId": "math_0580_9.7_histogram_scale_trap_v1",
     "subject": "0580",
     "subtopic": "9.7",
-    "trap": true,
     "type": "flashcard",
     "prompt": "A histogram has NO numbers on its vertical axis, but you are told one bar's frequency (e.g. bar 0–10 has frequency 20 and height 4 cm). How do you find another bar's frequency?",
     "answer": "Calibrate the scale using the known bar: FD = 20 ÷ 10 = 2 → so 4 cm represents FD = 2 (1 cm = FD of 0.5).\nFor any other bar: read FD from height, then Frequency = FD × Class Width (or use area-proportionality: total cm² ↔ frequency).",
@@ -295,7 +378,6 @@
     "variantId": "math_0580_9.7_histogram_scale_trap_v2",
     "subject": "0580",
     "subtopic": "9.7",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "On a histogram with an unlabelled y-axis, the bar for 10 ≤ x < 20 has height 5 cm and represents frequency 30. What frequency does the bar for 20 ≤ x < 40 of height 2 cm represent?",
     "options": [
@@ -312,7 +394,6 @@
     "variantId": "math_0580_9.6_cumulative_frequency_plotting_v1",
     "subject": "0580",
     "subtopic": "9.6",
-    "trap": true,
     "type": "flashcard",
     "prompt": "Which x-coordinates MUST be used when plotting a Cumulative Frequency curve, and where does it start?",
     "answer": "Plot running totals against the UPPER CLASS BOUNDARIES (NEVER midpoints or lower boundaries!).\nAnchor the start at (lowest lower boundary, 0), and join points with a smooth S-shaped curve.",
@@ -323,7 +404,6 @@
     "variantId": "math_0580_9.6_cumulative_frequency_plotting_v2",
     "subject": "0580",
     "subtopic": "9.6",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A table has classes 10 < x ≤ 20 (freq 8) and 20 < x ≤ 30 (freq 14). Which points should be plotted on the cumulative frequency diagram?",
     "options": [
@@ -340,18 +420,42 @@
     "variantId": "math_0580_9.6_cf_median_iqr_percentiles_v1",
     "subject": "0580",
     "subtopic": "9.6",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "From a cumulative frequency curve with total N, how do you read Median, IQR, pth percentile, and 'number scoring MORE than k'?",
-    "answer": "• Median: read x at y = 0.5N  |  LQ (Q₁) at 0.25N  |  UQ (Q₃) at 0.75N  |  IQR = Q₃ − Q₁ (x-axis values!).\n• pth percentile: read x at y = (p/100) × N.\n• TRAP: 'How many scored MORE than k?' = N − CF(k), NOT CF(k)!",
-    "why": "Examiner reports flag subtracting the y-values (0.75N − 0.25N) instead of x-values for IQR, and forgetting N − CF(k) for 'more than'."
+    "prompt": "From a cumulative frequency curve with total frequency N, how do you read off the Median, Quartiles, IQR, and pth percentile?",
+    "answer": "Read horizontally from the y-axis to the curve, then down to the x-axis:\n• Median: at y = 0.5N\n• LQ (Q₁): at y = 0.25N  |  UQ (Q₃): at y = 0.75N  |  IQR = Q₃ − Q₁ (difference of x-values!)\n• pth percentile: at y = (p/100) × N.",
+    "why": "Never subtract the y-axis cumulative frequencies (0.75N − 0.25N) for the IQR — always subtract the corresponding x-axis data values Q₃ − Q₁."
   },
   {
     "id": "math_0580_9.6_cf_median_iqr_percentiles",
     "variantId": "math_0580_9.6_cf_median_iqr_percentiles_v2",
     "subject": "0580",
     "subtopic": "9.6",
-    "trap": true,
+    "type": "multiple-choice",
+    "prompt": "A cumulative frequency curve shows the test scores of 80 students. At y = 20 the score is 42, at y = 40 it is 58, and at y = 60 it is 71. What is the Interquartile Range (IQR)?",
+    "options": [
+      "40",
+      "29",
+      "58",
+      "16"
+    ],
+    "answer": 1,
+    "why": "LQ (Q₁) is at 0.25 × 80 = 20 → 42; UQ (Q₃) is at 0.75 × 80 = 60 → 71; IQR = Q₃ − Q₁ = 71 − 42 = 29."
+  },
+  {
+    "id": "math_0580_9.6_cf_median_iqr_percentiles_p2",
+    "variantId": "math_0580_9.6_cf_median_iqr_percentiles_p2_v1",
+    "subject": "0580",
+    "subtopic": "9.6",
+    "type": "flashcard",
+    "prompt": "On a cumulative frequency curve with total frequency N, how do you find how many items scored MORE than a value k?",
+    "answer": "Read CF(k) from the curve (which counts items ≤ k), then subtract from the total N:\nNumber scoring MORE than k = N − CF(k).",
+    "why": "Cumulative frequency always accumulates from the bottom up (≤ k), so 'more than k' or 'greater than k' requires subtracting from N."
+  },
+  {
+    "id": "math_0580_9.6_cf_median_iqr_percentiles_p2",
+    "variantId": "math_0580_9.6_cf_median_iqr_percentiles_p2_v2",
+    "subject": "0580",
+    "subtopic": "9.6",
     "type": "multiple-choice",
     "prompt": "On a cumulative frequency curve for 120 students' test marks, the curve passes through (65, 92). How many students scored MORE than 65 marks?",
     "options": [
@@ -368,18 +472,16 @@
     "variantId": "math_0580_9.3_grouped_mean_vs_modal_class_v1",
     "subject": "0580",
     "subtopic": "9.3",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "How do you calculate an ESTIMATE of the mean from a grouped frequency table, and what are the two classic traps?",
+    "prompt": "How do you calculate an ESTIMATE of the mean from a grouped frequency table, and which x-value and denominator must you use?",
     "answer": "Estimated Mean = Σ(class midpoint × frequency) ÷ Σfrequency.\nTRAPS: (1) Always use MIDPOINTS (not upper boundaries); (2) divide by TOTAL FREQUENCY Σf (NEVER by the number of rows/classes!).",
-    "why": "Dividing by the number of classes (e.g. 5 rows) instead of total frequency Σf is a perennial Paper 4 blunder."
+    "why": "Dividing by the number of classes (e.g. 5 rows) instead of total frequency Σf is a perennial the exam blunder."
   },
   {
     "id": "math_0580_9.3_grouped_mean_vs_modal_class",
     "variantId": "math_0580_9.3_grouped_mean_vs_modal_class_v2",
     "subject": "0580",
     "subtopic": "9.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A grouped table has two classes: 0 ≤ x < 10 (freq 6) and 10 ≤ x < 30 (freq 4). What is the estimated mean?",
     "options": [
@@ -396,18 +498,16 @@
     "variantId": "math_0580_8.3_tree_diagram_without_replacement_v1",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": true,
     "type": "flashcard",
     "prompt": "What are the exact rules for a probability tree diagram 'WITHOUT replacement'?",
     "answer": "1. On the 2nd draw, ALL denominators drop by 1.\n2. Decrease a numerator by 1 ONLY if that same colour/item was picked on the 1st draw.\n3. MULTIPLY along branches (AND); ADD between distinct winning routes (OR).",
-    "why": "Examiner reports show candidates forgetting to reduce denominators (leaving /12 instead of /11) or omitting the reverse order (RB + BR)."
+    "why": "Forgetting to reduce denominators (leaving /12 instead of /11) or omitting the reverse order (RB + BR)."
   },
   {
     "id": "math_0580_8.3_tree_diagram_without_replacement",
     "variantId": "math_0580_8.3_tree_diagram_without_replacement_v2",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A bag contains 5 red and 3 blue balls. Two balls are taken at random WITHOUT replacement. What is the probability they are DIFFERENT colours?",
     "options": [
@@ -424,7 +524,6 @@
     "variantId": "math_0580_8.3_at_least_one_complement_v1",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": false,
     "type": "flashcard",
     "prompt": "What is the fastest, least error-prone formula for 'P(at least one success)' over multiple trials?",
     "answer": "P(at least one) = 1 − P(NONE).\nSimilarly, P(at least two different colours) = 1 − P(all the same colour).",
@@ -435,7 +534,6 @@
     "variantId": "math_0580_8.3_at_least_one_complement_v2",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": false,
     "type": "multiple-choice",
     "prompt": "A biased coin lands on Heads with probability 0.3. It is flipped 3 times. What is the probability of getting AT LEAST ONE Head?",
     "options": [
@@ -452,18 +550,16 @@
     "variantId": "math_0580_8.4_conditional_prob_given_that_v1",
     "subject": "0580",
     "subtopic": "8.4",
-    "trap": true,
     "type": "flashcard",
     "prompt": "How does the phrase 'GIVEN THAT event B happened' change a probability calculation P(A | B)?",
     "answer": "Shrink the sample space (denominator) ONLY to event B:\nP(A | B) = n(A ∩ B) / n(B)  (or P(A ∩ B) / P(B)).\nNEVER divide by the grand total N!",
-    "why": "Examiner reports highlight dividing by the full class total instead of the restricted 'given' subgroup."
+    "why": "Dividing by the full class total instead of the restricted 'given' subgroup."
   },
   {
     "id": "math_0580_8.4_conditional_prob_given_that",
     "variantId": "math_0580_8.4_conditional_prob_given_that_v2",
     "subject": "0580",
     "subtopic": "8.4",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In a group of 40 students, 22 study French, 18 study Spanish, and 10 study both. A student who studies Spanish is chosen at random. What is the probability they also study French?",
     "options": [
@@ -480,18 +576,16 @@
     "variantId": "math_0580_1.2_venn_diagram_notation_fill_v1",
     "subject": "0580",
     "subtopic": "1.2",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "What is the #1 rule when filling numbers into a Venn diagram, and what do A ∪ B, A ∩ B, A', and (A ∪ B)' mean?",
-    "answer": "RULE: Fill the INTERSECTION (A ∩ B) FIRST, then subtract it from n(A) and n(B) so nobody is double-counted!\nNotation: A ∪ B = in A or B (or both); A ∩ B = in BOTH; A' = NOT in A; (A ∪ B)' = outside BOTH circles.",
-    "why": "Writing full n(A) into the 'A only' crescent instead of n(A) − n(A ∩ B) destroys every downstream probability."
+    "prompt": "What is the #1 rule when filling numbers into a two-circle Venn diagram to avoid double-counting?",
+    "answer": "Fill the INTERSECTION n(A ∩ B) FIRST, then subtract it from n(A) and n(B) for the 'only' regions.\nUseful identity: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+    "why": "Writing the full total n(A) directly in the 'A only' region double-counts everyone in the intersection."
   },
   {
     "id": "math_0580_1.2_venn_diagram_notation_fill",
     "variantId": "math_0580_1.2_venn_diagram_notation_fill_v2",
     "subject": "0580",
     "subtopic": "1.2",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "In a Venn diagram of 30 students, n(A) = 18, n(B) = 15, and n((A ∪ B)') = 5. Find n(A ∩ B).",
     "options": [
@@ -501,25 +595,49 @@
       "5"
     ],
     "answer": 0,
-    "why": "n(A ∪ B) = 30 − 5 = 25. Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B): 25 = 18 + 15 − x → x = 8."
+    "why": "N(A ∪ B) = 30 − 5 = 25. Using n(A ∪ B) = n(A) + n(B) − n(A ∩ B): 25 = 18 + 15 − x → x = 8."
+  },
+  {
+    "id": "math_0580_1.2_venn_diagram_notation_fill_p2",
+    "variantId": "math_0580_1.2_venn_diagram_notation_fill_p2_v1",
+    "subject": "0580",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What do the four core IGCSE set symbols A ∪ B, A ∩ B, A', and (A ∪ B)' represent on a Venn diagram?",
+    "answer": "• A ∪ B (union): in A, or B, or BOTH.\n• A ∩ B (intersection): in BOTH A and B.\n• A' (complement): everything NOT in A (includes 'B only' AND outside).\n• (A ∪ B)': outside BOTH circles (neither A nor B).",
+    "why": "Candidates routinely confuse A ∩ B' ('A only') with (A ∪ B)' ('neither A nor B'), or forget that A' includes elements inside B but outside A."
+  },
+  {
+    "id": "math_0580_1.2_venn_diagram_notation_fill_p2",
+    "variantId": "math_0580_1.2_venn_diagram_notation_fill_p2_v2",
+    "subject": "0580",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "On a Venn diagram with sets A and B, which set notation represents elements that are in NEITHER A nor B (outside both circles)?",
+    "options": [
+      "A' ∪ B'",
+      "(A ∩ B)'",
+      "(A ∪ B)'",
+      "A ∩ B'"
+    ],
+    "answer": 2,
+    "why": "(A ∪ B)' is the complement of the union — everything outside both circle A and circle B (equivalent to A' ∩ B')."
   },
   {
     "id": "math_0580_8.3_expected_frequency_vs_prob",
     "variantId": "math_0580_8.3_expected_frequency_vs_prob_v1",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": true,
     "type": "flashcard",
-    "prompt": "What is the difference between Probability and Expected Frequency, and what notation formats does CIE forbid for probability?",
-    "answer": "• Probability is a fraction, decimal, or % between 0 and 1 (FORBIDDEN: ratios like '3 : 5' or words like '3 in 5'!).\n• Expected Frequency = Probability × Number of trials (e.g. 0.25 × 200 = 50 — NOT a fraction like 50/200!).",
-    "why": "CIE mark schemes award ZERO for probabilities written as ratios (3:5) or expected frequencies left as fractions (50/200)."
+    "prompt": "How do you calculate the EXPECTED FREQUENCY (expected number of times an event occurs) over N trials?",
+    "answer": "Expected Frequency = Probability × Number of trials (N).\nWrite your final answer as a NUMBER (e.g. 50), NEVER as a fraction like 50/200!",
+    "why": "Writing 84/240 instead of 84 confuses probability with expected frequency and loses the final answer mark."
   },
   {
     "id": "math_0580_8.3_expected_frequency_vs_prob",
     "variantId": "math_0580_8.3_expected_frequency_vs_prob_v2",
     "subject": "0580",
     "subtopic": "8.3",
-    "trap": true,
     "type": "multiple-choice",
     "prompt": "A spinner lands on red with probability 0.35. It is spun 240 times. What is the expected number of times it lands on red?",
     "options": [
@@ -530,5 +648,31 @@
     ],
     "answer": 1,
     "why": "Expected frequency = p × N = 0.35 × 240 = 84 (a count, NEVER written as a fraction or ratio)."
+  },
+  {
+    "id": "math_0580_8.3_expected_frequency_vs_prob_p2",
+    "variantId": "math_0580_8.3_expected_frequency_vs_prob_p2_v1",
+    "subject": "0580",
+    "subtopic": "8.3",
+    "type": "flashcard",
+    "prompt": "Which notation formats are ACCEPTED — and which are FORBIDDEN — for a probability answer on Cambridge IGCSE 0580?",
+    "answer": "ACCEPTED (value from 0 to 1): exact fraction (e.g. 3/8), decimal (0.375), or percentage (37.5%).\nFORBIDDEN (0 marks): ratios (like '3 : 5' or '3 : 8') and words (like '3 in 8' or '3 out of 8').",
+    "why": "CIE mark schemes explicitly award zero marks for probability written as a ratio or in words like '3 out of 8'."
+  },
+  {
+    "id": "math_0580_8.3_expected_frequency_vs_prob_p2",
+    "variantId": "math_0580_8.3_expected_frequency_vs_prob_p2_v2",
+    "subject": "0580",
+    "subtopic": "8.3",
+    "type": "multiple-choice",
+    "prompt": "A bag holds 3 green and 5 yellow counters. One counter is picked at random. Which answer format is ACCEPTABLE on a CIE mark scheme for P(green)?",
+    "options": [
+      "3 : 5",
+      "3 : 8",
+      "3 out of 8",
+      "3/8"
+    ],
+    "answer": 3,
+    "why": "Probabilities must be written as a fraction (3/8), decimal (0.375), or percentage (37.5%) — never as a ratio or in words."
   }
 ]

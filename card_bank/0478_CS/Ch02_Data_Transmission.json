@@ -1260,7 +1260,6 @@
       "id": "cs_0478_2.1_trap_packet_hop_and_missing",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1275,13 +1274,12 @@
       "type": "flashcard",
       "prompt": "In packet switching, how are lost or endlessly looping packets handled?",
       "answer": "A hop counter (hop number) in the header limits router hops so looping packets are deleted. If a packet is missing or fails error checking, the receiver requests retransmission.",
-      "why": "Paper 1 mark schemes explicitly award marks for hop limits preventing congestion and retransmission requests."
+      "why": "Mark schemes explicitly award marks for hop limits preventing congestion and retransmission requests."
     },
     {
       "id": "cs_0478_2.1_trap_packet_hop_and_missing",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1308,7 +1306,6 @@
       "id": "cs_0478_2.1_usb_wires_and_detection",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1329,7 +1326,6 @@
       "id": "cs_0478_2.1_usb_wires_and_detection",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1356,7 +1352,6 @@
       "id": "cs_0478_2.1_trap_serial_parallel_scenarios",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1371,13 +1366,12 @@
       "type": "flashcard",
       "prompt": "When should you choose parallel vs serial transmission in a scenario question, and how do they relate to duplex modes?",
       "answer": "Parallel: very short distances needing high simultaneous throughput (e.g., internal CPU buses/ICs). Serial: long distances/external links (e.g., USB, internet) to avoid skew and lower cable cost. Either can be simplex, half-duplex, or full-duplex.",
-      "why": "Examiner reports warn against conflating serial/parallel (wires) with simplex/duplex (direction)."
+      "why": "Against conflating serial/parallel (wires) with simplex/duplex (direction)."
     },
     {
       "id": "cs_0478_2.1_trap_serial_parallel_scenarios",
       "subject": "0478",
       "subtopic": "2.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1404,7 +1398,6 @@
       "id": "cs_0478_2.2_trap_parity_block_two_errors",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1419,13 +1412,12 @@
       "type": "flashcard",
       "prompt": "Can a parity block check locate and correct a 2-bit error in the same byte?",
       "answer": "No. Two flipped bits in one row leave row parity valid while two column parities fail, so the error is detected (must resend) but its exact row cannot be pinpointed—and 4 errors in a rectangle go undetected.",
-      "why": "Paper 1 past papers test parity block failure cases where students assume it fixes all multi-bit errors."
+      "why": "The exam past papers test parity block failure cases where students assume it fixes all multi-bit errors."
     },
     {
       "id": "cs_0478_2.2_trap_parity_block_two_errors",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1452,7 +1444,6 @@
       "id": "cs_0478_2.2_isbn13_check_digit_calc",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1473,7 +1464,6 @@
       "id": "cs_0478_2.2_isbn13_check_digit_calc",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": false,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.45,
@@ -1500,7 +1490,6 @@
       "id": "cs_0478_2.2_trap_check_digit_vs_checksum",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1515,13 +1504,12 @@
       "type": "flashcard",
       "prompt": "What is the key difference in purpose between a check digit and a checksum/parity check?",
       "answer": "A check digit catches human data-entry errors (mistyped/transposed digits on barcodes/ISBNs) on input; checksums and parity checks detect bit corruption during data transmission.",
-      "why": "Examiner reports repeatedly note students mixing up data-entry checks with network transmission checks."
+      "why": "Mixing up data-entry checks with network transmission checks."
     },
     {
       "id": "cs_0478_2.2_trap_check_digit_vs_checksum",
       "subject": "0478",
       "subtopic": "2.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1548,7 +1536,6 @@
       "id": "cs_0478_2.3_trap_encryption_vs_interception",
       "subject": "0478",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -1563,13 +1550,12 @@
       "type": "flashcard",
       "prompt": "Does encryption stop hackers from intercepting data, and why is symmetric encryption still used alongside asymmetric?",
       "answer": "No—encryption cannot prevent interception; it makes stolen ciphertext unreadable without the key. Symmetric is much faster for bulk data, so asymmetric is often used only to share a symmetric key securely.",
-      "why": "Saying 'encryption stops hackers intercepting data' scores 0 on Paper 1 mark schemes."
+      "why": "Saying 'encryption stops hackers intercepting data' scores 0 mark schemes."
     },
     {
       "id": "cs_0478_2.3_trap_encryption_vs_interception",
       "subject": "0478",
       "subtopic": "2.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,

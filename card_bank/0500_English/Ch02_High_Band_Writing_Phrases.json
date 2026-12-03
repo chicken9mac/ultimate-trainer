@@ -1,652 +1,396 @@
-[
-  {
-    "id": "eng_0500_phrase_hush_settled",
-    "variantId": "eng_0500_phrase_hush_settled_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade the flat sentence 'The street suddenly became quiet' using a natural descriptive phrase for stillness.",
-    "answer": "<b>a hush settled over [the street]</b><br><i>Example:</i> As dusk fell, a hush settled over the market square, leaving only the soft creak of wooden shutters.",
-    "why": "Replaces a dull 'be' verb with gentle movement ('settled over'), building quiet tension and atmosphere without sounding forced."
-  },
-  {
-    "id": "eng_0500_phrase_hush_settled",
-    "variantId": "eng_0500_phrase_hush_settled_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most natural, atmospheric phrase to complete the descriptive sentence:<br>The moment the principal stepped onto the stage, ______ the crowded hall.",
-    "options": [
-      "a hush settled over",
-      "a quietness went onto",
-      "silent volume dropped in",
-      "a noiseless state appeared on"
-    ],
-    "answer": 0,
-    "why": "'A hush settled over' is idiomatic, vivid, and concise—ideal for establishing sudden stillness in descriptive or narrative openings."
-  },
-  {
-    "id": "eng_0500_phrase_bathed_in_light",
-    "variantId": "eng_0500_phrase_bathed_in_light_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade 'Bright orange sunlight shone on the old courtyard' with a concise visual lighting phrase.",
-    "answer": "<b>bathed in [amber/pale/harsh] light</b><br><i>Example:</i> By late afternoon, the old courtyard was bathed in amber light that softened its cracked stone walls.",
-    "why": "Captures both colour and enveloping warmth in four words; swap the adjective ('pale', 'fluorescent', 'golden') to match any mood."
-  },
-  {
-    "id": "eng_0500_phrase_bathed_in_light",
-    "variantId": "eng_0500_phrase_bathed_in_light_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best replaces 'completely covered by soft moonlight' in a descriptive paragraph?",
-    "options": [
-      "washed away by pale moonlight",
-      "bathed in pale moonlight",
-      "soaked underneath pale moonlight",
-      "lighted around in pale moonlight"
-    ],
-    "answer": 1,
-    "why": "'Bathed in [colour/type] light' is natural English imagery that conveys full, atmospheric illumination smoothly."
-  },
-  {
-    "id": "eng_0500_phrase_air_hung_heavy",
-    "variantId": "eng_0500_phrase_air_hung_heavy_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural descriptive phrase to show a room feels thick with scent, heat, or unspoken tension.",
-    "answer": "<b>the air hung heavy with [scent/silence/expectation]</b><br><i>Example:</i> Inside the bakery, the air hung heavy with the warm scent of cardamom and toasted sesame.",
-    "why": "Gives invisible atmosphere physical weight—works effortlessly for sensory settings (smell, humidity) or tense narrative scenes."
-  },
-  {
-    "id": "eng_0500_phrase_air_hung_heavy",
-    "variantId": "eng_0500_phrase_air_hung_heavy_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the strongest phrase to build tension before an announcement:<br>Before the verdict was read, ______ unspoken dread.",
-    "options": [
-      "the air was weighty of",
-      "the air fell down with",
-      "the air hung heavy with",
-      "the air stayed thick from"
-    ],
-    "answer": 2,
-    "why": "'The air hung heavy with' is a polished, idiomatic way to turn an abstract emotion or scent into a felt atmosphere."
-  },
-  {
-    "id": "eng_0500_phrase_wore_marks_of",
-    "variantId": "eng_0500_phrase_wore_marks_of_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "How can you show a building, face, or object looks old and weathered without simply writing 'it looked very old'?",
-    "answer": "<b>wore the marks of [time/weather/years]</b><br><i>Example:</i> The fisherman's wooden boat wore the marks of decades at sea, its blue paint flaking to grey.",
-    "why": "Subtle personification that suggests history and character in just a few words, inviting a concrete visual detail straight after."
-  },
-  {
-    "id": "eng_0500_phrase_wore_marks_of",
-    "variantId": "eng_0500_phrase_wore_marks_of_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Select the most natural high-band phrase to complete the description:<br>The stone archway ______ centuries of coastal wind and salt.",
-    "options": [
-      "dressed in scratches from",
-      "carried old signs over",
-      "held the injuries of",
-      "wore the marks of"
-    ],
-    "answer": 3,
-    "why": "'Wore the marks of' sounds effortless and evocative, showing age through visible evidence rather than telling the reader 'it was ancient'."
-  },
-  {
-    "id": "eng_0500_phrase_faint_trace",
-    "variantId": "eng_0500_phrase_faint_trace_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a restrained, high-band phrase for a subtle sensory detail or slight hint of emotion (instead of 'a little bit of').",
-    "answer": "<b>a faint trace of [smoke/warmth/amusement]</b><br><i>Example:</i> Despite her stern tone, a faint trace of amusement lingered at the corner of her mouth.",
-    "why": "Understatement scores highly in 0500 composition—it makes descriptions and character reactions feel observant rather than exaggerated."
-  },
-  {
-    "id": "eng_0500_phrase_faint_trace",
-    "variantId": "eng_0500_phrase_faint_trace_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best completes the sentence with precision and restraint?<br>Hours after the rain stopped, ______ damp earth still drifted through the open window.",
-    "options": [
-      "a faint trace of",
-      "a tiny piece of",
-      "a small amount from",
-      "a weak drop of"
-    ],
-    "answer": 0,
-    "why": "'A faint trace of' collocates naturally with scents, light, and emotions, replacing vague fillers like 'a small amount of'."
-  },
-  {
-    "id": "eng_0500_phrase_cut_through",
-    "variantId": "eng_0500_phrase_cut_through_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a crisp verb phrase for a sudden sound or beam of light breaking an established mood.",
-    "answer": "<b>cut through the [silence/gloom/chatter]</b><br><i>Example:</i> A single train whistle cut through the early-morning stillness, startling a flock of pigeons from the eaves.",
-    "why": "Creates sharp sensory contrast with a strong active verb, instantly shifting the pace of a descriptive paragraph."
-  },
-  {
-    "id": "eng_0500_phrase_cut_through",
-    "variantId": "eng_0500_phrase_cut_through_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the sharpest descriptive phrase to show sudden contrast:<br>A narrow beam from the lighthouse ______ the coastal fog.",
-    "options": [
-      "went across inside",
-      "cut through",
-      "stepped over",
-      "divided into"
-    ],
-    "answer": 1,
-    "why": "'Cut through' conveys clean, forceful interruption—equally effective for light piercing darkness or a voice piercing noise."
-  },
-  {
-    "id": "eng_0500_phrase_stark_contrast",
-    "variantId": "eng_0500_phrase_stark_contrast_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a versatile high-band phrase to highlight a sharp difference between two settings, moods, or realities (instead of 'was very different from').",
-    "answer": "<b>stood in stark contrast to</b><br><i>Example:</i> The spotless glass atrium stood in stark contrast to the cramped, dimly lit alley behind it.",
-    "why": "Works smoothly in descriptive writing (juxtaposing scenes) and directed writing (contrasting promises with reality)."
-  },
-  {
-    "id": "eng_0500_phrase_stark_contrast",
-    "variantId": "eng_0500_phrase_stark_contrast_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best upgrades 'was completely opposite to' in a formal article or description?<br>The calm, sunlit library ______ the frantic noise of the street outside.",
-    "options": [
-      "sat in big opposite of",
-      "stayed in hard difference to",
-      "stood in stark contrast to",
-      "was placed in sharp unlike to"
-    ],
-    "answer": 2,
-    "why": "'Stood in stark contrast to' is crisp, formal, and idiomatic—an instant upgrade over 'was very different from'."
-  },
-  {
-    "id": "eng_0500_phrase_fleeting_moment",
-    "variantId": "eng_0500_phrase_fleeting_moment_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural narrative phrase to slow down a story for a brief flicker of hesitation, hope, or recognition.",
-    "answer": "<b>for a fleeting moment</b><br><i>Example:</i> For a fleeting moment, I thought she might call me back, but the door clicked shut.",
-    "why": "Controls narrative pacing effortlessly—signals a micro-turning point without relying on overused 'for a second'."
-  },
-  {
-    "id": "eng_0500_phrase_fleeting_moment",
-    "variantId": "eng_0500_phrase_fleeting_moment_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most natural phrase to capture a brief flash of doubt in a narrative:<br>______, he wondered whether turning back was still an option.",
-    "options": [
-      "During a fast minute",
-      "In a quickened time",
-      "Across a rapid instant",
-      "For a fleeting moment"
-    ],
-    "answer": 3,
-    "why": "'For a fleeting moment' is smooth, literary without being pretentious, and naturally frames brief thoughts or glances."
-  },
-  {
-    "id": "eng_0500_phrase_knot_tightened",
-    "variantId": "eng_0500_phrase_knot_tightened_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade 'I felt really nervous and scared' using a natural 'show, don't tell' physical phrase.",
-    "answer": "<b>a knot tightened in my chest</b> (or <b>stomach</b>)<br><i>Example:</i> As my name was called first, a knot tightened in my chest and my palms grew cold.",
-    "why": "Shows anxiety through an immediate physical sensation instead of naming the emotion flatly—a hallmark of top-band narrative writing."
-  },
-  {
-    "id": "eng_0500_phrase_knot_tightened",
-    "variantId": "eng_0500_phrase_knot_tightened_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which sentence best uses 'show, don't tell' to convey rising dread in a narrative?",
-    "options": [
-      "As the envelope slid across the desk, a knot tightened in my chest.",
-      "As the envelope slid across the desk, I became extremely anxious and worried.",
-      "As the envelope slid across the desk, fear entered my body very strongly.",
-      "As the envelope slid across the desk, my emotions felt very scared."
-    ],
-    "answer": 0,
-    "why": "'A knot tightened in my chest' lets the reader feel the narrator's dread physically rather than being told 'I was anxious'."
-  },
-  {
-    "id": "eng_0500_phrase_words_caught",
-    "variantId": "eng_0500_phrase_words_caught_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural narrative phrase to show a character is suddenly unable to speak from shock, guilt, or emotion.",
-    "answer": "<b>the words caught in [my/her] throat</b><br><i>Example:</i> I opened my mouth to apologise, but the words caught in my throat when I saw the torn photograph.",
-    "why": "More authentic and restrained than melodramatic clichés like 'I was completely speechless with shock'."
-  },
-  {
-    "id": "eng_0500_phrase_words_caught",
-    "variantId": "eng_0500_phrase_words_caught_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Select the most natural idiom to show sudden hesitation or emotion in dialogue scenes:<br>She tried to explain what had happened, but ______.",
-    "options": [
-      "her speaking paused inside her neck",
-      "the words caught in her throat",
-      "the sentences jammed in her mouth",
-      "her voice stopped on her tongue"
-    ],
-    "answer": 1,
-    "why": "'The words caught in her throat' is concise, natural, and conveys emotional weight through physical restraint."
-  },
-  {
-    "id": "eng_0500_phrase_without_backward_glance",
-    "variantId": "eng_0500_phrase_without_backward_glance_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a crisp narrative phrase to show a character walking away with quiet determination, finality, or detachment.",
-    "answer": "<b>without a backward glance</b><br><i>Example:</i> He set the keys gently on the counter and stepped into the rain without a backward glance.",
-    "why": "Creates a cinematic ending or turning point by letting a small, decisive action reveal character attitude."
-  },
-  {
-    "id": "eng_0500_phrase_without_backward_glance",
-    "variantId": "eng_0500_phrase_without_backward_glance_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which ending phrase conveys quiet finality most effectively?<br>She zipped her coat, shouldered her bag, and crossed the platform ______.",
-    "options": [
-      "having no rear look",
-      "ignoring behind her eyes",
-      "without a backward glance",
-      "not turning back to see"
-    ],
-    "answer": 2,
-    "why": "'Without a backward glance' ends a sentence with rhythm and decisive emotional closure."
-  },
-  {
-    "id": "eng_0500_phrase_dawned_on",
-    "variantId": "eng_0500_phrase_dawned_on_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade 'I suddenly realised that...' with a smoother narrative phrase for a moment of dawning awareness.",
-    "answer": "<b>it dawned on [me/him] that</b><br><i>Example:</i> Halfway down the stairwell, it finally dawned on me that the silence wasn't peaceful—the building was empty.",
-    "why": "Captures the gradual click of realisation far more naturally than overused 'suddenly I realised'."
-  },
-  {
-    "id": "eng_0500_phrase_dawned_on",
-    "variantId": "eng_0500_phrase_dawned_on_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most natural phrase for a character slowly recognising the truth:<br>Only when the train pulled away did ______ he had left the map on the bench.",
-    "options": [
-      "it brighten to him that",
-      "it wake up in him that",
-      "it shine upon him that",
-      "it dawn on him that"
-    ],
-    "answer": 3,
-    "why": "'It dawned on [someone] that' (or inverted: 'Only then did it dawn on him that...') adds both idiomatic fluency and sentence variety."
-  },
-  {
-    "id": "eng_0500_phrase_lingered_back_mind",
-    "variantId": "eng_0500_phrase_lingered_back_mind_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural phrase to show a memory, warning, or doubt stayed quietly with a character after an event.",
-    "answer": "<b>lingered in the back of my mind</b><br><i>Example:</i> Even after we laughed it off, his careless remark lingered in the back of my mind all evening.",
-    "why": "Shows psychological depth and quiet foreshadowing cleanly—ideal for reflective narratives or personal letters."
-  },
-  {
-    "id": "eng_0500_phrase_lingered_back_mind",
-    "variantId": "eng_0500_phrase_lingered_back_mind_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best conveys a quiet, persistent worry?<br>Though the weather forecast looked clear, the guide's warning ______.",
-    "options": [
-      "lingered in the back of my mind",
-      "waited behind my brain",
-      "remained at the rear of my thoughts",
-      "stayed slowly inside my head"
-    ],
-    "answer": 0,
-    "why": "'Lingered in the back of my mind' is natural, understated, and hints at unresolved tension without over-explaining."
-  },
-  {
-    "id": "eng_0500_phrase_first_glance_closer_inspection",
-    "variantId": "eng_0500_phrase_first_glance_closer_inspection_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a crisp paired phrase for directed writing (articles, reports, letters) that concedes an obvious first impression before revealing a deeper truth.",
-    "answer": "<b>at first glance, ... yet on closer inspection</b><br><i>Example:</i> At first glance, the four-day school week sounds liberating; yet on closer inspection, it squeezes vital practical lessons into exhausting days.",
-    "why": "Instantly signals balanced, evaluative thinking—examiners reward students who weigh surface appeal against deeper evidence."
-  },
-  {
-    "id": "eng_0500_phrase_first_glance_closer_inspection",
-    "variantId": "eng_0500_phrase_first_glance_closer_inspection_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most polished evaluative frame for a Paper 2 discursive article:<br>______, the new pedestrian zone appears costly; ______, it has revived dozens of local shops.",
-    "options": [
-      "On initial eye ... however on nearer look",
-      "At first glance ... yet on closer inspection",
-      "In the first view ... although at deep seeing",
-      "From opening sight ... but in tight checking"
-    ],
-    "answer": 1,
-    "why": "'At first glance ... yet on closer inspection' creates a balanced, authoritative pivot that fits reports, articles, and speeches."
-  },
-  {
-    "id": "eng_0500_phrase_far_cry_from",
-    "variantId": "eng_0500_phrase_far_cry_from_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural idiomatic phrase to express disappointment that reality falls well short of what was promised or expected.",
-    "answer": "<b>a far cry from</b><br><i>Example:</i> The cramped concrete courtyard was a far cry from the lush community park promised in the brochure.",
-    "why": "Expresses pointed critique with an authentic, journalistic voice—great for letters of complaint, reviews, and articles."
-  },
-  {
-    "id": "eng_0500_phrase_far_cry_from",
-    "variantId": "eng_0500_phrase_far_cry_from_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best fits a persuasive article criticising a gap between hype and reality?<br>Today's overcrowded tourist strip is ______ the quiet fishing village locals remember.",
-    "options": [
-      "a long shout away from",
-      "a distant difference to",
-      "a far cry from",
-      "a wide gap away of"
-    ],
-    "answer": 2,
-    "why": "'A far cry from' is punchy, idiomatic, and naturally conveys contrast and disappointment in directed writing."
-  },
-  {
-    "id": "eng_0500_phrase_at_the_expense_of",
-    "variantId": "eng_0500_phrase_at_the_expense_of_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a concise formal phrase to show that gaining one benefit harms or sacrifices something else.",
-    "answer": "<b>comes at the expense of</b><br><i>Example:</i> Extending mall opening hours may boost revenue, but it comes at the expense of staff wellbeing and family time.",
-    "why": "Frames trade-offs cleanly in one stroke—far sharper than 'is good for X, however it also makes Y worse'."
-  },
-  {
-    "id": "eng_0500_phrase_at_the_expense_of",
-    "variantId": "eng_0500_phrase_at_the_expense_of_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Select the most precise phrase to express a policy trade-off in a formal letter:<br>Cutting art and music classes to add extra test prep ______ students' creativity.",
-    "options": [
-      "brings the cost towards",
-      "pays negatively onto",
-      "arrives with damage for",
-      "comes at the expense of"
-    ],
-    "answer": 3,
-    "why": "'Comes at the expense of' articulates cause-and-sacrifice relationships with formal clarity and zero wasted words."
-  },
-  {
-    "id": "eng_0500_phrase_speaks_volumes",
-    "variantId": "eng_0500_phrase_speaks_volumes_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a punchy, confident phrase to show that a single action or detail reveals a great deal about a person or issue (instead of 'shows a lot about').",
-    "answer": "<b>speaks volumes about</b><br><i>Example:</i> The fact that volunteers stayed until midnight to clear the beach speaks volumes about the town's sense of pride.",
-    "why": "Sounds confident and natural in speeches, articles, and evaluative letters—turns a small piece of evidence into a persuasive point."
-  },
-  {
-    "id": "eng_0500_phrase_speaks_volumes",
-    "variantId": "eng_0500_phrase_speaks_volumes_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best upgrades 'proves very much about' in a persuasive speech?<br>Not a single councillor attended the youth forum, and that absence ______ their priorities.",
-    "options": [
-      "speaks volumes about",
-      "talks books regarding",
-      "tells large amounts of",
-      "says heavily towards"
-    ],
-    "answer": 0,
-    "why": "'Speaks volumes about' packs rhetorical punch while remaining smooth and natural across both semi-formal and formal registers."
-  },
-  {
-    "id": "eng_0500_phrase_cannot_be_overstated",
-    "variantId": "eng_0500_phrase_cannot_be_overstated_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade 'is extremely important' for a formal speech, report, or letter to an authority.",
-    "answer": "<b>cannot be overstated</b><br><i>Example:</i> The value of safe cycle lanes for young commuters cannot be overstated.",
-    "why": "Delivers measured, authoritative emphasis without sounding emotional or repetitive—ideal for opening or closing persuasive paragraphs."
-  },
-  {
-    "id": "eng_0500_phrase_cannot_be_overstated",
-    "variantId": "eng_0500_phrase_cannot_be_overstated_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most authoritative formal ending for this sentence in a report:<br>The role of early reading habits in building student confidence ______.",
-    "options": [
-      "cannot be too much said",
-      "cannot be overstated",
-      "is impossible to over-tell",
-      "should never be said less"
-    ],
-    "answer": 1,
-    "why": "'Cannot be overstated' is crisp, formal, and widely used in high-quality journalism and reports to stress genuine importance."
-  },
-  {
-    "id": "eng_0500_phrase_delicate_balance",
-    "variantId": "eng_0500_phrase_delicate_balance_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a nuanced phrase for managing two competing needs carefully in a report, speech, or discursive essay.",
-    "answer": "<b>strikes a delicate balance between</b> (or <b>strike a balance between</b>)<br><i>Example:</i> The revised timetable strikes a delicate balance between exam preparation and much-needed rest.",
-    "why": "Shows mature, realistic judgement—especially effective in Paper 2 Section A when reconciling opposing viewpoints from the texts."
-  },
-  {
-    "id": "eng_0500_phrase_delicate_balance",
-    "variantId": "eng_0500_phrase_delicate_balance_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase best fits a balanced recommendation in a formal report?<br>Any successful tourism plan must ______ welcoming visitors and protecting fragile habitats.",
-    "options": [
-      "hit a soft middle of",
-      "make an equal scale for",
-      "strike a delicate balance between",
-      "hold a careful half between"
-    ],
-    "answer": 2,
-    "why": "'Strike a delicate balance between X and Y' expresses nuance smoothly and directly addresses competing priorities."
-  },
-  {
-    "id": "eng_0500_phrase_short_sighted_approach",
-    "variantId": "eng_0500_phrase_short_sighted_approach_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Upgrade 'a bad idea that only thinks about today' into a crisp, diplomatic phrase for directed writing.",
-    "answer": "<b>a short-sighted approach</b> (or <b>short-sighted decision</b>)<br><i>Example:</i> Closing the neighbourhood library to save a modest sum this year is a short-sighted approach that will cost students dearly.",
-    "why": "Sounds firm, reasoned, and formal—criticises a policy's lack of foresight without slipping into rude or informal language."
-  },
-  {
-    "id": "eng_0500_phrase_short_sighted_approach",
-    "variantId": "eng_0500_phrase_short_sighted_approach_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the most measured, persuasive phrase for a formal letter to the council:<br>Replacing mature shade trees with extra parking bays is ______ that ignores rising summer temperatures.",
-    "options": [
-      "a near-eyed plan",
-      "a blind-future method",
-      "a stupidly quick choice",
-      "a short-sighted approach"
-    ],
-    "answer": 3,
-    "why": "'A short-sighted approach' keeps the tone diplomatic yet incisive—exactly the register IGCSE 0500 formal letters reward."
-  },
-  {
-    "id": "eng_0500_phrase_stemming_from",
-    "variantId": "eng_0500_phrase_stemming_from_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a tight 2-word connector to replace 'which happens as a result of' in a Paper 1 summary.",
-    "answer": "<b>stemming from</b><br><i>Example:</i> Coastal erosion stemming from rising sea levels threatens several low-lying villages.",
-    "why": "Saves 4–5 words per sentence in Paper 1 Q1(f) summaries while linking cause and effect smoothly in your own words."
-  },
-  {
-    "id": "eng_0500_phrase_stemming_from",
-    "variantId": "eng_0500_phrase_stemming_from_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which option most concisely condenses 'delays that were caused as a result of severe staffing shortages' for a 120-word summary?",
-    "options": [
-      "delays stemming from severe staffing shortages",
-      "delays that had been happening because of severe staffing shortages",
-      "delays growing out of the reason of severe staffing shortages",
-      "delays rooted up from severe staffing shortages"
-    ],
-    "answer": 0,
-    "why": "'Stemming from' compresses a wordy relative clause into two crisp words, boosting both concision and flow in summary writing."
-  },
-  {
-    "id": "eng_0500_phrase_compounded_by",
-    "variantId": "eng_0500_phrase_compounded_by_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a concise high-band connector meaning 'made even worse by' for summaries and analytical writing.",
-    "answer": "<b>compounded by</b><br><i>Example:</i> Traffic congestion around the school gate is compounded by a lack of safe pedestrian crossings.",
-    "why": "Synthesises two linked problems into a single tight sentence—a standout cohesion tool for Paper 1 summaries and reports."
-  },
-  {
-    "id": "eng_0500_phrase_compounded_by",
-    "variantId": "eng_0500_phrase_compounded_by_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Choose the cleanest phrase to combine two related difficulties in a summary:<br>The drought's impact on local farms was ______ outdated irrigation pipes.",
-    "options": [
-      "doubled worse through",
-      "compounded by",
-      "added badly from",
-      "stacked heavier with"
-    ],
-    "answer": 1,
-    "why": "'Compounded by' precisely conveys that a second factor intensifies an existing problem, saving words and lifting register."
-  },
-  {
-    "id": "eng_0500_phrase_paving_the_way",
-    "variantId": "eng_0500_phrase_paving_the_way_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a natural phrase to show how one achievement or change makes a future development possible.",
-    "answer": "<b>paving the way for</b><br><i>Example:</i> Installing solar panels on the sports hall cut electricity bills by a third, paving the way for campus-wide renewable energy.",
-    "why": "Creates smooth forward momentum in summaries, articles, and speeches—upgrades clunky 'this helped make it possible for...'."
-  },
-  {
-    "id": "eng_0500_phrase_paving_the_way",
-    "variantId": "eng_0500_phrase_paving_the_way_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which phrase smoothly connects a breakthrough to its future benefit?<br>The pilot recycling scheme halved landfill waste, ______ a city-wide rollout next spring.",
-    "options": [
-      "building the road onto",
-      "opening the street towards",
-      "paving the way for",
-      "flattening the path into"
-    ],
-    "answer": 2,
-    "why": "'Paving the way for' is natural, concise, and links cause to future opportunity effortlessly using a participle clause."
-  },
-  {
-    "id": "eng_0500_phrase_in_light_of",
-    "variantId": "eng_0500_phrase_in_light_of_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a concise formal opening phrase meaning 'considering this recent evidence or situation' (instead of 'Because of all these things we know').",
-    "answer": "<b>in light of</b><br><i>Example:</i> In light of last month's survey results, we recommend extending library hours during exam season.",
-    "why": "Anchors conclusions and recommendations cleanly in reports, formal letters, and speeches without sounding stiff."
-  },
-  {
-    "id": "eng_0500_phrase_in_light_of",
-    "variantId": "eng_0500_phrase_in_light_of_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Select the sharpest formal opening for a concluding recommendation in a report:<br>______ rising maintenance costs, repairing the old heating system is no longer practical.",
-    "options": [
-      "Under the brightness of",
-      "By the lamp of",
-      "With the glow from",
-      "In light of"
-    ],
-    "answer": 3,
-    "why": "'In light of [evidence/events]' is crisp, standard formal English that connects facts directly to action."
-  },
-  {
-    "id": "eng_0500_phrase_far_from_actually",
-    "variantId": "eng_0500_phrase_far_from_actually_v1",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "flashcard",
-    "prompt": "Give a sharp contrastive sentence frame to show that an action produces the exact opposite of its intended effect.",
-    "answer": "<b>far from [solving/helping], it actually...</b><br><i>Example:</i> Far from easing congestion, widening the ring road actually encouraged more commuters to drive.",
-    "why": "Fronts a crisp contrast and immediately refutes a weak assumption—especially effective in persuasive articles, speeches, and summaries."
-  },
-  {
-    "id": "eng_0500_phrase_far_from_actually",
-    "variantId": "eng_0500_phrase_far_from_actually_v2",
-    "subject": "0500",
-    "subtopic": "1.2",
-    "type": "multiple-choice",
-    "prompt": "Which opening best highlights an unintended consequence in a discursive essay?<br>______ discouraging screen use, banning phones completely often pushes students to hide them.",
-    "options": [
-      "Far from",
-      "Away from",
-      "Distant to",
-      "Outside of"
-    ],
-    "answer": 0,
-    "why": "'Far from [verb-ing], ...' is a clean, high-band contrastive opener that refutes a claim in two words without awkward 'Instead of doing X, it actually...' phrasing."
-  }
-]
+{
+  "subject": "0500 English (0500 · AP Lang · SAT)",
+  "chapter": "Versatile Writing Phrases",
+  "cards": [
+    {
+      "id": "eng_0500_phrase_hush_settled",
+      "variantId": "eng_0500_phrase_hush_settled_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Upgrade the flat sentence 'The street suddenly became quiet' using a natural descriptive phrase for stillness.",
+      "answer": "<b>a hush settled over [the street]</b><br><i>Example:</i> As dusk fell, a hush settled over the market square, leaving only the soft creak of wooden shutters.",
+      "why": "Replaces a dull 'be' verb with gentle movement ('settled over'), building quiet tension and atmosphere without sounding forced."
+    },
+    {
+      "id": "eng_0500_phrase_hush_settled",
+      "variantId": "eng_0500_phrase_hush_settled_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the most natural, atmospheric phrase to complete the descriptive sentence:<br>The moment the principal stepped onto the stage, ______ the crowded hall.",
+      "options": [
+        "a hush settled over",
+        "a quietness went onto",
+        "silent volume dropped in",
+        "a noiseless state appeared on"
+      ],
+      "answer": 0,
+      "why": "'A hush settled over' is idiomatic, vivid, and concise—ideal for establishing sudden stillness in descriptive or narrative openings."
+    },
+    {
+      "id": "eng_0500_phrase_bathed_in_light",
+      "variantId": "eng_0500_phrase_bathed_in_light_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Upgrade 'Bright orange sunlight shone on the old courtyard' with a concise visual lighting phrase.",
+      "answer": "<b>bathed in [amber/pale/harsh] light</b><br><i>Example:</i> By late afternoon, the old courtyard was bathed in amber light that softened its cracked stone walls.",
+      "why": "Captures both colour and enveloping warmth in four words; swap the adjective ('pale', 'fluorescent', 'golden') to match any mood."
+    },
+    {
+      "id": "eng_0500_phrase_bathed_in_light",
+      "variantId": "eng_0500_phrase_bathed_in_light_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which phrase best replaces 'completely covered by soft moonlight' in a descriptive paragraph?",
+      "options": [
+        "washed away by pale moonlight",
+        "bathed in pale moonlight",
+        "soaked underneath pale moonlight",
+        "lighted around in pale moonlight"
+      ],
+      "answer": 1,
+      "why": "'Bathed in [colour/type] light' is natural English imagery that conveys full, atmospheric illumination smoothly."
+    },
+    {
+      "id": "eng_0500_phrase_air_hung_heavy",
+      "variantId": "eng_0500_phrase_air_hung_heavy_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a natural descriptive phrase to show a room feels thick with scent, heat, or unspoken tension.",
+      "answer": "<b>the air hung heavy with [scent/silence/expectation]</b><br><i>Example:</i> Inside the bakery, the air hung heavy with the warm scent of cardamom and toasted sesame.",
+      "why": "Gives invisible atmosphere physical weight—works effortlessly for sensory settings (smell, humidity) or tense narrative scenes."
+    },
+    {
+      "id": "eng_0500_phrase_air_hung_heavy",
+      "variantId": "eng_0500_phrase_air_hung_heavy_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the strongest phrase to build tension before an announcement:<br>Before the verdict was read, ______ unspoken dread.",
+      "options": [
+        "the air was weighty of",
+        "the air fell down with",
+        "the air hung heavy with",
+        "the air stayed thick from"
+      ],
+      "answer": 2,
+      "why": "'The air hung heavy with' is a polished, idiomatic way to turn an abstract emotion or scent into a felt atmosphere."
+    },
+    {
+      "id": "eng_0500_phrase_wore_marks_of",
+      "variantId": "eng_0500_phrase_wore_marks_of_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "How can you show a building, face, or object looks old and weathered without simply writing 'it looked very old'?",
+      "answer": "<b>wore the marks of [time/weather/years]</b><br><i>Example:</i> The fisherman's wooden boat wore the marks of decades at sea, its blue paint flaking to grey.",
+      "why": "Subtle personification that suggests history and character in just a few words, inviting a concrete visual detail straight after."
+    },
+    {
+      "id": "eng_0500_phrase_wore_marks_of",
+      "variantId": "eng_0500_phrase_wore_marks_of_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Select the most natural phrase to complete the description:<br>The stone archway ______ centuries of coastal wind and salt.",
+      "options": [
+        "dressed in scratches from",
+        "carried old signs over",
+        "held the injuries of",
+        "wore the marks of"
+      ],
+      "answer": 3,
+      "why": "'Wore the marks of' sounds effortless and evocative, showing age through visible evidence rather than telling the reader 'it was ancient'."
+    },
+    {
+      "id": "eng_0500_phrase_faint_trace",
+      "variantId": "eng_0500_phrase_faint_trace_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a restrained, phrase for a subtle sensory detail or slight hint of emotion (instead of 'a little bit of').",
+      "answer": "<b>a faint trace of [smoke/warmth/amusement]</b><br><i>Example:</i> Despite her stern tone, a faint trace of amusement lingered at the corner of her mouth.",
+      "why": "Understatement scores highly in 0500 composition—it makes descriptions and character reactions feel observant rather than exaggerated."
+    },
+    {
+      "id": "eng_0500_phrase_faint_trace",
+      "variantId": "eng_0500_phrase_faint_trace_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which phrase best completes the sentence with precision and restraint?<br>Hours after the rain stopped, ______ damp earth still drifted through the open window.",
+      "options": [
+        "a faint trace of",
+        "a tiny piece of",
+        "a small amount from",
+        "a weak drop of"
+      ],
+      "answer": 0,
+      "why": "'A faint trace of' collocates naturally with scents, light, and emotions, replacing vague fillers like 'a small amount of'."
+    },
+    {
+      "id": "eng_0500_phrase_cut_through",
+      "variantId": "eng_0500_phrase_cut_through_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a crisp verb phrase for a sudden sound or beam of light breaking an established mood.",
+      "answer": "<b>cut through the [silence/gloom/chatter]</b><br><i>Example:</i> A single train whistle cut through the early-morning stillness, startling a flock of pigeons from the eaves.",
+      "why": "Creates sharp sensory contrast with a strong active verb, instantly shifting the pace of a descriptive paragraph."
+    },
+    {
+      "id": "eng_0500_phrase_cut_through",
+      "variantId": "eng_0500_phrase_cut_through_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the sharpest descriptive phrase to show sudden contrast:<br>A narrow beam from the lighthouse ______ the coastal fog.",
+      "options": [
+        "went across inside",
+        "cut through",
+        "stepped over",
+        "divided into"
+      ],
+      "answer": 1,
+      "why": "'Cut through' conveys clean, forceful interruption—equally effective for light piercing darkness or a voice piercing noise."
+    },
+    {
+      "id": "eng_0500_phrase_stark_contrast",
+      "variantId": "eng_0500_phrase_stark_contrast_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a versatile phrase to highlight a sharp difference between two settings, moods, or realities (instead of 'was very different from').",
+      "answer": "<b>stood in stark contrast to</b><br><i>Example:</i> The spotless glass atrium stood in stark contrast to the cramped, dimly lit alley behind it.",
+      "why": "Works smoothly in descriptive writing (juxtaposing scenes) and directed writing (contrasting promises with reality)."
+    },
+    {
+      "id": "eng_0500_phrase_stark_contrast",
+      "variantId": "eng_0500_phrase_stark_contrast_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which phrase best upgrades 'was completely opposite to' in a formal article or description?<br>The calm, sunlit library ______ the frantic noise of the street outside.",
+      "options": [
+        "sat in big opposite of",
+        "stayed in hard difference to",
+        "stood in stark contrast to",
+        "was placed in sharp unlike to"
+      ],
+      "answer": 2,
+      "why": "'Stood in stark contrast to' is crisp, formal, and idiomatic—an instant upgrade over 'was very different from'."
+    },
+    {
+      "id": "eng_0500_phrase_fleeting_moment",
+      "variantId": "eng_0500_phrase_fleeting_moment_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a natural narrative phrase to slow down a story for a brief flicker of hesitation, hope, or recognition.",
+      "answer": "<b>for a fleeting moment</b><br><i>Example:</i> For a fleeting moment, I thought she might call me back, but the door clicked shut.",
+      "why": "Controls narrative pacing effortlessly—signals a micro-turning point without relying on overused 'for a second'."
+    },
+    {
+      "id": "eng_0500_phrase_fleeting_moment",
+      "variantId": "eng_0500_phrase_fleeting_moment_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the most natural phrase to capture a brief flash of doubt in a narrative:<br>______, he wondered whether turning back was still an option.",
+      "options": [
+        "During a fast minute",
+        "In a quickened time",
+        "Across a rapid instant",
+        "For a fleeting moment"
+      ],
+      "answer": 3,
+      "why": "'For a fleeting moment' is smooth, literary without being pretentious, and naturally frames brief thoughts or glances."
+    },
+    {
+      "id": "eng_0500_phrase_knot_tightened",
+      "variantId": "eng_0500_phrase_knot_tightened_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Upgrade 'I felt really nervous and scared' using a natural 'show, don't tell' physical phrase.",
+      "answer": "<b>a knot tightened in my chest</b> (or <b>stomach</b>)<br><i>Example:</i> As my name was called first, a knot tightened in my chest and my palms grew cold.",
+      "why": "Shows anxiety through an immediate physical sensation instead of naming the emotion flatly—a hallmark of top-band narrative writing."
+    },
+    {
+      "id": "eng_0500_phrase_knot_tightened",
+      "variantId": "eng_0500_phrase_knot_tightened_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which sentence best uses 'show, don't tell' to convey rising dread in a narrative?",
+      "options": [
+        "As the envelope slid across the desk, a knot tightened in my chest.",
+        "As the envelope slid across the desk, I became extremely anxious and worried.",
+        "As the envelope slid across the desk, fear entered my body very strongly.",
+        "As the envelope slid across the desk, my emotions felt very scared."
+      ],
+      "answer": 0,
+      "why": "'A knot tightened in my chest' lets the reader feel the narrator's dread physically rather than being told 'I was anxious'."
+    },
+    {
+      "id": "eng_0500_phrase_words_caught",
+      "variantId": "eng_0500_phrase_words_caught_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a natural narrative phrase to show a character is suddenly unable to speak from shock, guilt, or emotion.",
+      "answer": "<b>the words caught in [my/her] throat</b><br><i>Example:</i> I opened my mouth to apologise, but the words caught in my throat when I saw the torn photograph.",
+      "why": "More authentic and restrained than melodramatic clichés like 'I was completely speechless with shock'."
+    },
+    {
+      "id": "eng_0500_phrase_words_caught",
+      "variantId": "eng_0500_phrase_words_caught_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Select the most natural idiom to show sudden hesitation or emotion in dialogue scenes:<br>She tried to explain what had happened, but ______.",
+      "options": [
+        "her speaking paused inside her neck",
+        "the words caught in her throat",
+        "the sentences jammed in her mouth",
+        "her voice stopped on her tongue"
+      ],
+      "answer": 1,
+      "why": "'The words caught in her throat' is concise, natural, and conveys emotional weight through physical restraint."
+    },
+    {
+      "id": "eng_0500_phrase_without_backward_glance",
+      "variantId": "eng_0500_phrase_without_backward_glance_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a crisp narrative phrase to show a character walking away with quiet determination, finality, or detachment.",
+      "answer": "<b>without a backward glance</b><br><i>Example:</i> He set the keys gently on the counter and stepped into the rain without a backward glance.",
+      "why": "Creates a cinematic ending or turning point by letting a small, decisive action reveal character attitude."
+    },
+    {
+      "id": "eng_0500_phrase_without_backward_glance",
+      "variantId": "eng_0500_phrase_without_backward_glance_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which ending phrase conveys quiet finality most effectively?<br>She zipped her coat, shouldered her bag, and crossed the platform ______.",
+      "options": [
+        "having no rear look",
+        "ignoring behind her eyes",
+        "without a backward glance",
+        "not turning back to see"
+      ],
+      "answer": 2,
+      "why": "'Without a backward glance' ends a sentence with rhythm and decisive emotional closure."
+    },
+    {
+      "id": "eng_0500_phrase_dawned_on",
+      "variantId": "eng_0500_phrase_dawned_on_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Upgrade 'I suddenly realised that...' with a smoother narrative phrase for a moment of dawning awareness.",
+      "answer": "<b>it dawned on [me/him] that</b><br><i>Example:</i> Halfway down the stairwell, it finally dawned on me that the silence wasn't peaceful—the building was empty.",
+      "why": "Captures the gradual click of realisation far more naturally than overused 'suddenly I realised'."
+    },
+    {
+      "id": "eng_0500_phrase_dawned_on",
+      "variantId": "eng_0500_phrase_dawned_on_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the most natural phrase for a character slowly recognising the truth:<br>Only when the train pulled away did ______ he had left the map on the bench.",
+      "options": [
+        "it brighten to him that",
+        "it wake up in him that",
+        "it shine upon him that",
+        "it dawn on him that"
+      ],
+      "answer": 3,
+      "why": "'It dawned on [someone] that' (or inverted: 'Only then did it dawn on him that...') adds both idiomatic fluency and sentence variety."
+    },
+    {
+      "id": "eng_0500_phrase_lingered_back_mind",
+      "variantId": "eng_0500_phrase_lingered_back_mind_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a natural phrase to show a memory, warning, or doubt stayed quietly with a character after an event.",
+      "answer": "<b>lingered in the back of my mind</b><br><i>Example:</i> Even after we laughed it off, his careless remark lingered in the back of my mind all evening.",
+      "why": "Shows psychological depth and quiet foreshadowing cleanly—ideal for reflective narratives or personal letters."
+    },
+    {
+      "id": "eng_0500_phrase_lingered_back_mind",
+      "variantId": "eng_0500_phrase_lingered_back_mind_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which phrase best conveys a quiet, persistent worry?<br>Though the weather forecast looked clear, the guide's warning ______.",
+      "options": [
+        "lingered in the back of my mind",
+        "waited behind my brain",
+        "remained at the rear of my thoughts",
+        "stayed slowly inside my head"
+      ],
+      "answer": 0,
+      "why": "'Lingered in the back of my mind' is natural, understated, and hints at unresolved tension without over-explaining."
+    },
+    {
+      "id": "eng_0500_phrase_first_glance_closer_inspection",
+      "variantId": "eng_0500_phrase_first_glance_closer_inspection_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a crisp paired phrase for directed writing (articles, reports, letters) that concedes an obvious first impression before revealing a deeper truth.",
+      "answer": "<b>at first glance, ... yet on closer inspection</b><br><i>Example:</i> At first glance, the four-day school week sounds liberating; yet on closer inspection, it squeezes vital practical lessons into exhausting days.",
+      "why": "Instantly signals balanced, evaluative thinking—mark schemes reward students who weigh surface appeal against deeper evidence."
+    },
+    {
+      "id": "eng_0500_phrase_first_glance_closer_inspection",
+      "variantId": "eng_0500_phrase_first_glance_closer_inspection_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Choose the most polished evaluative frame for a discursive article:<br>______, the new pedestrian zone appears costly; ______, it has revived dozens of local shops.",
+      "options": [
+        "On initial eye ... however on nearer look",
+        "At first glance ... yet on closer inspection",
+        "In the first view ... although at deep seeing",
+        "From opening sight ... but in tight checking"
+      ],
+      "answer": 1,
+      "why": "'At first glance... yet on closer inspection' creates a balanced, authoritative pivot that fits reports, articles, and speeches."
+    },
+    {
+      "id": "eng_0500_phrase_far_cry_from",
+      "variantId": "eng_0500_phrase_far_cry_from_v1",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Give a natural idiomatic phrase to express disappointment that reality falls well short of what was promised or expected.",
+      "answer": "<b>a far cry from</b><br><i>Example:</i> The cramped concrete courtyard was a far cry from the lush community park promised in the brochure.",
+      "why": "Expresses pointed critique with an authentic, journalistic voice—great for letters of complaint, reviews, and articles."
+    },
+    {
+      "id": "eng_0500_phrase_far_cry_from",
+      "variantId": "eng_0500_phrase_far_cry_from_v2",
+      "subject": "0500",
+      "subtopic": "1.2",
+      "type": "multiple-choice",
+      "prompt": "Which phrase best fits a persuasive article criticising a gap between hype and reality?<br>Today's overcrowded tourist strip is ______ the quiet fishing village locals remember.",
+      "options": [
+        "a long shout away from",
+        "a distant difference to",
+        "a far cry from",
+        "a wide gap away of"
+      ],
+      "answer": 2,
+      "why": "'A far cry from' is punchy, idiomatic, and naturally conveys contrast and disappointment in directed writing."
+    }
+  ]
+}

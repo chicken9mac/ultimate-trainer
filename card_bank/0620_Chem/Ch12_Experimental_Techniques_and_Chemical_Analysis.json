@@ -2124,7 +2124,6 @@
       "id": "chem_0620_12.1_trap_burette_reading_concordant",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2137,15 +2136,14 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_burette_reading_concordant_v1",
       "type": "flashcard",
-      "prompt": "State the three Paper 6 rules for reading a burette and calculating a mean titre.",
+      "prompt": "State three rules for reading a burette and calculating a mean titre.",
       "answer": "1. Scale reads DOWNWARDS (0.00 at top); read bottom of meniscus at eye level to 2 d.p. (.00/.05).<br>2. Titre = final − initial reading.<br>3. Average ONLY concordant titres (within 0.1–0.2 cm³; ignore rough).",
-      "why": "Reading a burette upwards (e.g. 24.6 instead of 23.4) and averaging the rough titre are top Paper 6 mark-losers."
+      "why": "Reading a burette upwards (e.g. 24.6 instead of 23.4) and averaging the rough titre are top the exam mark-losers."
     },
     {
       "id": "chem_0620_12.1_trap_burette_reading_concordant",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2172,7 +2170,6 @@
       "id": "chem_0620_12.2_trap_titration_rinsing",
       "subject": "0620",
       "subtopic": "12.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2187,13 +2184,12 @@
       "type": "flashcard",
       "prompt": "How should you rinse the (a) burette, (b) pipette, and (c) conical flask before an acid-base titration — and why?",
       "answer": "Burette & pipette: rinse with distilled water, THEN with the solution they will hold (prevents dilution).<br>Conical flask: rinse with distilled water ONLY (water doesn't change moles of alkali pipetted in; rinsing with alkali adds extra moles!).",
-      "why": "This exact conical-flask rinsing question appears repeatedly on Paper 6."
+      "why": "This exact conical-flask rinsing question appears repeatedly."
     },
     {
       "id": "chem_0620_12.2_trap_titration_rinsing",
       "subject": "0620",
       "subtopic": "12.2",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2220,7 +2216,6 @@
       "id": "chem_0620_12.1_trap_polystyrene_cup_lid",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2233,15 +2228,14 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_polystyrene_cup_lid_v1",
       "type": "flashcard",
-      "prompt": "In a Paper 6 temperature-change experiment, why is a polystyrene cup with a lid used instead of a glass beaker?",
+      "prompt": "In a temperature-change experiment, why is a polystyrene cup with a lid used instead of a glass beaker?",
       "answer": "Polystyrene is a good thermal insulator (reduces heat loss to/gain from surroundings); the lid reduces heat loss by evaporation/convection.",
-      "why": "Writing vague 'to make it more accurate' scores ZERO on Paper 6; you must mention thermal insulation / reducing heat transfer."
+      "why": "Writing vague 'to make it more accurate' scores ZERO; you must mention thermal insulation / reducing heat transfer."
     },
     {
       "id": "chem_0620_12.1_trap_polystyrene_cup_lid",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2254,7 +2248,7 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_polystyrene_cup_lid_v2",
       "type": "multiple-choice",
-      "prompt": "Which change best reduces thermal energy loss during an exothermic neutralisation experiment in Paper 6?",
+      "prompt": "Which change best reduces thermal energy loss during an exothermic neutralisation experiment?",
       "options": [
         "Replace the polystyrene cup with a copper can",
         "Place a lid on the polystyrene cup and stand it inside a beaker for extra insulation",
@@ -2268,7 +2262,6 @@
       "id": "chem_0620_12.1_trap_heat_to_constant_mass",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2281,15 +2274,14 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_heat_to_constant_mass_v1",
       "type": "flashcard",
-      "prompt": "In Paper 6, how do you ensure a hydrated salt is completely dehydrated (or a carbonate completely decomposed) by 'heating to constant mass'?",
+      "prompt": "How do you ensure a hydrated salt is completely dehydrated (or a carbonate completely decomposed) by 'heating to constant mass'?",
       "answer": "Heat the solid, cool (in a desiccator), and weigh.<br>Reheat, cool, and reweigh — repeat until two consecutive mass readings are identical.",
-      "why": "Examiner reports stress that stopping after one heating or saying 'heat until dry' loses the Paper 6 method marks."
+      "why": "Stopping after one heating or saying 'heat until dry' loses the the exam method marks."
     },
     {
       "id": "chem_0620_12.1_trap_heat_to_constant_mass",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2316,7 +2308,6 @@
       "id": "chem_0620_12.1_trap_water_bath_safety",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2329,7 +2320,7 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_water_bath_safety_v1",
       "type": "flashcard",
-      "prompt": "Give two reasons why a hot water bath is used instead of direct heating with a Bunsen burner in Paper 6.",
+      "prompt": "Give two reasons why a hot water bath is used instead of direct heating with a Bunsen burner.",
       "answer": "1. Prevents flammable organic liquids (e.g. ethanol) from catching fire.<br>2. Provides gentle, even heating (keeps temperature ≤ 100 °C to prevent decomposition/spitting).",
       "why": "Frequently tested when heating ethanol (oxidation/esterification) or recrystallising organic solids."
     },
@@ -2337,7 +2328,6 @@
       "id": "chem_0620_12.1_trap_water_bath_safety",
       "subject": "0620",
       "subtopic": "12.1",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2364,7 +2354,6 @@
       "id": "chem_0620_12.3_trap_chromatography_lid_insoluble",
       "subject": "0620",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2379,13 +2368,12 @@
       "type": "flashcard",
       "prompt": "In paper chromatography: (a) why place a lid on the beaker, and (b) what does a spot staying on the baseline mean (and how do you separate it)?",
       "answer": "(a) Lid stops volatile solvent evaporating.<br>(b) Spot on baseline is insoluble in that solvent — repeat using a different solvent (e.g. ethanol instead of water).",
-      "why": "Two classic Paper 2/6 chromatography questions that appear almost every year."
+      "why": "Two classic the exam/6 chromatography questions that appear almost every year."
     },
     {
       "id": "chem_0620_12.3_trap_chromatography_lid_insoluble",
       "subject": "0620",
       "subtopic": "12.3",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2412,7 +2400,6 @@
       "id": "chem_0620_12.4_trap_distillation_setup",
       "subject": "0620",
       "subtopic": "12.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2425,15 +2412,14 @@
       "imageOn": null,
       "variantId": "chem_0620_12.4_trap_distillation_setup_v1",
       "type": "flashcard",
-      "prompt": "State three Paper 6 apparatus rules for simple/fractional distillation: thermometer bulb, condenser water flow, and anti-bumping granules.",
+      "prompt": "State three apparatus rules for simple/fractional distillation: thermometer bulb, condenser water flow, and anti-bumping granules.",
       "answer": "1. Thermometer bulb level with side-arm (measures vapour b.p.).<br>2. Cold water enters condenser at BOTTOM and exits at TOP.<br>3. Anti-bumping granules ensure smooth, even boiling.",
-      "why": "Paper 6 loves showing a 'spot-the-2-errors' distillation diagram with inverted condenser water and submerged thermometer!"
+      "why": "The exam loves showing a 'spot-the-2-errors' distillation diagram with inverted condenser water and submerged thermometer!"
     },
     {
       "id": "chem_0620_12.4_trap_distillation_setup",
       "subject": "0620",
       "subtopic": "12.4",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2460,7 +2446,6 @@
       "id": "chem_0620_12.5_trap_acidify_hno3_why",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2475,13 +2460,12 @@
       "type": "flashcard",
       "prompt": "Why must you acidify with dilute HNO₃ before adding AgNO₃ (halides) or Ba(NO₃)₂ (sulfates), and why NOT use HCl or H₂SO₄?",
       "answer": "HNO₃ removes interfering CO₃²⁻/SO₃²⁻ ions that would form false white precipitates.<br>Never use HCl before AgNO₃ (adds Cl⁻ → false white AgCl) or H₂SO₄ before Ba(NO₃)₂ (adds SO₄²⁻ → false white BaSO₄).",
-      "why": "One of the highest-frequency Paper 4 & Paper 6 qualitative analysis trap questions."
+      "why": "One of the highest-frequency the exam & the exam qualitative analysis pitfall questions."
     },
     {
       "id": "chem_0620_12.5_trap_acidify_hno3_why",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2508,7 +2492,6 @@
       "id": "chem_0620_12.5_trap_no3_vs_nh4",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2523,13 +2506,12 @@
       "type": "flashcard",
       "prompt": "Both NH₄⁺ and NO₃⁻ tests produce ammonia gas with NaOH(aq). How do the two tests differ?",
       "answer": "NH₄⁺: add NaOH(aq) and warm ONLY → NH₃ evolved.<br>NO₃⁻: add NaOH(aq) + aluminium foil and warm → Al reduces NO₃⁻ to NH₃.",
-      "why": "Students frequently forget the aluminium foil in the nitrate test or accidentally add it to the ammonium test."
+      "why": "Avoid confusing the aluminium foil in the nitrate test or accidentally add it to the ammonium test."
     },
     {
       "id": "chem_0620_12.5_trap_no3_vs_nh4",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2556,7 +2538,6 @@
       "id": "chem_0620_12.5_trap_distilled_vs_tap_water",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2569,15 +2550,14 @@
       "imageOn": null,
       "variantId": "chem_0620_12.5_trap_distilled_vs_tap_water_v1",
       "type": "flashcard",
-      "prompt": "Why is distilled water used instead of tap water when dissolving solid samples for qualitative analysis (Topic 10.1 / Paper 6)?",
+      "prompt": "Why is distilled water used instead of tap water when dissolving solid samples for qualitative analysis?",
       "answer": "Distilled water contains fewer chemical impurities; tap water contains dissolved ions (e.g. Cl⁻, SO₄²⁻, Ca²⁺) that can give false precipitates.",
-      "why": "Explicit 2026–2028 syllabus 10.1.3 statement that appears regularly on Paper 6 qualitative analysis questions."
+      "why": "Explicit 2026–2028 syllabus 10.1.3 statement that appears regularly qualitative analysis questions."
     },
     {
       "id": "chem_0620_12.5_trap_distilled_vs_tap_water",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2604,7 +2584,6 @@
       "id": "chem_0620_12.5_trap_gas_collection_methods",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2619,13 +2598,12 @@
       "type": "flashcard",
       "prompt": "Match each gas collection method to the gas property required: (a) upward delivery, (b) downward delivery, (c) over water.",
       "answer": "(a) Upward delivery: less dense than air (H₂, NH₃).<br>(b) Downward delivery: denser than air (CO₂, Cl₂, SO₂, HCl).<br>(c) Over water: insoluble/sparingly soluble (H₂, O₂ — NOT NH₃, HCl, SO₂).",
-      "why": "Paper 6 regularly asks why NH₃ or HCl cannot be collected over water (too soluble) or which inverted/upright jar collects H₂ vs CO₂."
+      "why": "The exam regularly asks why NH₃ or HCl cannot be collected over water (too soluble) or which inverted/upright jar collects H₂ vs CO₂."
     },
     {
       "id": "chem_0620_12.5_trap_gas_collection_methods",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2652,7 +2630,6 @@
       "id": "chem_0620_12.5_trap_drying_gases_nh3_h2so4",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
@@ -2667,13 +2644,12 @@
       "type": "flashcard",
       "prompt": "Why can concentrated H₂SO₄ dry Cl₂, CO₂, or HCl gas, but CANNOT be used to dry ammonia (NH₃) gas?",
       "answer": "NH₃ is an alkaline gas, so it reacts with acidic concentrated H₂SO₄ (forming ammonium sulfate).<br>Dry NH₃ with basic calcium oxide (CaO) instead.",
-      "why": "Classic Paper 6 drying-agent trap testing acid-base compatibility."
+      "why": "Classic the exam drying-agent pitfall testing acid-base compatibility."
     },
     {
       "id": "chem_0620_12.5_trap_drying_gases_nh3_h2so4",
       "subject": "0620",
       "subtopic": "12.5",
-      "trap": true,
       "mastery": 0.2,
       "stability": 0.2,
       "difficulty": 0.55,
