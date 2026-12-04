@@ -12,7 +12,7 @@ SUBJ_META = {
     "0620_Chem":    ("0620", "Chem 0620",    "chem"),
     "0625_Phys":    ("0625", "Phys 0625",    "phys"),
     "0478_CS":      ("0478", "CS 0478",      "cs"),
-    "0580_Math":    ("0580", "Math 0580",    "math"),
+    "Math_Core_Facts": ("MATH", "Math Facts", "math"),
     "0508_Arabic":  ("0508", "Arabic 0544",  "arab"),
     "0500_English": ("0500", "English 0500", "eng"),
     "APWH_Unit1":   ("APWH", "AP World",     "apwh"),
@@ -70,12 +70,8 @@ def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
         if ch_num in (2, 3): return 8
         if ch_num in (4, 9, 10): return 11
         return 14
-    if subj_code == "0580":
-        if ch_num == 2: return 0 if idx_in_group < total_in_group / 2 else 4
-        if ch_num == 3: return 1 if idx_in_group < total_in_group / 2 else 5
-        if ch_num == 1: return 2 if idx_in_group < total_in_group / 2 else 7
-        if ch_num == 4: return 6 if idx_in_group < total_in_group / 2 else 10
-        return 9 if idx_in_group < total_in_group / 2 else 12
+    if subj_code == "MATH":  # Ultra-low concentration Math Facts: ZERO this weekend/finals, 1 every 4 days starting Dec 16 (Day 15+)!
+        return 15 + idx_in_group * 4
     if subj_code == "0508":  # Arabic 0544 Reading: ultra-light 1 new word/day!
         return idx_in_group
     if subj_code == "0500":  # English 0500/AP/SAT: 2–3 new words per week!
@@ -200,7 +196,7 @@ for folder in sorted(SUBJ_META.keys()):
             if not g["fc"] and not g["mcq"]: continue
             sub_idx = sub_seen[g["sub"]]
             sub_seen[g["sub"]] += 1
-            if subj_code == "0508":
+            if subj_code in ("0508", "MATH"):
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], idx, len(grouped))
             elif subj_code == "0500":
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], eng_global_idx, 100)

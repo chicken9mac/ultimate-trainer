@@ -1,0 +1,904 @@
+[
+  {
+    "id": "math_fact_triple_345",
+    "subtopic": "Triples",
+    "type": "flashcard",
+    "prompt": "What are the two smallest primitive Pythagorean triples?",
+    "answer": "3–4–5 and 5–12–13",
+    "why": "3²+4²=5² and 5²+12²=13²."
+  },
+  {
+    "id": "math_fact_triple_345",
+    "subtopic": "Triples",
+    "type": "multiple-choice",
+    "prompt": "What are the two smallest primitive Pythagorean triples?",
+    "options": [
+      "3–4–5 and 5–12–13",
+      "2–3–4 and 4–5–6",
+      "3–5–7 and 5–10–12",
+      "4–5–6 and 6–8–11"
+    ],
+    "answer": 0,
+    "why": "3²+4²=5² and 5²+12²=13²."
+  },
+  {
+    "id": "math_fact_triple_72425",
+    "subtopic": "Triples",
+    "type": "flashcard",
+    "prompt": "Complete the primitive Pythagorean triples: 7–24–? and 8–15–?",
+    "answer": "7–24–25 and 8–15–17",
+    "why": "49+576=625 (25²) and 64+225=289 (17²)."
+  },
+  {
+    "id": "math_fact_triple_72425",
+    "subtopic": "Triples",
+    "type": "multiple-choice",
+    "prompt": "Complete the primitive Pythagorean triples: 7–24–? and 8–15–?",
+    "options": [
+      "7–24–26 and 8–15–18",
+      "7–24–25 and 8–15–17",
+      "7–24–25 and 8–15–19",
+      "7–24–27 and 8–15–17"
+    ],
+    "answer": 1,
+    "why": "49+576=625 (25²) and 64+225=289 (17²)."
+  },
+  {
+    "id": "math_fact_triple_94041",
+    "subtopic": "Triples",
+    "type": "flashcard",
+    "prompt": "Complete the primitive Pythagorean triple: 9–40–?",
+    "answer": "9–40–41",
+    "why": "81 + 1600 = 1681 = 41²."
+  },
+  {
+    "id": "math_fact_triple_94041",
+    "subtopic": "Triples",
+    "type": "multiple-choice",
+    "prompt": "Complete the primitive Pythagorean triple: 9–40–?",
+    "options": [
+      "9–40–42",
+      "9–40–43",
+      "9–40–41",
+      "9–40–45"
+    ],
+    "answer": 2,
+    "why": "81 + 1600 = 1681 = 41²."
+  },
+  {
+    "id": "math_fact_squares_13_19",
+    "subtopic": "Computation",
+    "type": "flashcard",
+    "prompt": "State the exact squares: 13², 14², 15², 16².",
+    "answer": "169, 196, 225, 256",
+    "why": "High-frequency mental squares for fast algebra and geometry."
+  },
+  {
+    "id": "math_fact_squares_13_19",
+    "subtopic": "Computation",
+    "type": "multiple-choice",
+    "prompt": "State the exact squares: 13², 14², 15², 16².",
+    "options": [
+      "169, 194, 225, 254",
+      "168, 196, 215, 256",
+      "179, 196, 225, 266",
+      "169, 196, 225, 256"
+    ],
+    "answer": 3,
+    "why": "High-frequency mental squares for fast algebra and geometry."
+  },
+  {
+    "id": "math_fact_squares_17_25",
+    "subtopic": "Computation",
+    "type": "flashcard",
+    "prompt": "State the exact squares: 17², 18², 19², 25².",
+    "answer": "289, 324, 361, 625",
+    "why": "Memorising up to 25² saves time on roots and quadratics."
+  },
+  {
+    "id": "math_fact_squares_17_25",
+    "subtopic": "Computation",
+    "type": "multiple-choice",
+    "prompt": "State the exact squares: 17², 18², 19², 25².",
+    "options": [
+      "289, 324, 361, 625",
+      "289, 314, 361, 625",
+      "279, 324, 351, 625",
+      "289, 324, 371, 525"
+    ],
+    "answer": 0,
+    "why": "Memorising up to 25² saves time on roots and quadratics."
+  },
+  {
+    "id": "math_fact_powers_2",
+    "subtopic": "Computation",
+    "type": "flashcard",
+    "prompt": "State 2⁸, 2⁹, and 2¹⁰.",
+    "answer": "256, 512, 1024",
+    "why": "Each power doubles the previous value."
+  },
+  {
+    "id": "math_fact_powers_2",
+    "subtopic": "Computation",
+    "type": "multiple-choice",
+    "prompt": "State 2⁸, 2⁹, and 2¹⁰.",
+    "options": [
+      "256, 500, 1000",
+      "256, 512, 1024",
+      "128, 256, 512",
+      "256, 512, 1048"
+    ],
+    "answer": 1,
+    "why": "Each power doubles the previous value."
+  },
+  {
+    "id": "math_fact_cosine_rule_side",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the Cosine Rule to find side a.",
+    "answer": "a² = b² + c² − 2bc cos A",
+    "why": "Use when given two sides and the included angle (SAS)."
+  },
+  {
+    "id": "math_fact_cosine_rule_side",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the Cosine Rule to find side a.",
+    "options": [
+      "a² = b² + c² + 2bc cos A",
+      "a² = b² + c² − bc cos A",
+      "a² = b² + c² − 2bc cos A",
+      "a = b² + c² − 2bc sin A"
+    ],
+    "answer": 2,
+    "why": "Use when given two sides and the included angle (SAS)."
+  },
+  {
+    "id": "math_fact_cosine_rule_angle",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the rearranged Cosine Rule to find cos A.",
+    "answer": "cos A = (b² + c² − a²) / (2bc)",
+    "why": "Use when given all three sides (SSS)."
+  },
+  {
+    "id": "math_fact_cosine_rule_angle",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the rearranged Cosine Rule to find cos A.",
+    "options": [
+      "cos A = (a² − b² − c²) / (2bc)",
+      "cos A = (b² + c² + a²) / (2bc)",
+      "cos A = (b² + c² − a²) / (bc)",
+      "cos A = (b² + c² − a²) / (2bc)"
+    ],
+    "answer": 3,
+    "why": "Use when given all three sides (SSS)."
+  },
+  {
+    "id": "math_fact_sine_rule",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the Sine Rule linking sides and opposite angles.",
+    "answer": "a / sin A = b / sin B = c / sin C",
+    "why": "Flip to sin A / a = sin B / b when solving for an angle."
+  },
+  {
+    "id": "math_fact_sine_rule",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the Sine Rule linking sides and opposite angles.",
+    "options": [
+      "a / sin A = b / sin B = c / sin C",
+      "a / cos A = b / cos B = c / cos C",
+      "a sin A = b sin B = c sin C",
+      "a / tan A = b / tan B = c / tan C"
+    ],
+    "answer": 0,
+    "why": "Flip to sin A / a = sin B / b when solving for an angle."
+  },
+  {
+    "id": "math_fact_pythag_id",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the fundamental Pythagorean trigonometric identity.",
+    "answer": "sin²θ + cos²θ = 1",
+    "why": "Holds for every angle θ in degrees or radians."
+  },
+  {
+    "id": "math_fact_pythag_id",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the fundamental Pythagorean trigonometric identity.",
+    "options": [
+      "sin²θ − cos²θ = 1",
+      "sin²θ + cos²θ = 1",
+      "sin θ + cos θ = 1",
+      "tan²θ + cos²θ = 1"
+    ],
+    "answer": 1,
+    "why": "Holds for every angle θ in degrees or radians."
+  },
+  {
+    "id": "math_fact_tan_sec_id",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the Pythagorean identity linking tan θ and sec θ.",
+    "answer": "1 + tan²θ = sec²θ",
+    "why": "Divide sin²θ + cos²θ = 1 by cos²θ."
+  },
+  {
+    "id": "math_fact_tan_sec_id",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the Pythagorean identity linking tan θ and sec θ.",
+    "options": [
+      "1 + sec²θ = tan²θ",
+      "tan²θ − sec²θ = 1",
+      "1 + tan²θ = sec²θ",
+      "1 − tan²θ = sec²θ"
+    ],
+    "answer": 2,
+    "why": "Divide sin²θ + cos²θ = 1 by cos²θ."
+  },
+  {
+    "id": "math_fact_cot_csc_id",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the Pythagorean identity linking cot θ and csc θ.",
+    "answer": "1 + cot²θ = csc²θ",
+    "why": "Divide sin²θ + cos²θ = 1 by sin²θ."
+  },
+  {
+    "id": "math_fact_cot_csc_id",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the Pythagorean identity linking cot θ and csc θ.",
+    "options": [
+      "1 + csc²θ = cot²θ",
+      "cot²θ − csc²θ = 1",
+      "1 − cot²θ = csc²θ",
+      "1 + cot²θ = csc²θ"
+    ],
+    "answer": 3,
+    "why": "Divide sin²θ + cos²θ = 1 by sin²θ."
+  },
+  {
+    "id": "math_fact_double_sin",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the double-angle identity for sin(2θ).",
+    "answer": "sin(2θ) = 2 sin θ cos θ",
+    "why": "Follows directly from sin(A + B) with A = B = θ."
+  },
+  {
+    "id": "math_fact_double_sin",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the double-angle identity for sin(2θ).",
+    "options": [
+      "sin(2θ) = 2 sin θ cos θ",
+      "sin(2θ) = sin²θ + cos²θ",
+      "sin(2θ) = cos²θ − sin²θ",
+      "sin(2θ) = 2 sin θ"
+    ],
+    "answer": 0,
+    "why": "Follows directly from sin(A + B) with A = B = θ."
+  },
+  {
+    "id": "math_fact_double_cos",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "State the three equivalent forms of cos(2θ).",
+    "answer": "cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ",
+    "why": "Substitute sin²θ + cos²θ = 1 to move between forms."
+  },
+  {
+    "id": "math_fact_double_cos",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "State the three equivalent forms of cos(2θ).",
+    "options": [
+      "cos²θ + sin²θ = 2cos²θ + 1",
+      "cos²θ − sin²θ = 2cos²θ − 1 = 1 − 2sin²θ",
+      "2sin²θ − 1 = 1 − 2cos²θ",
+      "sin²θ − cos²θ = 2sin θ cos θ"
+    ],
+    "answer": 1,
+    "why": "Substitute sin²θ + cos²θ = 1 to move between forms."
+  },
+  {
+    "id": "math_fact_reciprocals",
+    "subtopic": "Trig Identities",
+    "type": "flashcard",
+    "prompt": "Define sec θ, csc θ, and cot θ as reciprocals.",
+    "answer": "sec θ = 1/cos θ, csc θ = 1/sin θ, cot θ = 1/tan θ",
+    "why": "Also cot θ = cos θ / sin θ."
+  },
+  {
+    "id": "math_fact_reciprocals",
+    "subtopic": "Trig Identities",
+    "type": "multiple-choice",
+    "prompt": "Define sec θ, csc θ, and cot θ as reciprocals.",
+    "options": [
+      "sec θ = 1/sin θ, csc θ = 1/cos θ, cot θ = 1/tan θ",
+      "sec θ = 1/tan θ, csc θ = 1/sin θ, cot θ = 1/cos θ",
+      "sec θ = 1/cos θ, csc θ = 1/sin θ, cot θ = 1/tan θ",
+      "sec θ = cos θ, csc θ = sin θ, cot θ = 1/sin θ"
+    ],
+    "answer": 2,
+    "why": "Also cot θ = cos θ / sin θ."
+  },
+  {
+    "id": "math_fact_deg_sin_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of sin 0°, sin 30°, and sin 45°.",
+    "answer": "0, 1/2, √2/2",
+    "why": "Pattern: √0/2, √1/2, √2/2."
+  },
+  {
+    "id": "math_fact_deg_sin_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of sin 0°, sin 30°, and sin 45°.",
+    "options": [
+      "0, √3/2, √2/2",
+      "1, 1/2, √2/2",
+      "0, 1/2, √3/2",
+      "0, 1/2, √2/2"
+    ],
+    "answer": 3,
+    "why": "Pattern: √0/2, √1/2, √2/2."
+  },
+  {
+    "id": "math_fact_deg_sin_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of sin 60° and sin 90°.",
+    "answer": "√3/2 and 1",
+    "why": "Pattern continues: √3/2, √4/2 = 1."
+  },
+  {
+    "id": "math_fact_deg_sin_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of sin 60° and sin 90°.",
+    "options": [
+      "√3/2 and 1",
+      "1/2 and 1",
+      "√2/2 and 1",
+      "√3/2 and 0"
+    ],
+    "answer": 0,
+    "why": "Pattern continues: √3/2, √4/2 = 1."
+  },
+  {
+    "id": "math_fact_deg_cos_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of cos 0°, cos 30°, and cos 45°.",
+    "answer": "1, √3/2, √2/2",
+    "why": "cos decreases from 1 to 0 across 0°→90°."
+  },
+  {
+    "id": "math_fact_deg_cos_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of cos 0°, cos 30°, and cos 45°.",
+    "options": [
+      "0, √3/2, √2/2",
+      "1, √3/2, √2/2",
+      "1, 1/2, √2/2",
+      "1, √2/2, √3/2"
+    ],
+    "answer": 1,
+    "why": "cos decreases from 1 to 0 across 0°→90°."
+  },
+  {
+    "id": "math_fact_deg_cos_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of cos 60° and cos 90°.",
+    "answer": "1/2 and 0",
+    "why": "cos(60°) = sin(30°) = 1/2."
+  },
+  {
+    "id": "math_fact_deg_cos_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of cos 60° and cos 90°.",
+    "options": [
+      "√3/2 and 0",
+      "1/2 and 1",
+      "1/2 and 0",
+      "√2/2 and 0"
+    ],
+    "answer": 2,
+    "why": "cos(60°) = sin(30°) = 1/2."
+  },
+  {
+    "id": "math_fact_deg_tan_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of tan 0°, tan 30°, and tan 45°.",
+    "answer": "0, √3/3 (1/√3), 1",
+    "why": "tan θ = sin θ / cos θ."
+  },
+  {
+    "id": "math_fact_deg_tan_0_30_45",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of tan 0°, tan 30°, and tan 45°.",
+    "options": [
+      "0, √3, 1",
+      "1, √3/3, √3",
+      "0, 1/2, 1",
+      "0, √3/3 (1/√3), 1"
+    ],
+    "answer": 3,
+    "why": "tan θ = sin θ / cos θ."
+  },
+  {
+    "id": "math_fact_deg_tan_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "flashcard",
+    "prompt": "State exact values of tan 60° and tan 90°.",
+    "answer": "√3 and undefined",
+    "why": "At 90°, cos 90° = 0 so sin 90° / cos 90° is undefined."
+  },
+  {
+    "id": "math_fact_deg_tan_60_90",
+    "subtopic": "Trig (Degrees)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of tan 60° and tan 90°.",
+    "options": [
+      "√3 and undefined",
+      "√3/3 and 0",
+      "√3 and 1",
+      "1/√3 and undefined"
+    ],
+    "answer": 0,
+    "why": "At 90°, cos 90° = 0 so sin 90° / cos 90° is undefined."
+  },
+  {
+    "id": "math_fact_rad_convert",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State the radian equivalents of 30°, 45°, 60°, 90°, and 180°.",
+    "answer": "π/6, π/4, π/3, π/2, π",
+    "why": "Multiply degrees by π/180."
+  },
+  {
+    "id": "math_fact_rad_convert",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State the radian equivalents of 30°, 45°, 60°, 90°, and 180°.",
+    "options": [
+      "π/3, π/4, π/6, π/2, π",
+      "π/6, π/4, π/3, π/2, π",
+      "π/6, π/3, π/4, π/2, 2π",
+      "π/12, π/4, π/3, π/2, π"
+    ],
+    "answer": 1,
+    "why": "Multiply degrees by π/180."
+  },
+  {
+    "id": "math_fact_rad_sin_pi6_pi4",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State exact values of sin(π/6) and sin(π/4).",
+    "answer": "1/2 and √2/2",
+    "why": "π/6 = 30°, π/4 = 45°."
+  },
+  {
+    "id": "math_fact_rad_sin_pi6_pi4",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of sin(π/6) and sin(π/4).",
+    "options": [
+      "√3/2 and √2/2",
+      "1/2 and √3/2",
+      "1/2 and √2/2",
+      "√2/2 and 1/2"
+    ],
+    "answer": 2,
+    "why": "π/6 = 30°, π/4 = 45°."
+  },
+  {
+    "id": "math_fact_rad_sin_pi3_pi2",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State exact values of sin(π/3), sin(π/2), and sin(π).",
+    "answer": "√3/2, 1, 0",
+    "why": "π/3 = 60°, π/2 = 90°, π = 180°."
+  },
+  {
+    "id": "math_fact_rad_sin_pi3_pi2",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of sin(π/3), sin(π/2), and sin(π).",
+    "options": [
+      "1/2, 1, 0",
+      "√3/2, 0, 1",
+      "√3/2, 1, −1",
+      "√3/2, 1, 0"
+    ],
+    "answer": 3,
+    "why": "π/3 = 60°, π/2 = 90°, π = 180°."
+  },
+  {
+    "id": "math_fact_rad_cos_pi6_pi4",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State exact values of cos(π/6) and cos(π/4).",
+    "answer": "√3/2 and √2/2",
+    "why": "π/6 = 30°, π/4 = 45°."
+  },
+  {
+    "id": "math_fact_rad_cos_pi6_pi4",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of cos(π/6) and cos(π/4).",
+    "options": [
+      "√3/2 and √2/2",
+      "1/2 and √2/2",
+      "√3/2 and 1/2",
+      "√2/2 and √3/2"
+    ],
+    "answer": 0,
+    "why": "π/6 = 30°, π/4 = 45°."
+  },
+  {
+    "id": "math_fact_rad_cos_pi3_pi2_pi",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State exact values of cos(π/3), cos(π/2), and cos(π).",
+    "answer": "1/2, 0, −1",
+    "why": "cos(π) = −1 at the left edge of the unit circle."
+  },
+  {
+    "id": "math_fact_rad_cos_pi3_pi2_pi",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of cos(π/3), cos(π/2), and cos(π).",
+    "options": [
+      "√3/2, 0, −1",
+      "1/2, 0, −1",
+      "1/2, 1, −1",
+      "1/2, 0, 1"
+    ],
+    "answer": 1,
+    "why": "cos(π) = −1 at the left edge of the unit circle."
+  },
+  {
+    "id": "math_fact_rad_tan_pi6_pi4_pi3",
+    "subtopic": "Trig (Radians)",
+    "type": "flashcard",
+    "prompt": "State exact values of tan(π/6), tan(π/4), and tan(π/3).",
+    "answer": "√3/3, 1, √3",
+    "why": "tan increases smoothly from 0 toward ∞ on [0, π/2)."
+  },
+  {
+    "id": "math_fact_rad_tan_pi6_pi4_pi3",
+    "subtopic": "Trig (Radians)",
+    "type": "multiple-choice",
+    "prompt": "State exact values of tan(π/6), tan(π/4), and tan(π/3).",
+    "options": [
+      "√3, 1, √3/3",
+      "1/2, 1, √3",
+      "√3/3, 1, √3",
+      "√3/3, √2/2, √3"
+    ],
+    "answer": 2,
+    "why": "tan increases smoothly from 0 toward ∞ on [0, π/2)."
+  },
+  {
+    "id": "math_fact_deriv_sin_cos",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [sin x] and d/dx [cos x].",
+    "answer": "d/dx [sin x] = cos x; d/dx [cos x] = −sin x",
+    "why": "All co-function derivatives carry a minus sign."
+  },
+  {
+    "id": "math_fact_deriv_sin_cos",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [sin x] and d/dx [cos x].",
+    "options": [
+      "d/dx [sin x] = −cos x; d/dx [cos x] = sin x",
+      "d/dx [sin x] = cos x; d/dx [cos x] = sin x",
+      "d/dx [sin x] = sec²x; d/dx [cos x] = −sin x",
+      "d/dx [sin x] = cos x; d/dx [cos x] = −sin x"
+    ],
+    "answer": 3,
+    "why": "All co-function derivatives carry a minus sign."
+  },
+  {
+    "id": "math_fact_deriv_tan_cot",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [tan x] and d/dx [cot x].",
+    "answer": "d/dx [tan x] = sec²x; d/dx [cot x] = −csc²x",
+    "why": "Derived via the quotient rule on sin x / cos x."
+  },
+  {
+    "id": "math_fact_deriv_tan_cot",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [tan x] and d/dx [cot x].",
+    "options": [
+      "d/dx [tan x] = sec²x; d/dx [cot x] = −csc²x",
+      "d/dx [tan x] = sec x tan x; d/dx [cot x] = −csc x cot x",
+      "d/dx [tan x] = csc²x; d/dx [cot x] = −sec²x",
+      "d/dx [tan x] = sec²x; d/dx [cot x] = csc²x"
+    ],
+    "answer": 0,
+    "why": "Derived via the quotient rule on sin x / cos x."
+  },
+  {
+    "id": "math_fact_deriv_sec_csc",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [sec x] and d/dx [csc x].",
+    "answer": "d/dx [sec x] = sec x tan x; d/dx [csc x] = −csc x cot x",
+    "why": "Notice the minus sign on co-function csc x."
+  },
+  {
+    "id": "math_fact_deriv_sec_csc",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [sec x] and d/dx [csc x].",
+    "options": [
+      "d/dx [sec x] = sec²x; d/dx [csc x] = −csc²x",
+      "d/dx [sec x] = sec x tan x; d/dx [csc x] = −csc x cot x",
+      "d/dx [sec x] = tan²x; d/dx [csc x] = −cot²x",
+      "d/dx [sec x] = −sec x tan x; d/dx [csc x] = csc x cot x"
+    ],
+    "answer": 1,
+    "why": "Notice the minus sign on co-function csc x."
+  },
+  {
+    "id": "math_fact_deriv_arcsin",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [arcsin x] (or sin⁻¹x).",
+    "answer": "1 / √(1 − x²)",
+    "why": "Valid for −1 < x < 1."
+  },
+  {
+    "id": "math_fact_deriv_arcsin",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [arcsin x] (or sin⁻¹x).",
+    "options": [
+      "−1 / √(1 − x²)",
+      "1 / (1 + x²)",
+      "1 / √(1 − x²)",
+      "1 / (|x|√(x² − 1))"
+    ],
+    "answer": 2,
+    "why": "Valid for −1 < x < 1."
+  },
+  {
+    "id": "math_fact_deriv_arccos",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [arccos x] (or cos⁻¹x).",
+    "answer": "−1 / √(1 − x²)",
+    "why": "Negative of d/dx [arcsin x]."
+  },
+  {
+    "id": "math_fact_deriv_arccos",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [arccos x] (or cos⁻¹x).",
+    "options": [
+      "1 / √(1 − x²)",
+      "−1 / (1 + x²)",
+      "−1 / (|x|√(x² − 1))",
+      "−1 / √(1 − x²)"
+    ],
+    "answer": 3,
+    "why": "Negative of d/dx [arcsin x]."
+  },
+  {
+    "id": "math_fact_deriv_arctan",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [arctan x] (or tan⁻¹x).",
+    "answer": "1 / (1 + x²)",
+    "why": "Defined for all real x (no square root!)."
+  },
+  {
+    "id": "math_fact_deriv_arctan",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [arctan x] (or tan⁻¹x).",
+    "options": [
+      "1 / (1 + x²)",
+      "1 / √(1 + x²)",
+      "1 / (1 − x²)",
+      "−1 / (1 + x²)"
+    ],
+    "answer": 0,
+    "why": "Defined for all real x (no square root!)."
+  },
+  {
+    "id": "math_fact_deriv_arcsec",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State d/dx [arcsec x] (or sec⁻¹x).",
+    "answer": "1 / (|x|√(x² − 1))",
+    "why": "Requires |x| > 1."
+  },
+  {
+    "id": "math_fact_deriv_arcsec",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State d/dx [arcsec x] (or sec⁻¹x).",
+    "options": [
+      "1 / √(x² − 1)",
+      "1 / (|x|√(x² − 1))",
+      "1 / (x√(1 − x²))",
+      "−1 / (|x|√(x² − 1))"
+    ],
+    "answer": 1,
+    "why": "Requires |x| > 1."
+  },
+  {
+    "id": "math_fact_int_sin_cos",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ sin x dx and ∫ cos x dx.",
+    "answer": "∫ sin x dx = −cos x + C; ∫ cos x dx = sin x + C",
+    "why": "Differentiate back to verify the signs immediately."
+  },
+  {
+    "id": "math_fact_int_sin_cos",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ sin x dx and ∫ cos x dx.",
+    "options": [
+      "∫ sin x dx = cos x + C; ∫ cos x dx = −sin x + C",
+      "∫ sin x dx = −cos x + C; ∫ cos x dx = −sin x + C",
+      "∫ sin x dx = −cos x + C; ∫ cos x dx = sin x + C",
+      "∫ sin x dx = cos x + C; ∫ cos x dx = sin x + C"
+    ],
+    "answer": 2,
+    "why": "Differentiate back to verify the signs immediately."
+  },
+  {
+    "id": "math_fact_int_sec2_csc2",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ sec²x dx and ∫ csc²x dx.",
+    "answer": "∫ sec²x dx = tan x + C; ∫ csc²x dx = −cot x + C",
+    "why": "Direct reverses of the tan x and cot x derivatives."
+  },
+  {
+    "id": "math_fact_int_sec2_csc2",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ sec²x dx and ∫ csc²x dx.",
+    "options": [
+      "∫ sec²x dx = sec x + C; ∫ csc²x dx = −csc x + C",
+      "∫ sec²x dx = tan x + C; ∫ csc²x dx = cot x + C",
+      "∫ sec²x dx = ln|sec x| + C; ∫ csc²x dx = −cot x + C",
+      "∫ sec²x dx = tan x + C; ∫ csc²x dx = −cot x + C"
+    ],
+    "answer": 3,
+    "why": "Direct reverses of the tan x and cot x derivatives."
+  },
+  {
+    "id": "math_fact_int_sectan_csccot",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ sec x tan x dx and ∫ csc x cot x dx.",
+    "answer": "sec x + C and −csc x + C",
+    "why": "Direct reverses of d/dx [sec x] and d/dx [csc x]."
+  },
+  {
+    "id": "math_fact_int_sectan_csccot",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ sec x tan x dx and ∫ csc x cot x dx.",
+    "options": [
+      "sec x + C and −csc x + C",
+      "tan x + C and −cot x + C",
+      "sec²x + C and −csc²x + C",
+      "−sec x + C and csc x + C"
+    ],
+    "answer": 0,
+    "why": "Direct reverses of d/dx [sec x] and d/dx [csc x]."
+  },
+  {
+    "id": "math_fact_int_tan",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ tan x dx.",
+    "answer": "ln|sec x| + C (or −ln|cos x| + C)",
+    "why": "Use u = cos x substitution on sin x / cos x."
+  },
+  {
+    "id": "math_fact_int_tan",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ tan x dx.",
+    "options": [
+      "sec²x + C",
+      "ln|sec x| + C (or −ln|cos x| + C)",
+      "ln|sin x| + C",
+      "ln|cos x| + C"
+    ],
+    "answer": 1,
+    "why": "Use u = cos x substitution on sin x / cos x."
+  },
+  {
+    "id": "math_fact_int_arcsin",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ 1 / √(a² − x²) dx.",
+    "answer": "arcsin(x / a) + C",
+    "why": "Special case a = 1 gives arcsin(x) + C."
+  },
+  {
+    "id": "math_fact_int_arcsin",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ 1 / √(a² − x²) dx.",
+    "options": [
+      "(1/a) arcsin(x / a) + C",
+      "(1/a) arctan(x / a) + C",
+      "arcsin(x / a) + C",
+      "arccos(x / a) + C"
+    ],
+    "answer": 2,
+    "why": "Special case a = 1 gives arcsin(x) + C."
+  },
+  {
+    "id": "math_fact_int_arctan",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ 1 / (a² + x²) dx.",
+    "answer": "(1/a) arctan(x / a) + C",
+    "why": "Don't forget the 1/a factor outside arctan(x/a)!"
+  },
+  {
+    "id": "math_fact_int_arctan",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ 1 / (a² + x²) dx.",
+    "options": [
+      "arctan(x / a) + C",
+      "(1/a) arcsin(x / a) + C",
+      "ln(a² + x²) + C",
+      "(1/a) arctan(x / a) + C"
+    ],
+    "answer": 3,
+    "why": "Don't forget the 1/a factor outside arctan(x/a)!"
+  },
+  {
+    "id": "math_fact_int_arcsec",
+    "subtopic": "Trig Calculus",
+    "type": "flashcard",
+    "prompt": "State ∫ 1 / (x√(x² − a²)) dx.",
+    "answer": "(1/a) arcsec(|x| / a) + C",
+    "why": "Matches d/dx [arcsec x] scaled by a."
+  },
+  {
+    "id": "math_fact_int_arcsec",
+    "subtopic": "Trig Calculus",
+    "type": "multiple-choice",
+    "prompt": "State ∫ 1 / (x√(x² − a²)) dx.",
+    "options": [
+      "(1/a) arcsec(|x| / a) + C",
+      "arcsec(|x| / a) + C",
+      "(1/a) arcsin(x / a) + C",
+      "(1/a) arctan(x / a) + C"
+    ],
+    "answer": 0,
+    "why": "Matches d/dx [arcsec x] scaled by a."
+  }
+]

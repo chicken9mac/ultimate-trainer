@@ -548,6 +548,7 @@
     return {
       maxArab: 1, // Ultra-light 1 new Paper 2 Arabic word/day (prevents root interference)
       maxEng: (dow === 0 || dow === 2 || dow === 4) ? 1 : 0, // 3x/week high-utility English vocab
+      maxMath: (day >= 15 && day % 4 === 0) ? 1 : 0, // Ultra-low concentration Math Facts: 0 during Finals, max 1 every 4 days after!
       // During IGCSE Finals (Dec 4–14, Days 3–13): gentle 4 fast AP World U1 facts/day so Finals grades stay #1!
       // Post-Finals (Dec 15–31, Day 14+): uncapped ramp so all Unit 1 facts lock into long-term memory by Dec 31!
       maxApwh: day <= 13 ? 4 : 999
@@ -567,7 +568,7 @@
   // while pruning orphaned IDs, excess unseen language cards, or untouched overflow beyond daily pace!
   function reconcileTodayQueue() {
     if (!Array.isArray(state.todayQueueIds) || !state.todayQueueIds.length) return;
-    const { maxArab, maxEng, maxApwh } = getLangCaps();
+    const { maxArab, maxEng, maxMath, maxApwh } = getLangCaps();
 
     let touchedDueCount = 0;
     for (const id of state.todayQueueIds) {
@@ -576,7 +577,7 @@
     }
     const maxUnseen = computeNewBudget(touchedDueCount);
 
-    let unseenArab = 0, unseenEng = 0, unseenApwh = 0, unseenTotal = 0;
+    let unseenArab = 0, unseenEng = 0, unseenMath = 0, unseenApwh = 0, unseenTotal = 0;
     let changed = false;
     const kept = [];
 
@@ -598,6 +599,9 @@
       } else if (card.tag === 'eng') {
         if (unseenEng < maxEng) { kept.push(id); unseenEng++; unseenTotal++; }
         else { changed = true; }
+      } else if (card.tag === 'math') {
+        if (unseenMath < maxMath) { kept.push(id); unseenMath++; unseenTotal++; }
+        else { changed = true; }
       } else if (card.tag === 'apwh' && maxApwh < 999) {
         if (unseenApwh < maxApwh) { kept.push(id); unseenApwh++; unseenTotal++; }
         else { changed = true; }
@@ -606,7 +610,20 @@
         unseenTotal++;
       }
     }
-    if (changed) {
+
+    // Guarantee ANY already-seen due card (even from off-schedule / earlier-studied chapters) gets pulled in for review & mastery!
+    const keptSet = new Set(kept);
+    let missingDueSeen = false;
+    for (const [id, cs] of Object.entries(state.cards || {})) {
+      if (keptSet.has(id)) continue;
+      if (!cs || cs.dn || !(cs.su > 0 || cs.fa > 0 || cs.t > 0)) continue;
+      const card = cardById.get(id);
+      if (!card || isPaused(card)) continue;
+      const due = typeof cs.dd === 'number' ? cs.dd : state.activeDay;
+      if (due <= state.activeDay) { missingDueSeen = true; break; }
+    }
+
+    if (changed || missingDueSeen) {
       state.todayQueueIds = kept;
       if (state.currentCardId && !cardById.has(state.currentCardId)) state.currentCardId = null;
       ensureTodayQueue(true);
@@ -694,8 +711,9 @@
 
     let newArabToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'arab').length;
     let newEngToday  = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'eng').length;
+    let newMathToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'math').length;
     let newApwhToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'apwh').length;
-    const { maxArab: MAX_NEW_ARAB, maxEng: MAX_NEW_ENG, maxApwh: MAX_NEW_APWH } = getLangCaps();
+    const { maxArab: MAX_NEW_ARAB, maxEng: MAX_NEW_ENG, maxMath: MAX_NEW_MATH, maxApwh: MAX_NEW_APWH } = getLangCaps();
 
     // Order each subject's unseen list: today's rollout day first, then chronological chapter order,
     // with crisp fast-recall foundational cards (<=105 chars) first for smooth flow!
@@ -713,21 +731,22 @@
       });
     }
 
-    // Core subjects dominate; languages & Finals-period AP World drip follow strict daily caps
+    // Core subjects dominate; languages, post-finals Math Facts & Finals-period AP World drip follow strict daily caps
     const coreQueues = [];
     const cappedQueues = [];
     for (const [subj, list] of unseenBySubj.entries()) {
       const tag = list[0] ? list[0].tag : '';
-      if (tag === 'arab' || tag === 'eng' || (tag === 'apwh' && MAX_NEW_APWH < 999)) cappedQueues.push({ tag, list });
+      if (tag === 'arab' || tag === 'eng' || tag === 'math' || (tag === 'apwh' && MAX_NEW_APWH < 999)) cappedQueues.push({ tag, list });
       else coreQueues.push({ tag, list });
     }
 
     let added = 0;
-    // Add strictly capped drips first (1 Arabic, 0-1 English, and during Finals: at most 4 AP World U1 facts/day)
+    // Add strictly capped drips first (1 Arabic, 0-1 English, 0-1 Math post-finals, and during Finals: at most 4 AP World U1 facts/day)
     for (const q of cappedQueues) {
       while (remainingBudget > 0 && q.list.length > 0) {
         if (q.tag === 'arab' && newArabToday >= MAX_NEW_ARAB) break;
         if (q.tag === 'eng'  && newEngToday  >= MAX_NEW_ENG)  break;
+        if (q.tag === 'math' && newMathToday >= MAX_NEW_MATH) break;
         if (q.tag === 'apwh' && newApwhToday >= MAX_NEW_APWH) break;
         const pick = q.list.shift();
         if (!existingSet.has(pick.id)) {
@@ -737,6 +756,7 @@
           added++;
           if (q.tag === 'arab') newArabToday++;
           if (q.tag === 'eng')  newEngToday++;
+          if (q.tag === 'math') newMathToday++;
           if (q.tag === 'apwh') newApwhToday++;
         }
       }
@@ -794,9 +814,10 @@
     const StabilityRating = clamp(Math.pow(1.1 - stability, 2), 0.05, 2);
     let TotalUrgency = Math.max(0.15, urgency * 3) * Math.max(0.5, (examUrgency || 2) / 3) * MasteryRating + Math.pow(StabilityRating, 4);
 
-    // Core IGCSE Finals subjects stay #1 priority during Finals (Days 0-13); AP World stays light during Finals and ramps up Dec 15-31!
+    // Core IGCSE Finals subjects stay #1 priority during Finals (Days 0-13); AP World stays light during Finals and ramps up Dec 15-31; Math Facts ultra-light!
     const apwhWeight = (state.activeDay || 0) <= 13 ? 0.78 : 1.05;
     const subjWeight = subjectCode === 'eng' ? 0.68
+      : subjectCode === 'math' ? 0.65
       : subjectCode === 'arab' ? 0.82
       : subjectCode === 'apwh' ? apwhWeight
       : 1.0;
@@ -2287,7 +2308,7 @@
         if (!bySubj.has(c.subj)) bySubj.set(c.subj, []);
         bySubj.get(c.subj).push(c);
       }
-      const order = ['Chem 0620', 'Bio 0610', 'Phys 0625', 'CS 0478', 'Math 0580', 'AP World', 'Arabic 0544', 'English 0500'];
+      const order = ['Chem 0620', 'Bio 0610', 'Phys 0625', 'CS 0478', 'AP World', 'Arabic 0544', 'English 0500', 'Math Facts'];
       const keys = Array.from(bySubj.keys()).sort((a, b) => {
         const ia = order.indexOf(a), ib = order.indexOf(b);
         return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || natCmp(a, b);
