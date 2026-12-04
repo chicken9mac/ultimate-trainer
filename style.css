@@ -40,6 +40,7 @@ html, body {
 body {
   display: flex;
   flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
@@ -293,7 +294,7 @@ body.wide-media .wrap { max-width: 880px; }
   overflow: hidden;
   border-radius: 18px;
 }
-.stage[data-clickable="true"] { cursor: pointer; }
+.stage[data-clickable="true"] { cursor: pointer; touch-action: manipulation; }
 .stage.flash-ok  .card-flow { border-color: var(--green); }
 .stage.flash-bad .card-flow { border-color: var(--red); }
 

@@ -1549,9 +1549,9 @@
       "prompt": "What is a major disadvantage of producing ethanol by fermentation?",
       "options": [
         "Requires non-renewable crude oil",
-        "Requires 300 °C and 60 atm",
-        "Slow batch process yielding impure aqueous ethanol needing distillation",
-        "Produces toxic carbon monoxide"
+        "Requires 300 °C and 60 atm pressure",
+        "Slow batch process giving impure aqueous ethanol",
+        "Produces toxic carbon monoxide gas"
       ],
       "answer": 2,
       "mastery": 0.52,
@@ -1565,7 +1565,8 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Fermentation is a slow batch process yielding dilute aqueous ethanol that must be purified by fractional distillation."
     },
     {
       "id": "chem_0620_11.6_hydration_cons_p2",

@@ -2399,7 +2399,7 @@
         "X has an Rf value of 1.0",
         "X is the most soluble dye in water",
         "X is pure water",
-        "X is insoluble in water and needs a different solvent (e.g. ethanol) to separate"
+        "X is insoluble in water (needs another solvent)"
       ],
       "answer": 3,
       "why": "A substance that does not move from the origin has zero solubility in that solvent (Rf = 0)."

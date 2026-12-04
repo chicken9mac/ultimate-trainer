@@ -853,7 +853,7 @@
       "type": "multiple-choice",
       "prompt": "Which adaptations enable a sperm cell to reach and fertilise an egg cell?",
       "options": [
-        "Flagellum for swimming, many mitochondria for energy, and enzymes in the acrosome",
+        "Flagellum, many mitochondria, acrosome enzymes",
         "Biconcave shape and haemoglobin",
         "Beating cilia and mucus secretion",
         "Large food store and jelly coat"
@@ -870,7 +870,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Flagellum swims, mitochondria release energy by respiration, and acrosome enzymes digest through the egg jelly coat."
     },
     {
       "id": "bio_0610_2.1_egg_cell",

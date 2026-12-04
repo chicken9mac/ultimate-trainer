@@ -1778,11 +1778,12 @@
       "prompt": "How do you locate the centre of gravity of an irregular cardboard lamina?",
       "options": [
         "Find its heaviest corner on a balance",
-        "Spin it flat on a table",
+        "Spin it flat on a horizontal table",
         "Measure its perimeter and divide by two",
-        "Suspend it from two holes in turn, draw plumb lines, and find where they intersect"
+        "Suspend from two holes and intersect plumb lines"
       ],
-      "answer": 3
+      "answer": 3,
+      "why": "Hang the lamina freely from two different holes in turn, trace the vertical plumb line each time, and mark their intersection."
     },
     {
       "id": "phys_0625_1.5_centre_of_gravity_def",
@@ -3063,9 +3064,9 @@
       "prompt": "Two forces of 5.0 N and 5.0 N act at 60 degrees to each other. How must their resultant be found in CIE 0625?",
       "options": [
         "Add them directly: 5.0 + 5.0 = 10.0 N",
-        "Use Pythagoras: sqrt(5^2 + 5^2) = 7.1 N",
-        "Draw a scale parallelogram or head-to-tail triangle at 60 degrees and measure magnitude and angle",
-        "Subtract them: 5.0 - 5.0 = 0 N"
+        "Use Pythagoras: √(5² + 5²) = 7.1 N",
+        "Draw a scale triangle or parallelogram at 60°",
+        "Subtract them: 5.0 − 5.0 = 0 N"
       ],
       "answer": 2,
       "why": "Pythagoras only works for 90 degrees; any other angle requires a scale vector diagram showing magnitude and direction."

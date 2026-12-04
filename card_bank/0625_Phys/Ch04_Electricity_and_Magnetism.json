@@ -1733,11 +1733,12 @@
       "prompt": "A bar magnet sits motionless inside a coil connected to a galvanometer. What is the reading?",
       "options": [
         "An alternating deflection",
-        "Zero, because no magnetic field lines are being cut or changing",
+        "Zero deflection",
         "A steady positive deflection",
-        "Maximum e.m.f."
+        "Maximum steady deflection"
       ],
-      "answer": 1
+      "answer": 1,
+      "why": "Zero e.m.f. is induced when stationary because no magnetic field lines are being cut or changing."
     },
     {
       "id": "phys_0625_4.5_em_induction_factors",
@@ -1972,12 +1973,13 @@
       "type": "multiple-choice",
       "prompt": "Why does a simple a.c. generator use slip rings instead of a split-ring commutator?",
       "options": [
-        "Each coil end stays connected to its own brush so the output reverses every half-turn (a.c.)",
-        "Slip rings eliminate the magnetic field",
-        "Slip rings stop the coil from rotating",
-        "Slip rings convert a.c. into d.c."
+        "Keep continuous contact so output alternates",
+        "Eliminate the external magnetic field",
+        "Stop the coil from rotating past vertical",
+        "Convert alternating current into d.c."
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Each coil end stays connected to its own slip ring and brush, so the output current reverses every half-turn (a.c.)."
     },
     {
       "id": "phys_0625_4.5_ac_generator_graph",
@@ -2356,12 +2358,13 @@
       "type": "multiple-choice",
       "prompt": "What would happen to a d.c. motor coil if the split-ring commutator were removed and wires connected directly?",
       "options": [
-        "The coil would spin twice as fast",
-        "The coil would spin in reverse continuously",
-        "No force would act on the coil",
-        "The coil would oscillate back and forth about the vertical instead of spinning continuously"
+        "Spin twice as fast",
+        "Spin in reverse continuously",
+        "Experience zero magnetic force",
+        "Oscillate back and forth about vertical"
       ],
-      "answer": 3
+      "answer": 3,
+      "why": "Without the split-ring commutator reversing current each half-turn, the forces flip direction past vertical and the coil oscillates."
     },
     {
       "id": "phys_0625_4.5_dc_motor_increase_turning",

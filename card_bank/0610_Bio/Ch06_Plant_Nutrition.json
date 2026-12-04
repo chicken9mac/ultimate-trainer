@@ -565,10 +565,10 @@
       "type": "multiple-choice",
       "prompt": "Why is a leaf heated in ethanol using a hot water bath (Bunsen off) before adding iodine?",
       "options": [
-        "To supply carbon dioxide for photosynthesis",
-        "To dissolve starch out of the leaf cells",
+        "To supply CO₂ for photosynthesis",
+        "To dissolve starch out of leaf cells",
         "To convert cellulose into glucose",
-        "To remove green chlorophyll safely (ethanol is flammable) so any blue-black change is visible"
+        "To safely remove green chlorophyll"
       ],
       "answer": 3,
       "mastery": 0.38,
@@ -582,7 +582,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Ethanol removes chlorophyll so any blue-black iodine colour is visible; a hot water bath (Bunsen off) prevents flammable ethanol catching fire."
     },
     {
       "id": "bio_0610_6.1_photosynthesis_controls",
@@ -853,7 +854,7 @@
       "type": "multiple-choice",
       "prompt": "On a rate vs light intensity graph, the curve levels off horizontally. What is limiting the rate on the plateau?",
       "options": [
-        "Carbon dioxide concentration or temperature (not light intensity)",
+        "CO₂ concentration or temperature",
         "Light intensity only",
         "Oxygen concentration",
         "Water vapour in the air"
@@ -870,7 +871,8 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Once the curve plateaus, increasing light has no effect, so another factor (CO₂ concentration or temperature) is now limiting."
     },
     {
       "id": "bio_0610_6.1_limiting_factor_co2_temp",

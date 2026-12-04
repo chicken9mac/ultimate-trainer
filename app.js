@@ -131,6 +131,8 @@
       todayQueueIds: [], // Stable locked list of concept IDs for today's session
       seenTodayIds: [],  // Tracks concepts seen during today's session/round for the Seen → Done dual slider!
       drillIds: null,    // Temporary drill subset (Weakest 15 / Topic Drill)
+      drillDoneIds: [],  // Isolated drill completion (never corrupts real FSRS cs.dn / cs.dd!)
+      drillSeenIds: [],  // Isolated drill seen-progress
       drillLabel: '',
       combo: 0,
       bestCombo: 0,
@@ -337,9 +339,15 @@
     return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().length;
   }
 
+  // Defensive HTML sanitizer: preserves intended formatting tags (<br>, <b>, <i>, <sub>, <sup>, <code>, <em>, <strong>, <span>)
+  // while escaping any raw angle-bracket placeholders like <condition> or <table_name> so nothing ever vanishes!
+  function safeCardHtml(html) {
+    return String(html || '').replace(/<(?!(?:br\s*\/?>|\/?(?:b|i|sub|sup|code|em|strong|span|div|ul|li|p)\b))([a-zA-Z][^>]*)>/g, '&lt;$1&gt;');
+  }
+
   // Sweller's Chunking: format dense numbered points ("1) ... 2) ... 3) ...") into clean scannable rows
   function formatAnswerHtml(html) {
-    const s = String(html || '');
+    const s = safeCardHtml(html);
     if (stripHtmlLen(s) < 170) return s;
     const parts = s.split(/(?=(?:^|\s)\d+\)\s)/).map(p => p.trim()).filter(Boolean);
     if (parts.length >= 2) {
@@ -371,6 +379,8 @@
           state.customCards = Array.isArray(state.customCards) ? state.customCards : [];
           state.todayQueueIds = Array.isArray(state.todayQueueIds) ? state.todayQueueIds : [];
           state.seenTodayIds = Array.isArray(state.seenTodayIds) ? state.seenTodayIds : [];
+          state.drillDoneIds = Array.isArray(state.drillDoneIds) ? state.drillDoneIds : [];
+          state.drillSeenIds = Array.isArray(state.drillSeenIds) ? state.drillSeenIds : [];
           state.redemptionQueue = Array.isArray(state.redemptionQueue) ? state.redemptionQueue : [];
           if (state.dailyPace === 30 || state.dailyPace === 18) state.dailyPace = 25; // Map legacy defaults cleanly to 25/day pill
           if (typeof state.soundOn !== 'boolean') state.soundOn = true;
@@ -443,6 +453,8 @@
       state.combo = 0;
       state.currentCardId = null;
       state.drillIds = null;
+      state.drillDoneIds = [];
+      state.drillSeenIds = [];
       state.drillLabel = '';
       state.todayQueueIds = [];
       state.seenTodayIds = [];
@@ -791,15 +803,37 @@
     return { score: Score, chance: Math.max(0.05, Chance) };
   }
 
+  function isDrillMode() {
+    return Array.isArray(state.drillIds) && state.drillIds.length > 0;
+  }
+
+  // Authoritative session-completion check:
+  // - In normal study, checks cs.dn directly (so reopened due reviews NEVER ghost-auto-complete before you review them!)
+  // - In temporary drills, checks isolated state.drillDoneIds (so drilling never mutates real FSRS cs.dn / cs.dd!)
+  function isCardDoneInSession(card) {
+    if (!card || card.isProc) return false;
+    if (isDrillMode()) return Array.isArray(state.drillDoneIds) && state.drillDoneIds.includes(card.id);
+    const cs = state.cards[card.id];
+    return !!(cs && cs.dn);
+  }
+
+  function isCardSeenInSession(card) {
+    if (!card || card.isProc) return false;
+    if (isCardDoneInSession(card)) return true;
+    const arr = isDrillMode() ? state.drillSeenIds : state.seenTodayIds;
+    return Array.isArray(arr) && arr.includes(card.id);
+  }
+
   function scoreCard(cs, round, card) {
     const tag = card ? card.tag : '';
     const { score, chance } = Score_and_Chance(tag, cs.m, cs.d, cs.s, cs.u, 2, null, cs.su, cs.fa, cs.r || 0, cs.lr || 2, cs.ema);
     const roundTight = Math.max(0.55, 1 - (round - 1) * 0.16);
     const minSu = (tag === 'arab' ? 2.2 : 2.0) + (round - 1) * 1.2;
 
-    // Require minimum EMA momentum (>= 0.52) so a single lucky guess can't retire a weak card prematurely
+    // Require minimum EMA momentum (>= 0.52) so a single lucky guess can't retire a weak card prematurely.
+    // NOTE: meetsLock is ONLY evaluated AFTER an actual Good/Easy answer inside applyRating()!
     const emaOk = (typeof cs.ema !== 'number') || cs.ema >= 0.52 || cs.su >= 4;
-    const isDone = cs.dn || (
+    const meetsLock = (
       emaOk && cs.su >= minSu && (
         chance < (0.30 * roundTight) ||
         (cs.su > 5 && score < 1) ||
@@ -808,7 +842,7 @@
         (cs.su > 5 && cs.lr === 4)
       )
     );
-    return { score, chance, isDone };
+    return { score, chance, meetsLock, isDone: !!cs.dn };
   }
 
   function computeNextIntervalDays(cs, card) {
@@ -956,6 +990,8 @@
       prevCardState: card.isProc ? null : JSON.parse(JSON.stringify(state.cards[card.id] || null)),
       prevRedeem: JSON.parse(JSON.stringify(state.redemptionQueue || [])),
       prevSeenToday: Array.isArray(state.seenTodayIds) ? state.seenTodayIds.slice() : [],
+      prevDrillDone: Array.isArray(state.drillDoneIds) ? state.drillDoneIds.slice() : [],
+      prevDrillSeen: Array.isArray(state.drillSeenIds) ? state.drillSeenIds.slice() : [],
       meta: {
         combo: state.combo, bestCombo: state.bestCombo,
         repsToday: state.repsToday, okToday: state.okToday,
@@ -986,6 +1022,8 @@
     }
     state.redemptionQueue = snap.prevRedeem || [];
     if (Array.isArray(snap.prevSeenToday)) state.seenTodayIds = snap.prevSeenToday;
+    if (Array.isArray(snap.prevDrillDone)) state.drillDoneIds = snap.prevDrillDone;
+    if (Array.isArray(snap.prevDrillSeen)) state.drillSeenIds = snap.prevDrillSeen;
     state.combo = snap.meta.combo;
     state.bestCombo = snap.meta.bestCombo;
     state.repsToday = snap.meta.repsToday;
@@ -1059,15 +1097,19 @@
     Object.assign(cs, next);
     cs.lm = currentMode; // Track last mode so FC ↔ MCQ alternates cleanly for objective verification!
 
-    // Track Seen-Today progress for the Seen → Done dual slider!
-    state.seenTodayIds = Array.isArray(state.seenTodayIds) ? state.seenTodayIds : [];
+    const inDrill = isDrillMode();
     const activeBefore = getActiveCards();
-    const seenBefore = new Set(state.seenTodayIds);
-    const prevSeenCount = activeBefore.filter(c => seenBefore.has(c.id) || (state.cards[c.id] && state.cards[c.id].dn)).length;
-    if (!seenBefore.has(card.id)) state.seenTodayIds.push(card.id);
-    const seenAfter = new Set(state.seenTodayIds);
-    const justSawAll = activeBefore.length > 0 && prevSeenCount < activeBefore.length &&
-      activeBefore.every(c => seenAfter.has(c.id) || (state.cards[c.id] && state.cards[c.id].dn));
+    const prevSeenCount = activeBefore.filter(c => isCardSeenInSession(c)).length;
+
+    if (inDrill) {
+      state.drillSeenIds = Array.isArray(state.drillSeenIds) ? state.drillSeenIds : [];
+      state.drillDoneIds = Array.isArray(state.drillDoneIds) ? state.drillDoneIds : [];
+      if (!state.drillSeenIds.includes(card.id)) state.drillSeenIds.push(card.id);
+    } else {
+      state.seenTodayIds = Array.isArray(state.seenTodayIds) ? state.seenTodayIds : [];
+      if (!state.seenTodayIds.includes(card.id)) state.seenTodayIds.push(card.id);
+    }
+
     if (rating >= 3) {
       state.okToday++;
       state.combo++;
@@ -1082,16 +1124,30 @@
     }
 
     cs.t = Date.now();
-    const wasDone = cs.dn;
-    cs.dn = scoreCard(cs, state.doneRound, card).isDone;
+    const wasDone = isCardDoneInSession(card);
+    // Card ONLY locks after an actual Good/Easy recall that meets lock threshold (never ghost-locks unreviewed cards!)
+    const nowLocked = (rating >= 3) && (inDrill
+      ? (scoreCard(cs, 1, card).meetsLock || cs.st >= 2)
+      : scoreCard(cs, state.doneRound, card).meetsLock);
+
     const nextDays = computeNextIntervalDays(cs, card);
-    if (cs.dn) cs.dd = state.activeDay + nextDays;
-    else cs.dd = state.activeDay;
+    if (inDrill) {
+      if (nowLocked && !state.drillDoneIds.includes(card.id)) state.drillDoneIds.push(card.id);
+      // Strengthen real FSRS schedule too if user nailed it, without breaking existing future due dates
+      if (nowLocked && cs.dn) cs.dd = Math.max(cs.dd || state.activeDay, state.activeDay + nextDays);
+    } else {
+      cs.dn = nowLocked;
+      if (cs.dn) cs.dd = state.activeDay + nextDays;
+      else cs.dd = state.activeDay;
+    }
+
+    const justSawAll = activeBefore.length > 0 && prevSeenCount < activeBefore.length &&
+      activeBefore.every(c => isCardSeenInSession(c));
 
     // Effort-based XP: Easy NEVER pays more than Good; honest Again/Hard earn real credit; Recovery earns a bonus!
     const redeemBonus = (wasRedeem && rating >= 2) ? 7 : 0;
     const baseXp = rating >= 3 ? 10 : (rating === 2 ? 9 : 8);
-    const lockBonus = (!wasDone && cs.dn) ? 10 : 0;
+    const lockBonus = (!wasDone && nowLocked) ? 10 : 0;
     const xp = baseXp + lockBonus + redeemBonus;
     recordDailyActivity(xp);
     state.repsToday++;
@@ -1101,12 +1157,12 @@
     lastCardWasHard = (rating <= 2) || (stripHtmlLen(qStr) > 100);
 
     // Crisp, clutter-free audiovisual + haptic feedback (rewarding honesty, Seen milestone & recovery)
-    if (justSawAll && !cs.dn) {
+    if (justSawAll && !nowLocked) {
       SoundFX.good(state.combo + 1); haptic([10, 20, 10]);
       showWhisper(`All ${activeBefore.length} seen · Locking in!`, 'is-lock');
-    } else if (!wasDone && cs.dn) {
+    } else if (!wasDone && nowLocked) {
       SoundFX.lock(); haptic([10, 26, 14]);
-      showWhisper(`Locked +${nextDays}d ✓`, 'is-lock');
+      showWhisper(inDrill ? 'Drilled ✓' : `Locked +${nextDays}d ✓`, 'is-lock');
     } else if (wasRedeem && rating >= 2) {
       SoundFX.good(state.combo + 1); haptic(12);
       showWhisper('Learned it ✓');
@@ -1133,7 +1189,7 @@
 
   function pickNextCard() {
     const active = getActiveCards();
-    const pending = active.filter(c => !scoreCard(ensureCardState(c), state.doneRound, c).isDone);
+    const pending = active.filter(c => !isCardDoneInSession(c));
     if (!pending.length) return null;
 
     const pendingById = new Map(pending.map(c => [c.id, c]));
@@ -1147,7 +1203,7 @@
     }
 
     // 2) Procedural calculation every 12 reps (kept light for smooth flow)
-    if (state.repsToday > 0 && state.repsToday % 12 === 0 && !state.drillIds) {
+    if (state.repsToday > 0 && state.repsToday % 12 === 0 && !isDrillMode()) {
       const gen = PROCEDURAL_GENS[Math.floor(seededRand(state.repsToday * 97 + state.activeDay) * PROCEDURAL_GENS.length)];
       return gen();
     }
@@ -1155,11 +1211,10 @@
     // 3) NATURAL FULL-QUEUE FLOW (NO strict 7-card cage!):
     // Sweep smoothly across all unseen-today concepts so the Seen slider advances constantly,
     // while already-seen cards resurface naturally once spaced (r >= 4) for genuine retrieval!
-    const seenSet = new Set(state.seenTodayIds || []);
     const unseenToday = [];
     const seenPending = [];
     for (const c of pending) {
-      if (seenSet.has(c.id)) seenPending.push(c);
+      if (isCardSeenInSession(c)) seenPending.push(c);
       else unseenToday.push(c);
     }
 
@@ -1234,7 +1289,8 @@
           cs.su, cs.fa, cs.r, cs.lr, cs.s, cs.d, cs.m, cs.u,
           cs.dn ? 1 : 0, cs.dd ?? state.activeDay, cs.t || 0,
           typeof cs.ema === 'number' ? cs.ema : clamp(cs.m || 0.45, 0.15, 0.85),
-          cs.st || 0
+          cs.st || 0,
+          cs.lm === 'mcq' ? 1 : (cs.lm === 'fc' ? 0 : -1)
         ];
       }
     }
@@ -1245,7 +1301,7 @@
 
     const payload = {
       v: 5, dk: state.dayKey, ad: state.activeDay, dr: state.doneRound,
-      dp: state.dailyPace, en: state.extraNewToday, tq: state.todayQueueIds,
+      dp: state.dailyPace, en: state.extraNewToday, tq: state.todayQueueIds, stq: state.seenTodayIds || [],
       co: state.combo, bc: state.bestCombo, rt: state.repsToday, ot: state.okToday,
       xp: state.xpTotal, xt: state.xpToday, ds: state.dayStreak, bds: state.bestDayStreak,
       ls: state.lastStudiedKey, al: recentAct, cc: state.currentCardId,
@@ -1298,7 +1354,8 @@
           dd: arr.length >= 11 ? arr[9] : (p.ad ?? state.activeDay),
           t:  arr.length >= 11 ? arr[10] : (arr[9] || p.u || Date.now()),
           ema: arr.length >= 12 ? arr[11] : clamp(arr[6] || 0.45, 0.15, 0.85),
-          st:  arr.length >= 13 ? arr[12] : (arr[1] === 0 && arr[0] >= 2 ? Math.floor(arr[0]) : 0)
+          st:  arr.length >= 13 ? arr[12] : (arr[1] === 0 && arr[0] >= 2 ? Math.floor(arr[0]) : 0),
+          lm:  arr.length >= 14 ? (arr[13] === 1 ? 'mcq' : arr[13] === 0 ? 'fc' : undefined) : undefined
         };
       }
       return {
@@ -1307,6 +1364,7 @@
         dailyPace: typeof p.dp === 'number' ? p.dp : null,
         extraNewToday: typeof p.en === 'number' ? p.en : 0,
         todayQueueIds: Array.isArray(p.tq) ? p.tq : [],
+        seenTodayIds: Array.isArray(p.stq) ? p.stq : [],
         combo: typeof p.co === 'number' ? p.co : 0,
         bestCombo: typeof p.bc === 'number' ? p.bc : 0,
         repsToday: typeof p.rt === 'number' ? p.rt : 0,
@@ -1343,6 +1401,7 @@
         dailyPace: typeof p.dailyPace === 'number' ? p.dailyPace : null,
         extraNewToday: typeof p.extraNewToday === 'number' ? p.extraNewToday : 0,
         todayQueueIds: Array.isArray(p.todayQueueIds) ? p.todayQueueIds : [],
+        seenTodayIds: Array.isArray(p.seenTodayIds) ? p.seenTodayIds : [],
         combo: typeof p.combo === 'number' ? p.combo : 0,
         bestCombo: typeof p.bestCombo === 'number' ? p.bestCombo : 0,
         repsToday: typeof p.repsToday === 'number' ? p.repsToday : 0,
@@ -1401,6 +1460,7 @@
       state.xpToday = inc.xpToday || 0;
       state.combo = inc.combo || 0;
       if (inc.todayQueueIds.length) state.todayQueueIds = inc.todayQueueIds.slice();
+      state.seenTodayIds = Array.isArray(inc.seenTodayIds) ? inc.seenTodayIds.slice() : [];
       if (inc.currentCardId) state.currentCardId = inc.currentCardId;
     } else if (sameDay || !state.dayKey) {
       if (inc.dayKey) state.dayKey = inc.dayKey;
@@ -1413,14 +1473,20 @@
         state.combo = inc.combo || state.combo;
         if (inc.currentCardId) state.currentCardId = inc.currentCardId;
       }
-      // Deduplicated union of today's queues
+      // Deduplicated union of today's queues & seen-today IDs
       const qSet = new Set(state.todayQueueIds || []);
       for (const id of (inc.todayQueueIds || [])) {
         if (!qSet.has(id)) { state.todayQueueIds.push(id); qSet.add(id); }
       }
+      const sSet = new Set(state.seenTodayIds || []);
+      for (const id of (inc.seenTodayIds || [])) {
+        if (!sSet.has(id)) { state.seenTodayIds.push(id); sSet.add(id); }
+      }
     }
 
-    if (typeof inc.dailyPace === 'number' && (inc.updatedAt || 0) >= (state.updatedAt || 0)) state.dailyPace = inc.dailyPace;
+    if (typeof inc.dailyPace === 'number' && (inc.updatedAt || 0) >= (state.updatedAt || 0)) {
+      state.dailyPace = (inc.dailyPace === 30 || inc.dailyPace === 18) ? 25 : inc.dailyPace;
+    }
     state.extraNewToday = Math.max(state.extraNewToday || 0, inc.extraNewToday || 0);
     state.bestCombo = Math.max(state.bestCombo || 0, inc.bestCombo || 0);
     state.xpTotal = Math.max(state.xpTotal || 0, inc.xpTotal || 0);
@@ -1582,13 +1648,19 @@
     const hint = document.getElementById('startHint');
     if (hint) {
       const active = getActiveCards();
-      const doneCount = active.filter(c => scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
+      const doneCount = active.filter(c => isCardDoneInSession(c)).length;
+      const seenCount = active.filter(c => isCardSeenInSession(c)).length;
       const left = Math.max(0, active.length - doneCount);
-      if (state.repsToday > 0 && left > 0) {
-        hint.textContent = `${left} card${left === 1 ? '' : 's'} left to lock today's round`;
+      if (isDrillMode() && left > 0) {
+        hint.textContent = `Drill: ${state.drillLabel} · ${left} left`;
+        hint.classList.remove('hidden');
+      } else if ((state.repsToday > 0 || seenCount > 0) && left > 0) {
+        hint.textContent = seenCount < active.length
+          ? `Seen ${seenCount}/${active.length} · ${left} left to lock`
+          : `${left} card${left === 1 ? '' : 's'} left to lock today's round`;
         hint.classList.remove('hidden');
       } else if (active.length > 0 && left === 0) {
-        hint.textContent = `Today's round locked · tap to drill more`;
+        hint.textContent = `Today's round locked ✓ · tap to load more or drill`;
         hint.classList.remove('hidden');
       } else {
         hint.classList.add('hidden');
@@ -1647,9 +1719,8 @@
 
   function updateHudProgress(active) {
     const list = active || getActiveCards();
-    const seenSet = new Set(state.seenTodayIds || []);
-    const doneCount = list.filter(c => scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
-    const seenCount = list.filter(c => seenSet.has(c.id) || scoreCard(ensureCardState(c), state.doneRound, c).isDone).length;
+    const doneCount = list.filter(c => isCardDoneInSession(c)).length;
+    const seenCount = list.filter(c => isCardSeenInSession(c)).length;
     const total = list.length;
     const seenPct = total ? Math.round((seenCount / total) * 100) : 0;
     const donePct = total ? Math.round((doneCount / total) * 100) : 0;
@@ -1712,7 +1783,7 @@
     else if (resumeId) {
       const found = restoreOpts
         ? (active.find(c => c.id === resumeId) || cardById.get(resumeId))
-        : active.find(c => c.id === resumeId && !scoreCard(ensureCardState(c), state.doneRound, c).isDone);
+        : active.find(c => c.id === resumeId && !isCardDoneInSession(c));
       currentCard = found || pickNextCard();
     } else {
       currentCard = pickNextCard();
@@ -1764,7 +1835,7 @@
       ? `<span style="color:var(--orange)">Calc</span>`
       : `<span class="ok">✓ ${cs.su.toFixed(1).replace(/\.0$/, '')}</span><span class="no">✗ ${cs.fa}</span>`;
 
-    document.getElementById('cardPrompt').innerHTML = promptHtml;
+    document.getElementById('cardPrompt').innerHTML = safeCardHtml(promptHtml);
     // Never show labelled diagrams on the front before answering (avoids spoilers & phone clutter!)
     renderMedia(null);
 
@@ -1798,7 +1869,7 @@
         const btn = document.createElement('button');
         btn.className = 'opt-btn';
         btn.dataset.pos = pos;
-        btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span class="opt-txt">${opts[origIdx]}</span>`;
+        btn.innerHTML = `<span class="opt-key">${pos + 1}</span><span class="opt-txt">${safeCardHtml(opts[origIdx])}</span>`;
         btn.onclick = () => handleMcqPick(pos);
         mcqDock.appendChild(btn);
       });
@@ -1841,7 +1912,7 @@
     ansEl.innerHTML = formatAnswerHtml(currentCard.fc.a);
     const whyEl = document.getElementById('cardWhy');
     if (currentCard.fc.why) {
-      whyEl.innerHTML = `<b>Note:</b> ${currentCard.fc.why}`;
+      whyEl.innerHTML = `<b>Note:</b> ${safeCardHtml(currentCard.fc.why)}`;
       whyEl.classList.remove('hidden');
     } else {
       whyEl.classList.add('hidden');
@@ -1869,6 +1940,8 @@
     `;
     dock.querySelectorAll('.rate-btn').forEach(b => {
       b.onclick = () => {
+        if (!revealed) return; // Guard against accidental double-taps
+        revealed = false;
         applyRating(currentCard, Number(b.dataset.r), { restoreRevealed: true });
         renderStudy();
       };
@@ -1912,7 +1985,7 @@
     const whyEl = document.getElementById('cardWhy');
     ansEl.classList.add('hidden');
     if (currentCard.mcq.why) {
-      whyEl.innerHTML = `<b>Why:</b> ${currentCard.mcq.why}`;
+      whyEl.innerHTML = `<b>Why:</b> ${safeCardHtml(currentCard.mcq.why)}`;
       whyEl.classList.remove('hidden');
       ansWrap.classList.remove('hidden');
     } else {
@@ -1949,7 +2022,7 @@
       safeSave();
     }
     const acc = state.repsToday ? Math.round((state.okToday / state.repsToday) * 100) : 100;
-    const lockedCount = getActiveCards().filter(c => state.cards[c.id] && state.cards[c.id].dn).length;
+    const lockedCount = getActiveCards().filter(c => isCardDoneInSession(c)).length;
     const rank = getRankInfo(state.xpTotal || 0);
     document.getElementById('doneTitle').textContent = state.drillLabel
       ? `${state.drillLabel} Complete`
@@ -2031,7 +2104,7 @@
       cs.dd = state.activeDay;
       if (!qSet.has(c.id)) { state.todayQueueIds.push(c.id); qSet.add(c.id); }
     }
-    state.drillIds = null; state.drillLabel = '';
+    state.drillIds = null; state.drillDoneIds = []; state.drillSeenIds = []; state.drillLabel = '';
     safeSave();
     toast(`Added ${chosen.length} from ${label} to today!`);
     renderTopicsPanel();
@@ -2040,10 +2113,12 @@
   function startTopicDrill(cards, label) {
     if (!cards.length) { toast('No concepts here'); return; }
     state.drillIds = cards.map(c => c.id);
+    state.drillDoneIds = [];
+    state.drillSeenIds = [];
     state.drillLabel = label;
     for (const c of cards) {
       delete state.pausedSubs[cardKey(c)];
-      ensureCardState(c).dn = false;
+      ensureCardState(c);
     }
     safeSave();
     closeMenu();
@@ -2455,6 +2530,9 @@
   // === EVENT WIRING ===
   document.getElementById('startBtn').onclick = () => renderStudy(state.currentCardId);
   document.getElementById('homeBtn').onclick = () => renderStart();
+  document.getElementById('homeBtn').addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); renderStart(); }
+  });
   document.getElementById('menuBtn').onclick = () => openMenu('sync');
   document.getElementById('quickShareBtn').onclick = () => shareSyncLink(true);
   document.getElementById('soundBtn').onclick = () => {
@@ -2660,14 +2738,14 @@
 
   // Done Screen Actions
   document.getElementById('loadMoreBtn').onclick = () => {
-    state.drillIds = null; state.drillLabel = '';
+    state.drillIds = null; state.drillDoneIds = []; state.drillSeenIds = []; state.drillLabel = '';
     state.extraNewToday = (state.extraNewToday || 0) + 15;
     ensureTodayQueue(true);
     safeSave();
     renderStudy();
   };
   document.getElementById('nextRoundBtn').onclick = () => {
-    state.drillIds = null; state.drillLabel = '';
+    state.drillIds = null; state.drillDoneIds = []; state.drillSeenIds = []; state.drillLabel = '';
     state.doneRound++;
     state.seenTodayIds = [];
     for (const c of getActiveCards()) ensureCardState(c).dn = false;
@@ -2675,6 +2753,7 @@
     renderStudy();
   };
   document.getElementById('weakReviewBtn').onclick = () => {
+    state.drillIds = null; state.drillDoneIds = []; state.drillSeenIds = []; state.drillLabel = '';
     const active = getActiveCards();
     const ranked = active.slice().sort((a, b) => {
       const sa = ensureCardState(a), sb = ensureCardState(b);
@@ -2683,13 +2762,14 @@
       return wb - wa;
     });
     state.drillIds = ranked.slice(0, 15).map(c => c.id);
+    state.drillDoneIds = [];
+    state.drillSeenIds = [];
     state.drillLabel = 'Weakest 15';
-    for (const id of state.drillIds) if (state.cards[id]) state.cards[id].dn = false;
     safeSave();
     renderStudy();
   };
   document.getElementById('doneShareBtn').onclick = () => shareSyncLink(true);
-  document.getElementById('doneStopBtn').onclick = () => { state.drillIds = null; state.drillLabel = ''; safeSave(); renderStart(); };
+  document.getElementById('doneStopBtn').onclick = () => { state.drillIds = null; state.drillDoneIds = []; state.drillSeenIds = []; state.drillLabel = ''; safeSave(); renderStart(); };
 
   // === KEYBOARD SHORTCUTS ===
   document.addEventListener('keydown', (e) => {
@@ -2728,7 +2808,7 @@
           e.preventDefault(); revealFlashcard(false);
         } else if (revealed) {
           const map = { '1': 1, 'a': 1, 'arrowleft': 1, '2': 2, 's': 2, 'arrowdown': 2, '3': 3, 'd': 3, 'arrowright': 3, '4': 4, 'f': 4 };
-          if (map[k]) { e.preventDefault(); applyRating(currentCard, map[k], { restoreRevealed: true }); renderStudy(); }
+          if (map[k]) { e.preventDefault(); revealed = false; applyRating(currentCard, map[k], { restoreRevealed: true }); renderStudy(); }
         }
       } else if (currentMode === 'mcq') {
         if (!revealed) {

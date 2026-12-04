@@ -1098,13 +1098,13 @@
       "type": "multiple-choice",
       "prompt": "Why does potassium manganate(VII) diffuse faster in hot water than cold water?",
       "options": [
-        "Particles have higher kinetic energy and move faster at higher temperature.",
-        "Hot water has a lower Mr.",
-        "Water molecules shrink when heated.",
-        "Diffusion only occurs above 50 °C."
+        "Particles have higher kinetic energy and move faster",
+        "Hot water molecules have a lower Mr",
+        "Water molecules shrink when heated",
+        "Diffusion only begins above 50 °C"
       ],
       "answer": 0,
-      "why": ""
+      "why": "Higher temperature increases particles' average kinetic energy so they move and collide more rapidly, speeding up diffusion."
     }
   ]
 }

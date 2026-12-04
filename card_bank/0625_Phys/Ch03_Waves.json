@@ -433,12 +433,13 @@
       "type": "multiple-choice",
       "prompt": "Why can you hear someone talking around a doorway corner even though you cannot see them?",
       "options": [
-        "Sound has a much longer wavelength than light, so it diffracts more around the edge",
-        "Sound travels faster than light",
-        "Light cannot travel through air",
+        "Sound has a much longer wavelength than light",
+        "Sound travels faster than light in air",
+        "Light cannot pass through air gaps",
         "Light is a longitudinal wave"
       ],
-      "answer": 0
+      "answer": 0,
+      "why": "Sound's much longer wavelength (~cm to m) is comparable to doorway width, so it diffracts strongly around edges."
     },
     {
       "id": "phys_0625_3.2_law_of_reflection",

@@ -949,10 +949,10 @@
       "type": "multiple-choice",
       "prompt": "Which feature distinguishes a prokaryote from a fungus and a protoctist?",
       "options": [
-        "Prokaryotes have no ribosomes",
-        "Prokaryotes are always multicellular",
-        "Prokaryotes have no cell wall",
-        "Prokaryote cells have no nucleus (genetic material is circular DNA in cytoplasm)"
+        "No ribosomes in the cytoplasm",
+        "Always multicellular body structure",
+        "No cell wall around the membrane",
+        "No nucleus (circular DNA in cytoplasm)"
       ],
       "answer": 3,
       "mastery": 0.38,
@@ -966,7 +966,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Prokaryotes (bacteria) lack a membrane-bound nucleus; their genetic material is a circular loop of DNA free in the cytoplasm."
     },
     {
       "id": "bio_0610_1.3_kingdom_protoctist",

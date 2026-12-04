@@ -889,7 +889,7 @@
       "variantId": "cs_0478_9_trap_sql_clause_order_v1",
       "type": "flashcard",
       "prompt": "State the exact required order of clauses in a CIE 0478 SQL query.",
-      "answer": "1. SELECT <fields or SUM/COUNT> 2. FROM <table_name> 3. WHERE <condition> 4. ORDER BY <field> ASC|DESC;",
+      "answer": "1. SELECT &lt;fields or SUM/COUNT&gt; 2. FROM &lt;table_name&gt; 3. WHERE &lt;condition&gt; 4. ORDER BY &lt;field&gt; ASC|DESC;",
       "why": "Putting ORDER BY before WHERE or writing SORT BY instead of ORDER BY loses syntax marks."
     },
     {

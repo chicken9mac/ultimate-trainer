@@ -325,10 +325,10 @@
       "type": "multiple-choice",
       "prompt": "What happens to an enzyme at 5 °C (well below its optimum temperature)?",
       "options": [
-        "The reaction rate reaches its maximum",
-        "The enzyme is permanently denatured",
-        "Activity is low due to low kinetic energy and fewer effective collisions, but the enzyme is NOT denatured",
-        "The active site dissolves into amino acids"
+        "Reaction rate reaches its maximum",
+        "Enzyme is permanently denatured",
+        "Activity is low, not denatured",
+        "Active site dissolves into amino acids"
       ],
       "answer": 2,
       "mastery": 0.55,
@@ -342,7 +342,8 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "At 5 °C, low kinetic energy causes fewer effective collisions, so rate is slow — but the active site shape stays intact."
     },
     {
       "id": "bio_0610_5.1_temp_increasing_to_optimum",
