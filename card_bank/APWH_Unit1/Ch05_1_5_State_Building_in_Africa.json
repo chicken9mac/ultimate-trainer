@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "apwh_1.5_ibn_battuta_mali",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What cultural pattern did Ibn Battuta observe in 14th-century Mali?",
+    "answer": "Muslim Africans retained pre-Islamic traditions, such as poets laying their heads on the sultan's lap on the pempi.",
+    "why": "Shows syncretism and continuity of indigenous customs after Islamic conversion."
+  },
+  {
+    "id": "apwh_1.5_ibn_battuta_mali",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What did Ibn Battuta's c. 1352 account of Mali's royal court demonstrate?",
+    "options": [
+      "Mali abandoned all local languages in favor of Arabic",
+      "Mali rejected Islamic law in favor of Roman statutes",
+      "Moroccan scholars forced Mali to ban royal poetry",
+      "Muslim Africans preserved older local customs"
+    ],
+    "answer": 3,
+    "why": "Ibn Battuta noted that Mali's Islamic court kept ancient local rituals."
+  },
+  {
+    "id": "apwh_1.5_ibn_battuta_connections",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did Ibn Battuta's travels illustrate Islam's role in Afro-Eurasia?",
+    "answer": "A Moroccan Shariah scholar welcomed in Mali, Mogadishu, and Delhi showed Islam linking Africa, Asia, and southern Europe.",
+    "why": "Shared Islamic law created a unified intellectual network across continents."
+  },
+  {
+    "id": "apwh_1.5_ibn_battuta_connections",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did rulers in Mogadishu and Delhi welcome the Moroccan traveler Ibn Battuta?",
+    "options": [
+      "He brought Venetian gunpowder cannons to arm their coastal fleets",
+      "He possessed expertise in Islamic law known as Shariah",
+      "He served as an official envoy of the Byzantine emperor",
+      "He controlled trans-Saharan salt mines in West Africa"
+    ],
+    "answer": 1,
+    "why": "Islamic states valued scholars trained in Shariah for legal and governance advice."
+  },
+  {
+    "id": "apwh_1.5_bantu_migrations",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did Bantu migrations shape Sub-Saharan Africa by the year 1000?",
+    "answer": "Migrating from west-central Africa, Bantu peoples spread agriculture across the region, creating a need for governance.",
+    "why": "Sedentary farming communities required more structured political organization."
+  },
+  {
+    "id": "apwh_1.5_bantu_migrations",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What major development followed the outward migrations of Bantu-speaking peoples by 1000?",
+    "options": [
+      "Most Sub-Saharan societies adopted agriculture",
+      "Sub-Saharan Africa unified under one centralized empire",
+      "Pastoralists abandoned farming across all river valleys",
+      "Coastal kingdoms banned inland settlement near forests"
+    ],
+    "answer": 0,
+    "why": "Bantu migrations diffused farming, prompting more complex political ties."
+  },
+  {
+    "id": "apwh_1.5_kin_based_networks",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What were kin-based networks in Sub-Saharan Africa?",
+    "answer": "Decentralized communities where families governed themselves without a central state or single supreme ruler.",
+    "why": "Contrasted with the centralized monarchies common in much of Asia and Europe."
+  },
+  {
+    "id": "apwh_1.5_kin_based_networks",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did early Sub-Saharan African societies differ politically from most Asian states?",
+    "options": [
+      "They governed through kin-based family networks",
+      "They relied on Confucian scholar-bureaucrats for local rule",
+      "They enforced imperial rule through standing naval armadas",
+      "They collected tribute through written feudal land charters"
+    ],
+    "answer": 0,
+    "why": "Self-governing family networks replaced centralized authority in inland Africa."
+  },
+  {
+    "id": "apwh_1.5_chief_role",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What was the role of a chief in an African kin-based network?",
+    "answer": "A male head of the kin network who mediated internal conflicts and managed relations with neighboring groups.",
+    "why": "Provided local leadership without establishing an imperial bureaucracy."
+  },
+  {
+    "id": "apwh_1.5_chief_role",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What primary duties did a chief perform within a kin-based network?",
+    "options": [
+      "Commanding permanent armies and taxing distant ports",
+      "Mediating disputes and dealing with neighbors",
+      "Enforcing written legal codes across rival kingdoms",
+      "Appointing Islamic judges to oversee coastal mosques"
+    ],
+    "answer": 1,
+    "why": "Chiefs settled disputes and represented their kin group to outsiders."
+  },
+  {
+    "id": "apwh_1.5_districts_chiefs",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How were districts governed in inland Sub-Saharan Africa?",
+    "answer": "Groups of villages formed districts where a council of chiefs met to solve shared district problems.",
+    "why": "Extended decentralized consensus beyond a single village."
+  },
+  {
+    "id": "apwh_1.5_districts_chiefs",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did groups of villages resolve regional issues in inland Sub-Saharan Africa?",
+    "options": [
+      "Royal governors issued binding edicts from a stone capital",
+      "Elected town merchants drafted commercial laws for farms",
+      "A group of chiefs met to solve the district's problems",
+      "Traveling priests settled disputes using written decrees"
+    ],
+    "answer": 2,
+    "why": "District governance relied on cooperation among village chiefs."
+  },
+  {
+    "id": "apwh_1.5_kin_based_decline",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Why did larger African kingdoms grow in prominence after 1000?",
+    "answer": "Population growth made kin-based networks harder to govern and increased competition and fighting among neighbors.",
+    "why": "Larger states offered stronger security and organization than small villages."
+  },
+  {
+    "id": "apwh_1.5_kin_based_decline",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What factor drove the rise of larger kingdoms in Sub-Saharan Africa after 1000?",
+    "options": [
+      "European military alliances forcing villages to merge",
+      "Rapid cooling that wiped out inland farming settlements",
+      "Population growth causing heightened village conflict",
+      "Collapse of coastal ports ending all regional commerce"
+    ],
+    "answer": 2,
+    "why": "Growing populations strained kin networks and sparked neighbor competition."
+  },
+  {
+    "id": "apwh_1.5_hausa_kingdoms",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What were the Hausa Kingdoms?",
+    "answer": "Seven prospering city-states formed before 1000 in modern-day Nigeria, loosely linked by kinship with no central ruler.",
+    "why": "Shows decentralized state-building persisting alongside urban trade."
+  },
+  {
+    "id": "apwh_1.5_hausa_kingdoms",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which statement accurately describes the political structure of the Hausa Kingdoms?",
+    "options": [
+      "A single emperor ruled all seven states from a walled capital",
+      "Coastal merchants governed the states as an Indian Ocean league",
+      "Military governors administered them under direct Abbasid control",
+      "Seven city-states linked by kinship lacked a central authority"
+    ],
+    "answer": 3,
+    "why": "The seven Hausa states cooperated loosely without a unified government."
+  },
+  {
+    "id": "apwh_1.5_hausa_specialization",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did individual Hausa city-states specialize?",
+    "answer": "Plains states grew crops like cotton, while a western state specialized in military defense against external attack.",
+    "why": "Economic and military specialization helped decentralized states prosper."
+  },
+  {
+    "id": "apwh_1.5_hausa_specialization",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did the westernmost Hausa city-state contribute to the wider Hausa region?",
+    "options": [
+      "It specialized in military defense against attacks",
+      "It controlled Indian Ocean shipping lanes to South Asia",
+      "It mined all gold reserves used to mint royal coinage",
+      "It collected naval tribute from neighboring forest empires"
+    ],
+    "answer": 0,
+    "why": "Each Hausa city-state filled a distinct niche, including defense and cotton."
+  },
+  {
+    "id": "apwh_1.5_hausa_trade_islam",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did the landlocked Hausa Kingdoms connect with the wider world?",
+    "answer": "They thrived through trans-Saharan trade and received Islam from missionaries in the 14th century.",
+    "why": "Overland desert trade compensated for lacking ocean access."
+  },
+  {
+    "id": "apwh_1.5_hausa_trade_islam",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Despite lacking sea access, how did the Hausa Kingdoms prosper externally?",
+    "options": [
+      "By raiding Portuguese merchant vessels along the Atlantic",
+      "By participating in overland trans-Saharan trade networks",
+      "By monopolizing spice exports across the Indian Ocean",
+      "By collecting tolls on Mediterranean grain shipments"
+    ],
+    "answer": 1,
+    "why": "Trans-Saharan routes brought wealth and later Islam to Hausa cities."
+  },
+  {
+    "id": "apwh_1.5_hausa_vulnerability",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What major political drawback affected the Hausa Kingdoms?",
+    "answer": "Lacking a central authority left them frequently subject to domination from outside powers.",
+    "why": "Decentralization limited coordinated long-term resistance to invaders."
+  },
+  {
+    "id": "apwh_1.5_hausa_vulnerability",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What was a key vulnerability caused by the Hausa Kingdoms' lack of central authority?",
+    "options": [
+      "They could not participate in trans-Saharan trade networks",
+      "They were prohibited from growing cotton on inland plains",
+      "They were frequently vulnerable to domination from outside",
+      "They were unable to form kinship ties across city-states"
+    ],
+    "answer": 2,
+    "why": "Political fragmentation exposed the Hausa states to stronger neighbors."
+  },
+  {
+    "id": "apwh_1.5_trans_saharan_trade",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What was the trans-Saharan trade network?",
+    "answer": "A system of overland desert trading routes connecting West African kingdoms with North Africa and the Islamic world.",
+    "why": "Fueled the wealth, state-building, and Islamization of West Africa."
+  },
+  {
+    "id": "apwh_1.5_trans_saharan_trade",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which trade network drove the rise and wealth of Ghana, Mali, and the Hausa states?",
+    "options": [
+      "The maritime monsoon trade across the South China Sea",
+      "The Baltic commercial network of the Hanseatic League",
+      "The coastal canoe trade along the southern Zambezi River",
+      "The overland trans-Saharan trade across the great desert"
+    ],
+    "answer": 3,
+    "why": "Desert caravans linked West African gold and goods to North African markets."
+  },
+  {
+    "id": "apwh_1.5_africa_religious_diversity",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did Islam change Africa's religious landscape between 1200 and 1450?",
+    "answer": "Islam spread through trade, adding to religious diversity where indigenous animism and Christianity were already practiced.",
+    "why": "Islam expanded without erasing existing Christian and animist faiths."
+  },
+  {
+    "id": "apwh_1.5_africa_religious_diversity",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which religions coexisted across Africa as trade expanded between 1200 and 1450?",
+    "options": [
+      "Islam, animism, and Christianity",
+      "Buddhism, Daoism, and Neo-Confucianism",
+      "Hinduism, Jainism, and Eastern Orthodoxy",
+      "Zoroastrianism, Judaism, and Shintoism"
+    ],
+    "answer": 0,
+    "why": "Trade introduced Islam alongside older animist and Christian traditions."
+  },
+  {
+    "id": "apwh_1.5_ghana_location_peak",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "When and where did the ancient kingdom of Ghana flourish?",
+    "answer": "Founded in the 5th century between the Sahara and West African rainforests (not modern Ghana); peaked 8th–11th centuries.",
+    "why": "Its location bridged desert salt traders and southern gold fields."
+  },
+  {
+    "id": "apwh_1.5_ghana_location_peak",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Where was the historical kingdom of Ghana located during its 8th–11th century peak?",
+    "options": [
+      "Between the Zambezi and Limpopo rivers in southeast Africa",
+      "Between the Sahara and West African rainforests",
+      "Along the highland plateaus of modern northern Ethiopia",
+      "On the coastal islands bordering the Red Sea and Arabia"
+    ],
+    "answer": 1,
+    "why": "Medieval Ghana lay northwest of the modern nation sharing its name."
+  },
+  {
+    "id": "apwh_1.5_ghana_trade_goods",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What goods did Ghana's rulers exchange with Muslim traders?",
+    "answer": "Ghana sold gold and ivory to Muslim merchants in exchange for salt, copper, cloth, and tools.",
+    "why": "Control over the gold-for-salt exchange generated immense royal revenue."
+  },
+  {
+    "id": "apwh_1.5_ghana_trade_goods",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which goods did Ghana export to Muslim traders in return for salt, copper, cloth, and tools?",
+    "options": [
+      "Porcelain and silk textiles",
+      "Cloves and black pepper",
+      "Gold and elephant ivory",
+      "Timber and iron anchors"
+    ],
+    "answer": 2,
+    "why": "West African gold and ivory were prized across North Africa and Eurasia."
+  },
+  {
+    "id": "apwh_1.5_ghana_government",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did the king of Ghana govern his empire?",
+    "answer": "From capital Koumbi Saleh, the king led a centralized government backed by nobles and an iron-armed army.",
+    "why": "Centralized authority and iron weapons secured trade routes and tribute."
+  },
+  {
+    "id": "apwh_1.5_ghana_government",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What supported the king of Ghana's centralized government at Koumbi Saleh?",
+    "options": [
+      "A decentralized league of independent village chiefs",
+      "A parliament of wealthy urban merchants and bishops",
+      "A fleet of Indian Ocean dhows patrolling the Atlantic",
+      "A nobility and an army equipped with iron weapons"
+    ],
+    "answer": 3,
+    "why": "Iron-weaponed troops and nobles enforced royal authority from Koumbi Saleh."
+  },
+  {
+    "id": "apwh_1.5_ghana_decline",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What caused the decline of the Ghana Empire by the 12th century?",
+    "answer": "Wars with neighboring societies permanently weakened Ghana, allowing new trading states like Mali to replace it.",
+    "why": "External conflicts disrupted Ghana's control over trans-Saharan commerce."
+  },
+  {
+    "id": "apwh_1.5_ghana_decline",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What permanently weakened the kingdom of Ghana by the 12th century?",
+    "options": [
+      "Wars fought with neighboring West African societies",
+      "Portuguese naval blockades along the Sahara coast",
+      "Severe overgrazing around the stone capital walls",
+      "Direct Mongol invasions across the northern desert"
+    ],
+    "answer": 0,
+    "why": "Regional wars broke Ghana's hegemony, clearing the way for Mali."
+  },
+  {
+    "id": "apwh_1.5_sundiata_mali",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did Sundiata build the wealth of the Mali Empire?",
+    "answer": "Mali's Muslim founder used shared Islamic ties with North African and Arab merchants to cultivate a thriving gold trade.",
+    "why": "Religious commonality strengthened trust and commercial alliances across the Sahara."
+  },
+  {
+    "id": "apwh_1.5_sundiata_mali",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did Sundiata strengthen Mali's trade relationships with North Africa and Arabia?",
+    "options": [
+      "By abolishing all tariffs on Mediterranean silver imports",
+      "By leveraging his Muslim faith to connect with merchants",
+      "By conquering Cairo and seizing Red Sea spice harbors",
+      "By banning indigenous languages from market transactions"
+    ],
+    "answer": 1,
+    "why": "Sundiata's Islamic ties facilitated commercial trust with Muslim traders."
+  },
+  {
+    "id": "apwh_1.5_mansa_musa_hajj",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What was the significance of Mansa Musa's 1324 pilgrimage to Mecca?",
+    "answer": "Sundiata's nephew displayed immense gold on his hajj, advertising Mali's wealth and deepening its ties to Islam.",
+    "why": "Elevated Mali's global prestige across the Islamic world and Europe."
+  },
+  {
+    "id": "apwh_1.5_mansa_musa_hajj",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What was a lasting effect of Mansa Musa's 1324 hajj to Mecca?",
+    "options": [
+      "It ended trans-Saharan caravan trade with North Africa",
+      "It caused the immediate military conquest of Mali by Egypt",
+      "It showcased Mali's gold wealth and deepened Islamic ties",
+      "It converted Ethiopia from Christianity to Sunni Islam"
+    ],
+    "answer": 2,
+    "why": "His lavish gold distribution publicized Mali and strengthened Islamic culture."
+  },
+  {
+    "id": "apwh_1.5_catalan_atlas_mansa_musa",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What does Abraham Cresques's 1375 painting of Mansa Musa reveal?",
+    "answer": "Showing him crowned with gold amid Middle Eastern-style domes, it reflects Mali's gold wealth and Islamic links.",
+    "why": "Demonstrates European awareness of Mali's prosperity and Afro-Eurasian ties."
+  },
+  {
+    "id": "apwh_1.5_catalan_atlas_mansa_musa",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What do the domed buildings in the 1375 painting of Mansa Musa illustrate?",
+    "options": [
+      "The spread of Gothic cathedral architecture to West Africa",
+      "The architectural influence of Great Zimbabwe's stone walls",
+      "The dominance of Hindu temple styles along the Niger River",
+      "Cultural ties linking West Africa and the Middle East"
+    ],
+    "answer": 3,
+    "why": "Domed architecture symbolized Islamic cultural connections across the Sahara."
+  },
+  {
+    "id": "apwh_1.5_timbuktu_gao_songhai",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What major West African cities and successor empire followed Mali's golden age?",
+    "answer": "Timbuktu and Gao grew as commercial and Islamic learning centers before the Songhai Empire succeeded Mali.",
+    "why": "Shows continuity of trans-Saharan trade and Islamic scholarship in West Africa."
+  },
+  {
+    "id": "apwh_1.5_timbuktu_gao_songhai",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which West African empire eventually replaced Mali as the dominant trans-Saharan power?",
+    "options": [
+      "The Songhai Empire",
+      "The Axumite Empire",
+      "The Chola Kingdom",
+      "The Khmer Empire"
+    ],
+    "answer": 0,
+    "why": "Songhai expanded from Gao and Timbuktu as Mali declined."
+  },
+  {
+    "id": "apwh_1.5_zimbabwe_meaning_location",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Where was the kingdom of Zimbabwe located, and what did its name mean?",
+    "answer": "Located between the Zambezi and Limpopo rivers (12th–15th c.), its name came from the Bantu word for stone dwellings.",
+    "why": "Stone architecture visibly marked the rising wealth of East African chiefs."
+  },
+  {
+    "id": "apwh_1.5_zimbabwe_meaning_location",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What did the Bantu word 'zimbabwe' originally refer to in East Africa?",
+    "options": [
+      "Coastal dhows built for monsoon voyages",
+      "Stone dwellings constructed by wealthy chiefs",
+      "Carved underground Christian rock churches",
+      "Desert wells dug along caravan trade routes"
+    ],
+    "answer": 1,
+    "why": "Chiefs began building stone dwellings by the 9th century, naming the kingdom."
+  },
+  {
+    "id": "apwh_1.5_zimbabwe_economy",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What formed the economic foundation of the kingdom of Zimbabwe?",
+    "answer": "Agriculture, cattle grazing, rich gold fields, and taxes on transporting gold to East African coastal ports.",
+    "why": "Linked inland mineral wealth to wider Indian Ocean commerce."
+  },
+  {
+    "id": "apwh_1.5_zimbabwe_economy",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did Zimbabwe's trade network differ geographically from Ghana's and Mali's?",
+    "options": [
+      "Zimbabwe relied exclusively on overland Saharan caravans",
+      "Zimbabwe traded solely with Mediterranean Italian city-states",
+      "Zimbabwe traded via coastal ports in the Indian Ocean network",
+      "Zimbabwe avoided foreign trade in favor of closed manors"
+    ],
+    "answer": 2,
+    "why": "Zimbabwe exported gold through Swahili ports rather than across the Sahara."
+  },
+  {
+    "id": "apwh_1.5_great_zimbabwe_wall",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What was remarkable about the stone wall surrounding Great Zimbabwe?",
+    "answer": "Built 30 feet tall and 15 feet thick without mortar, it protected a royal stone city of nearly 20,000 people.",
+    "why": "First massive mortarless stone wall in Africa, reflecting wealth and defense."
+  },
+  {
+    "id": "apwh_1.5_great_zimbabwe_wall",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What architectural achievement distinguished the massive defensive wall of Great Zimbabwe?",
+    "options": [
+      "It was imported in blocks by Arab and Portuguese ships",
+      "It was reinforced with Chinese cast-iron beam frames",
+      "It was carved downward into solid volcanic bedrock",
+      "It was constructed entirely of stone without using mortar"
+    ],
+    "answer": 3,
+    "why": "Builders fitted stones precisely without mortar to protect the capital."
+  },
+  {
+    "id": "apwh_1.5_great_zimbabwe_decline",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Why did residents abandon Great Zimbabwe by the end of the 1400s?",
+    "answer": "Severe overgrazing damaged the surrounding environment so badly that the city could no longer sustain its population.",
+    "why": "Parallels environmental degradation seen in the decline of Maya cities."
+  },
+  {
+    "id": "apwh_1.5_great_zimbabwe_decline",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What factor contributed to the abandonment of Great Zimbabwe in the late 1400s?",
+    "options": [
+      "Environmental damage caused by severe overgrazing",
+      "Destruction by Spanish conquistadors seeking silver",
+      "Flooding caused by the collapse of Limpopo dams",
+      "Religious civil wars between Sunni and Shia clans"
+    ],
+    "answer": 0,
+    "why": "Overgrazing exhausted local pastures and undermined the capital's food supply."
+  },
+  {
+    "id": "apwh_1.5_swahili_coast_cities",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What role did Swahili Coast city-states like Kilwa, Mombasa, Mogadishu, and Zanzibar play?",
+    "answer": "East African port city-states that connected inland gold and ivory to merchants across the Indian Ocean.",
+    "why": "Functioned as prosperous commercial hubs blending African and Islamic culture."
+  },
+  {
+    "id": "apwh_1.5_swahili_coast_cities",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which coastal city-states linked Great Zimbabwe to Indian Ocean commerce?",
+    "options": [
+      "Timbuktu, Gao, and Koumbi Saleh in Mali",
+      "Mombasa, Kilwa, Mogadishu, and Zanzibar",
+      "Venice, Genoa, and Constantinople ports",
+      "Lalibela, Axum, and Alexandria harbors"
+    ],
+    "answer": 1,
+    "why": "Swahili ports served as gateways between inland East Africa and Asia."
+  },
+  {
+    "id": "apwh_1.5_indian_ocean_trade",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Which regions were linked by the Indian Ocean trade network?",
+    "answer": "It connected East Africa, the Middle East, South Asia, and East Asia in thriving maritime exchange.",
+    "why": "Brought spices, textiles, Islam, and wealth to East African coastal cities."
+  },
+  {
+    "id": "apwh_1.5_indian_ocean_trade",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which group of regions was directly linked by Indian Ocean maritime trade?",
+    "options": [
+      "West Africa, Scandinavia, and Mesoamerica",
+      "Britain, Northern France, and the Baltic coast",
+      "East Africa, the Middle East, South Asia, and East Asia",
+      "The Andean highlands, Polynesia, and Central Russia"
+    ],
+    "answer": 2,
+    "why": "Monsoon-driven sea routes tied East Africa to Asian and Middle Eastern ports."
+  },
+  {
+    "id": "apwh_1.5_swahili_language",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did the Swahili language develop in East Africa?",
+    "answer": "Traders along the East African coast blended Bantu languages with Arabic to create a new syncretic trade language.",
+    "why": "Demonstrates cultural synthesis resulting from Indian Ocean commercial contact."
+  },
+  {
+    "id": "apwh_1.5_swahili_language",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which two linguistic traditions blended to form the Swahili language?",
+    "options": [
+      "Latin and Berber",
+      "Sanskrit and Persian",
+      "Greek and Coptic",
+      "Bantu and Arabic"
+    ],
+    "answer": 3,
+    "why": "Commercial contact between Bantu speakers and Arab merchants created Swahili."
+  },
+  {
+    "id": "apwh_1.5_axum_ethiopia",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did the early Christian kingdom of Axum in Ethiopia prosper?",
+    "answer": "It grew wealthy trading goods from India, Arabia, the Roman Empire, and the African interior.",
+    "why": "Established early Christian roots and Red Sea trade ties in Ethiopia."
+  },
+  {
+    "id": "apwh_1.5_axum_ethiopia",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What was the main source of prosperity for the early kingdom of Axum?",
+    "options": [
+      "Trading goods among India, Arabia, Rome, and inland Africa",
+      "Taxing Atlantic gold caravans crossing the western Sahara",
+      "Exporting silk textiles directly to Song Dynasty China",
+      "Mining silver ores along the southern Zambezi River"
+    ],
+    "answer": 0,
+    "why": "Axum's position near the Red Sea linked Mediterranean and Indian Ocean trade."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_rock_churches",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did 12th-century Christian rulers of Ethiopia express their power architecturally?",
+    "answer": "They ordered the carving of 11 massive Christian churches entirely out of solid rock, notably at Lalibela.",
+    "why": "Monumental religious architecture reinforced royal legitimacy and faith."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_rock_churches",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did the 12th-century Christian kingdom of Ethiopia showcase royal authority?",
+    "options": [
+      "By raising mortarless stone walls around coastal harbors",
+      "By carving 11 massive churches entirely out of solid rock",
+      "By building stepped earthen pyramids along river banks",
+      "By constructing domed mosques modeled on Baghdad's palaces"
+    ],
+    "answer": 1,
+    "why": "Carved rock structures reflected ancient Ethiopian traditions and royal power."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_christian_syncretism",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Why did Ethiopian Christianity become distinct from European Christianity?",
+    "answer": "Isolated from Catholic and Orthodox churches, Ethiopians blended Christianity with ancestor veneration and spirit beliefs.",
+    "why": "Geographic isolation fostered independent Christian syncretism in Africa."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_christian_syncretism",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did Ethiopia's isolation from Europe shape Ethiopian Christianity (12th–16th c.)?",
+    "options": [
+      "Rulers abandoned Christianity and adopted Sunni Islam",
+      "Priests submitted directly to the Roman pope's bishops",
+      "Believers blended Christianity with ancestor and spirit beliefs",
+      "Churches adopted Confucian rituals from Indian Ocean traders"
+    ],
+    "answer": 2,
+    "why": "Ethiopians combined traditional African spiritual practices with Christianity."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_resistance_islam",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did some African communities physically defend against Islamic military expansion?",
+    "answer": "They built fortified churches equipped with labyrinths, water reservoirs, and tunnels to resist attacks.",
+    "why": "Shows that parts of Africa actively resisted conversion to Islam."
+  },
+  {
+    "id": "apwh_1.5_ethiopia_resistance_islam",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did some Christian African communities build churches with tunnels and reservoirs?",
+    "options": [
+      "To store surplus cotton for trans-Saharan caravans",
+      "To irrigate hillside terraces during severe droughts",
+      "To shelter foreign merchants visiting coastal fairs",
+      "To defend themselves against attacks by Islamic forces"
+    ],
+    "answer": 3,
+    "why": "Defensive labyrinths and reservoirs protected communities resisting Islam."
+  },
+  {
+    "id": "apwh_1.5_sub_saharan_social_markers",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What three main structures organized small communities in Sub-Saharan Africa?",
+    "answer": "Kinship (clan/family identity), age (age grades), and gender (division of labor).",
+    "why": "Provided social order where large centralized states were uncommon."
+  },
+  {
+    "id": "apwh_1.5_sub_saharan_social_markers",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which three social markers primarily organized small Sub-Saharan African communities?",
+    "options": [
+      "Kinship, age, and gender",
+      "Caste, literacy, and land title",
+      "Estate, guild rank, and feudal oath",
+      "Bureaucratic exam, wealth, and title"
+    ],
+    "answer": 0,
+    "why": "Family ties, age groups, and gender roles structured everyday community life."
+  },
+  {
+    "id": "apwh_1.5_age_grades",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What were age grades (or age sets) in Sub-Saharan African societies?",
+    "answer": "Social divisions assigning work by age, pairing younger adults' physical strength with elders' counsel and wisdom.",
+    "why": "Matched labor demands to physical capability while honoring elders."
+  },
+  {
+    "id": "apwh_1.5_age_grades",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What was the purpose of age grades or age sets in Sub-Saharan African communities?",
+    "options": [
+      "To determine which nobles could inherit private farmland",
+      "To divide work by age while valuing elders' advice",
+      "To rank coastal ports by their annual gold export taxes",
+      "To restrict marriage strictly to members of royal clans"
+    ],
+    "answer": 1,
+    "why": "Young adults handled heavier labor while relying on older people's advice."
+  },
+  {
+    "id": "apwh_1.5_gender_roles_men",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What economic activities did men dominate in Sub-Saharan African societies?",
+    "answer": "Men dominated activities requiring specialized craft skills, such as blacksmithing and leather tanning.",
+    "why": "Gender structured specialized artisanal production across communities."
+  },
+  {
+    "id": "apwh_1.5_gender_roles_men",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which occupations were typically dominated by men in Sub-Saharan African communities?",
+    "options": [
+      "Daily household chores and childrearing duties",
+      "Seasonal food gathering and village crop harvesting",
+      "Skilled crafts like blacksmithing and tanning",
+      "Singing wedding advice to brides entering new homes"
+    ],
+    "answer": 2,
+    "why": "Men generally performed specialized craftwork like metalwork and leatherwork."
+  },
+  {
+    "id": "apwh_1.5_gender_roles_women",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What economic and social roles did women perform in Sub-Saharan Africa?",
+    "answer": "Women generally handled agriculture, food gathering, domestic chores, and raising children.",
+    "why": "Women performed essential food-producing labor alongside household care."
+  },
+  {
+    "id": "apwh_1.5_gender_roles_women",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What primary responsibilities did women hold in Sub-Saharan African societies?",
+    "options": [
+      "Leading iron-armed armies and taxing desert caravans",
+      "Forging iron tools and tanning leather for trade",
+      "Serving as district chiefs mediating clan conflicts",
+      "Handling agriculture, food gathering, and childcare"
+    ],
+    "answer": 3,
+    "why": "Women were central to both agricultural production and domestic life."
+  },
+  {
+    "id": "apwh_1.5_islam_gender_continuity",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did Islam affect gender norms in Sub-Saharan Africa?",
+    "answer": "Sub-Saharan societies that converted to Islam kept many local gender practices instead of adopting all Islamic norms.",
+    "why": "Reflects cultural continuity and higher female visibility than in Arab lands."
+  },
+  {
+    "id": "apwh_1.5_islam_gender_continuity",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What pattern characterized gender norms in Islamized Sub-Saharan African societies?",
+    "options": [
+      "Converts kept local practices over some Islamic norms",
+      "Converts strictly enforced complete female seclusion indoors",
+      "Women lost all roles in farming immediately after conversion",
+      "Rulers banned women from participating in oral storytelling"
+    ],
+    "answer": 0,
+    "why": "Local gender traditions persisted alongside Islamic religious identity."
+  },
+  {
+    "id": "apwh_1.5_african_slavery_origins",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Who became enslaved in pre-1450 Africa, and how did slavery relate to status?",
+    "answer": "War captives, debtors, and criminals were enslaved; where land was not privately owned, owning slaves raised social status.",
+    "why": "Wealth and prestige depended on controlling labor rather than land titles."
+  },
+  {
+    "id": "apwh_1.5_african_slavery_origins",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did owning enslaved people increase social status in many African kin-based societies?",
+    "options": [
+      "Slaves were required to vote in district chief elections",
+      "People could own slaves where private land did not exist",
+      "Islamic law taxed landowners far more heavily than slaveholders",
+      "Only slave owners were permitted to practice blacksmithing"
+    ],
+    "answer": 1,
+    "why": "Because land was communal, controlling enslaved labor signaled wealth."
+  },
+  {
+    "id": "apwh_1.5_african_slavery_labor",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How was enslaved labor generally divided by gender in Sub-Saharan Africa?",
+    "answer": "Most enslaved men and some women did agricultural work, while most enslaved women and some men served in households.",
+    "why": "Labor roles reflected demand for both farm productivity and domestic service."
+  },
+  {
+    "id": "apwh_1.5_african_slavery_labor",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did enslaved labor roles typically differ by gender in Sub-Saharan Africa?",
+    "options": [
+      "Men worked solely as scribes while women commanded armies",
+      "Women mined gold while men managed royal textile guilds",
+      "Most men farmed while most women served in households",
+      "Both men and women worked exclusively on coastal cargo ships"
+    ],
+    "answer": 2,
+    "why": "Farm labor fell mainly to enslaved men and domestic work to enslaved women."
+  },
+  {
+    "id": "apwh_1.5_chattel_slavery",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What characterized chattel slavery as practiced in the Americas (16th–19th c.)?",
+    "answer": "Enslaved people were legal property with no rights, lifelong bondage, and hereditary slave status for their children.",
+    "why": "Much harsher and more rigid than domestic slavery or debt bondage."
+  },
+  {
+    "id": "apwh_1.5_chattel_slavery",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which feature distinguishes chattel slavery from domestic slavery and debt bondage?",
+    "options": [
+      "Enslaved workers gained automatic freedom after five years",
+      "Customs legally barred masters from selling enslaved workers",
+      "Only debtors could enter servitude under temporary contracts",
+      "Enslaved people were legal property with hereditary bondage"
+    ],
+    "answer": 3,
+    "why": "Chattel slavery treated enslaved people as permanent, inheritable property."
+  },
+  {
+    "id": "apwh_1.5_domestic_slavery",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What distinguished domestic slavery in classical Greece, Rome, and the Middle East?",
+    "answer": "Enslaved people served in households, and laws or customs sometimes barred masters from selling them.",
+    "why": "Offered limited customary protections unlike American chattel slavery."
+  },
+  {
+    "id": "apwh_1.5_domestic_slavery",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What limited a master's power under domestic slavery in the Middle East and classical Mediterranean?",
+    "options": [
+      "Laws or customs might prevent a master from selling a slave",
+      "Domestic slaves owned private estates and paid royal taxes",
+      "Servants automatically became chiefs after ten years of work",
+      "Written charters guaranteed domestic slaves full noble status"
+    ],
+    "answer": 0,
+    "why": "Customary protections restricted selling household slaves in some societies."
+  },
+  {
+    "id": "apwh_1.5_debt_bondage",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did debt bondage work in pre-15th-century Africa and colonial Americas?",
+    "answer": "Servitude to repay debt was temporary in theory, though children often inherited debts; customs could limit punishment.",
+    "why": "Many indebted workers remained unfree despite theoretical paths to release."
+  },
+  {
+    "id": "apwh_1.5_debt_bondage",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did many people in debt bondage never regain freedom despite it being temporary in theory?",
+    "options": [
+      "Rulers outlawed paying off debts with agricultural produce",
+      "Debts persisted and children often inherited parents' debts",
+      "Masters deported all debtors to Mesopotamian plantations",
+      "Debtors were barred by law from working inside households"
+    ],
+    "answer": 1,
+    "why": "Intergenerational debt often trapped families in ongoing servitude."
+  },
+  {
+    "id": "apwh_1.5_indian_ocean_slave_trade",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "How did the Indian Ocean slave trade compare chronologically to the Atlantic slave trade?",
+    "answer": "Driven by Middle Eastern demand for East African labor, it began centuries before the Atlantic trade and lasted into the 20th c.",
+    "why": "Long-standing maritime slave network predating European Atlantic expansion."
+  },
+  {
+    "id": "apwh_1.5_indian_ocean_slave_trade",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Which statement accurately compares the Indian Ocean slave trade to the Atlantic slave trade?",
+    "options": [
+      "It began after the Atlantic trade ended in the 19th century",
+      "It shipped captives only from West Africa to European ports",
+      "It began centuries earlier and lasted into the 20th century",
+      "It ended permanently after the 9th-century Zanj Rebellion"
+    ],
+    "answer": 2,
+    "why": "East African slave exports to the Middle East long preceded Atlantic slaving."
+  },
+  {
+    "id": "apwh_1.5_zanj_rebellion",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What was the Zanj Rebellion (869–883)?",
+    "answer": "A revolt of ~15,000 enslaved East Africans (zanj) and Arab workers on Mesopotamian sugar plantations who held Basra for 10 years.",
+    "why": "One of the largest and longest-lasting slave revolts in world history."
+  },
+  {
+    "id": "apwh_1.5_zanj_rebellion",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "What made the Zanj Rebellion (869–883) historically notable?",
+    "options": [
+      "Enslaved gold miners overthrew the capital of Great Zimbabwe",
+      "East African sailors captured Constantinople for Venice",
+      "West African war captives founded the city of Koumbi Saleh",
+      "Around 15,000 enslaved East Africans held Basra for ten years"
+    ],
+    "answer": 3,
+    "why": "Its massive scale and decade-long hold on Basra made it a landmark revolt."
+  },
+  {
+    "id": "apwh_1.5_african_music_ancestors",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What spiritual purpose did music serve in traditional Sub-Saharan African cultures?",
+    "answer": "Rhythmic songs with handclaps, bells, pots, or gourds communicated with the spirit world in ancestor veneration rituals.",
+    "why": "Music connected living communities with deceased ancestors during key rites."
+  },
+  {
+    "id": "apwh_1.5_african_music_ancestors",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did song lyrics hold special religious importance in traditional African cultures?",
+    "options": [
+      "They offered a way to communicate with the spirit world",
+      "They replaced spoken Arabic during Friday mosque prayers",
+      "They recorded written tax assessments for village chiefs",
+      "They enforced feudal oaths between knights and peasants"
+    ],
+    "answer": 0,
+    "why": "Ancestor veneration made musical performance a bridge to ancestral spirits."
+  },
+  {
+    "id": "apwh_1.5_benin_bronze_visual_arts",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What purpose did West African metalwork, such as Benin bronzes and Igbo-Ukwu art, serve?",
+    "answer": "Intricate iron and bronze sculptures and busts of past rulers served religious roles, letting royalty seek ancestral guidance.",
+    "why": "Benin's bronze mastery later forced Europeans to reassess African artistry."
+  },
+  {
+    "id": "apwh_1.5_benin_bronze_visual_arts",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did West African metalworkers in places like Benin create bronze busts of past rulers?",
+    "options": [
+      "To mint standardized coins for Indian Ocean merchants",
+      "To allow ruling royalty to look to ancestors for guidance",
+      "To export religious idols to Roman Catholic cathedrals",
+      "To mark territorial borders between Hausa city-states"
+    ],
+    "answer": 1,
+    "why": "Visual arts served spiritual functions linked to royal ancestor veneration."
+  },
+  {
+    "id": "apwh_1.5_griots_oral_history",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "Who were griots in Sub-Saharan Africa?",
+    "answer": "Venerated oral historians and musicians (playing drums and the 12-string kora) who preserved lineages and advised kings.",
+    "why": "As living libraries, they safeguarded community history and royal memory."
+  },
+  {
+    "id": "apwh_1.5_griots_oral_history",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "Why did West Africans say that when a griot died, it was as though a library had burned?",
+    "options": [
+      "Griots guarded the only written scrolls kept in Timbuktu",
+      "Griots collected architectural blueprints for stone walls",
+      "Griots preserved oral lineages, histories, and royal deeds",
+      "Griots translated Latin church texts into Bantu scripts"
+    ],
+    "answer": 2,
+    "why": "Griots transmitted encyclopedic oral history across generations."
+  },
+  {
+    "id": "apwh_1.5_griottes_women",
+    "subtopic": "1.5",
+    "type": "flashcard",
+    "prompt": "What role did griottes play in Sub-Saharan African societies?",
+    "answer": "Female storytellers who sang at occasions like weddings, counseling brides and giving women empowerment in patriarchy.",
+    "why": "Carved out an influential cultural voice for women in patriarchal societies."
+  },
+  {
+    "id": "apwh_1.5_griottes_women",
+    "subtopic": "1.5",
+    "type": "multiple-choice",
+    "prompt": "How did griottes support women within patriarchal Sub-Saharan societies?",
+    "options": [
+      "By commanding female military units defending rural villages",
+      "By negotiating salt and ivory treaties with Arab merchants",
+      "By serving as Islamic judges overseeing divorce settlements",
+      "By singing at weddings to counsel and empower young brides"
+    ],
+    "answer": 3,
+    "why": "Griottes advised brides on marriage and reassured them they could return home."
+  }
+]

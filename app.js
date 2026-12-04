@@ -30,27 +30,27 @@
     lens_ray:       { src: 'assets/lens_ray.png',       cap: 'Converging Lens Ray Diagram (Real Image)' },
     motor:          { src: 'assets/motor.jpg',          cap: 'DC Motor & Split-Ring Commutator' },
     fleming:        { src: 'assets/fleming.jpg',        cap: "Fleming's Left-Hand Rule" },
-    transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-Up Transformer' },
-    cuba_map:       { src: 'assets/cuba_map.jpg',       cap: 'Cuban Missile Crisis Map (1962)' }
+    transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-Up Transformer' }
   };
 
-  // Complete 14-Day Rollout + Perpetual Post-Finals Plan (Aligned with Weekend Mastery Targets)
+  // Complete Finals + AP World Unit 1 Dec 31 Long-Term Memory Baseline Rollout
   const SCHEDULE_DAYS = [
-    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 + Hist KQ1 + 1 Arabic + 1 Eng' },
-    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6.4 + CS Ch 1, 7–8 + Hist KQ2 + 1 Arabic' },
-    { day: 2,  date: 'Dec 3',  label: 'Chem 6.1–6.3 & 7.1–7.2 + Hist KQ3 + 1 Arabic + 1 Eng + Reviews' },
-    { day: 3,  date: 'Dec 4 (Fri)', label: 'Chem Ch 1, 5 (Energetics), 7.3, 12.5 + Bio Ch 1–2, Ch 16 review & Ch 17.1–17.2 basics + Phys Ch 1 + Hist KQ4 + 1 Arabic' },
-    { day: 4,  date: 'Dec 5 (Sat)', label: 'Chem Ch 3 (Stoichiometry) + Bio Ch 3–6, Ch 16 review & Ch 17.3–17.4 + Phys Ch 3 + Hist KQ4 + 1 Arabic + 1 Eng' },
-    { day: 5,  date: 'Dec 6',  label: 'Weekend Consolidation & Weak-Card Sweep + Hist KQ4 Lock + 1 Arabic' },
-    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Bio Ch 7–8 + Phys Ch 2 + Hist KQ5 Korea + 1 Arabic' },
-    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Hist KQ5 Cuba + 1 Arabic + 1 Eng + Day+7 Reviews' },
-    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 2 + Bio Ch 9–10 + CS Ch 2–3 + Hist KQ5 Missile Crisis + 1 Arabic' },
-    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + Hist KQ5 Vietnam + 1 Arabic + 1 Eng' },
-    { day: 10, date: 'Dec 11', label: 'Bio Ch 11–13 + Hist KQ5 Tet/Exit + 1 Arabic' },
-    { day: 11, date: 'Dec 12', label: 'CS Ch 4, 9–10 + Hist KQ5 Eval + 1 Arabic + 1 Eng' },
-    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + Hist KQ6 (1948–89) + 1 Arabic' },
-    { day: 13, date: 'Dec 14', label: 'Bio Ch 18 + Full Weak-Card Revision Sweep + 1 Arabic' },
-    { day: 14, date: 'Dec 15+', label: 'Perpetual Mode: Real spaced reviews + 1 Arabic/day + Eng 3×/week + post-finals chapters.' }
+    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 + 1 Arabic + 1 Eng' },
+    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6.4 + CS Ch 1, 7–8 + 1 Arabic' },
+    { day: 2,  date: 'Dec 3',  label: 'Chem 6.1–6.3 & 7.1–7.2 + 1 Arabic + 1 Eng + Reviews' },
+    { day: 3,  date: 'Dec 4 (Fri)', label: 'Finals Focus: Chem Ch 1, 5, 7.3, 12.5 + Bio Ch 1–2, 16, 17.1–17.2 + Phys Ch 1 + light 4 AP World U1 + 1 Arabic' },
+    { day: 4,  date: 'Dec 5 (Sat)', label: 'Finals Focus: Chem Ch 3 + Bio Ch 3–6, 16, 17.3–17.4 + Phys Ch 3 + light 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 5,  date: 'Dec 6',  label: 'Weekend Finals Consolidation & Weak-Card Sweep + light 4 AP World U1 + 1 Arabic' },
+    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Bio Ch 7–8 + Phys Ch 2 + light 4 AP World U1 + 1 Arabic' },
+    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Day+7 Reviews + light 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 2 + Bio Ch 9–10 + CS Ch 2–3 + light 4 AP World U1 + 1 Arabic' },
+    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + light 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 10, date: 'Dec 11', label: 'Bio Ch 11–13 + Finals Weak-Card Sweep + light 4 AP World U1 + 1 Arabic' },
+    { day: 11, date: 'Dec 12', label: 'CS Ch 4, 9–10 + light 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + light 4 AP World U1 + 1 Arabic' },
+    { day: 13, date: 'Dec 14', label: 'Bio Ch 18 + Final IGCSE Sweep + light 4 AP World U1 + 1 Arabic' },
+    { day: 14, date: 'Dec 15–27', label: 'Post-Finals AP World Unit 1 Baseline Ramp: full rollout of Topics 1.1–1.7 (all facts big & small) + spaced reviews.' },
+    { day: 27, date: 'Dec 28–31', label: 'AP World Unit 1 Long-Term Memory Lock-In (0 new U1 facts — pure spaced consolidation ready for Jan 1!).' }
   ];
 
   // Dynamic Computational Generators (randomized numbers every rep)
@@ -543,10 +543,14 @@
   }
 
   function getLangCaps() {
-    const dow = (state.activeDay || 0) % 7;
+    const day = state.activeDay || 0;
+    const dow = day % 7;
     return {
       maxArab: 1, // Ultra-light 1 new Paper 2 Arabic word/day (prevents root interference)
-      maxEng: (dow === 0 || dow === 2 || dow === 4) ? 1 : 0 // 3x/week high-utility English vocab
+      maxEng: (dow === 0 || dow === 2 || dow === 4) ? 1 : 0, // 3x/week high-utility English vocab
+      // During IGCSE Finals (Dec 4–14, Days 3–13): gentle 4 fast AP World U1 facts/day so Finals grades stay #1!
+      // Post-Finals (Dec 15–31, Day 14+): uncapped ramp so all Unit 1 facts lock into long-term memory by Dec 31!
+      maxApwh: day <= 13 ? 4 : 999
     };
   }
 
@@ -563,7 +567,7 @@
   // while pruning orphaned IDs, excess unseen language cards, or untouched overflow beyond daily pace!
   function reconcileTodayQueue() {
     if (!Array.isArray(state.todayQueueIds) || !state.todayQueueIds.length) return;
-    const { maxArab, maxEng } = getLangCaps();
+    const { maxArab, maxEng, maxApwh } = getLangCaps();
 
     let touchedDueCount = 0;
     for (const id of state.todayQueueIds) {
@@ -572,7 +576,7 @@
     }
     const maxUnseen = computeNewBudget(touchedDueCount);
 
-    let unseenArab = 0, unseenEng = 0, unseenTotal = 0;
+    let unseenArab = 0, unseenEng = 0, unseenApwh = 0, unseenTotal = 0;
     let changed = false;
     const kept = [];
 
@@ -591,6 +595,9 @@
         else { changed = true; }
       } else if (card.tag === 'eng') {
         if (unseenEng < maxEng) { kept.push(id); unseenEng++; unseenTotal++; }
+        else { changed = true; }
+      } else if (card.tag === 'apwh' && maxApwh < 999) {
+        if (unseenApwh < maxApwh) { kept.push(id); unseenApwh++; unseenTotal++; }
         else { changed = true; }
       } else {
         kept.push(id);
@@ -685,7 +692,8 @@
 
     let newArabToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'arab').length;
     let newEngToday  = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'eng').length;
-    const { maxArab: MAX_NEW_ARAB, maxEng: MAX_NEW_ENG } = getLangCaps();
+    let newApwhToday = alreadyNewIds.filter(id => (cardById.get(id) || {}).tag === 'apwh').length;
+    const { maxArab: MAX_NEW_ARAB, maxEng: MAX_NEW_ENG, maxApwh: MAX_NEW_APWH } = getLangCaps();
 
     // Order each subject's unseen list: today's rollout day first, then chronological chapter order,
     // with crisp fast-recall foundational cards (<=105 chars) first for smooth flow!
@@ -703,21 +711,22 @@
       });
     }
 
-    // Core subjects first, then languages subject to strict daily caps
+    // Core subjects dominate; languages & Finals-period AP World drip follow strict daily caps
     const coreQueues = [];
-    const langQueues = [];
+    const cappedQueues = [];
     for (const [subj, list] of unseenBySubj.entries()) {
       const tag = list[0] ? list[0].tag : '';
-      if (tag === 'arab' || tag === 'eng') langQueues.push({ tag, list });
+      if (tag === 'arab' || tag === 'eng' || (tag === 'apwh' && MAX_NEW_APWH < 999)) cappedQueues.push({ tag, list });
       else coreQueues.push({ tag, list });
     }
 
     let added = 0;
-    // Add capped language cards first (at most 2 Arabic + 0–1 English) so they don't get starved or exceed cap
-    for (const q of langQueues) {
+    // Add strictly capped drips first (1 Arabic, 0-1 English, and during Finals: at most 4 AP World U1 facts/day)
+    for (const q of cappedQueues) {
       while (remainingBudget > 0 && q.list.length > 0) {
         if (q.tag === 'arab' && newArabToday >= MAX_NEW_ARAB) break;
         if (q.tag === 'eng'  && newEngToday  >= MAX_NEW_ENG)  break;
+        if (q.tag === 'apwh' && newApwhToday >= MAX_NEW_APWH) break;
         const pick = q.list.shift();
         if (!existingSet.has(pick.id)) {
           state.todayQueueIds.push(pick.id);
@@ -726,6 +735,7 @@
           added++;
           if (q.tag === 'arab') newArabToday++;
           if (q.tag === 'eng')  newEngToday++;
+          if (q.tag === 'apwh') newApwhToday++;
         }
       }
     }
@@ -782,18 +792,12 @@
     const StabilityRating = clamp(Math.pow(1.1 - stability, 2), 0.05, 2);
     let TotalUrgency = Math.max(0.15, urgency * 3) * Math.max(0.5, (examUrgency || 2) / 3) * MasteryRating + Math.pow(StabilityRating, 4);
 
-    // Malek's Weekend History (0470) Bonus (Fri, Sat, Thu >= 2PM, Sun <= 8AM)
-    if (subjectCode === 'hist') {
-      const Now = new Date();
-      const Day = Now.getDay();
-      const Hour = Now.getHours();
-      if ((Day === 5 || Day === 6) || (Day === 4 && Hour >= 14) || (Day === 0 && Hour <= 8)) {
-        TotalUrgency *= HistoryBonusWeight;
-      }
-    }
-
-    // Core subjects stay full priority; languages stay gentler so core exam prep dominates
-    const subjWeight = subjectCode === 'eng' ? 0.68 : (subjectCode === 'arab' ? 0.82 : 1.0);
+    // Core IGCSE Finals subjects stay #1 priority during Finals (Days 0-13); AP World stays light during Finals and ramps up Dec 15-31!
+    const apwhWeight = (state.activeDay || 0) <= 13 ? 0.78 : 1.05;
+    const subjWeight = subjectCode === 'eng' ? 0.68
+      : subjectCode === 'arab' ? 0.82
+      : subjectCode === 'apwh' ? apwhWeight
+      : 1.0;
     // Boost weak / low-EMA cards so they resurface quickly across the next 1–3 days
     const weakBoost = smoothEma < 0.55 ? 1.28 : (smoothEma < 0.70 ? 1.12 : 1.0);
 
@@ -2066,7 +2070,11 @@
     'Phys 0625|4.1': 'Magnetism', 'Phys 0625|4.2': 'Electrical Quantities', 'Phys 0625|4.3': 'Electric Circuits',
     'Phys 0625|4.4': 'Electrical Safety', 'Phys 0625|4.5': 'Electromagnetic Effects',
     'CS 0478|1.1': 'Number Systems', 'CS 0478|1.2': 'Text, Sound & Images', 'CS 0478|1.3': 'Data Storage & Compression',
-    'CS 0478|3.1': 'Computer Architecture', 'CS 0478|3.2': 'Input & Output Devices', 'CS 0478|3.3': 'Data Storage', 'CS 0478|3.4': 'Network Hardware'
+    'CS 0478|3.1': 'Computer Architecture', 'CS 0478|3.2': 'Input & Output Devices', 'CS 0478|3.3': 'Data Storage', 'CS 0478|3.4': 'Network Hardware',
+    'AP World|1.1': 'Developments in East Asia', 'AP World|1.2': 'Developments in Dar al-Islam',
+    'AP World|1.3': 'South & Southeast Asia', 'AP World|1.4': 'State Building in the Americas',
+    'AP World|1.5': 'State Building in Africa', 'AP World|1.6': 'Developments in Europe',
+    'AP World|1.7': 'Comparison (c. 1200–1450)'
   };
 
   let topicNav = { subj: null, ch: null, sub: null };
@@ -2277,7 +2285,7 @@
         if (!bySubj.has(c.subj)) bySubj.set(c.subj, []);
         bySubj.get(c.subj).push(c);
       }
-      const order = ['Chem 0620', 'Bio 0610', 'Phys 0625', 'CS 0478', 'Math 0580', 'History 0470', 'Arabic 0544', 'English 0500'];
+      const order = ['Chem 0620', 'Bio 0610', 'Phys 0625', 'CS 0478', 'Math 0580', 'AP World', 'Arabic 0544', 'English 0500'];
       const keys = Array.from(bySubj.keys()).sort((a, b) => {
         const ia = order.indexOf(a), ib = order.indexOf(b);
         return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib) || natCmp(a, b);
@@ -2484,9 +2492,9 @@
 
   function renderScheduleList() {
     document.getElementById('scheduleList').innerHTML = SCHEDULE_DAYS.map(s => {
-      const isToday = (s.day === state.activeDay) || (s.day === 14 && state.activeDay >= 14);
+      const isToday = (s.day === state.activeDay) || (s.day === 14 && state.activeDay >= 14 && state.activeDay <= 26) || (s.day === 27 && state.activeDay >= 27);
       return `<div class="sched-row ${isToday ? 'today' : ''}">
-        <b>${s.day < 14 ? `Day ${s.day + 1} (${s.date})` : 'Day 15+ (Perpetual Mode)'}${isToday ? ' · ACTIVE' : ''}</b><br/>
+        <b>${s.day < 14 ? `Day ${s.day + 1} (${s.date})` : s.date}${isToday ? ' · ACTIVE' : ''}</b><br/>
         <span style="color:var(--muted)">${s.label}</span>
       </div>`;
     }).join('');
@@ -2496,14 +2504,16 @@
   function normalizeExternalCard(raw) {
     if (!raw || !raw.id) return null;
     const sc = String(raw.subject || '');
-    const subj = sc.includes('0470') ? 'History 0470'
+    const subj = sc.includes('APWH') || sc.toLowerCase().includes('ap world') ? 'AP World'
+      : sc.includes('0470') ? 'History 0470'
       : sc.includes('0508') || sc.includes('0544') ? 'Arabic 0544'
       : sc.includes('0500') ? 'English 0500'
       : sc.includes('0620') ? 'Chem 0620'
       : sc.includes('0625') ? 'Phys 0625'
       : sc.includes('0478') ? 'CS 0478'
       : sc.includes('0610') ? 'Bio 0610' : (raw.subjectName || sc || 'Imported');
-    const tag = sc.includes('0470') ? 'hist' : sc.includes('0508') ? 'arab' : sc.includes('0500') ? 'eng'
+    const tag = sc.includes('APWH') || sc.toLowerCase().includes('ap world') ? 'apwh'
+      : sc.includes('0470') ? 'hist' : sc.includes('0508') ? 'arab' : sc.includes('0500') ? 'eng'
       : sc.includes('0620') ? 'chem' : sc.includes('0625') ? 'phys' : sc.includes('0478') ? 'cs' : 'bio';
     return {
       id: raw.id, subj, tag,

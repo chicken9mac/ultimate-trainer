@@ -15,7 +15,7 @@ SUBJ_META = {
     "0580_Math":    ("0580", "Math 0580",    "math"),
     "0508_Arabic":  ("0508", "Arabic 0544",  "arab"),
     "0500_English": ("0500", "English 0500", "eng"),
-    "0470_History": ("0470", "History 0470", "hist"),
+    "APWH_Unit1":   ("APWH", "AP World",     "apwh"),
 }
 
 # Post-finals / external-exam chapters (tucked cleanly under Menu -> Topics until Dec 15+ or 1-tap Add!)
@@ -81,14 +81,12 @@ def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
         return idx_in_group
     if subj_code == "0500":  # English 0500/AP/SAT: 2–3 new words per week!
         return idx_in_group * 2 + (idx_in_group // 3)
-    if subj_code == "0470":  # History KQ1-KQ6 ONLY
-        if s == "KQ1": return 0
-        if s == "KQ2": return 1
-        if s == "KQ3": return 2
-        if s == "KQ4": return 3 + min(2, int(idx_in_group * 3 / max(1, total_in_group)))
-        if s == "KQ5": return 6 + min(5, int(idx_in_group * 6 / max(1, total_in_group)))
-        if s == "KQ6": return 12
-        return 12
+    if subj_code == "APWH":  # AP World Unit 1 (1200-1450): gentle 4/day during Finals (Dec 4-14, Days 3-13), then full rollout Dec 15-27 (Days 14-26) for total long-term lock-in by Dec 31!
+        if idx_in_group < 44:
+            return 3 + (idx_in_group // 4)
+        rem_idx = idx_in_group - 44
+        rem_tot = max(1, total_in_group - 44)
+        return 14 + min(12, int(rem_idx * 13 / rem_tot))
     return 0
 
 # Exact curated card-ID whitelist: ONLY attach a verified textbook/exam diagram when the visual
@@ -124,8 +122,6 @@ MEDIA_BY_ID = {
     "phys_0625_4.5_flemings_lhr": "fleming",
     "phys_0625_4.5_transformer_construction": "transformer",
     "phys_0625_4.5_transformer_operation": "transformer",
-    # History 0470
-    "hist_0470_kq5_q055_13": "cuba_map",
 }
 
 def infer_media(cid):
@@ -141,6 +137,18 @@ for fn in sorted(os.listdir(ASSETS_DIR)):
 unified = []
 seen_ids = set()
 eng_global_idx = 0
+apwh_global_idx = 0
+
+# Pre-count total APWH Unit 1 unique concepts so Dec 4-14 (4/day) + Dec 15-27 (full sweep) distributes cleanly!
+apwh_total_concepts = 0
+apwh_dir = os.path.join(CB_DIR, "APWH_Unit1")
+if os.path.isdir(apwh_dir):
+    for fn in sorted(os.listdir(apwh_dir)):
+        if not fn.endswith(".json"): continue
+        with open(os.path.join(apwh_dir, fn), encoding="utf-8") as f:
+            raw = json.load(f)
+        arr = raw["cards"] if isinstance(raw, dict) and "cards" in raw else raw
+        apwh_total_concepts += len({str(c.get("id", "")).strip() for c in arr if str(c.get("id", "")).strip()})
 
 for folder in sorted(SUBJ_META.keys()):
     sp = os.path.join(CB_DIR, folder)
@@ -198,6 +206,9 @@ for folder in sorted(SUBJ_META.keys()):
             elif subj_code == "0500":
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], eng_global_idx, 100)
                 eng_global_idx += 1
+            elif subj_code == "APWH":
+                g["day"] = assign_day(subj_code, ch_num, g["sub"], apwh_global_idx, max(1, apwh_total_concepts))
+                apwh_global_idx += 1
             else:
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], sub_idx, sub_totals[g["sub"]])
             med = infer_media(g["id"])

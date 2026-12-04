@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "apwh_1.2_islam_spread_methods",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islam expand from India to Spain after Muhammad's death in 632?",
+    "answer": "Through military expansion combined with the activities of merchants, missionaries, and Sufis.",
+    "why": "Both state conquest and peaceful trade and preaching extended Dar al-Islam across Afro-Eurasia."
+  },
+  {
+    "id": "apwh_1.2_islam_spread_methods",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which combination of agents drove the spread of Islam from India to Spain?",
+    "options": [
+      "Military expansion, merchants, missionaries, and Sufis",
+      "Maritime voyages, printing presses, and European guilds",
+      "Feudal knights, agricultural serfs, and village councils",
+      "Nomadic herders, Chinese bureaucrats, and Daoist priests"
+    ],
+    "answer": 0,
+    "why": "After 632, Muslim rule grew via conquest while merchants, missionaries, and Sufis spread the faith."
+  },
+  {
+    "id": "apwh_1.2_abbasid_challenges",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did external threats to the Abbasid Caliphate compare to Song China's?",
+    "answer": "Like China, the Abbasids faced Central Asian nomads, but unlike China, they also confronted European Crusaders.",
+    "why": "Multiple invasions during the 1100s and 1200s accelerated the Abbasid Empire's fragmentation."
+  },
+  {
+    "id": "apwh_1.2_abbasid_challenges",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did invaders attacking the Abbasid Empire in the 1100s–1200s differ from Song China's?",
+    "options": [
+      "The Abbasids faced only naval pirates from Southeast Asia",
+      "The Abbasids confronted European Crusaders as well as nomads",
+      "The Abbasids avoided conflicts with Central Asian nomads",
+      "The Abbasids fought primarily against Japanese samurai"
+    ],
+    "answer": 1,
+    "why": "Both realms battled Central Asian nomads, but European Crusaders additionally invaded Islamic lands."
+  },
+  {
+    "id": "apwh_1.2_mamluks_origin",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Who were the Mamluks, and why did they enjoy unusual mobility for enslaved people?",
+    "answer": "Enslaved soldiers—often ethnic Turks from Central Asia—purchased by Arabs as soldiers and later bureaucrats.",
+    "why": "Serving in military and administrative roles gave Mamluks far more advancement than most enslaved people."
+  },
+  {
+    "id": "apwh_1.2_mamluks_origin",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Why did Mamluks gain more opportunities for advancement than most enslaved people?",
+    "options": [
+      "They were granted instant freedom upon entering Egypt",
+      "They controlled all European wool guilds in Alexandria",
+      "They served as soldiers and bureaucrats for Arab rulers",
+      "They inherited tax-exempt estates from Abbasid caliphs"
+    ],
+    "answer": 2,
+    "why": "Purchased as elite Turkic soldiers and later bureaucrats, Mamluks rose into positions of real power."
+  },
+  {
+    "id": "apwh_1.2_mamluk_sultanate",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "When did the Mamluk Sultanate rule Egypt, and what fueled its prosperity?",
+    "answer": "From 1250 to 1517; after seizing Egypt's government, they prospered by trading cotton and sugar with Europe.",
+    "why": "Controlling trade links between the Islamic world and Europe enriched the Mamluk state."
+  },
+  {
+    "id": "apwh_1.2_mamluk_sultanate",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did the Mamluk Sultanate (1250–1517) build economic prosperity in Egypt?",
+    "options": [
+      "By exporting steel plows and porcelain to Song China",
+      "By taxing silver mines seized from medieval Spain",
+      "By monopolizing overland Silk Road horse caravans",
+      "By facilitating cotton and sugar trade with Europe"
+    ],
+    "answer": 3,
+    "why": "Mamluks seized Egypt in 1250 and thrived as intermediaries in Mediterranean cotton and sugar commerce."
+  },
+  {
+    "id": "apwh_1.2_mamluk_decline",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What economic shift caused the Mamluk Sultanate to decline in power?",
+    "answer": "Portuguese and other Europeans developed new maritime sea routes that bypassed Mamluk trade networks.",
+    "why": "Losing their lucrative commercial role between Europe and the Islamic world undercut Mamluk wealth."
+  },
+  {
+    "id": "apwh_1.2_mamluk_decline",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What major development weakened the Mamluk Sultanate's economic power?",
+    "options": [
+      "Europeans opened new sea routes bypassing Mamluk trade",
+      "Mongol armies conquered Cairo and burned its markets",
+      "Seljuk sultans banned cotton exports across Egypt",
+      "Abbasid caliphs reclaimed military control of Cairo"
+    ],
+    "answer": 0,
+    "why": "When Portuguese and other Europeans pioneered new ocean routes, Mamluk trade revenues fell sharply."
+  },
+  {
+    "id": "apwh_1.2_seljuk_turks",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Who were the Seljuk Turks, and where did they expand starting in the 11th century?",
+    "answer": "Muslim Turks from Central Asia who conquered parts of the Middle East, reaching nearly to Western China.",
+    "why": "Their conquests carved a major Turkic-led state out of weakening Abbasid territory."
+  },
+  {
+    "id": "apwh_1.2_seljuk_turks",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Where did the Muslim Seljuk Turks originate and expand beginning in the 11th century?",
+    "options": [
+      "From Arabia, expanding southward into East Africa",
+      "From Central Asia, conquering parts of the Middle East",
+      "From Spain, advancing across northern France and Italy",
+      "From India, migrating westward into Persian deserts"
+    ],
+    "answer": 1,
+    "why": "Beginning in the 11th century, Central Asian Seljuk Turks took much of the Middle East toward Western China."
+  },
+  {
+    "id": "apwh_1.2_sultan_vs_caliph",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did the Seljuk title of 'sultan' change the Abbasid caliph's role?",
+    "answer": "By claiming political power as sultan, the Seljuk leader reduced the Abbasid caliph to chief Sunni religious authority.",
+    "why": "Political and religious authority separated as Turkic sultans took real command of governance."
+  },
+  {
+    "id": "apwh_1.2_sultan_vs_caliph",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did the Seljuk leader adopting the title 'sultan' affect the Abbasid caliph?",
+    "options": [
+      "It merged the caliphate with the Byzantine emperor's throne",
+      "It restored full Abbasid military rule over Central Asia",
+      "It reduced the caliph to chief Sunni religious authority",
+      "It abolished Sunni Islam throughout the Middle East"
+    ],
+    "answer": 2,
+    "why": "As Seljuk sultans wielded political rule, the Abbasid leader became mainly a Sunni religious figurehead."
+  },
+  {
+    "id": "apwh_1.2_crusaders_cause",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Why did European Christians organize the Crusades against Islamic lands?",
+    "answer": "Whereas Abbasids allowed Christian pilgrimage to Jerusalem, Seljuk Turks limited access, prompting Crusaders to reopen it.",
+    "why": "Restricting Christian access to Jerusalem's holy sites triggered centuries of military expeditions."
+  },
+  {
+    "id": "apwh_1.2_crusaders_cause",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What change under Seljuk rule helped trigger the European Crusades?",
+    "options": [
+      "Seljuks conquered Córdoba and closed Spanish universities",
+      "Seljuks halted all Mediterranean cotton and sugar fleets",
+      "Seljuks forced European monarchs to pay the jizya tax",
+      "Seljuks restricted Christian travel to Jerusalem sites"
+    ],
+    "answer": 3,
+    "why": "Unlike the Abbasids, Seljuk rulers limited Christian travel to Jerusalem, sparking Crusader campaigns."
+  },
+  {
+    "id": "apwh_1.2_mongols_baghdad",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What decisive blow did the Mongols deal to the Middle East in 1258?",
+    "answer": "They conquered the remaining Abbasid Empire in Baghdad and ended Seljuk rule.",
+    "why": "The 1258 fall of Baghdad marked the final collapse of the centuries-old Abbasid Caliphate."
+  },
+  {
+    "id": "apwh_1.2_mongols_baghdad",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What major political event occurred when Mongols attacked Baghdad in 1258?",
+    "options": [
+      "They conquered the Abbasid Empire and ended Seljuk rule",
+      "They restored the Umayyad Caliphate over Persia and Iraq",
+      "They converted immediately to Christianity and joined Crusaders",
+      "They established the Mamluk Sultanate inside Baghdad's walls"
+    ],
+    "answer": 0,
+    "why": "Originating in Central Asia, Mongol conquerors destroyed the remaining Abbasid state in 1258."
+  },
+  {
+    "id": "apwh_1.2_mamluks_stop_mongols",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Which Islamic state halted the Mongols' westward advance?",
+    "answer": "The Mamluks stopped the Mongols in Egypt after the 1258 fall of Baghdad.",
+    "why": "Defeating Mongol expansion preserved Egypt and North Africa under Mamluk Islamic rule."
+  },
+  {
+    "id": "apwh_1.2_mamluks_stop_mongols",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Who successfully stopped the Mongols as they pushed westward after 1258?",
+    "options": [
+      "The Abbasid army outside Jerusalem",
+      "The Mamluks defending Egypt",
+      "The Umayyad fleet from Spain",
+      "The Seljuk sultan in Persia"
+    ],
+    "answer": 1,
+    "why": "Although Mongols toppled Baghdad and the Seljuks, Egyptian Mamluks halted their further advance."
+  },
+  {
+    "id": "apwh_1.2_baghdad_trade_shift",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did shifting trade routes contribute to Baghdad's long-term decline?",
+    "answer": "Trade shifted northward, draining Baghdad's wealth and population so canals went unrepaired and farms failed.",
+    "why": "Economic competition decayed Baghdad's infrastructure even before military conquest finished it off."
+  },
+  {
+    "id": "apwh_1.2_baghdad_trade_shift",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What chain reaction followed when Eurasian trade routes shifted north of Baghdad?",
+    "options": [
+      "Baghdad taxed European pilgrims heavily to expand canals",
+      "Baghdad industrialized rapidly using Chinese coal imports",
+      "Lost wealth decayed canals and reduced urban food supply",
+      "Merchants relocated the House of Wisdom to Bukhara overnight"
+    ],
+    "answer": 2,
+    "why": "Without trade revenues, Baghdad could not maintain irrigation canals or feed its shrinking urban population."
+  },
+  {
+    "id": "apwh_1.2_turkic_shift",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did the ethnic leadership of new Islamic states differ from the Abbasid Caliphate?",
+    "answer": "While Arabs and Persians led the Abbasids, new states like Mamluks, Seljuks, and Delhi Sultanate were Turkic-shaped.",
+    "why": "Political fragmentation shifted Islamic state power toward Central Asian Turkic peoples."
+  },
+  {
+    "id": "apwh_1.2_turkic_shift",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which ethnic group dominated most new Islamic states after Abbasid fragmentation?",
+    "options": [
+      "Frankish converts from Western Europe",
+      "Han bureaucrats migrating from China",
+      "Berber sailors from coastal Spain",
+      "Turkic peoples from Central Asia"
+    ],
+    "answer": 3,
+    "why": "Unlike the Arab-Persian Abbasids, the Seljuks, Mamluks, and Delhi Sultanate had Central Asian Turkic roots."
+  },
+  {
+    "id": "apwh_1.2_delhi_sultanate_link",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Which South Asian and later 16th-century Islamic empires shared Central Asian Turkic roots?",
+    "answer": "The Delhi Sultanate in South Asia, followed by the 16th-century Ottoman, Safavid, and Mughal empires.",
+    "why": "Turkic leadership remained a lasting political thread across Islamic empires for centuries."
+  },
+  {
+    "id": "apwh_1.2_delhi_sultanate_link",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which trio of 16th-century Islamic empires traced roots to Turkic cultures like the Delhi Sultanate?",
+    "options": [
+      "Ottoman, Safavid, and Mughal empires",
+      "Umayyad, Abbasid, and Song empires",
+      "Mamluk, Khmer, and Jin empires",
+      "Roman, Byzantine, and Frankish empires"
+    ],
+    "answer": 0,
+    "why": "Turkic roots linked earlier sultanates to the Ottoman (Turkey), Safavid (Persia), and Mughal (India) empires."
+  },
+  {
+    "id": "apwh_1.2_cultural_unity_shariah",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What kept fragmented Islamic states united as a single cultural region?",
+    "answer": "Shared trade networks, the common use of shariah law, and great universities sharing intellectual innovations.",
+    "why": "Even without one caliphate, religion, law, trade, and scholarship bound Dar al-Islam together."
+  },
+  {
+    "id": "apwh_1.2_cultural_unity_shariah",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which shared institution created similar legal systems across politically fragmented Islamic states?",
+    "options": [
+      "Confucian civil service ordinances",
+      "The common use of shariah law",
+      "Feudal vassalage oaths to kings",
+      "Roman Senate constitutional codes"
+    ],
+    "answer": 1,
+    "why": "Shared shariah jurisprudence, commerce, and scholarship maintained cultural unity across Dar al-Islam."
+  },
+  {
+    "id": "apwh_1.2_islamic_universities",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Which four cities hosted great universities that shared innovations across Dar al-Islam?",
+    "answer": "Baghdad (Iraq), Córdoba (Spain), Cairo (Egypt), and Bukhara (Central Asia).",
+    "why": "Linked by trade and Arabic scholarship, these hubs circulated ideas across three continents."
+  },
+  {
+    "id": "apwh_1.2_islamic_universities",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which set of cities served as major university centers across the Islamic world?",
+    "options": [
+      "Hangzhou, Kyoto, Hanoi, and Seoul",
+      "Paris, London, Rome, and Venice",
+      "Baghdad, Córdoba, Cairo, and Bukhara",
+      "Timbuktu, Cuzco, Delhi, and Athens"
+    ],
+    "answer": 2,
+    "why": "Universities in Baghdad, Córdoba, Cairo, and Bukhara formed a vast transregional scholarly network."
+  },
+  {
+    "id": "apwh_1.2_house_of_wisdom",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What was the House of Wisdom in Abbasid Baghdad?",
+    "answer": "A renowned center of learning where scholars traveled from afar to translate, study, and advance knowledge.",
+    "why": "It anchored Baghdad's Golden Age and fueled knowledge transfers across Afro-Eurasia."
+  },
+  {
+    "id": "apwh_1.2_house_of_wisdom",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What role did the House of Wisdom play under the Abbasid Empire?",
+    "options": [
+      "It functioned as a fortress defending Baghdad's canals",
+      "It served as the royal harem for Abbasid caliphs' wives",
+      "It operated as a state guild minting silver trade coins",
+      "It drew distant scholars as a famed center of learning"
+    ],
+    "answer": 3,
+    "why": "Abbasid patronage made Baghdad's House of Wisdom an international hub for research and translation."
+  },
+  {
+    "id": "apwh_1.2_greek_preservation",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islamic scholars preserve classical Greek philosophy?",
+    "answer": "They translated Greek literary and philosophical classics—such as Aristotle—into Arabic, saving them from oblivion.",
+    "why": "Arabic translations and commentaries later reintroduced classical thought to Western Europe."
+  },
+  {
+    "id": "apwh_1.2_greek_preservation",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did scholars in Dar al-Islam preserve the works of Aristotle and Greek thinkers?",
+    "options": [
+      "By translating Greek classics into Arabic for study",
+      "By carving Greek epics onto Egyptian temple walls",
+      "By shipping original Greek scrolls to Song China",
+      "By replacing Arabic with Greek in Islamic courts"
+    ],
+    "answer": 0,
+    "why": "Translating Greek moral and natural philosophy into Arabic kept classical works alive and influential."
+  },
+  {
+    "id": "apwh_1.2_indian_math_transfer",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What mathematical knowledge did Islamic scholars adopt from India and transfer to Europe?",
+    "answer": "They studied Indian mathematical texts and numerals, transmitting that knowledge to Europeans.",
+    "why": "Known later in Europe as Arabic numerals, Indian math transformed European calculation and science."
+  },
+  {
+    "id": "apwh_1.2_indian_math_transfer",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "From which region did Islamic scholars adopt mathematical texts later transferred to Europe?",
+    "options": [
+      "From Song China's printing guilds",
+      "From India's mathematical traditions",
+      "From Kievan Rus trading towns",
+      "From Frankish monastic schools"
+    ],
+    "answer": 1,
+    "why": "Islamic scholars acted as a vital bridge, studying Indian mathematics and passing it on to Europe."
+  },
+  {
+    "id": "apwh_1.2_papermaking_transfer",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did papermaking technology reach Europe through Dar al-Islam?",
+    "answer": "Muslims adopted papermaking techniques from China and later taught Europeans how to make paper.",
+    "why": "Cheaper, durable paper proved vital for spreading scholarship and ideas across Europe."
+  },
+  {
+    "id": "apwh_1.2_papermaking_transfer",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which cultural transfer path brought papermaking technology to Europe?",
+    "options": [
+      "From Japan via Indian Ocean dhows directly to France",
+      "From Egypt's Mamluks directly to Song Dynasty China",
+      "From China to Muslims, who then taught Europeans",
+      "From Greece through Roman libraries into Baghdad"
+    ],
+    "answer": 2,
+    "why": "Adopted from China by Muslims, papermaking reached Europe through Islamic contacts such as Spain."
+  },
+  {
+    "id": "apwh_1.2_al_tusi_observatory",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What astronomical achievement did Nasir al-Din al-Tusi (1201–1274) direct?",
+    "answer": "He directed the world's most advanced observatory (at Maragheh), producing the era's most accurate star charts.",
+    "why": "A polymath in astronomy, math, medicine, and philosophy, al-Tusi embodied Islamic Golden Age science."
+  },
+  {
+    "id": "apwh_1.2_al_tusi_observatory",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What made the observatory built under Nasir al-Din al-Tusi famous?",
+    "options": [
+      "It was the first observatory equipped with European telescopes",
+      "It mapped ocean currents solely for Atlantic expeditions",
+      "It replaced Islamic calendars with Chinese lunar tables",
+      "It was the most advanced and produced top astronomical charts"
+    ],
+    "answer": 3,
+    "why": "Al-Tusi's observatory yielded the most accurate astronomical charts of the premodern world."
+  },
+  {
+    "id": "apwh_1.2_al_tusi_trigonometry",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What mathematical breakthrough is credited to Nasir al-Din al-Tusi?",
+    "answer": "By studying relationships between triangle sides and angles, he laid the groundwork for trigonometry as a separate field.",
+    "why": "Treating trigonometry independently advanced both astronomy and mathematics."
+  },
+  {
+    "id": "apwh_1.2_al_tusi_trigonometry",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which branch of mathematics did Nasir al-Din al-Tusi help establish as a separate subject?",
+    "options": [
+      "Trigonometry, through triangle side-and-angle studies",
+      "Calculus, through early planetary gravity equations",
+      "Statistics, through Abbasid urban census records",
+      "Topology, through Islamic geometric mosque tiles"
+    ],
+    "answer": 0,
+    "why": "Al-Tusi's systematic study of triangles separated trigonometry into its own mathematical discipline."
+  },
+  {
+    "id": "apwh_1.2_medical_advances",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did medical care and standards advance in Dar al-Islam?",
+    "answer": "Hospital care improved in cities like Cairo, and doctors and pharmacists took exams to earn practice licenses.",
+    "why": "Formal licensing examinations raised professional reliability across Islamic urban medicine."
+  },
+  {
+    "id": "apwh_1.2_medical_advances",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What professional safeguard improved medical care in Islamic cities such as Cairo?",
+    "options": [
+      "Only royal family members could operate hospitals",
+      "Doctors and pharmacists passed exams to earn licenses",
+      "Surgical texts were restricted exclusively to Sufis",
+      "Hospitals banned herbal remedies in favor of chanting"
+    ],
+    "answer": 1,
+    "why": "Requiring examinations and licenses for doctors and pharmacists advanced medical standards."
+  },
+  {
+    "id": "apwh_1.2_ibn_khaldun",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What two academic fields is Ibn Khaldun (1332–1406) credited with founding?",
+    "answer": "Historiography (the study of historians' methods) and sociology, through his celebrated historical accounts.",
+    "why": "His analytical approach to historical change set new standards for social inquiry."
+  },
+  {
+    "id": "apwh_1.2_ibn_khaldun",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "For founding which two disciplines is the scholar Ibn Khaldun widely recognized?",
+    "options": [
+      "Astronomy and spherical trigonometry",
+      "Botany and agricultural engineering",
+      "Historiography and sociology",
+      "Anatomy and surgical pharmacology"
+    ],
+    "answer": 2,
+    "why": "Ibn Khaldun pioneered critical historical methodology (historiography) and the systematic study of society."
+  },
+  {
+    "id": "apwh_1.2_aishah_al_bauniyyah",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Who was 'A'ishah al-Ba'uniyyah (1460–1507), and what was her best-known work?",
+    "answer": "A Sufi poet and mystic—the most prolific pre-20th-century Muslim woman writer—known for praising Muhammad in poetry.",
+    "why": "Her poem 'Clear Inspiration, on Praise of the Trusted One' showed broad learning and mystical devotion."
+  },
+  {
+    "id": "apwh_1.2_aishah_al_bauniyyah",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What distinguished 'A'ishah al-Ba'uniyyah in Islamic literary history?",
+    "options": [
+      "She served as the first female sultan of Mamluk Egypt",
+      "She translated Aristotle's ethics into Latin in Córdoba",
+      "She compiled the earliest shariah tax codes in Baghdad",
+      "She was a prolific Sufi poet on mystical illumination"
+    ],
+    "answer": 3,
+    "why": "As a deeply learned Sufi mystic and writer, she produced more works than any pre-1900 female Muslim author."
+  },
+  {
+    "id": "apwh_1.2_sufism_beliefs",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Sufis' religious emphasis differ from that of most scholarly Muslims?",
+    "answer": "Sufis stressed mystical introspection to grasp divine truths beyond formal Quran study; it arose partly against Umayyad luxury.",
+    "why": "Mystical devotion offered an emotional, personal path to God alongside traditional Islamic learning."
+  },
+  {
+    "id": "apwh_1.2_sufism_beliefs",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What spiritual approach distinguished Sufis from more scholarly Islamic traditions?",
+    "options": [
+      "Using mystical introspection to grasp divine truths",
+      "Rejecting Muhammad's teachings in favor of Greek logic",
+      "Restricting worship exclusively to Baghdad's universities",
+      "Accumulating luxury estates to demonstrate divine favor"
+    ],
+    "answer": 0,
+    "why": "Sufism prioritized inner mystical experience, partly reacting against early Umayyad materialism."
+  },
+  {
+    "id": "apwh_1.2_sufi_missionaries",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Why were Sufi missionaries especially successful at winning converts to Islam?",
+    "answer": "They adapted to local cultures and sometimes wove local religious traditions into Islamic practice.",
+    "why": "Cultural flexibility made Islam accessible to diverse populations across Africa, Asia, and beyond."
+  },
+  {
+    "id": "apwh_1.2_sufi_missionaries",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What strategy helped Sufi missionaries attract many converts across Afro-Eurasia?",
+    "options": [
+      "Demanding total abandonment of every local language",
+      "Adapting to local customs and blending local elements",
+      "Leading armored armies to topple Hindu temples",
+      "Offering tax-free land grants in Córdoba and Cairo"
+    ],
+    "answer": 1,
+    "why": "By accommodating local customs and spiritual styles, Sufis eased conversion across new regions."
+  },
+  {
+    "id": "apwh_1.2_merchant_status",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Why did merchants hold higher prestige in Dar al-Islam than in Europe or China?",
+    "answer": "Muhammad and his first wife had been merchants; society esteemed merchants who dealt fairly and gave to charity.",
+    "why": "Unlike Confucian China's low view of traders, Islamic culture honored ethical commerce."
+  },
+  {
+    "id": "apwh_1.2_merchant_status",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Why were merchants more highly esteemed in Islamic society than in contemporary China or Europe?",
+    "options": [
+      "Merchants alone were permitted to serve as caliphs",
+      "Merchants were exempt from all Islamic charitable duties",
+      "Muhammad and his first wife had worked as merchants",
+      "Islamic law prohibited farming and craft production"
+    ],
+    "answer": 2,
+    "why": "Prophetic precedent and charitable ethics elevated merchants' social status across Dar al-Islam."
+  },
+  {
+    "id": "apwh_1.2_merchant_missionaries",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islamic commerce interact with trade routes and religion?",
+    "answer": "Merchants grew rich across the Silk Roads and Indian Ocean, and some were even sent out as missionaries.",
+    "why": "Trade wealth also financed the Golden Age of Islamic philosophy, science, and the arts."
+  },
+  {
+    "id": "apwh_1.2_merchant_missionaries",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Beyond accumulating wealth, what additional role did some Islamic merchants play?",
+    "options": [
+      "They governed feudal fiefs on behalf of Frankish kings",
+      "They banned non-Muslims from Indian Ocean trade ports",
+      "They replaced Turkic soldiers inside Abbasid garrisons",
+      "They served as missionaries spreading the Islamic faith"
+    ],
+    "answer": 3,
+    "why": "Islamic merchants linked Silk Road and Indian Ocean markets while also spreading Islam abroad."
+  },
+  {
+    "id": "apwh_1.2_non_arab_conquest",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islamic caliphs govern conquered non-Arab countryside populations?",
+    "answer": "Early bias against non-Arabs faded by the 9th century; soldiers could not own conquered land, leaving rural life mostly unchanged.",
+    "why": "Rural subjects simply paid tribute to Islamic caliphs instead of earlier Byzantine rulers."
+  },
+  {
+    "id": "apwh_1.2_non_arab_conquest",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Why did daily countryside life stay mostly unchanged after early Islamic conquests?",
+    "options": [
+      "Caliphs barred soldiers from owning the lands they conquered",
+      "Caliphs withdrew all armies immediately after winning battles",
+      "Conquered villagers were exempt from paying any tribute",
+      "Byzantine governors remained in military command of Egypt"
+    ],
+    "answer": 0,
+    "why": "A permanent garrison maintained order without seizing farms, collecting tribute much as Byzantium had."
+  },
+  {
+    "id": "apwh_1.2_slavery_exemptions",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Who could NOT be enslaved under Islamic rules, and where were enslaved people imported from?",
+    "answer": "Muslims could not enslave Muslims, Jews, Christians, or Zoroastrians; slaves came from Africa, Kievan Rus, and Central Asia.",
+    "why": "Religious exemptions shaped the geographic supply lines of enslaved labor into Dar al-Islam."
+  },
+  {
+    "id": "apwh_1.2_slavery_exemptions",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which groups were exempt from enslavement under Islamic law?",
+    "options": [
+      "Only ethnic Arabs born inside Medina and Mecca",
+      "Muslims, Jews, Christians, and Zoroastrians",
+      "All residents of Kievan Rus and Central Asia",
+      "Merchants and artisans living in Córdoba"
+    ],
+    "answer": 1,
+    "why": "Because Muslims and protected faiths could not be enslaved, captives came mainly from outside groups."
+  },
+  {
+    "id": "apwh_1.2_slavery_nonhereditary",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did slavery in Dar al-Islam differ from later hereditary chattel slavery?",
+    "answer": "Hereditary slavery had not developed, and many enslaved people were freed by owners after converting to Islam.",
+    "why": "Conversion and manumission created regular pathways out of bondage."
+  },
+  {
+    "id": "apwh_1.2_slavery_nonhereditary",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What commonly happened when enslaved people in Dar al-Islam converted to Islam?",
+    "options": [
+      "Their children automatically inherited enslaved status",
+      "They were deported back to Kievan Rus or Central Asia",
+      "Their owners often granted them their freedom",
+      "They were barred from entering urban mosques"
+    ],
+    "answer": 2,
+    "why": "Slavery was non-hereditary, and religious conversion frequently led owners to free enslaved people."
+  },
+  {
+    "id": "apwh_1.2_enslaved_women",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did enslaved women's daily freedoms in Dar al-Islam compare to legal wives'?",
+    "answer": "Concubines could visit markets and perform music or dance before unrelated men, sometimes earning enough to buy freedom.",
+    "why": "Ironically, enslaved women often had greater public mobility than secluded free wives."
+  },
+  {
+    "id": "apwh_1.2_enslaved_women",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How could some enslaved women in Dar al-Islam earn money to buy their freedom?",
+    "options": [
+      "By inheriting half of their master's agricultural estates",
+      "By serving as licensed doctors in Cairo's hospitals",
+      "By testifying in shariah courts on behalf of merchants",
+      "By dancing or performing musically before unrelated men"
+    ],
+    "answer": 3,
+    "why": "Permitted to enter markets and perform publicly, enslaved women could sometimes save enough to purchase freedom."
+  },
+  {
+    "id": "apwh_1.2_hijab_origins",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Where did the practice of women covering their heads and faces originate, and what is hijab?",
+    "answer": "Veiling predated Islam in Central Asia and Byzantium; under Islam it solidified as hijab—modest dress or a covering.",
+    "why": "Pre-Islamic regional customs blended into everyday Islamic social norms for women and men alike."
+  },
+  {
+    "id": "apwh_1.2_hijab_origins",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What was the historical origin of women's head and face covering later solidified as hijab?",
+    "options": [
+      "Earlier cultural customs in Central Asia and Byzantium",
+      "Song Chinese court etiquette brought along Silk Roads",
+      "Frankish monastic dress adopted after Tours in 732",
+      "Indian Buddhist temple rules imported via merchants"
+    ],
+    "answer": 0,
+    "why": "Head and face coverings existed in Byzantium and Central Asia long before solidifying under Islam."
+  },
+  {
+    "id": "apwh_1.2_muhammad_dowries",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Muhammad reform the custom of marriage dowries?",
+    "answer": "He insisted that dowries paid by prospective husbands go directly to the bride rather than to her father.",
+    "why": "Directing the dowry to the wife gave women personal economic security within marriage."
+  },
+  {
+    "id": "apwh_1.2_muhammad_dowries",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What change did Muhammad introduce regarding marriage dowries?",
+    "options": [
+      "He banned marriage dowries completely across Arabia",
+      "He required dowries go to the bride, not her father",
+      "He redirected all marriage dowries to Abbasid mosques",
+      "He required brides' fathers to pay the groom's family"
+    ],
+    "answer": 1,
+    "why": "Ensuring the bride herself received the dowry strengthened women's financial standing."
+  },
+  {
+    "id": "apwh_1.2_female_infanticide",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Muhammad and his first wife Khadija elevate recognition of women?",
+    "answer": "Muhammad forbade female infanticide (killing newborn girls); his educated, business-owning first wife set a capable example.",
+    "why": "These early precedents raised women's baseline dignity and social recognition in Arabia."
+  },
+  {
+    "id": "apwh_1.2_female_infanticide",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which pre-Islamic practice did Muhammad explicitly forbid to protect women?",
+    "options": [
+      "Women owning independent commercial businesses",
+      "Women inheriting property from deceased parents",
+      "Female infanticide, the killing of newborn girls",
+      "Widows choosing to remarry after a husband's death"
+    ],
+    "answer": 2,
+    "why": "Banning female infanticide and honoring his educated merchant wife raised women's status in early Islam."
+  },
+  {
+    "id": "apwh_1.2_women_property_rights",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islamic women's property rights compare to Christian and Jewish women's?",
+    "answer": "Islamic women held higher status: they could inherit property and retain ownership even after marriage.",
+    "why": "Independent property control distinguished Muslim women legally from many contemporaries."
+  },
+  {
+    "id": "apwh_1.2_women_property_rights",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which economic right did free Islamic women hold compared to most Christian or Jewish peers?",
+    "options": [
+      "Exemption from obeying any shariah court rulings",
+      "Equal inheritance shares double those of male siblings",
+      "Exclusive legal authority over urban merchant guilds",
+      "Inheriting property and keeping ownership after marriage"
+    ],
+    "answer": 3,
+    "why": "Islamic law protected women's ability to inherit assets and keep them in their own name after marriage."
+  },
+  {
+    "id": "apwh_1.2_women_divorce_remarry",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What marital and reproductive rights did free women hold in Dar al-Islam?",
+    "answer": "Widows could remarry, divorced women got cash settlements, wives could sometimes initiate divorce, and birth control was allowed.",
+    "why": "These legal protections gave Muslim women meaningful leverage within family law."
+  },
+  {
+    "id": "apwh_1.2_women_divorce_remarry",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which set of marital rights was available to free women in Islamic society?",
+    "options": [
+      "Widow remarriage, divorce settlements, and birth control",
+      "Marrying up to four husbands simultaneously under shariah",
+      "Studying openly in mosques alongside unrelated male peers",
+      "Serving as cavalry commanders in Seljuk Turkish armies"
+    ],
+    "answer": 0,
+    "why": "Free Muslim women could remarry, receive divorce settlements, seek divorce under set terms, and use birth control."
+  },
+  {
+    "id": "apwh_1.2_women_shariah_court",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How was a woman's legal testimony treated in a shariah court?",
+    "answer": "Women testifying were protected from retaliation, though a woman's testimony counted for only half that of a man.",
+    "why": "Shariah granted women legal standing and protection, while still reflecting patriarchal inequality."
+  },
+  {
+    "id": "apwh_1.2_women_shariah_court",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did shariah courts evaluate the testimony of a Muslim woman?",
+    "options": [
+      "Women were completely barred from speaking in court",
+      "She was protected from retaliation, worth half a man's",
+      "Her testimony counted equally to two men's statements",
+      "Only enslaved concubines could testify in property cases"
+    ],
+    "answer": 1,
+    "why": "Islamic law shielded female witnesses from retaliation yet weighted their testimony at half a man's."
+  },
+  {
+    "id": "apwh_1.2_urban_harem_limits",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did urbanization in Islamic regions affect women's daily freedoms?",
+    "answer": "The rise of towns and cities brought new restrictions, symbolized by the veil and the harem (separate women's quarters).",
+    "why": "As in other urbanizing societies, city life increasingly confined elite women to domestic spaces."
+  },
+  {
+    "id": "apwh_1.2_urban_harem_limits",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What two institutions best symbolized growing urban restrictions on Islamic women?",
+    "options": [
+      "Foot binding and Confucian examination halls",
+      "Monastic convents and medieval manor courts",
+      "The veil and the harem (separate quarters)",
+      "The jizya tax and urban merchant charters"
+    ],
+    "answer": 2,
+    "why": "Urban growth across Dar al-Islam tightened social seclusion, epitomized by veiling and the harem."
+  },
+  {
+    "id": "apwh_1.2_women_sources_gap",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Why is it difficult for historians to know how pre-1450 Islamic women viewed their status?",
+    "answer": "Most surviving written records from Dar al-Islam before 1450 were authored by men.",
+    "why": "Male authorship creates a major perspective gap in primary sources on women's lived experiences."
+  },
+  {
+    "id": "apwh_1.2_women_sources_gap",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What limits historians' knowledge of how pre-1450 Islamic women viewed their own lives?",
+    "options": [
+      "Women were forbidden from learning to read or write",
+      "Mongol armies burned all women's diaries in Spain",
+      "Shariah courts destroyed every record involving wives",
+      "Most surviving pre-1450 texts were written by men"
+    ],
+    "answer": 3,
+    "why": "Because men wrote nearly all surviving accounts before 1450, women's own voices are scarce in the record."
+  },
+  {
+    "id": "apwh_1.2_al_andalus_origin",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "When and how did Umayyad Islamic rule begin in Spain (Al-Andalus)?",
+    "answer": "In 711, Muslim forces crossed from North Africa into southern Spain and made Córdoba their capital, ruling for seven centuries.",
+    "why": "Though brief in the Middle East, Umayyad power endured in Spain as a prosperous European outpost of Islam."
+  },
+  {
+    "id": "apwh_1.2_al_andalus_origin",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which city became the Umayyad capital after Muslim forces invaded Spain in 711?",
+    "options": [
+      "Córdoba, capital of Al-Andalus",
+      "Baghdad, capital of Mesopotamia",
+      "Cairo, capital of Nile Egypt",
+      "Bukhara, capital of Central Asia"
+    ],
+    "answer": 0,
+    "why": "After crossing from North Africa in 711, Umayyad rulers made Córdoba the vibrant capital of Al-Andalus."
+  },
+  {
+    "id": "apwh_1.2_battle_of_tours",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What was the significance of the Battle of Tours in 732?",
+    "answer": "Frankish forces defeated the Muslim army, halting rapid Islamic military expansion into Western Europe.",
+    "why": "Most of Western Europe remained Christian, while Muslims continued ruling Spain for seven centuries."
+  },
+  {
+    "id": "apwh_1.2_battle_of_tours",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What long-term boundary did the 732 Battle of Tours establish?",
+    "options": [
+      "It ended Islamic rule across Spain and North Africa",
+      "It halted rapid Islamic expansion in Western Europe",
+      "It forced the Abbasid caliph to flee to Constantinople",
+      "It opened a direct land trade road to Abbasid Baghdad"
+    ],
+    "answer": 1,
+    "why": "The rare Frankish victory at Tours kept most of Western Europe Christian while Al-Andalus thrived in Spain."
+  },
+  {
+    "id": "apwh_1.2_cordoba_toleration",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Umayyad rulers in Córdoba treat Christians and Jews?",
+    "answer": "They fostered a climate of religious toleration where Muslims, Christians, and Jews—'People of the Book'—coexisted peacefully.",
+    "why": "Peaceful coexistence encouraged rich intellectual and commercial collaboration across faiths."
+  },
+  {
+    "id": "apwh_1.2_cordoba_toleration",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Why did Umayyad Córdoba tolerate Christians and Jews living under Islamic rule?",
+    "options": [
+      "Umayyad rulers planned to convert Spain to Judaism",
+      "Frankish armies permanently occupied Córdoba's palace",
+      "Muslims viewed them both as 'People of the Book'",
+      "Christians and Jews outnumbered Muslims inside Baghdad"
+    ],
+    "answer": 2,
+    "why": "Respecting monotheistic 'People of the Book' let Muslims, Christians, and Jews coexist and collaborate."
+  },
+  {
+    "id": "apwh_1.2_jizya_tax",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What was the jizya tax in Islamic territories?",
+    "answer": "A required tax paid by non-Muslims in exchange for safe-conduct, property security, and freedom of worship.",
+    "why": "Early Islamic peace terms, as in Jerusalem, paired the jizya with legal toleration of Christian churches."
+  },
+  {
+    "id": "apwh_1.2_jizya_tax",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What did non-Muslim subjects receive in return for paying the jizya tax?",
+    "options": [
+      "Automatic elevation into the Abbasid royal palace",
+      "Complete control over Islamic frontier garrisons",
+      "Exemption from obeying local urban market statutes",
+      "Safe-conduct, property security, and worship rights"
+    ],
+    "answer": 3,
+    "why": "Paying the jizya secured non-Muslims' lives, property, and right to worship without religious coercion."
+  },
+  {
+    "id": "apwh_1.2_dhows_trade",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What were dhows, and how did they support Al-Andalus's trade?",
+    "answer": "Long, thin-hulled ships first developed in India or China that carried Asian goods into Spain and wider Europe.",
+    "why": "Built for cargo rather than warfare, dhows linked Córdoba to Chinese and Southeast Asian products."
+  },
+  {
+    "id": "apwh_1.2_dhows_trade",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What key design feature made dhows valuable to Islamic trade into Spain?",
+    "options": [
+      "Long, thin hulls ideal for carrying cargo, not warfare",
+      "Heavy steel rams designed for sinking Crusader fleets",
+      "Coal-burning engines imported from Song Dynasty China",
+      "Flat canal barges built solely for Egypt's Nile River"
+    ],
+    "answer": 0,
+    "why": "Originating in India or China, dhows carried Chinese and Southeast Asian goods into Al-Andalus and Europe."
+  },
+  {
+    "id": "apwh_1.2_cordoba_library",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What distinction did Córdoba hold as a center of learning in Al-Andalus?",
+    "answer": "Córdoba possessed the largest library in the world at the time, making Al-Andalus a premier scholarly hub.",
+    "why": "Its vast collections attracted thinkers and facilitated major cross-cultural knowledge transfers."
+  },
+  {
+    "id": "apwh_1.2_cordoba_library",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What intellectual distinction did Umayyad Córdoba achieve during the medieval era?",
+    "options": [
+      "It invented woodblock printing before Tang China",
+      "It housed the largest library in the world then",
+      "It built the world's first steam-powered observatory",
+      "It replaced Latin with Arabic across all of France"
+    ],
+    "answer": 1,
+    "why": "Córdoba's immense library underscored Al-Andalus's role as Europe's greatest center of learning."
+  },
+  {
+    "id": "apwh_1.2_ibn_rushd",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "Who was Ibn Rushd (Averroes), and what topics did he write about?",
+    "answer": "A famous 12th-century scholar of Islamic Spain who wrote influential works on law, secular philosophy, science, and Aristotle.",
+    "why": "His commentaries on Aristotle profoundly shaped both Jewish and Christian European philosophy."
+  },
+  {
+    "id": "apwh_1.2_ibn_rushd",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "How did 12th-century Andalusian scholar Ibn Rushd (Averroes) influence later thinkers?",
+    "options": [
+      "He wrote Sufi love poetry praising Cairo's merchants",
+      "He designed the Maragheh astronomical observatory",
+      "He wrote on Aristotle, law, and natural sciences",
+      "He led the Umayyad invasion of southern Spain in 711"
+    ],
+    "answer": 2,
+    "why": "Known in Europe as Averroes, Ibn Rushd bridged Aristotelian reason with Islamic, Jewish, and Christian thought."
+  },
+  {
+    "id": "apwh_1.2_maimonides_aquinas",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Al-Andalus link Ibn Rushd, Maimonides, and St. Thomas Aquinas?",
+    "answer": "Ibn Rushd's Aristotle commentaries shaped Jewish thinker Maimonides, whose synthesis then influenced Christian St. Thomas Aquinas.",
+    "why": "This chain illustrates cross-cultural intellectual transfer among Muslims, Jews, and Christians."
+  },
+  {
+    "id": "apwh_1.2_maimonides_aquinas",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which chain of philosophical influence began in tolerant Al-Andalus?",
+    "options": [
+      "Xuanzang influenced Zhu Xi, who then shaped Ibn Khaldun",
+      "Murasaki Shikibu shaped Al-Tusi, who taught Prince Shotoku",
+      "Abbasid caliphs shaped Seljuk sultans, who taught Crusaders",
+      "Ibn Rushd shaped Maimonides, who influenced Thomas Aquinas"
+    ],
+    "answer": 3,
+    "why": "Maimonides blended Ibn Rushd's Aristotelian thought with scripture, profoundly shaping Thomas Aquinas."
+  },
+  {
+    "id": "apwh_1.2_renaissance_groundwork",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "How did Islamic scholarship and Asian transfers via Al-Andalus shape Europe's future?",
+    "answer": "Islamic science plus Indian math and Chinese papermaking laid the groundwork for Europe's Renaissance and Scientific Revolution.",
+    "why": "Cross-cultural exchange through Muslim Spain directly energized later European intellectual booms."
+  },
+  {
+    "id": "apwh_1.2_renaissance_groundwork",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "What major European movements were seeded by Islamic scholarship and Asian transfers via Spain?",
+    "options": [
+      "The Renaissance and the Scientific Revolution",
+      "The feudal manor system and medieval chivalry",
+      "The Crusades and the split of the Roman Empire",
+      "The fall of the Frankish monarchy and Viking raids"
+    ],
+    "answer": 0,
+    "why": "Classical translations, Islamic innovations, Indian math, and Chinese paper fueled Europe's later revival."
+  },
+  {
+    "id": "apwh_1.2_quest_for_knowledge",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What saying of Muhammad inspired Islamic scholars to borrow knowledge from other cultures?",
+    "answer": "'Go in quest of knowledge even unto China,' motivating scholars to learn from Greek, Indian, and Chinese sources.",
+    "why": "Treating learning as a religious duty propelled the Islamic Golden Age's cross-cultural synthesis."
+  },
+  {
+    "id": "apwh_1.2_quest_for_knowledge",
+    "subtopic": "1.2",
+    "type": "multiple-choice",
+    "prompt": "Which directive of Muhammad encouraged Islamic scholars to learn across cultures?",
+    "options": [
+      "'Reject all books written outside the Arabic language'",
+      "'Go in quest of knowledge even unto China'",
+      "'Trade only with ports governed by a single caliph'",
+      "'Build observatories solely within Baghdad's walls'"
+    ],
+    "answer": 1,
+    "why": "Embracing the quest for knowledge led Islamic thinkers to preserve and expand global scholarship."
+  }
+]

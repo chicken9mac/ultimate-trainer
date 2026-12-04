@@ -1,0 +1,1278 @@
+[
+  {
+    "id": "apwh_1.6_post_roman_fragmentation",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What happened to Western Europe after the Roman Empire declined in the 5th–6th centuries?",
+    "answer": "Trade and intellectual life receded as warring kingdoms replaced Rome, leaving only the Catholic Church powerful across Europe.",
+    "why": "Political fragmentation set the stage for feudalism and Church dominance."
+  },
+  {
+    "id": "apwh_1.6_post_roman_fragmentation",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which institution remained powerful across most of Western Europe after Rome's 5th–6th century decline?",
+    "options": [
+      "The Roman Catholic Church",
+      "The Byzantine Imperial Senate",
+      "The Hanseatic Merchant League",
+      "The English Royal Parliament"
+    ],
+    "answer": 0,
+    "why": "Amid small warring kingdoms, the Catholic Church stayed dominant until the 1500s."
+  },
+  {
+    "id": "apwh_1.6_high_middle_ages",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What characterized the High Middle Ages (1000–1450) in Europe?",
+    "answer": "Trade and learning revived across Europe, as scholars like Peter Abelard studied Aristotle while remaining faithful Christians.",
+    "why": "Marked Europe's gradual shift from isolation toward commercial and cultural revival."
+  },
+  {
+    "id": "apwh_1.6_high_middle_ages",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did Peter Abelard exemplify intellectual life during the High Middle Ages (1000–1450)?",
+    "options": [
+      "He rejected all Greek texts to preserve monastic isolation",
+      "He studied Aristotle while remaining a faithful Christian",
+      "He translated Arabic algebra into Middle English vernacular",
+      "He led an armed revolt against the Roman Catholic papacy"
+    ],
+    "answer": 1,
+    "why": "High Middle Ages thinkers revived classical learning within a Christian framework."
+  },
+  {
+    "id": "apwh_1.6_feudalism_definition",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was European feudalism, and why did it emerge?",
+    "answer": "A decentralized political system exchanging land for loyalty, created for protection against bandits, rival lords, and Vikings.",
+    "why": "Substituted local mutual obligations for a missing central government."
+  },
+  {
+    "id": "apwh_1.6_feudalism_definition",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did medieval Europeans rely on the decentralized system of feudalism?",
+    "options": [
+      "To finance overseas merchant voyages across the Atlantic",
+      "To administer civil service exams across imperial provinces",
+      "To provide local defense against bandits, rivals, and Vikings",
+      "To replace agricultural estates with urban banking networks"
+    ],
+    "answer": 2,
+    "why": "Lacking strong central states, people traded loyalty and labor for security."
+  },
+  {
+    "id": "apwh_1.6_fiefs_vassals",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did fiefs and vassals operate in the feudal hierarchy?",
+    "answer": "Kings granted land tracts (fiefs) to lords, making them vassals owing service; lords granted land to knights for military service.",
+    "why": "Created layered bonds of military loyalty tied directly to landholding."
+  },
+  {
+    "id": "apwh_1.6_fiefs_vassals",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "In medieval European feudalism, what did a vassal receive from a monarch or higher lord?",
+    "options": [
+      "A regular cash salary paid from urban commercial guilds",
+      "A hereditary seat inside the Roman papal bureaucracy",
+      "A charter granting permanent exemption from military duty",
+      "A tract of land called a fief in return for loyal service"
+    ],
+    "answer": 3,
+    "why": "Fiefs funded warriors and bound lords and knights to their superiors."
+  },
+  {
+    "id": "apwh_1.6_feudal_wealth_land",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How was wealth measured under the medieval European feudal system?",
+    "answer": "Because the entire feudal economy rested on agriculture, wealth was measured in land rather than in cash.",
+    "why": "Explains why fiefs, not money salaries, secured noble and knightly loyalty."
+  },
+  {
+    "id": "apwh_1.6_feudal_wealth_land",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How was wealth primarily measured within Europe's agricultural feudal system?",
+    "options": [
+      "In tracts of land rather than in cash",
+      "In printed paper bills backed by gold",
+      "In shares of maritime joint-stock fleets",
+      "In silver coins minted by urban guilds"
+    ],
+    "answer": 0,
+    "why": "Limited commerce made land control the foundation of medieval wealth."
+  },
+  {
+    "id": "apwh_1.6_code_of_chivalry",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the code of chivalry, and how did it affect women?",
+    "answer": "An unwritten knightly code stressing honor, courtesy, and bravery to settle disputes; it idealized women without granting rights.",
+    "why": "Put noblewomen on a pedestal rhetorically while keeping them legally subordinate."
+  },
+  {
+    "id": "apwh_1.6_code_of_chivalry",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did the feudal code of chivalry affect women's actual status in medieval Europe?",
+    "options": [
+      "It granted noblewomen equal voting power in royal parliaments",
+      "It placed women on a pedestal while giving them few real rights",
+      "It enabled female knights to inherit estates under primogeniture",
+      "It abolished patriarchal marriage rules across Western Europe"
+    ],
+    "answer": 1,
+    "why": "Chivalry demanded protection of women without expanding their legal authority."
+  },
+  {
+    "id": "apwh_1.6_manorial_system",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the manorial system?",
+    "answer": "An economic system of self-sufficient estates (manors) with churches, mills, and blacksmiths that limited outside trade.",
+    "why": "Economic counterpart to feudalism, keeping most serfs isolated on one estate."
+  },
+  {
+    "id": "apwh_1.6_manorial_system",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the primary economic function of medieval European manors?",
+    "options": [
+      "Exporting manufactured textiles to East Asian markets",
+      "Training university scholars in classical Greek philosophy",
+      "Providing economic self-sufficiency and local defense",
+      "Collecting maritime customs duties on Baltic shipping"
+    ],
+    "answer": 2,
+    "why": "Manors produced nearly everything residents needed, minimizing outside trade."
+  },
+  {
+    "id": "apwh_1.6_serfs_obligations",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What were the legal status and obligations of serfs on a medieval manor?",
+    "answer": "Tied to the land (not slaves), serfs needed permission to travel or marry, paid crops or labor for defense, and passed status to children.",
+    "why": "Coerced hereditary farm labor sustained the self-sufficient manor economy."
+  },
+  {
+    "id": "apwh_1.6_serfs_obligations",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did serfs differ from free peasants on a medieval European manor?",
+    "options": [
+      "Serfs could freely relocate to cities whenever wages rose",
+      "Serfs owned private estates exempt from noble taxation",
+      "Serfs served solely as mounted knights during royal wars",
+      "Serfs were tied to the land and needed permission to marry"
+    ],
+    "answer": 3,
+    "why": "Serfs could not travel or marry without their lord's approval."
+  },
+  {
+    "id": "apwh_1.6_three_field_system",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the three-field system increase European agricultural output?",
+    "answer": "Farmers rotated crops across three fields: one for wheat/rye, one for nitrogen-adding legumes, and one left fallow each year.",
+    "why": "Restored soil fertility and expanded food surpluses, driving population growth."
+  },
+  {
+    "id": "apwh_1.6_three_field_system",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did medieval farmers plant peas, lentils, or beans in one field of the three-field system?",
+    "options": [
+      "Legumes enriched soil fertility by adding nitrogen to it",
+      "Legumes prevented Viking armies from crossing wet fields",
+      "Legumes required no rainfall during the Little Ice Age",
+      "Legumes were mandated by papal decrees on every manor"
+    ],
+    "answer": 0,
+    "why": "Nitrogen-fixing legumes boosted soil fertility alongside a yearly fallow field."
+  },
+  {
+    "id": "apwh_1.6_agricultural_technology",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What agricultural technologies helped expand medieval European farming and population?",
+    "answer": "Windmills and new plows—heavy wheeled plows for dense soil north of the Alps and lighter plows for southern Europe.",
+    "why": "Opened heavier northern soils to cultivation, raising food supplies and population."
+  },
+  {
+    "id": "apwh_1.6_agricultural_technology",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which medieval plow design worked best in the dense soil north of the Alps?",
+    "options": [
+      "Wooden digging sticks pulled by serfs",
+      "Heavier plows equipped with wheels",
+      "Lighter scratch plows without wheels",
+      "Bronze chisels driven by watermills"
+    ],
+    "answer": 1,
+    "why": "Heavy wheeled plows turned thick northern soils, expanding arable farmland."
+  },
+  {
+    "id": "apwh_1.6_centralizing_monarchies",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did European monarchs grow more powerful than feudal lords in the later Middle Ages?",
+    "answer": "They hired their own bureaucracies and militaries directly loyal to the crown, especially in England and France.",
+    "why": "Reduced royal dependence on vassal nobles and shaped early modern nations."
+  },
+  {
+    "id": "apwh_1.6_centralizing_monarchies",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did later medieval European monarchs weaken the power of regional feudal lords?",
+    "options": [
+      "By abolishing manorial agriculture across their kingdoms",
+      "By surrendering tax collection to independent urban guilds",
+      "By hiring bureaucracies and armies loyal to the crown",
+      "By granting every village serf an equal voice in royal courts"
+    ],
+    "answer": 2,
+    "why": "Crown-employed officials and soldiers bypassed feudal intermediaries."
+  },
+  {
+    "id": "apwh_1.6_philip_ii_france",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What political innovation did King Philip II (1180–1223) introduce in France?",
+    "answer": "Philip II was the first French king to develop a real royal bureaucracy to administer the kingdom.",
+    "why": "Marked a key step in centralizing French royal power over feudal lords."
+  },
+  {
+    "id": "apwh_1.6_philip_ii_france",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which medieval French monarch was the first to establish a real royal bureaucracy?",
+    "options": [
+      "William the Conqueror",
+      "Emperor Otto I",
+      "King John of England",
+      "King Philip II"
+    ],
+    "answer": 3,
+    "why": "Philip II laid the administrative base for centralized French monarchy."
+  },
+  {
+    "id": "apwh_1.6_estates_general",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the Estates-General, and who first called it?",
+    "answer": "First called by Philip IV (1285–1314), it advised the French king with delegates from three estates: clergy, nobility, and commoners.",
+    "why": "Institutionalized France's rigid legal division into three social classes."
+  },
+  {
+    "id": "apwh_1.6_estates_general",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which three legal classes were represented in France's Estates-General?",
+    "options": [
+      "The clergy, the nobility, and the commoners",
+      "The monarchs, the knights, and the serfs",
+      "The bishops, the merchants, and the monks",
+      "The sheriffs, the lords, and the artisans"
+    ],
+    "answer": 0,
+    "why": "French society was formally divided into those three legal estates."
+  },
+  {
+    "id": "apwh_1.6_estates_general_weakness",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Why did France's Estates-General have little real political power?",
+    "answer": "Kings did not levy regular taxes on the clergy and nobility, so elites felt little responsibility to fund or check the state.",
+    "why": "Tax exemptions for upper estates created fiscal dysfunction up to 1789."
+  },
+  {
+    "id": "apwh_1.6_estates_general_weakness",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did the French Estates-General remain far weaker than England's Parliament?",
+    "options": [
+      "French commoners held an absolute veto over military spending",
+      "French kings did not regularly tax the clergy and the nobility",
+      "The pope appointed all French delegates from monastic orders",
+      "French nobles refused to attend assemblies outside Normandy"
+    ],
+    "answer": 1,
+    "why": "Without taxing elites, kings rarely needed their consent or financial backing."
+  },
+  {
+    "id": "apwh_1.6_otto_i_hre",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How was the Holy Roman Empire founded in 962, and when did it formally end?",
+    "answer": "German king Otto I was crowned Holy Roman Emperor in 962, reviving Charlemagne's title; Napoleon ended it in 1806.",
+    "why": "Linked German kingship to Roman imperial legitimacy and papal politics."
+  },
+  {
+    "id": "apwh_1.6_otto_i_hre",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Who was crowned Holy Roman Emperor in 962, hearkening back to Charlemagne's Roman title?",
+    "options": [
+      "French King Philip IV",
+      "Russian ruler Ivan the Great",
+      "German King Otto I",
+      "Norman Duke William"
+    ],
+    "answer": 2,
+    "why": "Otto I established the medieval Holy Roman Empire in central Europe."
+  },
+  {
+    "id": "apwh_1.6_lay_investiture",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the lay investiture controversy of the 11th and 12th centuries?",
+    "answer": "A power struggle between Holy Roman Emperors and popes over whether secular rulers or the pope could invest bishops with office.",
+    "why": "Highlighted intense rivalry between Church authority and emerging states."
+  },
+  {
+    "id": "apwh_1.6_lay_investiture",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What core issue sparked the 11th–12th century lay investiture controversy?",
+    "options": [
+      "Whether serfs could purchase freedom with cash tribute",
+      "Whether Venetian fleets would transport Crusader armies",
+      "Whether vernacular translations of the Bible were legal",
+      "Whether secular rulers or the pope could appoint bishops"
+    ],
+    "answer": 3,
+    "why": "Emperors and popes clashed over who controlled regional Church appointments."
+  },
+  {
+    "id": "apwh_1.6_concordat_of_worms",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the Concordat of Worms (1122) resolve the lay investiture controversy?",
+    "answer": "It ended the dispute by granting the Roman Catholic Church autonomy from secular authorities in investing bishops.",
+    "why": "Strengthened papal independence against European monarchs."
+  },
+  {
+    "id": "apwh_1.6_concordat_of_worms",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the outcome of the Concordat of Worms in 1122?",
+    "options": [
+      "The Church won autonomy from secular rulers in investing bishops",
+      "The Holy Roman Emperor gained sole right to crown Roman popes",
+      "Eastern Orthodox and Roman Catholic churches formally reunited",
+      "German princes abolished feudal obligations across central Europe"
+    ],
+    "answer": 0,
+    "why": "The agreement secured Church independence over spiritual office."
+  },
+  {
+    "id": "apwh_1.6_william_norman_england",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did William the Conqueror reshape England after 1066?",
+    "answer": "The Viking-descended Norman ruler conquered England, imposing tight feudal control via royal sheriffs and blending Normans and Anglo-Saxons.",
+    "why": "Built an unusually centralized feudal monarchy spanning both sides of the Channel."
+  },
+  {
+    "id": "apwh_1.6_william_norman_england",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did William the Conqueror administer his tightly organized feudal system in England after 1066?",
+    "options": [
+      "By creating an advisory Estates-General of three classes",
+      "By using royal sheriffs as his administrative officials",
+      "By granting local bishops total command over royal armies",
+      "By preserving independent Anglo-Saxon kin-based councils"
+    ],
+    "answer": 1,
+    "why": "Royal sheriffs extended direct Norman royal oversight across English shires."
+  },
+  {
+    "id": "apwh_1.6_magna_carta",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What rights did the Magna Carta (1215) force King John of England to respect?",
+    "answer": "Nobles won the right to a jury trial before imprisonment and consultation on scutage (a knight's military-exemption tax).",
+    "why": "Checked royal absolutism for English nobles, though not for commoners."
+  },
+  {
+    "id": "apwh_1.6_magna_carta",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What did English nobles secure when they forced King John to sign the Magna Carta in 1215?",
+    "options": [
+      "Universal voting rights for all English serfs and townspeople",
+      "Complete abolition of feudal estates across Normandy and Britain",
+      "Jury trials for nobles and consultation on the tax of scutage",
+      "Royal recognition of papal supremacy over English criminal courts"
+    ],
+    "answer": 2,
+    "why": "The charter limited royal abuses specifically to protect noble rights."
+  },
+  {
+    "id": "apwh_1.6_english_parliament",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How was the first English Parliament structured in 1265?",
+    "answer": "Two houses: the House of Lords (nobles and Church hierarchy) and House of Commons (elected wealthy townspeople).",
+    "why": "Grew far more powerful than legislative assemblies on the European continent."
+  },
+  {
+    "id": "apwh_1.6_english_parliament",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Who was represented in the House of Commons during England's 1265 Parliament?",
+    "options": [
+      "Landless agricultural serfs from rural royal manors",
+      "High-ranking Catholic bishops and hereditary earls",
+      "French vassal lords holding fiefs across Normandy",
+      "Elected representatives of wealthy English townspeople"
+    ],
+    "answer": 3,
+    "why": "Nobles and clergy sat in Lords, while wealthy townspeople sat in Commons."
+  },
+  {
+    "id": "apwh_1.6_hundred_years_war_overview",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the military course and territorial outcome of the Hundred Years' War (1337–1453)?",
+    "answer": "England and France battled for over a century; English longbows won early battles, yet England kept only the port of Calais.",
+    "why": "Ended English territorial ambitions on the French mainland."
+  },
+  {
+    "id": "apwh_1.6_hundred_years_war_overview",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the territorial result for England at the end of the Hundred Years' War in 1453?",
+    "options": [
+      "England kept only the French coastal port of Calais",
+      "England annexed all of Normandy and northern France",
+      "England surrendered London to French royal armies",
+      "England and France merged into one feudal monarchy"
+    ],
+    "answer": 0,
+    "why": "Despite early longbow victories, France expelled England from almost all lands."
+  },
+  {
+    "id": "apwh_1.6_hundred_years_war_effects",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What two long-term changes did the Hundred Years' War accelerate in Europe?",
+    "answer": "It fostered 'English' and 'French' national identities and demonstrated the spread of Chinese gunpowder weapons brought by Mongols.",
+    "why": "Strengthened royal nationalism and transformed European warfare."
+  },
+  {
+    "id": "apwh_1.6_hundred_years_war_effects",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Beyond territorial shifts, what cultural change resulted from the Hundred Years' War?",
+    "options": [
+      "Soldiers abandoned royal loyalty for independent manor leagues",
+      "People began identifying as 'English' or 'French' nationally",
+      "Both crowns outlawed gunpowder weapons as unchivalrous tools",
+      "Latin replaced regional languages across English and French camps"
+    ],
+    "answer": 1,
+    "why": "Fighting under rival monarchs forged broader national identities."
+  },
+  {
+    "id": "apwh_1.6_norman_sicily_reconquista",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the Reconquista, and how did it parallel Norman actions in Sicily?",
+    "answer": "Normans took Sicily from Muslims, while Christians fought for centuries to reconquer Muslim Spain, finishing in 1492.",
+    "why": "Marked Christian military expansion rolling back Islamic rule in Western Europe."
+  },
+  {
+    "id": "apwh_1.6_norman_sicily_reconquista",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the centuries-long Christian campaign to retake Spain from Muslim rule, completed in 1492?",
+    "options": [
+      "The Lay Investiture",
+      "The Fourth Crusade",
+      "The Reconquista",
+      "The Great Schism"
+    ],
+    "answer": 2,
+    "why": "Christian kingdoms gradually reclaimed Iberia from 8th-century Muslim conquest."
+  },
+  {
+    "id": "apwh_1.6_great_schism_1054",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What happened during the Great Schism of 1054?",
+    "answer": "European Christianity split into the Roman Catholic Church in Western Europe and the Orthodox Church from Greece to Russia.",
+    "why": "Created a lasting religious and cultural divide between Western and Eastern Europe."
+  },
+  {
+    "id": "apwh_1.6_great_schism_1054",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the major consequence of the Great Schism of 1054?",
+    "options": [
+      "Protestant churches broke away under Martin Luther's leadership",
+      "The pope moved papal headquarters permanently to Constantinople",
+      "European monarchs abolished all monasteries across Western Europe",
+      "Christianity divided into Catholic and Orthodox branches"
+    ],
+    "answer": 3,
+    "why": "Western Europe followed Rome while Eastern Europe followed Orthodoxy."
+  },
+  {
+    "id": "apwh_1.6_catholic_church_unifying_role",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the Roman Catholic Church unify politically fragmented Western Europe?",
+    "answer": "Through a pope-bishop-priest hierarchy, monopoly on literacy, manor churches, and shared Christian identity across vernacular regions.",
+    "why": "Acted as Europe's sole continent-wide administrative and cultural network."
+  },
+  {
+    "id": "apwh_1.6_catholic_church_unifying_role",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did ordinary medieval Europeans rely on Church staff for reading and writing?",
+    "options": [
+      "Clergy were often the only literate people in town",
+      "Royal laws forbade secular monarchs from learning any script",
+      "Guilds banned merchants from keeping written account ledgers",
+      "Paper remained illegal outside Roman monasteries until 1492"
+    ],
+    "answer": 0,
+    "why": "Near-monopoly on literacy gave the Church immense social and legal influence."
+  },
+  {
+    "id": "apwh_1.6_church_education_art",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the Roman Catholic Church shape medieval education and art?",
+    "answer": "It founded Europe's first universities, employed nearly all thinkers and artists, and used religious art to teach illiterate serfs.",
+    "why": "Anchored medieval European intellectual and visual culture in Christian theology."
+  },
+  {
+    "id": "apwh_1.6_church_education_art",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did most medieval European art focus heavily on biblical and religious imagery?",
+    "options": [
+      "Secular rulers banned portraits of living kings and nobles",
+      "The Church patronized art to help illiterate serfs learn the Bible",
+      "Classical Greek statues had never existed in Mediterranean lands",
+      "Guild charters required every artisan to enter a monastery"
+    ],
+    "answer": 1,
+    "why": "Visual religious art communicated scripture to a largely illiterate public."
+  },
+  {
+    "id": "apwh_1.6_church_political_leverage",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How could a Catholic bishop pressure a disobedient feudal lord?",
+    "answer": "A bishop could cancel religious services for the lord's serfs, angering peasants into demanding the lord submit to the Church.",
+    "why": "Spiritual sanctions gave the Church direct political leverage over secular rulers."
+  },
+  {
+    "id": "apwh_1.6_church_political_leverage",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did a local bishop typically compel a defiant feudal lord to yield to Church demands?",
+    "options": [
+      "By invading the lord's castle with hired Venetian mercenaries",
+      "By confiscating the lord's fief and selling it to merchants",
+      "By canceling religious services for the lord's devout serfs",
+      "By appealing to the English House of Commons for new taxes"
+    ],
+    "answer": 2,
+    "why": "Denying religious rites mobilized popular pressure against defiant lords."
+  },
+  {
+    "id": "apwh_1.6_monasticism",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What economic and social roles did monasteries and convents play in medieval Europe?",
+    "answer": "Beyond prayer, monasteries farmed and protected land like manors, while convents gave nuns rare avenues for leadership.",
+    "why": "Integrated religious communities into both rural economics and female agency."
+  },
+  {
+    "id": "apwh_1.6_monasticism",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did medieval European monasteries remain economically integrated with surrounding society?",
+    "options": [
+      "They functioned as urban stock exchanges lending cash at interest",
+      "They operated overseas spice fleets across the Indian Ocean",
+      "They collected parliamentary taxes on urban craftspeople",
+      "They performed agricultural and protective functions like manors"
+    ],
+    "answer": 3,
+    "why": "Monasteries managed estates, agriculture, and shelter alongside devotion."
+  },
+  {
+    "id": "apwh_1.6_church_corruption_reform",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What internal problem developed within the Catholic Church in the 13th and 14th centuries?",
+    "answer": "Accumulated monastic wealth and clergy political power bred corruption, eventually sparking 16th-century reform under Martin Luther.",
+    "why": "Tension between vows of poverty and worldly wealth weakened Church unity."
+  },
+  {
+    "id": "apwh_1.6_church_corruption_reform",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What undermined the medieval Catholic Church's moral authority during the 13th and 14th centuries?",
+    "options": [
+      "Corruption fueled by monastic wealth and political power",
+      "Refusal by European popes to establish any universities",
+      "Total conversion of Western monarchs to Eastern Orthodoxy",
+      "Abandonment of Latin liturgy during the First Crusade"
+    ],
+    "answer": 0,
+    "why": "Worldly wealth and politics contradicted poverty vows, paving the way for reform."
+  },
+  {
+    "id": "apwh_1.6_primogeniture",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was primogeniture, and what social effect did it produce in 11th-century Europe?",
+    "answer": "An inheritance rule giving the entire estate to the eldest son, leaving landless younger noble sons restless and eager for war.",
+    "why": "Created a pool of ambitious knights ready to join the Crusades."
+  },
+  {
+    "id": "apwh_1.6_primogeniture",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did the inheritance rule of primogeniture contribute to the European Crusades?",
+    "options": [
+      "It divided estates equally among daughters and rural serfs",
+      "It left landless younger noble sons seeking wealth abroad",
+      "It forced eldest sons to donate all manors to monasteries",
+      "It prohibited noble families from owning military horses"
+    ],
+    "answer": 1,
+    "why": "Younger sons without inheritance saw Middle Eastern campaigns as opportunity."
+  },
+  {
+    "id": "apwh_1.6_crusades_motives",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What combination of motives drove the Christian Crusades (1095–1200s)?",
+    "answer": "Religious zeal to reclaim Palestine, redirecting restless younger nobles and peasants, papal power, and merchant trade access.",
+    "why": "Combined spiritual goals with clear economic, social, and political incentives."
+  },
+  {
+    "id": "apwh_1.6_crusades_motives",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which economic motive encouraged European merchants to support the Crusades?",
+    "options": [
+      "Ending all overland commerce with Islamic territories",
+      "Establishing feudal manors across West African deserts",
+      "Gaining unfettered access to Middle Eastern trade routes",
+      "Replacing Baltic fur markets with Atlantic fisheries"
+    ],
+    "answer": 2,
+    "why": "Merchants sought direct commercial access through Levantine ports."
+  },
+  {
+    "id": "apwh_1.6_crusades_recruitment_byzantium",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the Byzantine appeal and papal incentives launch the Crusades?",
+    "answer": "After Seljuk Turks harassed pilgrims, Constantinople's patriarch appealed to Pope Urban II, who promised penance relief and faster heaven.",
+    "why": "United Eastern Orthodox alarm with Roman papal spiritual recruitment."
+  },
+  {
+    "id": "apwh_1.6_crusades_recruitment_byzantium",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What spiritual incentive did the Catholic Church offer to recruit Crusaders?",
+    "options": [
+      "Automatic appointment as bishops over conquered estates",
+      "Permanent exemption from all royal scutage and manor taxes",
+      "Permission to charge interest on loans to other Christians",
+      "Relief from required penance and faster entry into heaven"
+    ],
+    "answer": 3,
+    "why": "Papal spiritual rewards mobilized widespread popular participation."
+  },
+  {
+    "id": "apwh_1.6_first_crusade",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the outcome of the First Crusade (1099), and who reversed it in 1187?",
+    "answer": "The only clear Christian Crusade victory, it captured Jerusalem in July 1099, until Muslim forces under Saladin retook it in 1187.",
+    "why": "Marked the high point of Crusader territorial gains in the Holy Land."
+  },
+  {
+    "id": "apwh_1.6_first_crusade",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which Muslim leader regained control of Jerusalem from Christian Crusaders in 1187?",
+    "options": [
+      "Saladin",
+      "Mansa Musa",
+      "Kublai Khan",
+      "Ivan the Great"
+    ],
+    "answer": 0,
+    "why": "Saladin recaptured Jerusalem nearly a century after the First Crusade."
+  },
+  {
+    "id": "apwh_1.6_crusades_cultural_economic",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the Crusades impact European economy and culture?",
+    "answer": "Contact with the higher standard of living in the Middle East increased cultural exchange and European demand for Eastern goods.",
+    "why": "Helped break medieval Europe's isolation and stimulate long-distance trade."
+  },
+  {
+    "id": "apwh_1.6_crusades_cultural_economic",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was a major long-term economic effect of the Crusades on Western Europe?",
+    "options": [
+      "Complete collapse of Italian Mediterranean trading cities",
+      "Stronger European demand for Middle Eastern goods",
+      "Return to closed, self-sufficient agricultural manors",
+      "Direct conquest of Indian Ocean spice ports by France"
+    ],
+    "answer": 1,
+    "why": "Exposure to wealthier Islamic markets spurred European commercial appetite."
+  },
+  {
+    "id": "apwh_1.6_fourth_crusade",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What happened during the Fourth Crusade (1202–1204)?",
+    "answer": "Unpaid Venetian shipbuilders persuaded Crusaders to sack Zara and Venice's trade rival Constantinople, never reaching the Holy Land.",
+    "why": "Exposed how commercial rivalry overrode religious aims in later Crusades."
+  },
+  {
+    "id": "apwh_1.6_fourth_crusade",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did Crusaders sack Constantinople during the Fourth Crusade (1202–1204)?",
+    "options": [
+      "Byzantine rulers had converted to Islam and allied with Saladin",
+      "Pope Urban II ordered them to annex Greece for Normandy",
+      "Unpaid Venetians steered indebted Crusaders against a trade rival",
+      "Mongol armies forced Crusaders northward out of Palestine"
+    ],
+    "answer": 2,
+    "why": "Venice leveraged Crusader transport debts to cripple its Byzantine rival."
+  },
+  {
+    "id": "apwh_1.6_marco_polo",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did Venetian traveler Marco Polo influence late-medieval Europe?",
+    "answer": "His late-13th-century accounts of Kublai Khan's court in Dadu (Beijing) sparked curiosity about Asia and interest in cartography.",
+    "why": "Descriptions of coal, paper money, and baths expanded European geographic ambition."
+  },
+  {
+    "id": "apwh_1.6_marco_polo",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What did Marco Polo's writings about Kublai Khan's court stimulate in Europe?",
+    "options": [
+      "Immediate adoption of Mongol nomadic pastoralism in Italy",
+      "A papal ban on all Mediterranean shipping to East Asia",
+      "Widespread conversion of Venetian merchants to Buddhism",
+      "Greater curiosity about Asia and European mapmaking"
+    ],
+    "answer": 3,
+    "why": "Polo's vivid reports of Chinese wealth fueled mapmaking and Eastern trade."
+  },
+  {
+    "id": "apwh_1.6_bourgeoisie_middle_class",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Who were the bourgeoisie (or burghers) in late-medieval Europe?",
+    "answer": "A rising urban middle class of shopkeepers, merchants, craftspeople, and small landholders whose wealth rivaled noble status.",
+    "why": "Long-distance commerce reshaped Europe's traditional three-part social pyramid."
+  },
+  {
+    "id": "apwh_1.6_bourgeoisie_middle_class",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which groups made up the growing European middle class known as the bourgeoisie?",
+    "options": [
+      "Merchants, shopkeepers, craftspeople, and small landholders",
+      "Hereditary dukes, Catholic cardinals, and royal sheriffs",
+      "Landbound manor serfs, rural herdsmen, and monastic nuns",
+      "Crusading knights, Byzantine governors, and Viking raiders"
+    ],
+    "answer": 0,
+    "why": "Commercial revival elevated urban businesspeople between peasants and elites."
+  },
+  {
+    "id": "apwh_1.6_hanseatic_league",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the Hanseatic League?",
+    "answer": "A commercial alliance of northern German and Baltic trading cities organized to protect and expand northern European sea trade.",
+    "why": "Illustrates organized urban merchant cooperation during late-medieval revival."
+  },
+  {
+    "id": "apwh_1.6_hanseatic_league",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was the main purpose of the northern European Hanseatic League?",
+    "options": [
+      "To enforce papal decrees on bishop appointments in Germany",
+      "To protect and coordinate maritime commerce in northern Europe",
+      "To defend Christian pilgrims traveling to Jerusalem by land",
+      "To standardize agricultural crop rotation across rural manors"
+    ],
+    "answer": 1,
+    "why": "Merchant cities banded together to safeguard Baltic and North Sea trade."
+  },
+  {
+    "id": "apwh_1.6_guilds",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What were medieval European guilds?",
+    "answer": "Urban associations of craftspeople and merchants that regulated trades and quality, occasionally including women artisans.",
+    "why": "Structured urban production and commerce as towns grew beyond manors."
+  },
+  {
+    "id": "apwh_1.6_guilds",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What were guilds in medieval European towns and cities?",
+    "options": [
+      "Military orders of knights defending borderland castles",
+      "Councils of rural serfs negotiating three-field rotations",
+      "Urban associations of craftspeople and merchants",
+      "Monastic schools training bishops in Latin theology"
+    ],
+    "answer": 2,
+    "why": "Guilds organized artisans and traders within reviving European cities."
+  },
+  {
+    "id": "apwh_1.6_urban_growth_black_death",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did the 14th-century Black Death affect labor relations in Western Europe?",
+    "answer": "Killing up to one-third of Europe's population, the bubonic plague created a labor shortage that gave serfs more bargaining power.",
+    "why": "Scarce labor accelerated the decline of strict medieval serfdom."
+  },
+  {
+    "id": "apwh_1.6_urban_growth_black_death",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did the 14th-century Black Death alter the position of surviving European serfs?",
+    "options": [
+      "It forced all urban merchants back into permanent serfdom",
+      "It ended all demand for agricultural workers on manors",
+      "It allowed lords to abolish wages across Western Europe",
+      "Labor shortages increased serfs' bargaining power"
+    ],
+    "answer": 3,
+    "why": "With up to a third of Europeans dead, lords had to offer better terms."
+  },
+  {
+    "id": "apwh_1.6_little_ice_age",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was the Little Ice Age (beginning c. 1300), and what were its effects?",
+    "answer": "A five-century climate cooling that cut farm output, slowed urban growth, and raised disease, unemployment, crime, and scapegoating.",
+    "why": "Environmental cooling strained medieval economies and triggered social unrest."
+  },
+  {
+    "id": "apwh_1.6_little_ice_age",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did the Little Ice Age starting around 1300 affect medieval European society?",
+    "options": [
+      "Cooling cut crop yields, slowed towns, and sparked unrest",
+      "Warmer summers doubled northern wheat harvests and ended urban poverty",
+      "Rising sea levels flooded inland manors and ended feudal knighthood",
+      "Dry winds cleared forests and launched immediate industrial factories"
+    ],
+    "answer": 0,
+    "why": "Colder climates shrank surpluses, hurting trade and stoking scapegoating."
+  },
+  {
+    "id": "apwh_1.6_jewish_moneylending_commerce",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Why did many northern European Jews become moneylenders and commercial bridges?",
+    "answer": "Christians barred interest on loans to Christians; excluded from many trades, urban Jews lent money and bridged Christian-Muslim trade.",
+    "why": "Increased Europe's money flow and aided long-distance commercial growth."
+  },
+  {
+    "id": "apwh_1.6_jewish_moneylending_commerce",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did many northern European Jews work as moneylenders during the Middle Ages?",
+    "options": [
+      "Medieval monarchs reserved all farmland solely for Jewish families",
+      "Church policy barred Christians from charging interest to Christians",
+      "Urban guilds required every banker to reside inside Rome",
+      "Islamic rulers mandated Jewish control over French manor rents"
+    ],
+    "answer": 1,
+    "why": "Not bound by Christian interest bans and barred from other work, Jews lent funds."
+  },
+  {
+    "id": "apwh_1.6_antisemitism_expulsions",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did antisemitism affect European Jews between 1290 and 1497?",
+    "answer": "Scapegoated as outsiders, Jews were expelled from England (1290), France (1394), Spain (1492), and Portugal (1497), migrating east.",
+    "why": "Mass expulsions dramatically expanded Jewish populations in Eastern Europe."
+  },
+  {
+    "id": "apwh_1.6_antisemitism_expulsions",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Where did many Jews relocate after expulsions from England, France, Spain, and Portugal?",
+    "options": [
+      "To rural monasteries in northern Scotland",
+      "To inland manors across southern Normandy",
+      "To eastern Europe, boosting communities there",
+      "To Viking settlements along the Arctic coast"
+    ],
+    "answer": 2,
+    "why": "Expulsions from western and central Europe drove major migration eastward."
+  },
+  {
+    "id": "apwh_1.6_muslims_iberia_balkans",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did Muslim populations shift in Europe by the late 15th century?",
+    "answer": "Spain expelled non-converting Muslims in 1492, while Ottoman expansion from the 13th century built large Muslim communities in the Balkans.",
+    "why": "Muslims declined in Iberia yet grew in Albania, Kosovo, and Bosnia."
+  },
+  {
+    "id": "apwh_1.6_muslims_iberia_balkans",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which European region developed large Muslim populations via Ottoman expansion starting in the 13th century?",
+    "options": [
+      "Scandinavia and northern Britain",
+      "Northern France and coastal Flanders",
+      "Portugal and western Spanish realms",
+      "Balkan areas like Albania and Bosnia"
+    ],
+    "answer": 3,
+    "why": "Ottoman expansion from Anatolia established enduring Balkan Muslim communities."
+  },
+  {
+    "id": "apwh_1.6_women_eroding_rights",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did urbanization affect women's rights in late-medieval Europe?",
+    "answer": "Patriarchal thinking eroded women's rights; few received education or property rights, though some managed manors or joined guilds.",
+    "why": "Urban commercial growth did not translate into legal equality for women."
+  },
+  {
+    "id": "apwh_1.6_women_eroding_rights",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did the shift from an agricultural to a more urban society affect medieval European women?",
+    "options": [
+      "Patriarchal writing and thinking eroded many of their rights",
+      "Urban guilds granted women equal political seats in Parliament",
+      "Universities opened theology degrees equally to men and women",
+      "Primogeniture was replaced by equal inheritance for daughters"
+    ],
+    "answer": 0,
+    "why": "Women faced stricter patriarchy and limited education as towns expanded."
+  },
+  {
+    "id": "apwh_1.6_women_convents_vs_islam",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Where did medieval European women find leadership, and how did their status compare to Islamic societies?",
+    "answer": "Catholic religious orders gave nuns administrative leadership, yet women often held greater equality in Islamic Africa and SE Asia.",
+    "why": "Convents offered rare autonomy inside Europe's deeply patriarchal society."
+  },
+  {
+    "id": "apwh_1.6_women_convents_vs_islam",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Where did medieval European women have the greatest chance to exercise administration and leadership?",
+    "options": [
+      "In feudal knighthood and royal armies",
+      "In Catholic religious orders and convents",
+      "In the French advisory Estates-General",
+      "In Norman courts as royal sheriffs"
+    ],
+    "answer": 1,
+    "why": "Monastic convents offered education and leadership otherwise closed to women."
+  },
+  {
+    "id": "apwh_1.6_scholasticism_aquinas",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was Scholasticism, led by thinkers such as Thomas Aquinas?",
+    "answer": "A medieval university intellectual tradition seeking to harmonize Christian theology with Aristotelian logic and human reason.",
+    "why": "Demonstrated how rediscovered classical texts reshaped European Church learning."
+  },
+  {
+    "id": "apwh_1.6_scholasticism_aquinas",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What central goal guided Scholastic thinkers such as Thomas Aquinas in medieval universities?",
+    "options": [
+      "Replacing Christian faith with ancient Roman polytheism",
+      "Banning all Greek philosophy from European monasteries",
+      "Reconciling Christian theology with Aristotelian reason",
+      "Translating Chinese legal codes for feudal monarchs"
+    ],
+    "answer": 2,
+    "why": "Scholastics integrated classical rational inquiry with Catholic doctrine."
+  },
+  {
+    "id": "apwh_1.6_renaissance_causes",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What sparked the European Renaissance, and what did it revive?",
+    "answer": "Expanded trade, farm surpluses, and middle-class patronage sparked a revival of classical Greek and Roman art, texts, and civic virtue.",
+    "why": "Economic recovery funded cultural rebirth centered on antiquity."
+  },
+  {
+    "id": "apwh_1.6_renaissance_causes",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which combination of factors fueled the cultural creativity of the European Renaissance?",
+    "options": [
+      "Collapse of urban markets and return to rural manors",
+      "Mongol conquest of Italy and closure of Mediterranean ports",
+      "Papal bans on all Greek manuscripts and private banking",
+      "Trade expansion, farm surpluses, and middle-class patronage"
+    ],
+    "answer": 3,
+    "why": "Commercial wealth and food surpluses enabled patrons to fund artists and scholars."
+  },
+  {
+    "id": "apwh_1.6_gutenberg_printing_press",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What impact did Johannes Gutenberg's movable-type printing press (1439) have?",
+    "answer": "It enabled affordable mass production of books, driving rapid increases in European literacy and the fast spread of ideas.",
+    "why": "Transformed communication, accelerating both Renaissance humanism and reform."
+  },
+  {
+    "id": "apwh_1.6_gutenberg_printing_press",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What was a direct result of Johannes Gutenberg's movable-type printing press (1439)?",
+    "options": [
+      "Affordable mass-produced books boosted literacy and spread ideas",
+      "Monasteries gained a permanent monopoly over hand-copied scrolls",
+      "Latin eliminated all European vernacular languages within a decade",
+      "Paper imports from Eurasia ceased across Western Europe"
+    ],
+    "answer": 0,
+    "why": "Cheaper printed books rapidly broadened reading audiences across Europe."
+  },
+  {
+    "id": "apwh_1.6_humanism",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was Renaissance humanism?",
+    "answer": "An intellectual movement focusing on human individuals rather than solely God, promoting education, reform, and secular literature.",
+    "why": "Shifted European cultural focus toward human potential and worldly affairs."
+  },
+  {
+    "id": "apwh_1.6_humanism",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did Renaissance humanism differ from strictly medieval clerical scholarship?",
+    "options": [
+      "It forbade the study of classical Greek and Roman manuscripts",
+      "It focused on human individuals, reform, and secular literature",
+      "It required all authors to write exclusively inside convents",
+      "It rejected literacy for anyone outside hereditary nobility"
+    ],
+    "answer": 1,
+    "why": "Humanists celebrated human achievement and secular learning alongside faith."
+  },
+  {
+    "id": "apwh_1.6_vernacular_nationalism",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What political effects did the rising use of vernacular languages have during the Renaissance?",
+    "answer": "Writing in regional languages instead of Latin propelled powerful monarchies, government centralization, and the birth of nationalism.",
+    "why": "Shared local languages strengthened national identity over universal Latin."
+  },
+  {
+    "id": "apwh_1.6_vernacular_nationalism",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What political trend was reinforced by the growing use of vernacular languages in the Renaissance?",
+    "options": [
+      "Revival of isolated rural feudalism across Western Europe",
+      "Restoration of unified Roman rule over the Mediterranean",
+      "Centralized monarchies and the emergence of nationalism",
+      "Subordination of English kings to the Holy Roman Emperor"
+    ],
+    "answer": 2,
+    "why": "Vernacular literature fostered shared national culture under central crowns."
+  },
+  {
+    "id": "apwh_1.6_southern_renaissance",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Who patronized art and learning in the Southern Renaissance (Italy and Spain)?",
+    "answer": "Both the Roman Catholic Church and wealthy banking or merchant families, such as the Medicis of Florence.",
+    "why": "Commercial wealth and papal patronage made Italy the Renaissance epicenter."
+  },
+  {
+    "id": "apwh_1.6_southern_renaissance",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which wealthy Florentine family famously financed Southern Renaissance painters, sculptors, and architects?",
+    "options": [
+      "The Normans",
+      "The Habsburgs",
+      "The Capetians",
+      "The Medicis"
+    ],
+    "answer": 3,
+    "why": "Medici banking wealth funded Florence's flourishing Renaissance arts."
+  },
+  {
+    "id": "apwh_1.6_dante_alighieri",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "Why was Dante Alighieri's The Divine Comedy (1265–1321) culturally significant?",
+    "answer": "Written in Italian vernacular rather than Latin, it used a Christian framework while fearlessly criticizing corrupt Church officials.",
+    "why": "Demonstrated growing literary independence from the Roman Catholic Church."
+  },
+  {
+    "id": "apwh_1.6_dante_alighieri",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did Dante Alighieri show independence from the Roman Catholic Church in The Divine Comedy?",
+    "options": [
+      "He wrote in Italian and criticized corrupt clergy",
+      "He rejected all Christian themes in favor of Norse mythology",
+      "He composed his poem in classical Arabic while living in Sicily",
+      "He called for abolishing Florence's merchant banks and guilds"
+    ],
+    "answer": 0,
+    "why": "Using vernacular Italian and exposing clerical corruption broke medieval norms."
+  },
+  {
+    "id": "apwh_1.6_northern_renaissance",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "When did the Northern Renaissance emerge, and what themes did it emphasize?",
+    "answer": "Spreading north of the Alps by 1400, it combined Christian piety with sharp attention to everyday human concerns and satire.",
+    "why": "Adapted Italian humanist ideals to northern European religious and urban life."
+  },
+  {
+    "id": "apwh_1.6_northern_renaissance",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What distinguished Northern Renaissance writers and artists after 1400?",
+    "options": [
+      "Complete rejection of Christian faith in favor of pagan temples",
+      "A blend of religious piety with focus on everyday human concerns",
+      "Exclusive reliance on Latin texts approved by Italian bankers",
+      "Opposition to movable-type printing presses in northern towns"
+    ],
+    "answer": 1,
+    "why": "Northern humanists balanced spiritual devotion with social observation."
+  },
+  {
+    "id": "apwh_1.6_geoffrey_chaucer",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What did Geoffrey Chaucer depict in The Canterbury Tales (late 1300s)?",
+    "answer": "Written in Middle English vernacular, it portrayed a microcosm of middle-class occupations and satirized worldly monks and nuns.",
+    "why": "Captured England's growing bourgeoisie and vernacular literary culture."
+  },
+  {
+    "id": "apwh_1.6_geoffrey_chaucer",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "What language and social perspective did Geoffrey Chaucer use in The Canterbury Tales?",
+    "options": [
+      "Classical Greek praising heroic ancient Spartan kings",
+      "Ecclesiastical Latin defending wealthy monastery abbots",
+      "Middle English depicting middle-class occupations",
+      "Norman French recording royal sheriff tax collections"
+    ],
+    "answer": 2,
+    "why": "Chaucer's Middle English satire highlighted England's expanding urban society."
+  },
+  {
+    "id": "apwh_1.6_kievan_rus",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What was Kievan Rus, and what religion shaped its cultural orientation?",
+    "answer": "A trade city-state in modern Ukraine linking Scandinavia, the Mediterranean, and Central Asia; Orthodox Christianity tied it to Byzantium.",
+    "why": "Aligned early Eastern Slavic culture with Constantinople rather than Rome."
+  },
+  {
+    "id": "apwh_1.6_kievan_rus",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Why did Kievan Rus maintain closer cultural ties with Byzantium than with Western Europe?",
+    "options": [
+      "It was conquered by Norman knights from northwestern France",
+      "It joined the Roman Catholic Crusades against Constantinople",
+      "It adopted Latin literacy and papal bishopric appointments",
+      "It adopted Eastern Orthodox Christianity from Byzantium"
+    ],
+    "answer": 3,
+    "why": "Orthodox Christianity linked Kievan Rus culturally to the Byzantine world."
+  },
+  {
+    "id": "apwh_1.6_mongol_rule_russia",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "How did 13th-century Mongol conquest affect Russia's development?",
+    "answer": "Mongol rule isolated Russia further from Western Europe and enriched local Russian nobles who collected taxes for the Mongols.",
+    "why": "Tax-collecting nobles accumulated the wealth needed to challenge Mongol rule."
+  },
+  {
+    "id": "apwh_1.6_mongol_rule_russia",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "How did Mongol tax policies unintentionally strengthen Russian resistance?",
+    "options": [
+      "Tax-collecting nobles grew rich and resisted Mongol rule",
+      "Mongols established an English-style Parliament in Kiev and Moscow",
+      "Mongols forced Russian peasants to adopt Western European manorialism",
+      "Mongols funded Italian Renaissance universities across Kievan Rus"
+    ],
+    "answer": 0,
+    "why": "Collecting tribute empowered Moscow's princes to build an independent state."
+  },
+  {
+    "id": "apwh_1.6_ivan_the_great",
+    "subtopic": "1.6",
+    "type": "flashcard",
+    "prompt": "What milestone did Ivan the Great achieve in the late 15th century?",
+    "answer": "This Moscow-based ruler freed Russia from Mongol rule, marking the beginning of the modern Russian state.",
+    "why": "Shifted Eastern Slavic political power decisively to centralized Moscow."
+  },
+  {
+    "id": "apwh_1.6_ivan_the_great",
+    "subtopic": "1.6",
+    "type": "multiple-choice",
+    "prompt": "Which Moscow ruler ended Mongol domination in the late 15th century, launching modern Russia?",
+    "options": [
+      "Emperor Otto I",
+      "Ivan the Great",
+      "King Philip II",
+      "Peter Abelard"
+    ],
+    "answer": 1,
+    "why": "Ivan the Great threw off Mongol rule and consolidated Moscow's authority."
+  }
+]

@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "apwh_1.3_lal_ded",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Who was Lal Ded (Mother Lalla) of 14th-century Kashmir?",
+    "answer": "A Hindu mystic poet whose focus on personal spiritual experience appealed to many Sufi Muslims.",
+    "why": "Her poetry illustrates cross-religious cultural interaction between Hindus and Muslims in northern India."
+  },
+  {
+    "id": "apwh_1.3_lal_ded",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did the poetry of 14th-century Kashmiri Hindu poet Lal Ded appeal to many Muslims?",
+    "options": [
+      "It stressed direct spiritual experience, appealing to Sufi mystics",
+      "It called for replacing local Hindu temples with mosques across northern India",
+      "It translated the entire Quran into Sanskrit for Indian court scholars",
+      "It endorsed the jizya tax as a way to unify Kashmir under one sultan"
+    ],
+    "answer": 0,
+    "why": "Lal Ded's experiential spirituality bridged Hindu devotion and Sufi Muslim mysticism in Kashmir."
+  },
+  {
+    "id": "apwh_1.3_gupta_disunity",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What happened to South Asia's political unity after the Gupta Dynasty fell in 550 C.E.?",
+    "answer": "South Asia returned to political disunity for most of the next 1,000 years.",
+    "why": "Unlike China's recurring centralized dynasties, India rarely unified under a single imperial state."
+  },
+  {
+    "id": "apwh_1.3_gupta_disunity",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What characterized South Asia's political landscape for most of the millennium after 550 C.E.?",
+    "options": [
+      "Continuous centralized rule under a single hereditary emperor in Delhi",
+      "Persistent political fragmentation with separate northern and southern states",
+      "Direct administrative control by Chinese dynasties across the Himalayas",
+      "Complete unification under Buddhist monastic councils across the subcontinent"
+    ],
+    "answer": 1,
+    "why": "After the Gupta collapse in 550 C.E., regional diversity and decentralization defined South Asian politics."
+  },
+  {
+    "id": "apwh_1.3_hinduism_cultural_unity",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What provided cultural unity across politically divided South Asia?",
+    "answer": "Hinduism, through shared scriptures and core beliefs combined with local faith traditions.",
+    "why": "Shared religious beliefs bound northern and southern India culturally despite political fragmentation."
+  },
+  {
+    "id": "apwh_1.3_hinduism_cultural_unity",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Despite lacking political unity after 550 C.E., what gave South Asia broad cultural cohesion?",
+    "options": [
+      "A single spoken language enforced across all northern and southern courts",
+      "A standardized civil service exam modeled on Song Dynasty China",
+      "Shared Hindu scriptures and core beliefs blended with local traditions",
+      "A unified naval alliance linking every coastal Indian port city"
+    ],
+    "answer": 2,
+    "why": "Hinduism's core texts and practices created cultural continuity across India's decentralized kingdoms."
+  },
+  {
+    "id": "apwh_1.3_south_vs_north_stability",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did political stability in southern India compare to northern India between 1200 and 1450?",
+    "answer": "Southern India was more politically stable, while northern India faced frequent upheaval and invasions.",
+    "why": "Northwest mountain passes exposed northern India to repeated raids while southern states endured longer."
+  },
+  {
+    "id": "apwh_1.3_south_vs_north_stability",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did political conditions in southern India differ from northern India after the Gupta fall?",
+    "options": [
+      "Southern India suffered constant Mongol conquests while the north stayed peaceful",
+      "Northern India formed one stable empire while the south split into clans",
+      "Both regions remained completely isolated from outside trade and migration",
+      "Southern India remained more stable while northern India saw frequent upheaval"
+    ],
+    "answer": 3,
+    "why": "Southern kingdoms like Chola and Vijayanagara lasted centuries, whereas northern India saw recurring invasions."
+  },
+  {
+    "id": "apwh_1.3_chola_dynasty",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Chola Dynasty (850–1267)?",
+    "answer": "A stable southern Indian kingdom that ruled over 400 years and extended power to Ceylon (Sri Lanka).",
+    "why": "The Cholas exemplified southern India's long-lasting Hindu state stability and maritime reach."
+  },
+  {
+    "id": "apwh_1.3_chola_dynasty",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which statement accurately describes the Chola Dynasty of southern India?",
+    "options": [
+      "It ruled over 400 years and extended rule to Ceylon in the 11th century",
+      "It was a Muslim sultanate founded in Delhi by Turkic cavalry commanders",
+      "It ruled northern Pakistan as a loose alliance of warring Rajput clans",
+      "It was a Buddhist island kingdom centered on Java with 98 tributaries"
+    ],
+    "answer": 0,
+    "why": "Reigning from 850 to 1267, the Chola Dynasty anchored southern India and extended into Sri Lanka."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_meaning_dates",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Vijayanagara Empire (1336–1646), and what did its name mean?",
+    "answer": "A major Hindu empire in southern India whose name meant 'the victorious city.'",
+    "why": "Vijayanagara demonstrated strong Hindu state-building alongside Islamic expansion in the north."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_meaning_dates",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which southern Indian Hindu empire took its name from the phrase 'the victorious city'?",
+    "options": [
+      "The Srivijaya Empire of maritime Sumatra",
+      "The Vijayanagara Empire of southern India",
+      "The Rajput kingdoms of northern India",
+      "The Sinhala dynasties of Sri Lanka"
+    ],
+    "answer": 1,
+    "why": "Founded in 1336, the Vijayanagara Empire became the dominant Hindu state in southern India."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_founders",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did brothers Harihara and Bukka found the Vijayanagara Empire?",
+    "answer": "Sent south by the Delhi Sultanate after converting to Islam, they reconverted to Hinduism and built their own state.",
+    "why": "Their conversion for mobility and later return to Hinduism show fluid religious-political dynamics."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_founders",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did Harihara and Bukka establish the Vijayanagara Empire in the 1330s?",
+    "options": [
+      "They led a Mongol cavalry invasion through northwest mountain passes",
+      "They inherited the throne directly from the last Chola emperor in Ceylon",
+      "Sent south by Delhi, they returned to Hinduism and built their own state",
+      "They were Sufi missionaries who united coastal merchants under Islamic law"
+    ],
+    "answer": 2,
+    "why": "Born Hindu and converted to Islam for upward mobility, the brothers reclaimed Hinduism once outside Delhi's grip."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_fall",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did the Vijayanagara Empire end in the mid-1500s?",
+    "answer": "A coalition of Muslim kingdoms overthrew it.",
+    "why": "Despite lasting over two centuries, rival Muslim states eventually ended Hindu imperial rule in the south."
+  },
+  {
+    "id": "apwh_1.3_vijayanagara_fall",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What brought the Vijayanagara Empire to an end in the mid-16th century?",
+    "options": [
+      "An invasion by Thai forces expanding from the Sukhothai Kingdom",
+      "A devastating civil war triggered by royal ancestor mummification",
+      "Absorption into the Song Dynasty's maritime tribute network",
+      "Overthrow by a group of neighboring Muslim kingdoms"
+    ],
+    "answer": 3,
+    "why": "In the mid-1500s, Muslim kingdoms combined to defeat and overthrow the Vijayanagara Empire."
+  },
+  {
+    "id": "apwh_1.3_rajput_kingdoms",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What were the Rajput kingdoms?",
+    "answer": "Decentralized Hindu kingdoms led by warring clans in northern India and present-day Pakistan.",
+    "why": "Formed after the Gupta collapse, Rajput clan rule reflected northern India's deep regionalism."
+  },
+  {
+    "id": "apwh_1.3_rajput_kingdoms",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What best describes the Rajput kingdoms of northern India and present-day Pakistan?",
+    "options": [
+      "Hindu kingdoms led by rival clans that frequently warred with one another",
+      "Centralized Buddhist monarchies advised by monastic councils in Sri Lanka",
+      "Maritime merchant states taxing Strait of Malacca shipping lanes",
+      "Turkic Islamic sultanates administering northern India via one bureaucracy"
+    ],
+    "answer": 0,
+    "why": "Rajput leaders belonged to competing Hindu clans, preventing a unified northern Indian state."
+  },
+  {
+    "id": "apwh_1.3_rajput_vulnerability",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why were the Rajput kingdoms vulnerable to Muslim attacks?",
+    "answer": "Constant competition and warfare among rival clans prevented a centralized government from forming.",
+    "why": "Political fragmentation left northern India unable to mount a unified defense against invaders."
+  },
+  {
+    "id": "apwh_1.3_rajput_vulnerability",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What left the Rajput kingdoms especially vulnerable to invasions by Muslim armies?",
+    "options": [
+      "Heavy reliance on a naval fleet that could not defend inland rivers",
+      "Clan rivalries that prevented the rise of a centralized government",
+      "Prohibition of military service for all members of upper Hindu castes",
+      "A severe drought that forced the abandonment of northern Indian cities"
+    ],
+    "answer": 1,
+    "why": "Without a centralized authority, competing Rajput clans could not coordinate resistance to invasions."
+  },
+  {
+    "id": "apwh_1.3_northwest_mountain_passes",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did geography shape invasions into northern India?",
+    "answer": "The Himalayas blocked invasions from the north and east, but northwest mountain passes allowed Muslim armies in.",
+    "why": "Those passes repeatedly funneled Central Asian and Islamic conquerors into northern South Asia."
+  },
+  {
+    "id": "apwh_1.3_northwest_mountain_passes",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which geographic feature enabled Muslim armies to invade northern India repeatedly?",
+    "options": [
+      "Broad coastal plains stretching unbroken along the Tibetan mountain border",
+      "Navigable river channels connecting the Mekong valley directly to Delhi",
+      "Mountain passes in the northwest, despite Himalayan barriers elsewhere",
+      "Seasonal monsoon winds pushing cavalry across the eastern Bay of Bengal"
+    ],
+    "answer": 2,
+    "why": "While the Himalayas shielded India's north and east, northwest passes opened routes for invaders."
+  },
+  {
+    "id": "apwh_1.3_8th_century_pakistan",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why did 8th-century Islamic invasions of present-day Pakistan bring little daily change?",
+    "answer": "The region lay on the isolated eastern fringes of Dar al-Islam, and Rajput princes limited Muslim influence.",
+    "why": "Distance from Islamic centers and strong local Hindu elites slowed early cultural transformation."
+  },
+  {
+    "id": "apwh_1.3_8th_century_pakistan",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did 8th-century Muslim conquests in present-day Pakistan cause little change to daily life?",
+    "options": [
+      "Islamic rulers immediately abolished the jizya tax and adopted local Hinduism",
+      "The conquerors abandoned the territory within a decade due to monsoon floods",
+      "Local Buddhists outnumbered Hindus and banned all Islamic trade networks",
+      "It lay on Dar al-Islam's fringe and Rajput princes curbed its reach"
+    ],
+    "answer": 3,
+    "why": "Geographic isolation from core Islamic lands and skillful Rajput resistance limited early Islamic impact."
+  },
+  {
+    "id": "apwh_1.3_11th_century_raids",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did 11th-century Islamic raids affect northern India's religious landscape?",
+    "answer": "Invaders plundered Hindu temples and Buddhist shrines for wealth and built mosques on holy sites.",
+    "why": "Destroying sacred sites angered Hindus and Buddhists and weakened Buddhist institutions."
+  },
+  {
+    "id": "apwh_1.3_11th_century_raids",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What angered Hindus and Buddhists during 11th-century Islamic raids into northern India?",
+    "options": [
+      "Plundering of temples and shrines and building mosques on sacred sites",
+      "Banning Sanskrit grammar while requiring all subjects to speak Arabic",
+      "Closing Indian Ocean port cities to all foreign merchant shipping",
+      "Forcing Rajput rulers to adopt Chinese-style civil service exams"
+    ],
+    "answer": 0,
+    "why": "Looting rich temples and erecting mosques over sacred sites fueled lasting religious tension."
+  },
+  {
+    "id": "apwh_1.3_delhi_sultanate_reign",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Delhi Sultanate?",
+    "answer": "An Islamic state that conquered Delhi and northern India in the early 13th century, reigning for 300 years.",
+    "why": "The Delhi Sultanate institutionalized Islamic political rule across northern South Asia (13th–16th centuries)."
+  },
+  {
+    "id": "apwh_1.3_delhi_sultanate_reign",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which Islamic state conquered Delhi in the early 13th century and ruled northern India for 300 years?",
+    "options": [
+      "The Abbasid Caliphate",
+      "The Delhi Sultanate",
+      "The Mamluk Sultanate",
+      "The Vijayanagara Empire"
+    ],
+    "answer": 1,
+    "why": "From the 13th to the 16th centuries, the Delhi Sultanate dominated northern India's political history."
+  },
+  {
+    "id": "apwh_1.3_jizya_tax",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the jizya imposed by the Delhi Sultanate?",
+    "answer": "A tax levied on all non-Muslim subjects of the empire.",
+    "why": "The jizya reinforced resentment among Hindus who viewed Muslim rulers as foreign conquerors."
+  },
+  {
+    "id": "apwh_1.3_jizya_tax",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What was the jizya tax collected under the Delhi Sultanate?",
+    "options": [
+      "A maritime fee charged on spice ships passing through Sumatra",
+      "A mandatory labor draft requiring men to construct imperial roads",
+      "A tax imposed on all non-Muslim subjects living under sultanate rule",
+      "A customs duty paid exclusively by Sufi missionaries entering Delhi"
+    ],
+    "answer": 2,
+    "why": "Imposing the jizya on non-Muslims became a major source of Hindu resentment toward the sultanate."
+  },
+  {
+    "id": "apwh_1.3_delhi_bureaucracy_weakness",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why did the Delhi Sultanate struggle to enforce policies across its territory?",
+    "answer": "It never built an efficient Chinese-style bureaucracy, leaving local kingdoms influential in a decentralized land.",
+    "why": "India's vastness and diversity made centralized governance difficult without a strong administrative corps."
+  },
+  {
+    "id": "apwh_1.3_delhi_bureaucracy_weakness",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did Delhi sultans have difficulty imposing uniform policies across northern India?",
+    "options": [
+      "They outlawed local kingdoms and relied solely on maritime trade patrols",
+      "They converted to Buddhism and delegated taxation to island monasteries",
+      "They lacked cavalry forces needed to cross northwest mountain passes",
+      "They lacked an efficient bureaucracy for a vast, diverse territory"
+    ],
+    "answer": 3,
+    "why": "Without a Chinese-style bureaucracy, local Hindu kingdoms retained major autonomy under the sultanate."
+  },
+  {
+    "id": "apwh_1.3_delhi_mongols",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Mongol attacks affect the Delhi Sultanate?",
+    "answer": "Defending against northwest Mongol onslaughts halted southern expansion, though it kept the Mongols out of India.",
+    "why": "The sultanate shielded South Asia from Mongol conquest at the cost of its own southern ambitions."
+  },
+  {
+    "id": "apwh_1.3_delhi_mongols",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What was a major consequence of Mongol attacks from the northwest on the Delhi Sultanate?",
+    "options": [
+      "Sultans halted southern expansion to defend India, preventing Mongol conquest",
+      "Mongol armies immediately annexed Delhi and converted the region to Buddhism",
+      "The sultanate allied with the Mongols to conquer Java and Sumatra",
+      "Mongol raids destroyed the caste system across all of southern India"
+    ],
+    "answer": 0,
+    "why": "Diverting forces to repel Mongol invasions stopped Delhi's southern push while saving India from Mongol rule."
+  },
+  {
+    "id": "apwh_1.3_mughal_conquest_1526",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What empire overthrew the Delhi Sultanate in 1526?",
+    "answer": "The Mughal Empire, whose leaders traced their ancestry to the Mongols.",
+    "why": "The Mughal rise ended 300 years of Delhi Sultanate rule while continuing Islamic governance in India."
+  },
+  {
+    "id": "apwh_1.3_mughal_conquest_1526",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which empire toppled the Delhi Sultanate in 1526?",
+    "options": [
+      "The Chola Dynasty, expanding northward from Sri Lanka",
+      "The Mughal Empire, whose rulers claimed Mongol ancestry",
+      "The Khmer Empire, advancing westward from the Mekong River",
+      "The Vijayanagara Empire, uniting northern and southern India"
+    ],
+    "answer": 1,
+    "why": "Although Delhi blocked earlier Mongol armies, the Mongol-descended Mughals took power in 1526."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_deities",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How do Hinduism and Islam differ regarding the number of deities?",
+    "answer": "Hindus pray to many gods, whereas Islam is strictly monotheistic.",
+    "why": "This fundamental theological divide shaped centuries of religious tension and accommodation in South Asia."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_deities",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which theological contrast marked the encounter between Hinduism and Islam in South Asia?",
+    "options": [
+      "Hinduism rejected all sacred texts while Islam revered dozens of books",
+      "Islam promoted a rigid caste system while Hinduism taught strict equality",
+      "Hindus prayed to many deities while Islam insisted on strict monotheism",
+      "Both faiths banned temples and required worship only in open fields"
+    ],
+    "answer": 2,
+    "why": "Polytheistic Hindu devotion contrasted sharply with Islam's uncompromising belief in one God."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_artwork",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How do Hindu and Islamic traditions differ regarding religious imagery?",
+    "answer": "Hindu temples feature abundant images of deities, while Muslims disapprove of visual depictions of Allah.",
+    "why": "This contrast drove Islamic art toward geometric patterns and calligraphy rather than figurative sculptures."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_artwork",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did Islamic artistic conventions contrast with Hindu temple art in South Asia?",
+    "options": [
+      "Muslims carved colossal deity statues while Hindus avoided all imagery",
+      "Hindus banned architectural decoration while Muslims painted royal portraits",
+      "Both traditions prohibited geometric patterns inside religious buildings",
+      "Hindu temples abounded with deity images while Islam barred depicting Allah"
+    ],
+    "answer": 3,
+    "why": "Islam's rejection of visual representations of Allah clashed with image-rich Hindu sacred spaces."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_hierarchy",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Hinduism and Islam differ in their views of social equality?",
+    "answer": "Hinduism was tied to a hierarchical caste system, while Islam called for the equality of all believers.",
+    "why": "Islam's egalitarian message became a major draw for marginalized groups in South Asian society."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_hierarchy",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did Islamic social teachings differ from traditional Hindu social structures?",
+    "options": [
+      "Islam taught equality of all believers, whereas Hinduism had a caste hierarchy",
+      "Hinduism rejected hereditary rank, whereas Islam enforced four strict castes",
+      "Islam barred merchants from worship, whereas Hinduism elevated traders highest",
+      "Hinduism prohibited marriage between farmers, whereas Islam banned farming"
+    ],
+    "answer": 0,
+    "why": "The contrast between caste hierarchy and spiritual equality shaped conversion patterns in India."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_texts",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How do Hinduism and Islam differ in their sacred scriptures?",
+    "answer": "Hindus recognize several sacred texts, while Muslims rely solely on the Quran for spiritual guidance.",
+    "why": "Multiple Hindu scriptures allowed regional variation, whereas the Quran anchored unified Islamic doctrine."
+  },
+  {
+    "id": "apwh_1.3_hindu_islam_texts",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What distinguishes Hindu scripture from Islamic scripture?",
+    "options": [
+      "Hindus rely on a single book, while Muslims recognize dozens of sacred texts",
+      "Hindus recognize several sacred texts, while Muslims look only to the Quran",
+      "Muslims reject written scriptures, while Hindus ban oral recitation",
+      "Both religions treat Sanskrit Vedas as their primary legal authority"
+    ],
+    "answer": 1,
+    "why": "Hinduism draws on multiple sacred texts, contrasting with Islam's singular reliance on the Quran."
+  },
+  {
+    "id": "apwh_1.3_proselytize_definition",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What does it mean that Islam was a religion that sought to proselytize, and how did conversion occur in India?",
+    "answer": "Proselytizing means actively seeking converts; because forced conversion failed in India, most converted voluntarily.",
+    "why": "Peaceful interaction, trade, and mystical preaching proved far more effective than coercion in South Asia."
+  },
+  {
+    "id": "apwh_1.3_proselytize_definition",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What did early Muslim rulers in India learn about proselytizing, or actively seeking converts?",
+    "options": [
+      "Military coercion converted nearly all northern Indian Hindus within a decade",
+      "Banning maritime trade was the fastest way to spread Islamic belief",
+      "Forcing subjects to convert failed, so most Indians converted voluntarily",
+      "Islam abandoned missionary activity completely after conquering Delhi"
+    ],
+    "answer": 2,
+    "why": "Forced conversion proved ineffective, making voluntary conversion through trade and appeal dominant."
+  },
+  {
+    "id": "apwh_1.3_merchant_intermarriage",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Indian Ocean trade contribute to voluntary conversion to Islam in India?",
+    "answer": "Muslim merchants settled in Indian port cities and married local women, who often converted to Islam.",
+    "why": "Commercial diasporas spread Islam peacefully along coastal South Asia through family ties."
+  },
+  {
+    "id": "apwh_1.3_merchant_intermarriage",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did Indian Ocean commerce directly encourage voluntary Islamic conversions in India?",
+    "options": [
+      "Port governors required every dockworker to memorize Arabic legal poetry",
+      "Foreign fleets blocked Hindu temples from receiving coastal rice shipments",
+      "Indian sailors traveled to Mecca and abolished all local port customs",
+      "Muslim traders settled in Indian ports and married local women"
+    ],
+    "answer": 3,
+    "why": "Intermarriage between resident Muslim traders and local women grew peaceful Muslim communities in ports."
+  },
+  {
+    "id": "apwh_1.3_low_caste_conversion",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why did Islam attract low-caste Hindus in South Asia?",
+    "answer": "Its emphasis on the equality of all believers offered hope of improving their low social status.",
+    "why": "Like early Christianity in the Roman Empire, Islam appealed to people disadvantaged by existing hierarchies."
+  },
+  {
+    "id": "apwh_1.3_low_caste_conversion",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "In what way was the spread of Islam in India similar to early Christianity in the Roman Empire?",
+    "options": [
+      "Both appealed to people suffering under existing social hierarchies",
+      "Both spread primarily through maritime tribute missions from Southeast Asia",
+      "Both outlawed all trade guilds and dismantled urban merchant communities",
+      "Both relied on polytheistic temple festivals to attract royal patrons"
+    ],
+    "answer": 0,
+    "why": "Egalitarian teachings attracted low-caste Hindus hoping conversion would lift their social standing."
+  },
+  {
+    "id": "apwh_1.3_buddhist_conversion",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Which religious group produced the largest number of converts to Islam in India, and why?",
+    "answer": "Buddhists, whose religion was left disorganized by monastic corruption and early raids on monasteries.",
+    "why": "Mass conversion helped turn Buddhism into a minority faith in its Indian birthplace."
+  },
+  {
+    "id": "apwh_1.3_buddhist_conversion",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did Buddhists make up the largest group of Indian converts to Islam?",
+    "options": [
+      "Buddhist scriptures explicitly commanded followers to join the Delhi Sultanate",
+      "Monastic corruption and early raids on monasteries left Buddhism disorganized",
+      "Sultans exempted converted Buddhists from all taxes while enslaving Hindus",
+      "Buddhist monks controlled northwest passes and invited Mongol armies in"
+    ],
+    "answer": 1,
+    "why": "Weakened by internal corruption and raided monasteries, Indian Buddhists converted in large numbers."
+  },
+  {
+    "id": "apwh_1.3_caste_continuity",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was South Asia's strongest historical continuity despite the arrival of Islam?",
+    "answer": "The caste system, which lent social stability to a politically decentralized region.",
+    "why": "Even under Islamic rule, caste structures continued organizing daily life and occupations across India."
+  },
+  {
+    "id": "apwh_1.3_caste_continuity",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did India's caste system function within a politically decentralized region?",
+    "options": [
+      "It collapsed immediately after the Delhi Sultanate conquered northern India",
+      "It replaced kings by appointing Brahmin generals to command imperial armies",
+      "It provided social stability and continuity despite political division",
+      "It prevented any foreign merchants from working inside Indian port cities"
+    ],
+    "answer": 2,
+    "why": "Though inequitable, the caste system anchored Indian social order across centuries of shifting rulers."
+  },
+  {
+    "id": "apwh_1.3_caste_flexibility",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did the caste system accommodate Muslim merchants and migrants arriving in India?",
+    "answer": "It absorbed them into occupation-based subcastes that functioned like workers' guilds.",
+    "why": "This flexibility allowed the caste hierarchy to integrate non-Hindu newcomers without breaking down."
+  },
+  {
+    "id": "apwh_1.3_caste_flexibility",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How were Muslim merchants and migrants integrated into South Asia's existing social fabric?",
+    "options": [
+      "They dismantled all subcastes and established equal land ownership nationwide",
+      "They were barred from urban markets and forced into rural monastic estates",
+      "They automatically entered the highest Brahmin priestly tier upon arrival",
+      "They joined occupation-based subcastes functioning much like workers' guilds"
+    ],
+    "answer": 3,
+    "why": "The caste system proved flexible enough to assign non-Hindu newcomers places based on their occupations."
+  },
+  {
+    "id": "apwh_1.3_conversion_caste_limits",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Did converting to Islam usually allow low-caste Hindus to escape their low social status?",
+    "answer": "No; most failed to improve their status because mobility required education and better jobs, not just a new faith.",
+    "why": "Economic and educational barriers kept caste-like inequalities intact even after religious conversion."
+  },
+  {
+    "id": "apwh_1.3_conversion_caste_limits",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did most low-caste Hindus who converted to Islam fail to raise their social standing?",
+    "options": [
+      "Upward mobility required education and better jobs, not simply a new religion",
+      "The Delhi Sultanate legally prohibited all converts from owning farmland",
+      "Muslim merchants forced converts to return to Hinduism after five years",
+      "Sufi leaders taught that only Rajput nobles could attain spiritual equality"
+    ],
+    "answer": 0,
+    "why": "Changing religion alone could not overcome entrenched economic barriers to social mobility."
+  },
+  {
+    "id": "apwh_1.3_gender_south_vs_se_asia",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did the spread of Islam affect gender relations in South Asia compared to Southeast Asia?",
+    "answer": "It changed little: South Asian women stayed in a separate sphere, while Southeast Asian women kept more independence.",
+    "why": "Converts adapted Islamic teachings to pre-existing cultural traditions rather than erasing local gender norms."
+  },
+  {
+    "id": "apwh_1.3_gender_south_vs_se_asia",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did Islam's arrival affect women's roles in South Asia versus Southeast Asia?",
+    "options": [
+      "It ended women's independence in Southeast Asia while freeing South Asian women",
+      "Local patterns held: South Asian women stayed secluded, Southeast Asian freer",
+      "Both regions immediately adopted identical legal codes granting women royal rule",
+      "Islamic rulers barred women from all trade and weaving across both regions"
+    ],
+    "answer": 1,
+    "why": "Pre-existing regional customs shaped how Muslims practiced Islam, keeping gender norms largely intact."
+  },
+  {
+    "id": "apwh_1.3_indian_math_arabic_numerals",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did South Asian mathematics influence Dar al-Islam and the West?",
+    "answer": "Indian algebra, geometry, and numerals were translated into Arabic and spread widely as 'Arabic numerals.'",
+    "why": "Cross-cultural scholarship transmitted Indian mathematical breakthroughs across Afro-Eurasia."
+  },
+  {
+    "id": "apwh_1.3_indian_math_arabic_numerals",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What intellectual contribution originated in India before spreading through Dar al-Islam to the West?",
+    "options": [
+      "The knotted-string quipu recording system for highland tax collection",
+      "Woodblock printing presses using standardized Confucian characters",
+      "Algebra, geometry, and numerals later called Arabic numerals",
+      "Magnetic compass navigation charts mapped along the Strait of Malacca"
+    ],
+    "answer": 2,
+    "why": "Arab scholars translated and built on Indian math, passing Indian numerals westward as 'Arabic numerals.'"
+  },
+  {
+    "id": "apwh_1.3_indo_islamic_architecture",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Delhi Sultanate architecture demonstrate Hindu-Muslim cultural blending?",
+    "answer": "Sultans combined intricate Hindu artistic details and temple towers with Islamic geometric patterns and mosque domes.",
+    "why": "Syncretic architecture visually reflected the interaction of Islamic patronage and Indian craftsmanship."
+  },
+  {
+    "id": "apwh_1.3_indo_islamic_architecture",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did religious buildings erected under the Delhi Sultanate reflect cultural syncretism?",
+    "options": [
+      "They copied wooden Chinese pagodas without using local stone carving",
+      "They replaced all mosque domes with freestanding Buddhist stone stupas",
+      "They banned local artisans so structures matched Arabian desert forts",
+      "They fused Hindu details and towers with Islamic geometry and domes"
+    ],
+    "answer": 3,
+    "why": "Indo-Islamic buildings fused intricate Hindu design elements with Islamic domes and geometric art."
+  },
+  {
+    "id": "apwh_1.3_qutub_minar",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What is the Qutub Minar in southern Delhi?",
+    "answer": "A towering leaning minaret beside a mosque built atop a Hindu temple, symbolizing Islamic dominance in northern India.",
+    "why": "Constructed using local shrine materials, it remains India's tallest structure and an icon of Indo-Islamic rule."
+  },
+  {
+    "id": "apwh_1.3_qutub_minar",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What does the Qutub Minar in Delhi symbolize about the Delhi Sultanate era?",
+    "options": [
+      "Islamic influence and architectural blending over Hindu sites",
+      "The victory of Rajput clans over Mongol invaders in northern India",
+      "Buddhist monastic patronage along the southern Sri Lankan coastline",
+      "Chola naval supremacy over Indian Ocean spice trading merchants"
+    ],
+    "answer": 0,
+    "why": "Built over a Hindu temple with local shrine stones, the Qutub Minar showcased Islamic dominance and syncretism."
+  },
+  {
+    "id": "apwh_1.3_urdu_language",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What is Urdu, and how did it develop?",
+    "answer": "A syncretic language blending Hindi grammar with Arabic vocabulary and Persian (Farsi) elements.",
+    "why": "Developed among South Asian Muslims, Urdu exemplifies cultural fusion and is Pakistan's official language today."
+  },
+  {
+    "id": "apwh_1.3_urdu_language",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which components combined to form Urdu among Muslims in South Asia?",
+    "options": [
+      "Sanskrit vocabulary combined with Chinese script and Malay grammar",
+      "Hindi grammar combined with Arabic vocabulary and Farsi elements",
+      "Tamil script combined with Greek science terms and Turkic grammar",
+      "Pali monastic chants combined with Khmer numerals and Persian art"
+    ],
+    "answer": 1,
+    "why": "Urdu fused northern Indian Hindi grammar with Arabic and Farsi loanwords through sustained contact."
+  },
+  {
+    "id": "apwh_1.3_bhakti_movement_core",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Bhakti Movement that began in 12th-century southern India?",
+    "answer": "A Hindu movement emphasizing emotional devotion to a particular deity over studying texts or performing rituals.",
+    "why": "Focusing on personal spiritual attachment revitalized popular Hinduism across South Asia."
+  },
+  {
+    "id": "apwh_1.3_bhakti_movement_core",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What did the 12th-century Bhakti Movement emphasize in Hindu spiritual life?",
+    "options": [
+      "Strict memorization of Sanskrit legal codes reserved for elite scholars",
+      "Military expansion to expel Muslim merchants from coastal Indian ports",
+      "Deep emotional attachment to a deity rather than texts or formal rituals",
+      "Withdrawing into walled monasteries to serve as royal political advisors"
+    ],
+    "answer": 2,
+    "why": "Originating in southern India, the Bhakti Movement prioritized heartfelt devotion over ritual orthodoxy."
+  },
+  {
+    "id": "apwh_1.3_bhakti_inclusivity",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why was the Bhakti Movement especially appealing to women and low-caste Hindus?",
+    "answer": "It did not discriminate against women or people of low social status.",
+    "why": "By welcoming marginalized believers, the Bhakti Movement broadened Hinduism's reach across social lines."
+  },
+  {
+    "id": "apwh_1.3_bhakti_inclusivity",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did the Bhakti Movement gain widespread popularity across diverse social groups in India?",
+    "options": [
+      "It promised exemption from the jizya tax for all converts in Delhi",
+      "It guaranteed government bureaucratic posts to rural Indian artisans",
+      "It abolished private property in favor of communal village farming",
+      "It welcomed women and low-status believers without discrimination"
+    ],
+    "answer": 3,
+    "why": "Rejecting caste and gender barriers made personal Bhakti devotion widely accessible."
+  },
+  {
+    "id": "apwh_1.3_mira_bai",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Who was Mira Bai (16th century)?",
+    "answer": "A renowned female Hindu poet and one of the most famous figures of the Bhakti Movement.",
+    "why": "Mira Bai's prominence highlights how the Bhakti Movement opened spiritual leadership to women."
+  },
+  {
+    "id": "apwh_1.3_mira_bai",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What makes the 16th-century poet Mira Bai historically significant?",
+    "options": [
+      "She was a famous female poet in the Hindu Bhakti Movement",
+      "She founded the Vijayanagara Empire across southern India",
+      "She translated Indian algebra into Arabic at the Delhi court",
+      "She led Sinhala rulers in building Sri Lanka's canal network"
+    ],
+    "answer": 0,
+    "why": "Mira Bai's devotional poetry illustrates the Bhakti Movement's inclusivity toward women."
+  },
+  {
+    "id": "apwh_1.3_bhakti_vs_sufis",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How were Hindu Bhaktis and Sufi Muslims similar?",
+    "answer": "Both were mystical movements stressing inner reflection and direct personal union with a deity, helping spread their faiths.",
+    "why": "De-emphasizing rigid rituals allowed both Bhaktis and Sufis to appeal beyond their own traditions."
+  },
+  {
+    "id": "apwh_1.3_bhakti_vs_sufis",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What major similarity linked the Hindu Bhakti Movement and Islamic Sufism?",
+    "options": [
+      "Both demanded forced conversion of conquered populations through conquest",
+      "Both stressed mystical inner reflection and personal connection to a deity",
+      "Both opposed vernacular poetry and insisted on strict priestly rituals",
+      "Both served primarily as naval guilds taxing Indian Ocean spice ships"
+    ],
+    "answer": 1,
+    "why": "Their mystical focus on personal devotion over strict orthodoxy helped both movements spread widely."
+  },
+  {
+    "id": "apwh_1.3_indian_se_asia_trade",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Indian merchants influence Southeast Asia starting around 500 B.C.E.?",
+    "answer": "Trading gold, silver, metal goods, and textiles for spices, they introduced Hinduism and Buddhism to the region.",
+    "why": "Commercial contact planted Indian religious and cultural traditions across mainland and island Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_indian_se_asia_trade",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What cultural impact did Indian merchants trading for Southeast Asian spices have from 500 B.C.E. onward?",
+    "options": [
+      "They introduced Confucian exams and Chinese bureaucratic titles",
+      "They replaced all Southeast Asian monarchies with Rajput clans",
+      "They introduced Hinduism and Buddhism across Southeast Asian lands",
+      "They banned spice cultivation in favor of terraced potato farming"
+    ],
+    "answer": 2,
+    "why": "Trade voyages exchanging Indian metals and textiles for spices spread Hinduism and Buddhism to Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_se_asia_strategic_location",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why was Southeast Asia strategically important in Afro-Eurasian trade?",
+    "answer": "Whoever controlled the region could influence and profit from lucrative trade between South Asia and East Asia.",
+    "why": "Narrow sea passages between India and China turned maritime control into immense state wealth."
+  },
+  {
+    "id": "apwh_1.3_se_asia_strategic_location",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did control over Southeast Asia carry immense strategic value between 1200 and 1450?",
+    "options": [
+      "It held the only overland passes linking Europe directly to northern India",
+      "It supplied nearly all horses required by Central Asian steppe armies",
+      "It sat at the geographic center of the trans-Saharan gold network",
+      "It enabled rulers to control valuable trade between South Asia and East Asia"
+    ],
+    "answer": 3,
+    "why": "Sitting astride the India–China sea lanes allowed Southeast Asian kingdoms to tax vital commerce."
+  },
+  {
+    "id": "apwh_1.3_srivijaya_empire",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Srivijaya Empire (670–1025)?",
+    "answer": "A Hindu sea-based kingdom on Sumatra that built a navy and charged fees on ships sailing between India and China.",
+    "why": "Srivijaya showed how naval control of chokepoint sea lanes could sustain a prosperous maritime state."
+  },
+  {
+    "id": "apwh_1.3_srivijaya_empire",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "How did the Hindu Srivijaya Empire based on Sumatra build its wealth and power?",
+    "options": [
+      "By using its navy to charge fees on ships sailing between India and China",
+      "By digging Mekong River reservoirs to harvest rice three times a year",
+      "By taxing overland Rajput caravans crossing northwest mountain passes",
+      "By collecting cloth tribute from conquered Mesoamerican city-states"
+    ],
+    "answer": 0,
+    "why": "Srivijaya leveraged its Sumatran position and navy to tax maritime trade linking India and China."
+  },
+  {
+    "id": "apwh_1.3_majapahit_kingdom",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What was the Majapahit Kingdom (1293–1520)?",
+    "answer": "A Buddhist sea-based kingdom based on Java that controlled sea routes and held 98 tributaries at its height.",
+    "why": "Majapahit continued Southeast Asia's tradition of maritime empires profiting from regional sea lanes."
+  },
+  {
+    "id": "apwh_1.3_majapahit_kingdom",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which Buddhist sea-based kingdom on Java controlled sea routes and held 98 tributaries at its peak?",
+    "options": [
+      "The Khmer Empire",
+      "The Majapahit Kingdom",
+      "The Sukhothai Kingdom",
+      "The Sinhala Dynasty"
+    ],
+    "answer": 1,
+    "why": "From 1293 to 1520, Java-based Majapahit projected maritime power across nearly a hundred tributaries."
+  },
+  {
+    "id": "apwh_1.3_srivijaya_vs_majapahit",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did the Srivijaya Empire and Majapahit Kingdom compare in religion and power base?",
+    "answer": "Both were sea-based kingdoms controlling maritime trade routes, but Srivijaya was Hindu while Majapahit was Buddhist.",
+    "why": "They demonstrate both economic continuity in maritime trade and religious diversity in Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_srivijaya_vs_majapahit",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What was a key difference between the Srivijaya Empire and the Majapahit Kingdom?",
+    "options": [
+      "Srivijaya relied on river irrigation while Majapahit depended on maritime tolls",
+      "Srivijaya ruled mainland Cambodia while Majapahit governed northern India",
+      "Srivijaya was a Hindu state on Sumatra, whereas Majapahit was Buddhist on Java",
+      "Srivijaya rejected Indian cultural influence while Majapahit adopted Islam"
+    ],
+    "answer": 2,
+    "why": "Both prospered from sea routes, yet Srivijaya was Hindu (Sumatra) and Majapahit was Buddhist (Java)."
+  },
+  {
+    "id": "apwh_1.3_sinhala_buddhism",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Buddhism shape the Sinhala dynasties of Sri Lanka?",
+    "answer": "Arriving in the 3rd century B.C.E., Buddhism made Sri Lanka a center of study where monks advised monarchs.",
+    "why": "Deeply embedded monasteries and nunneries gave Buddhist priests major religious and political influence."
+  },
+  {
+    "id": "apwh_1.3_sinhala_buddhism",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What role did Buddhism play in the Sinhala dynasties of Sri Lanka?",
+    "options": [
+      "It remained a banned minority cult restricted to coastal Arab traders",
+      "It replaced the monarchy entirely with elected merchant assemblies",
+      "It prohibited women from entering nunneries or pursuing simple living",
+      "It made the island a center of Buddhist study with priests advising kings"
+    ],
+    "answer": 3,
+    "why": "Buddhist monasteries and nunneries flourished in Sri Lanka, and Buddhist priests often advised monarchs."
+  },
+  {
+    "id": "apwh_1.3_sinhala_irrigation_decline",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What fueled the Sinhala dynasties' economy, and what eventually weakened them?",
+    "answer": "State-built reservoirs and canals spurred growth, while Indian invasions and monarch-priest conflicts weakened them.",
+    "why": "The Sinhala states highlight how land-based irrigation built wealth yet political-religious rifts caused decline."
+  },
+  {
+    "id": "apwh_1.3_sinhala_irrigation_decline",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What combination of factors weakened the prosperous Sinhala dynasties of Sri Lanka?",
+    "options": [
+      "Attacks by invaders from India and conflicts between monarchs and priests",
+      "Mongol cavalry raids and the collapse of the Strait of Malacca toll system",
+      "Loss of naval tributaries to Java and bans on rice irrigation canals",
+      "Forced conversion by the Delhi Sultanate and abandonment of monasteries"
+    ],
+    "answer": 0,
+    "why": "External invasions from India and internal friction between kings and Buddhist priests eroded Sinhala power."
+  },
+  {
+    "id": "apwh_1.3_khmer_location_irrigation",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did the land-based Khmer Empire (Angkor Kingdom, 802–1431) achieve prosperity?",
+    "answer": "Located near the Mekong River, its irrigation enabled multiple rice harvests a year and drainage curbed monsoon floods.",
+    "why": "Hydraulic engineering, not maritime prowess, made Cambodia's Khmer Empire a Southeast Asian powerhouse."
+  },
+  {
+    "id": "apwh_1.3_khmer_location_irrigation",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What was the primary economic foundation of the Khmer Empire (Angkor Kingdom) near the Mekong River?",
+    "options": [
+      "By taxing ships sailing between southern India and East Asia",
+      "Complex irrigation and drainage enabling multiple rice harvests",
+      "Mining gold and silver deposits for export to the Delhi Sultanate",
+      "Collecting maritime tribute from 98 island vassals across Indonesia"
+    ],
+    "answer": 1,
+    "why": "Sophisticated irrigation boosted rice yields while drainage mitigated heavy seasonal monsoon rains."
+  },
+  {
+    "id": "apwh_1.3_angkor_thom_shift",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did religious change appear in the Khmer capital of Angkor Thom during the 12th–13th centuries?",
+    "answer": "When Khmer rulers became Buddhist, they added Buddhist sculptures to temples without destroying existing Hindu art.",
+    "why": "Preserving Hindu carvings alongside new Buddhist images shows peaceful religious syncretism in Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_angkor_thom_shift",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What happened to Hindu temple artwork at Angkor Thom when Khmer rulers adopted Buddhism?",
+    "options": [
+      "Rulers demolished all Hindu temples to build Islamic mosques in their place",
+      "Buddhist monks banned stone sculpture and painted over all temple walls",
+      "Rulers added Buddhist art and sculptures without destroying the Hindu artwork",
+      "Hindu deities were shipped back to southern India's Chola Dynasty"
+    ],
+    "answer": 2,
+    "why": "Khmer temples layered Buddhist imagery onto Hindu sites, showcasing syncretic Indian cultural influence."
+  },
+  {
+    "id": "apwh_1.3_angkor_wat",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What is Angkor Wat, and what does it reflect?",
+    "answer": "A majestic Buddhist temple complex a half-mile from Angkor Thom reflecting Hindu-Buddhist interaction and Indian influence.",
+    "why": "Angkor Wat testifies to Khmer architectural sophistication and deep Indian cultural imprint on Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_angkor_wat",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "What does the temple complex of Angkor Wat near Angkor Thom demonstrate?",
+    "options": [
+      "The dominance of Chinese Confucian architecture across island Indonesia",
+      "Islamic geometric design introduced by the Delhi Sultanate into Cambodia",
+      "The reliance of the Khmer Empire on maritime fortifications over temples",
+      "Southeast Asian sophistication and Hindu-Buddhist interaction from India"
+    ],
+    "answer": 3,
+    "why": "Both Angkor Wat's design and evolving religious use reflect Hindu and Buddhist traditions from India."
+  },
+  {
+    "id": "apwh_1.3_sukhothai_kingdom",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "What role did the Sukhothai Kingdom play in Khmer history?",
+    "answer": "In 1431, Thais of the Sukhothai Kingdom invaded the Angkor region and forced the Khmers out.",
+    "why": "Sukhothai's invasion ended the Angkor era and signaled the rise of Thai power on mainland Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_sukhothai_kingdom",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which kingdom invaded the Angkor area in 1431, forcing the Khmer rulers out?",
+    "options": [
+      "The Sukhothai Kingdom of Thailand",
+      "The Majapahit Kingdom of Java",
+      "The Vijayanagara Empire of southern India",
+      "The Srivijaya Empire of Sumatra"
+    ],
+    "answer": 0,
+    "why": "The 1431 Thai invasion from Sukhothai brought the centuries-long Khmer Angkor era to a close."
+  },
+  {
+    "id": "apwh_1.3_sea_vs_land_se_asia",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did sea-based and land-based Southeast Asian kingdoms differ in their sources of power?",
+    "answer": "Sea-based states (Srivijaya, Majapahit) controlled maritime trade routes; land-based ones (Sinhala, Khmer) relied on irrigation.",
+    "why": "Geography produced distinct state-building models across island and mainland Southeast Asia."
+  },
+  {
+    "id": "apwh_1.3_sea_vs_land_se_asia",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which pairing accurately contrasts sea-based and land-based kingdoms in Southeast Asia?",
+    "options": [
+      "Khmer taxed Sumatra sea lanes while Srivijaya relied on rice dikes",
+      "Srivijaya and Majapahit ruled sea lanes; Sinhala and Khmer irrigated",
+      "Sinhala dominated Java ports while Majapahit relied on island canals",
+      "Sukhothai taxed Indian Ocean ports while Chola dug Cambodian canals"
+    ],
+    "answer": 1,
+    "why": "Maritime kingdoms prospered from shipping tolls, while land-based empires drew wealth from irrigated farming."
+  },
+  {
+    "id": "apwh_1.3_islam_se_asia_merchants",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Islam first take root in Southeast Asia starting in the 700s?",
+    "answer": "Local urban merchants converted to build better trading ties with arriving Muslim traders, spreading it across island zones.",
+    "why": "Urban trade spread Islam to Sumatra, Java, and Malaya; Indonesia has the most Muslims today."
+  },
+  {
+    "id": "apwh_1.3_islam_se_asia_merchants",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Who were the first Southeast Asians to convert to Islam in the 700s, and why?",
+    "options": [
+      "Rural rice farmers seeking relief from Khmer irrigation labor",
+      "Buddhist royal advisors fleeing conflicts in Sinhala courts",
+      "Local urban merchants seeking better ties with Muslim traders",
+      "Hindu soldiers defeated by the Delhi Sultanate across Sumatra"
+    ],
+    "answer": 2,
+    "why": "Commercial incentives drove early urban merchant conversions across Sumatra, Java, and the Malay Peninsula."
+  },
+  {
+    "id": "apwh_1.3_sufis_se_asia",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "Why were Sufi missionaries effective at spreading Islam in Southeast Asia?",
+    "answer": "Their tolerance for local faiths let converts become Muslims while still honoring local deities.",
+    "why": "Accommodation of pre-existing traditions lowered barriers to voluntary Islamic conversion."
+  },
+  {
+    "id": "apwh_1.3_sufis_se_asia",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Why did Sufi missionary work win many converts to Islam across Southeast Asia?",
+    "options": [
+      "Sufis commanded large war fleets that seized Buddhist spice ports",
+      "Sufis required converts to destroy all local customs and speak only Arabic",
+      "Sufis offered tax exemptions backed by the Abbasid Caliphate's treasury",
+      "Sufis tolerated local beliefs so converts could still honor local deities"
+    ],
+    "answer": 3,
+    "why": "Sufi flexibility let Southeast Asians embrace Islam without abandoning cherished local traditions."
+  },
+  {
+    "id": "apwh_1.3_buddhist_monasticism",
+    "subtopic": "1.3",
+    "type": "flashcard",
+    "prompt": "How did Buddhist monasticism shape society in Sri Lanka and Southeast Asia?",
+    "answer": "Monasteries and nunneries attracted men and women to simple contemplative lives and supplied advisors to kings.",
+    "why": "Institutional monasticism anchored Buddhist learning, gender participation, and royal legitimacy."
+  },
+  {
+    "id": "apwh_1.3_buddhist_monasticism",
+    "subtopic": "1.3",
+    "type": "multiple-choice",
+    "prompt": "Which statement describes Buddhist monasticism in places like the Sinhala dynasties of Sri Lanka?",
+    "options": [
+      "Monasteries and nunneries thrived, offering simple lives and royal advice",
+      "Monastic life was restricted strictly to male merchants and banned from court",
+      "Monasteries rejected agriculture and operated exclusively as maritime navies",
+      "Buddhist monks converted en masse to Hinduism to gain Rajput clan ranks"
+    ],
+    "answer": 0,
+    "why": "Both men and women joined Sri Lanka's monasteries and nunneries, and priests wielded influence at court."
+  }
+]

@@ -1,0 +1,1146 @@
+[
+  {
+    "id": "apwh_1.4_precursor_civilizations",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Which earlier civilizations preceded the Mayans, Aztecs, and Incas in Mesoamerica and the Andes?",
+    "answer": "The Olmecs in Mesoamerica and the Chavin in the Andes.",
+    "why": "Later American empires built on urban, religious, and cultural foundations laid by these earlier states."
+  },
+  {
+    "id": "apwh_1.4_precursor_civilizations",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "After which two earlier civilizations did the Mayans, Aztecs, and Incas rise in the same regions?",
+    "options": [
+      "The Olmecs in Mesoamerica and the Chavin in the Andes",
+      "The Chaco in Mesoamerica and the Cahokia in the Andes",
+      "The Sumerians in Mesoamerica and the Kush in the Andes",
+      "The Srivijaya in Mesoamerica and the Khmer in the Andes"
+    ],
+    "answer": 0,
+    "why": "Olmec traditions shaped Mesoamerica while Chavin society preceded later Andean states like the Inca."
+  },
+  {
+    "id": "apwh_1.4_historical_sources",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What three types of evidence inform modern knowledge of pre-1492 American civilizations?",
+    "answer": "Archaeological evidence, oral traditions, and writings by Europeans who arrived after 1492.",
+    "why": "Combining these sources—like Spanish recordings of Aztec poet Nezahualcoyotl—helps reconstruct American history."
+  },
+  {
+    "id": "apwh_1.4_historical_sources",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How do historians reconstruct knowledge of pre-1492 civilizations in the Americas?",
+    "options": [
+      "Exclusively through silk scrolls traded across the Pacific Ocean",
+      "By combining archaeology, oral traditions, and post-1492 European writings",
+      "Solely from Latin legal charters kept in medieval European monasteries",
+      "Through standardized Arabic travelogues written during the 12th century"
+    ],
+    "answer": 1,
+    "why": "No single source suffices, so historians integrate material remains, oral histories, and European accounts."
+  },
+  {
+    "id": "apwh_1.4_mississippian_origin",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Where and when did the Mississippian culture emerge?",
+    "answer": "In the 700s or 800s in the Mississippi River Valley of the eastern United States.",
+    "why": "It was the first large-scale civilization to develop in North America."
+  },
+  {
+    "id": "apwh_1.4_mississippian_origin",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Where did North America's first large-scale civilization, the Mississippian culture, emerge in the 700s–800s?",
+    "options": [
+      "Along the arid sandstone cliffs of the southwestern desert",
+      "Across the high mountain plateaus of southern Peru",
+      "In the Mississippi River Valley of the eastern United States",
+      "Around the volcanic islands of central Lake Texcoco"
+    ],
+    "answer": 2,
+    "why": "Fertile floodplains of the Mississippi River Valley supported North America's first large-scale civilization."
+  },
+  {
+    "id": "apwh_1.4_mound_building_cahokia",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What monumental architecture defined Mississippian culture, and what was its largest site?",
+    "answer": "Enormous earthen mounds (up to 100 feet tall, 12 football fields wide); the largest was Cahokia in southern Illinois.",
+    "why": "Monumental mound-building demonstrated organized labor and large urban coordination in North America."
+  },
+  {
+    "id": "apwh_1.4_mound_building_cahokia",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What was Cahokia, located in present-day southern Illinois?",
+    "options": [
+      "A cliffside sandstone settlement built by Mesa Verde families",
+      "An island capital built on floating chinampas in central Mexico",
+      "A mountain observatory used by Mayan priests to track eclipses",
+      "The largest earthen mound center of the Mississippian civilization"
+    ],
+    "answer": 3,
+    "why": "Cahokia was the largest mound-building urban center of the Mississippian culture."
+  },
+  {
+    "id": "apwh_1.4_great_sun_hierarchy",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How was Mississippian government and class structure organized?",
+    "answer": "A chief called the Great Sun ruled each town over priests/nobles, commoners, and enslaved war prisoners.",
+    "why": "This rigid social hierarchy coordinated mound construction, farming, and urban governance."
+  },
+  {
+    "id": "apwh_1.4_great_sun_hierarchy",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Who ruled each large town at the top of the Mississippian rigid class hierarchy?",
+    "options": [
+      "A chief known as the Great Sun, above priests, nobles, commoners, and slaves",
+      "An elected council of pochteca merchants trading luxury feathers",
+      "A hereditary emperor called the Great Speaker residing in Tenochtitlan",
+      "Four provincial governors appointed directly by a central Andean bureaucracy"
+    ],
+    "answer": 0,
+    "why": "Each large Mississippian town was governed by the Great Sun atop a clearly stratified society."
+  },
+  {
+    "id": "apwh_1.4_mississippian_gender_roles",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did gender divide daily economic labor in Mississippian society?",
+    "answer": "In general, women farmed while men hunted.",
+    "why": "Women's central role in agriculture aligned with their elevated kinship importance in Mississippian communities."
+  },
+  {
+    "id": "apwh_1.4_mississippian_gender_roles",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How was everyday economic work typically divided by gender in Mississippian society?",
+    "options": [
+      "Men farmed earthen terraces while women served solely as court scribes",
+      "Women generally farmed crops while men hunted game",
+      "Women commanded standing armies while men wove tribute textiles",
+      "Men fished coastal lagoons while women mined sandstone cliffs"
+    ],
+    "answer": 1,
+    "why": "Mississippian communities generally assigned farming to women and hunting to men."
+  },
+  {
+    "id": "apwh_1.4_matrilineal_society",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Mississippian matrilineal society determine social standing and leadership succession?",
+    "answer": "Status passed through the mother's side; when the Great Sun died, his sister's son inherited the title.",
+    "why": "Matrilineal inheritance contrasted sharply with patrilineal succession in Afro-Eurasia and the Maya."
+  },
+  {
+    "id": "apwh_1.4_matrilineal_society",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "In the Mississippian matrilineal society, who inherited the Great Sun's title upon his death?",
+    "options": [
+      "His eldest biological son",
+      "The highest war captive",
+      "His sister's eldest son",
+      "Cahokia's senior priest"
+    ],
+    "answer": 2,
+    "why": "Because lineage traced through the female line, leadership passed to the chief's sister's son."
+  },
+  {
+    "id": "apwh_1.4_mississippian_decline",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "When was Cahokia abandoned, and what two theories explain Mississippian decline?",
+    "answer": "Cahokia was abandoned around 1450 (other cities by 1600), likely from weather/flood crop failures or European diseases.",
+    "why": "Environmental strain and later epidemic diseases disrupted the agricultural base sustaining dense mound towns."
+  },
+  {
+    "id": "apwh_1.4_mississippian_decline",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which two explanations do historians propose for the abandonment of Cahokia (~1450) and other Mississippian cities?",
+    "options": [
+      "Conquest by Aztec pochteca merchants or collapse of bronze mines",
+      "Volcanic eruptions in Illinois or Mongol raids from the northwest",
+      "Deforestation from shipbuilding or overexpansion into the Andes",
+      "Flood-driven crop failures or diseases brought by Europeans"
+    ],
+    "answer": 3,
+    "why": "Flooding/weather extremes undermining farming and later European diseases are the leading explanations."
+  },
+  {
+    "id": "apwh_1.4_southwest_water_scarcity",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did southwestern U.S. cultures like Chaco and Mesa Verde adapt to their dry climate?",
+    "answer": "They engineered ways to collect, transport, and store water and built homes without scarce timber.",
+    "why": "Environmental innovation enabled dense permanent settlements despite arid landscapes and small, scarce trees."
+  },
+  {
+    "id": "apwh_1.4_southwest_water_scarcity",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the Chaco and Mesa Verde peoples adapt to the arid southwestern United States?",
+    "options": [
+      "They stored scarce water and built with stone, clay, or sandstone",
+      "They constructed floating chinampas across deep freshwater lakes",
+      "They built massive earthen burial mounds using timber from dense forests",
+      "They dug Mekong-style drainage canals to handle heavy monsoon rains"
+    ],
+    "answer": 0,
+    "why": "Scarce water and timber pushed southwestern societies to innovate in water storage and masonry housing."
+  },
+  {
+    "id": "apwh_1.4_chaco_architecture",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What architectural innovation made the Chaco culture of the southwestern U.S. well-known?",
+    "answer": "Large housing structures built from stone and clay, some containing hundreds of rooms.",
+    "why": "Stone-and-clay multi-room complexes solved timber scarcity while housing sizable southwestern communities."
+  },
+  {
+    "id": "apwh_1.4_chaco_architecture",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What distinctive building innovation characterized the Chaco culture in the southwestern United States?",
+    "options": [
+      "Stepped limestone pyramids topped by astronomical observatories",
+      "Large stone-and-clay housing complexes containing hundreds of rooms",
+      "Earthen mounds covering an area equal to twelve football fields",
+      "Suspended rope bridges spanning deep Andean mountain gorges"
+    ],
+    "answer": 1,
+    "why": "Without abundant wood, Chaco builders crafted huge multi-room stone-and-clay structures."
+  },
+  {
+    "id": "apwh_1.4_mesa_verde_cliffs",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What architectural innovation distinguished the people of Mesa Verde?",
+    "answer": "Multi-story homes built directly into cliff sides using sandstone bricks.",
+    "why": "Sandstone cliff dwellings offered shelter and defense in a dry region with little building wood."
+  },
+  {
+    "id": "apwh_1.4_mesa_verde_cliffs",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the people of Mesa Verde construct their distinctive settlements?",
+    "options": [
+      "They raised floating garden islands anchored by willow roots",
+      "They erected wooden longhouses across Mississippi riverbanks",
+      "They built multi-story sandstone brick homes into cliff sides",
+      "They carved granite temples dedicated to the sun god Inti"
+    ],
+    "answer": 2,
+    "why": "Mesa Verde builders crafted multi-story sandstone brick dwellings sheltered inside cliffs."
+  },
+  {
+    "id": "apwh_1.4_chaco_mesa_verde_decline",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Why did both the Chaco and Mesa Verde cultures decline in the late 13th century?",
+    "answer": "The regional climate became even drier.",
+    "why": "Increasing aridity pushed water-scarce southwestern settlements beyond sustainable limits."
+  },
+  {
+    "id": "apwh_1.4_chaco_mesa_verde_decline",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What caused both the Chaco and Mesa Verde cultures to decline in the late 13th century?",
+    "options": [
+      "Invasions by Spanish conquistadors led by Francisco Pizarro",
+      "Civil wars between rival provinces over mit'a labor quotas",
+      "Catastrophic monsoon flooding that washed away river levees",
+      "A shift toward an even drier climate in the Southwest"
+    ],
+    "answer": 3,
+    "why": "Deepening drought in the late 1200s undermined the fragile water balance of both cultures."
+  },
+  {
+    "id": "apwh_1.4_maya_peak_location",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "When and where did Mayan civilization reach its height?",
+    "answer": "From 250 to 900 C.E. across southern Mexico, Belize, Honduras, and Guatemala, reaching up to 2 million people.",
+    "why": "Roughly 40 cities of 5,000 to 50,000 people flourished across tropical Mesoamerica during this peak."
+  },
+  {
+    "id": "apwh_1.4_maya_peak_location",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Where did the approximately 40 Mayan cities flourish at their height between 250 and 900 C.E.?",
+    "options": [
+      "Southern Mexico, Belize, Honduras, and Guatemala",
+      "Present-day Ecuador, Peru, Bolivia, and Chile",
+      "Southern Illinois and the Mississippi River Valley",
+      "Central Mexico's Lake Texcoco and the Pacific coast"
+    ],
+    "answer": 0,
+    "why": "Maya civilization spanned southern Mesoamerica with up to 2 million people across dozens of cities."
+  },
+  {
+    "id": "apwh_1.4_maya_city_states",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What was the main political structure of Mayan civilization?",
+    "answer": "Independent city-states, each ruled by a king over a city and its surrounding territory, with no central empire.",
+    "why": "Although one strong city-state might dominate neighbors, no single government ever unified all Mayan lands."
+  },
+  {
+    "id": "apwh_1.4_maya_city_states",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which description best matches the political organization of Mayan civilization?",
+    "options": [
+      "A tightly centralized empire divided into four administrative provinces",
+      "Decentralized independent city-states, each governed by its own king",
+      "A maritime confederation taxing merchant fleets across the Gulf",
+      "A single theocracy ruled by the Great Speaker from Tenochtitlan"
+    ],
+    "answer": 1,
+    "why": "Mayan lands remained politically fragmented into autonomous city-states despite occasional regional hegemony."
+  },
+  {
+    "id": "apwh_1.4_maya_female_rulers",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Under what circumstances did women rule Mayan city-states?",
+    "answer": "When no male heir was available or old enough to govern.",
+    "why": "While most Mayan kings were men, dynastic continuity allowed women to assume royal authority when needed."
+  },
+  {
+    "id": "apwh_1.4_maya_female_rulers",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "When could a woman govern a Mayan city-state?",
+    "options": [
+      "Only after winning a ceremonial war against a neighboring king",
+      "Automatically whenever a king died, as in matrilineal Cahokia",
+      "When no male heir was available or old enough to rule",
+      "Never, because Mayan law strictly barred women from politics"
+    ],
+    "answer": 2,
+    "why": "Royal power normally passed father-to-son, yet Mayan women ruled when a suitable male heir was absent."
+  },
+  {
+    "id": "apwh_1.4_maya_warfare_purpose",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What were the primary goals of wars between Mayan city-states?",
+    "answer": "To gain tribute payments and war captives for human sacrifice, rather than to annex territory.",
+    "why": "Focusing on tribute and ritual captives kept the Mayan political landscape divided into separate city-states."
+  },
+  {
+    "id": "apwh_1.4_maya_warfare_purpose",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why did Mayan city-states most commonly go to war against one another?",
+    "options": [
+      "To permanently annex conquered lands into one centralized state",
+      "To seize maritime chokepoints controlling South American spice routes",
+      "To enforce mandatory mit'a road construction across highland valleys",
+      "To gain tribute payments and captives for religious human sacrifices"
+    ],
+    "answer": 3,
+    "why": "Mayan rulers rarely fought for territorial conquest, prioritizing tribute wealth and ritual captives."
+  },
+  {
+    "id": "apwh_1.4_maya_divine_kings",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Mayan kings justify their political and religious authority?",
+    "answer": "Each claimed descent from a god, became an ancestor-god at death, and directed elite scribes and priests.",
+    "why": "Divine kingship legitimized rule, though kings who lost popular support could still be overthrown."
+  },
+  {
+    "id": "apwh_1.4_maya_divine_kings",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did Mayan kings legitimate their rule over city-states?",
+    "options": [
+      "By claiming divine descent from a god and directing elite scribes and priests",
+      "By passing competitive literary exams modeled on East Asian dynasties",
+      "By receiving royal consecration from Buddhist monastic advisors",
+      "By tracing lineage strictly through their mothers' clans like the Great Sun"
+    ],
+    "answer": 0,
+    "why": "Mayans believed kings descended from gods and united with ancestor-gods upon death."
+  },
+  {
+    "id": "apwh_1.4_maya_commoner_obligations",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What obligations did Mayan commoners owe their city-state governments?",
+    "answer": "Crop taxes, public labor, and wartime military service, since city-states had no standing armies.",
+    "why": "Commoner taxes and conscripted service sustained Mayan elites, monumental temples, and frequent wars."
+  },
+  {
+    "id": "apwh_1.4_maya_commoner_obligations",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why did Mayan city-states require ordinary citizens to provide military service during wars?",
+    "options": [
+      "Noble warriors refused to participate in religious conflicts",
+      "Mayan city-states did not maintain permanent standing armies",
+      "Only peasants were legally permitted to capture tribute goods",
+      "Foreign Spanish mercenaries were too costly for small kings"
+    ],
+    "answer": 1,
+    "why": "Without standing armies, Mayan states depended on commoners for military service alongside crop taxes and labor."
+  },
+  {
+    "id": "apwh_1.4_maya_innovations",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What three major intellectual or technical innovations did the Mayans develop?",
+    "answer": "The concept of zero in mathematics, a complex writing system, and making rubber from rubber plants.",
+    "why": "These breakthroughs highlight the scientific and material sophistication of Mesoamerican civilization."
+  },
+  {
+    "id": "apwh_1.4_maya_innovations",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which set of innovations was developed by Mayan thinkers and inventors?",
+    "options": [
+      "Knotted quipu cords, iron plows, and compass navigation",
+      "Gunpowder weapons, woodblock printing, and wheeled carts",
+      "Zero in math, a writing system, and plant-based rubber",
+      "Floating chinampas, Arabic numerals, and stone aqueducts"
+    ],
+    "answer": 2,
+    "why": "Mayans pioneered zero in math, a full writing system, and rubber production from rubber-plant sap."
+  },
+  {
+    "id": "apwh_1.4_maya_astronomy_calendar",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Mayan priests link astronomy and religion at sites like Chichen Itza?",
+    "answer": "Without telescopes, they used pyramid observatories to craft calendars more accurate than Europe's for rituals and war.",
+    "why": "Precise astronomical tracking guided religious ceremonies and military timing across Mayan society."
+  },
+  {
+    "id": "apwh_1.4_maya_astronomy_calendar",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why was maintaining an accurate astronomical calendar vital to Mayan priests at observatories like Chichen Itza?",
+    "options": [
+      "It set annual sea-lane toll rates for Caribbean merchant vessels",
+      "It scheduled imperial mit'a rotations across four mountain provinces",
+      "It tracked exact dates when mummified kings surrendered royal estates",
+      "It determined when to hold religious ceremonies and whether to go to war"
+    ],
+    "answer": 3,
+    "why": "Mayan science served religion and statecraft, producing a calendar more accurate than contemporary Europe's."
+  },
+  {
+    "id": "apwh_1.4_maya_religion_deities",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Who led Mayan religious ceremonies, and which deities were most important?",
+    "answer": "Both male and female priests honored many gods—especially those of the sun, rain, and corn—with offerings and captives.",
+    "why": "Agricultural survival in Mesoamerica placed sun, rain, and corn deities at the center of Mayan worship."
+  },
+  {
+    "id": "apwh_1.4_maya_religion_deities",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which statement accurately describes Mayan priesthood and religious beliefs?",
+    "options": [
+      "Male and female priests honored sun, rain, and corn gods",
+      "Only male monks served one sky god and banned sacrifices",
+      "Priests divined the future solely by reading coca leaves",
+      "Women were barred while priests worshipped only sea gods"
+    ],
+    "answer": 0,
+    "why": "Polytheistic Mayan religion included both male and female priests offering prayers and war captives."
+  },
+  {
+    "id": "apwh_1.4_maya_decline",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What environmental factors contributed to the decline of Mayan city-states?",
+    "answer": "Drought and deforestation.",
+    "why": "Environmental degradation undermined agricultural output needed to support dense Mayan urban populations."
+  },
+  {
+    "id": "apwh_1.4_maya_decline",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which pair of factors was a primary cause of the decline of classical Mayan civilization?",
+    "options": [
+      "Spanish cannon fire and civil war over imperial succession",
+      "Severe drought and widespread deforestation",
+      "Mongol steppe invasions and smallpox epidemics",
+      "Collapse of Lake Texcoco chinampas and tributary revolts"
+    ],
+    "answer": 1,
+    "why": "Unlike Aztecs and Incas conquered by Spain, Mayan decline stemmed mainly from drought and deforestation."
+  },
+  {
+    "id": "apwh_1.4_mexica_migration",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Who were the Aztecs (Mexicas), and how large did their empire become?",
+    "answer": "Former hunter-gatherers who migrated from the north into central Mexico in the 1200s and ruled from the Gulf to the Pacific.",
+    "why": "Within a century of founding Tenochtitlan, the Mexicas built Mesoamerica's dominant empire."
+  },
+  {
+    "id": "apwh_1.4_mexica_migration",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the Aztecs (Mexicas) originate before building their Mesoamerican empire?",
+    "options": [
+      "As Andean terrace farmers migrating north from Cuzco in 1438",
+      "As maritime traders arriving from Caribbean islands in the 900s",
+      "As hunter-gatherers who migrated into central Mexico in the 1200s",
+      "As splinter Mayan nobles fleeing drought at Chichen Itza"
+    ],
+    "answer": 2,
+    "why": "Originally northern hunter-gatherers, the Mexicas settled central Mexico and built a coast-to-coast empire."
+  },
+  {
+    "id": "apwh_1.4_tenochtitlan_defense",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "When and why did the Aztecs build Tenochtitlan on an island in Lake Texcoco?",
+    "answer": "Founded in 1325 on a swampy lake island for defense; it grew to nearly 200,000 people on the site of Mexico City.",
+    "why": "Its defensive island location and immense population made Tenochtitlan one of the world's largest cities."
+  },
+  {
+    "id": "apwh_1.4_tenochtitlan_defense",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why did the Aztecs locate their capital Tenochtitlan (founded 1325) on an island in swampy Lake Texcoco?",
+    "options": [
+      "To mine volcanic obsidian directly beneath the deep lake floor",
+      "To control ocean-going ships passing between Peru and Mexico",
+      "To escape annual dry-season droughts affecting northern cliffs",
+      "To protect the city from military attacks by surrounding rivals"
+    ],
+    "answer": 3,
+    "why": "Surrounded by swampy lake water, Tenochtitlan gained natural defense while growing to nearly 200,000 people."
+  },
+  {
+    "id": "apwh_1.4_tenochtitlan_engineering",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What major urban engineering feats supported Tenochtitlan?",
+    "answer": "Aqueducts for fresh water, a 150-foot stone Great Pyramid, and ditches for irrigating fields and draining lake land.",
+    "why": "Large-scale hydraulic and stone engineering sustained a massive island metropolis."
+  },
+  {
+    "id": "apwh_1.4_tenochtitlan_engineering",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did Aztec engineers supply fresh water to Tenochtitlan's nearly 200,000 residents?",
+    "options": [
+      "By building a network of aqueducts bringing water into the city",
+      "By carving subterranean sandstone cisterns into desert cliffs",
+      "By hauling water in wheeled carts pulled by pack animals",
+      "By capturing monsoon rainfall in stone Mekong reservoirs"
+    ],
+    "answer": 0,
+    "why": "Aqueducts delivered fresh water while ditches drained marshes and irrigated farmland around Lake Texcoco."
+  },
+  {
+    "id": "apwh_1.4_chinampas",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What were Aztec chinampas?",
+    "answer": "Floating gardens built on Lake Texcoco to expand agricultural space and boost food production.",
+    "why": "Chinampas exemplify human environmental adaptation to feed a huge urban population on a swampy lake."
+  },
+  {
+    "id": "apwh_1.4_chinampas",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What was the purpose of the floating gardens called chinampas built on Lake Texcoco?",
+    "options": [
+      "To serve as defensive moats blocking Spanish ships from docking",
+      "To expand farming space and boost food output for Tenochtitlan",
+      "To collect rainwater for dry-season sandstone cliff brickmaking",
+      "To house mummified former emperors and their royal servants"
+    ],
+    "answer": 1,
+    "why": "Constructing fertile floating gardens turned Lake Texcoco into a highly productive farming zone."
+  },
+  {
+    "id": "apwh_1.4_aztec_tribute_system",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did the Aztec tribute system work?",
+    "answer": "Conquered peoples paid practical and luxury goods, surrendered land, and owed military service in exchange for protection.",
+    "why": "Food, cloth, firewood, feathers, beads, and jewelry flowed into Tenochtitlan to sustain imperial dominance."
+  },
+  {
+    "id": "apwh_1.4_aztec_tribute_system",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What were conquered peoples required to provide under the Aztec tribute system?",
+    "options": [
+      "Annual mit'a road-building labor without paying any physical goods",
+      "Written histories recorded on knotted quipu strings for the capital",
+      "Practical and luxury goods, surrendered lands, and military service",
+      "Maritime customs duties collected on Pacific Ocean merchant ships"
+    ],
+    "answer": 2,
+    "why": "Tribute—from food and cloth to feathers and jewelry—anchored Aztec wealth and dominance."
+  },
+  {
+    "id": "apwh_1.4_aztec_indirect_rule",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did the Aztecs govern conquered provinces without direct daily administration?",
+    "answer": "They kept local rulers as tribute collectors while stationing relocated Aztec warriors' families and a tribute official in capitals.",
+    "why": "Grouping city-states into provinces under local rulers secured dominance while minimizing direct bureaucracy."
+  },
+  {
+    "id": "apwh_1.4_aztec_indirect_rule",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the Aztecs maintain control over conquered provinces without direct administrative takeover?",
+    "options": [
+      "By abolishing all local chiefs and appointing four regional Inca governors",
+      "By relocating all conquered populations permanently into Tenochtitlan",
+      "By dividing lands into autonomous monasteries advised by local priests",
+      "By letting local rulers collect tribute alongside Aztec officials"
+    ],
+    "answer": 3,
+    "why": "Retaining local rulers alongside resident Aztec officials and warrior families ensured tribute compliance."
+  },
+  {
+    "id": "apwh_1.4_aztec_theocracy",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Why is the Aztec government described as a theocracy, and what was the emperor called?",
+    "answer": "Religious leaders ruled; the emperor, called the Great Speaker, served as political ruler and divine representative.",
+    "why": "Fusing sacred authority with imperial command unified Aztec politics and religion at the highest level."
+  },
+  {
+    "id": "apwh_1.4_aztec_theocracy",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What did the Aztec emperor's title, the Great Speaker, signify within their theocracy?",
+    "options": [
+      "He served as both political ruler and divine representative of the gods",
+      "He led a merchant guild representing pochteca traders before a parliament",
+      "He acted solely as an interpreter translating between Spanish and Mayan",
+      "He held temporary wartime authority granted by independent city-states"
+    ],
+    "answer": 0,
+    "why": "In Aztec theocracy, the Great Speaker united earthly political rule with divine religious authority."
+  },
+  {
+    "id": "apwh_1.4_aztec_social_hierarchy",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How was the Aztec social hierarchy structured beneath the Great Speaker?",
+    "answer": "Land-owning nobles (military leaders), scribes/healers, craftspeople/traders, peasants/soldiers, and enslaved debtors or criminals.",
+    "why": "Enslaved Aztecs—enslaved for debt or crime—performed labor and could also be offered as religious sacrifices."
+  },
+  {
+    "id": "apwh_1.4_aztec_social_hierarchy",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How could an Aztec person become enslaved within Aztec society?",
+    "options": [
+      "By marrying outside their mother's clan without noble consent",
+      "By failing to pay debts or as punishment for committing crimes",
+      "By refusing to relocate to a provincial capital as a warrior",
+      "By failing to weave sufficient tribute cloth during winter"
+    ],
+    "answer": 1,
+    "why": "Debt default and criminal punishment led to enslavement; enslaved people provided labor or sacrifices."
+  },
+  {
+    "id": "apwh_1.4_pochteca",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Who were the pochteca in Aztec society?",
+    "answer": "A specialized merchant class that traded in luxury goods.",
+    "why": "Long-distance luxury commerce linked Tenochtitlan with distant Mesoamerican markets."
+  },
+  {
+    "id": "apwh_1.4_pochteca",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What role did the pochteca play in the Aztec Empire?",
+    "options": [
+      "They were provincial governors supervising mit'a labor drafts",
+      "They were elite priestesses directing pyramid observatories",
+      "They were a special merchant class trading in luxury goods",
+      "They were enslaved war captives assigned to dig lake ditches"
+    ],
+    "answer": 2,
+    "why": "Positioned among traders above peasants, the pochteca specialized in valuable luxury trade."
+  },
+  {
+    "id": "apwh_1.4_aztec_human_sacrifice_religion",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What religious belief motivated Aztec bloodletting and human sacrifice?",
+    "answer": "Aztecs believed gods sacrificed themselves to create the world, so human sacrifice repaid them and atoned for sin.",
+    "why": "Sacrifice stood at the heart of an evolving Aztec pantheon of hundreds of deities with male and female aspects."
+  },
+  {
+    "id": "apwh_1.4_aztec_human_sacrifice_religion",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What religious rationale underlay Aztec practices of bloodletting and human sacrifice?",
+    "options": [
+      "Ensuring mummified emperors retained ownership of highland estates",
+      "Converting neighboring Mayan city-states to strict monotheism",
+      "Honoring physical stones and rivers believed to hold animist power",
+      "Repaying gods for creating the world and atoning for human sin"
+    ],
+    "answer": 3,
+    "why": "To the Aztecs, offering blood and human lives reciprocated the gods' creative self-sacrifice."
+  },
+  {
+    "id": "apwh_1.4_aztec_human_sacrifice_politics",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What political role did Aztec human sacrifice serve, and why must Spanish accounts be read cautiously?",
+    "answer": "It dramatically displayed Aztec imperial might, though Spanish invaders may have exaggerated numbers to justify conquest.",
+    "why": "Evaluating Spanish bias is essential because most written accounts of Aztec sacrifice came from conquerors."
+  },
+  {
+    "id": "apwh_1.4_aztec_human_sacrifice_politics",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why do historians treat Spanish estimates of Aztec human sacrifice cautiously?",
+    "options": [
+      "Spanish invaders may have inflated numbers to justify conquering them",
+      "Spanish writers could not observe Tenochtitlan because they stayed on coasts",
+      "Aztec scribes destroyed all tribute cloth records before Europeans arrived",
+      "Spanish priests confused Incan coca-leaf divination with Aztec temple rites"
+    ],
+    "answer": 0,
+    "why": "While sacrifice projected Aztec power, conquerors had strong incentives to inflate its scale."
+  },
+  {
+    "id": "apwh_1.4_aztec_women_cloth",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Why were women economically vital to the Aztec tribute system, and how did this affect marriage?",
+    "answer": "Women wove valuable tribute cloth demanded by rulers, prompting some men to take multiple wives to meet quotas.",
+    "why": "Rising imperial cloth demands directly linked women's household textile labor to Aztec family structure."
+  },
+  {
+    "id": "apwh_1.4_aztec_women_cloth",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did rising Aztec tribute demands for woven cloth affect family practices?",
+    "options": [
+      "Women abandoned home weaving to serve exclusively in standing armies",
+      "Some Aztec husbands took more than one wife to help produce required cloth",
+      "Tribute collectors exempted households with daughters from all crop taxes",
+      "Men took over textile weaving while women became pochteca merchants"
+    ],
+    "answer": 1,
+    "why": "Because women wove tribute cloth, acquiring additional wives increased a household's tribute output."
+  },
+  {
+    "id": "apwh_1.4_aztec_women_occupations",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Beyond household work, what specialized roles could some Aztec women hold?",
+    "answer": "Some became priestesses, midwives, healers, merchants, or literate noblewomen scribes serving royal women.",
+    "why": "The existence of female scribes shows that at least some elite Aztec women knew how to read and write."
+  },
+  {
+    "id": "apwh_1.4_aztec_women_occupations",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which specialized occupations were open to some Aztec women outside domestic household work?",
+    "options": [
+      "Provincial military governors and Carpa Nan road engineers",
+      "Great Speakers and supreme commanders of imperial armies",
+      "Priestesses, midwives, healers, merchants, and scribes",
+      "Quipu accountants and Buddhist monastic court advisors"
+    ],
+    "answer": 2,
+    "why": "Though most worked at home, Aztec women filled key religious, medical, commercial, and literate roles."
+  },
+  {
+    "id": "apwh_1.4_aztec_decline_tech_overexpansion",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did technology limits and military ambitions weaken the Aztec Empire by the late 15th century?",
+    "answer": "Lacking wheeled vehicles and pack animals kept farming arduous, while chasing captives overextended imperial rule.",
+    "why": "Low agricultural efficiency and overexpansion strained Aztec governance even before Europeans arrived."
+  },
+  {
+    "id": "apwh_1.4_aztec_decline_tech_overexpansion",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What internal weaknesses had already put the Aztec Empire in decline by the late 15th century?",
+    "options": [
+      "Severe monsoon floods and a succession civil war after Huayna Capac's death",
+      "Exhaustion of maritime trade routes and loss of 98 coastal tributaries",
+      "Abandonment of chinampas and a ban on women weaving tribute cloth",
+      "Lack of wheels and pack animals plus overexpansion to capture sacrifice victims"
+    ],
+    "answer": 3,
+    "why": "Arduous farming without draft animals and imperial overreach left the Aztec state brittle by 1500."
+  },
+  {
+    "id": "apwh_1.4_aztec_decline_rebellion",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Why were conquered Mesoamerican tribes eager to ally against the Aztecs when Spaniards arrived in 1519?",
+    "answer": "Heavy extraction of tribute and human sacrifice victims bred deep resentment rather than loyalty.",
+    "why": "Subject rebellion, alongside European diseases and Spanish attacks, proved decisive in the Aztec collapse."
+  },
+  {
+    "id": "apwh_1.4_aztec_decline_rebellion",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why did many subject tribes welcome the chance to rebel against the Aztecs in 1519?",
+    "options": [
+      "Tribute and sacrifice demands inspired deep resentment, not loyalty",
+      "The Aztecs had banned all local rulers from staying in their native cities",
+      "Aztec emperors forced subject tribes to abandon farming for maritime trade",
+      "The Aztecs required conquered men ages 15–50 to build Andean mountain roads"
+    ],
+    "answer": 0,
+    "why": "Extractive tribute and sacrifice demands left conquered peoples ready to revolt once Spaniards arrived."
+  },
+  {
+    "id": "apwh_1.4_pachacuti_expansion",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Who was Pachacuti, and what empire did he launch in 1438?",
+    "answer": "A tribal leader ('transformer' or 'shaker of the earth') who united tribes near Cuzco, Peru, founding the Incan Empire.",
+    "why": "His conquests and his son's expanded the Incan Empire from present-day Ecuador to Chile."
+  },
+  {
+    "id": "apwh_1.4_pachacuti_expansion",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What did Pachacuti ('shaker of the earth') initiate near Cuzco, Peru, beginning in 1438?",
+    "options": [
+      "The migration of Mexica hunter-gatherers into Lake Texcoco",
+      "Conquests uniting Andean tribes into the Incan Empire",
+      "The construction of sandstone cliff dwellings at Mesa Verde",
+      "A coalition of Mayan city-states centered at Chichen Itza"
+    ],
+    "answer": 1,
+    "why": "Pachacuti's military victories launched rapid Andean expansion stretching from Ecuador to Chile."
+  },
+  {
+    "id": "apwh_1.4_huayna_capac",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "Who was Huayna Capac, and what was his main focus as Incan ruler by 1493?",
+    "answer": "Pachacuti's grandson, who focused on consolidating and managing the vast lands conquered by his predecessors.",
+    "why": "Consolidation held the vast Andean empire together until his death triggered a civil war."
+  },
+  {
+    "id": "apwh_1.4_huayna_capac",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What was the primary achievement of Pachacuti's grandson, Huayna Capac, ruling by 1493?",
+    "options": [
+      "Founding Tenochtitlan and expanding chinampas across central Mexico",
+      "Leading the first Incan defense against Francisco Pizarro in 1532",
+      "Consolidating and managing the extensive lands conquered earlier",
+      "Inventing the Mayan zero-based calendar at mountain observatories"
+    ],
+    "answer": 2,
+    "why": "Huayna Capac shifted from initial conquest to consolidating and administering the vast Incan state."
+  },
+  {
+    "id": "apwh_1.4_inca_four_provinces",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How was the Incan Empire administratively organized to govern its vast territory?",
+    "answer": "It was split into four provinces, each with its own governor and bureaucracy, rewarding loyal conquered leaders.",
+    "why": "Structured provincial administration let the Inca coordinate diverse terrains across the Andes."
+  },
+  {
+    "id": "apwh_1.4_inca_four_provinces",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the Inca structure government to manage territory stretching from Ecuador to Chile?",
+    "options": [
+      "As 40 autonomous city-states bound only by periodic religious wars",
+      "As decentralized clan kingdoms with no overarching imperial bureaucracy",
+      "As tributary provinces paying luxury cloth through independent pochteca",
+      "Into four provinces, each with its own governor and state bureaucracy"
+    ],
+    "answer": 3,
+    "why": "Dividing the empire into four bureaucratic provinces enabled centralized governance across rugged terrain."
+  },
+  {
+    "id": "apwh_1.4_inca_mita_system",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What was the Incan mit'a system?",
+    "answer": "Mandatory public service requiring men ages 15 to 50 to perform agricultural and road-building labor instead of paying tribute.",
+    "why": "State labor drafts built Incan roads, terraces, and surpluses without Aztec-style goods tribute."
+  },
+  {
+    "id": "apwh_1.4_inca_mita_system",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What did the Incan mit'a system require of conquered men between the ages of 15 and 50?",
+    "options": [
+      "Mandatory public labor in farming and projects like road building",
+      "Annual payments of woven cotton cloth, feathers, and luxury jewelry",
+      "Permanent relocation to Cuzco to serve as royal scribes and priests",
+      "Naval conscription to patrol coastal Pacific shipping trade lanes"
+    ],
+    "answer": 0,
+    "why": "Rather than goods tribute, the Inca extracted mandatory public service labor through the mit'a system."
+  },
+  {
+    "id": "apwh_1.4_inti_temple_sun",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What were Inti and the Temple of the Sun in Incan religion?",
+    "answer": "Inti was the supreme sun god represented on earth by Incan rulers; Cuzco's Temple of the Sun was religion's core.",
+    "why": "Inca means 'people of the sun'; the temple united sun worship with royal ancestor veneration."
+  },
+  {
+    "id": "apwh_1.4_inti_temple_sun",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Why was the Temple of the Sun in Cuzco the core of Incan religion?",
+    "options": [
+      "It stored every tribute textile woven across Mesoamerican provinces",
+      "It centered worship of sun god Inti and royal ancestor veneration",
+      "It served as a pyramid observatory replacing the Mayan calendar",
+      "It housed the chief merchant guild overseeing trans-Andean trade"
+    ],
+    "answer": 1,
+    "why": "Cuzco's Temple of the Sun anchored both veneration of Inti and the sacred authority of Incan rulers."
+  },
+  {
+    "id": "apwh_1.4_inca_ancestor_mummification",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Incan royal ancestor veneration motivate continuous imperial expansion?",
+    "answer": "Mummified dead rulers kept owning their land, property, and servants, pushing each new ruler to conquer new estates.",
+    "why": "Because new emperors could not inherit predecessors' wealth, religious custom directly drove territorial conquest."
+  },
+  {
+    "id": "apwh_1.4_inca_ancestor_mummification",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did the Incan practice of mummifying dead rulers fuel constant territorial expansion?",
+    "options": [
+      "Mummies had to be buried in newly built cliff cities outside the Andes",
+      "Priests demanded new conquests to supply mummified kings with Aztec gold",
+      "Dead rulers kept their estates, pushing new rulers to conquer land",
+      "Each province rebelled automatically until a new ruler defeated its army"
+    ],
+    "answer": 2,
+    "why": "Since dead rulers retained property and servants, successors expanded the empire to acquire wealth."
+  },
+  {
+    "id": "apwh_1.4_inca_priests_divination",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Incan priests determine the gods' will, and when did the Inca practice human sacrifice?",
+    "answer": "Priests read coca leaves or spider movements and ordered human sacrifice only during grave crises like famine, plague, or defeat.",
+    "why": "Priests diagnosed illness and guided choices, using human sacrifice far less than the Aztecs."
+  },
+  {
+    "id": "apwh_1.4_inca_priests_divination",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "When did Incan priests typically call for human sacrifices compared to Aztec practice?",
+    "options": [
+      "Daily at every provincial capital to enforce mit'a labor quotas",
+      "Never, because Incan animism forbade every form of sacrifice",
+      "Only during routine planting festivals honoring sun and rain gods",
+      "During severe crises like famine or plague—less often than Aztecs"
+    ],
+    "answer": 3,
+    "why": "Priests consulted coca leaves or spiders and reserved human sacrifice mostly for major calamities."
+  },
+  {
+    "id": "apwh_1.4_inca_animism_huaca",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What was animism in Incan religion, and what were huaca?",
+    "answer": "Animism is belief that physical things hold supernatural power; huaca ranged from rivers and peaks to stones, plants, or bridges.",
+    "why": "Revering sacred natural and built objects embedded Incan spirituality into the Andean landscape itself."
+  },
+  {
+    "id": "apwh_1.4_inca_animism_huaca",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "In Incan animism, what were huaca?",
+    "options": [
+      "Natural features or objects believed to possess supernatural power",
+      "Knotted textile strings used by imperial officials to track harvests",
+      "Raised agricultural channels built to prevent mountain flood erosion",
+      "Mandatory labor quotas assigned to adult men in conquered provinces"
+    ],
+    "answer": 0,
+    "why": "Huaca embodied Incan animism, treating both massive landforms and small items as spiritually charged."
+  },
+  {
+    "id": "apwh_1.4_quipu",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What was the Incan quipu?",
+    "answer": "A system of knotted strings used to record numbers for trade and engineering and to carry messages across the empire.",
+    "why": "Without an alphabetic script, the quipu enabled complex imperial accounting and communication."
+  },
+  {
+    "id": "apwh_1.4_quipu",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did Incan officials record numerical data for trade, engineering, and imperial messages?",
+    "options": [
+      "By painting phonetic glyphs onto bark-paper codices",
+      "By tying knots into strings using the quipu system",
+      "By stamping cuneiform symbols into dried sandstone bricks",
+      "By printing standardized manuals with carved wooden blocks"
+    ],
+    "answer": 1,
+    "why": "Knotted quipu cords allowed the Inca to track records and transmit administrative data across provinces."
+  },
+  {
+    "id": "apwh_1.4_inca_terrace_waru_waru",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Incan terraces and waru waru adapt agriculture to the Andes?",
+    "answer": "Terraces grew potatoes and maize using waru waru raised beds with channels that stopped flood erosion and stored water.",
+    "why": "Stepped terraces and water-storing beds turned steep mountain slopes into reliable farmland."
+  },
+  {
+    "id": "apwh_1.4_inca_terrace_waru_waru",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What problem did the Incan waru waru raised-bed and channel technique solve on mountain terraces?",
+    "options": [
+      "It floated crops across swampy lake islands around Tenochtitlan",
+      "It drained coastal salt marshes for growing Southeast Asian spices",
+      "It prevented flood erosion and stored rainwater for dry periods",
+      "It supplied irrigation water to desert sandstone cliffs at Mesa Verde"
+    ],
+    "answer": 2,
+    "why": "Waru waru channels redirected heavy rain to curb erosion while retaining moisture for dry spells."
+  },
+  {
+    "id": "apwh_1.4_carpa_nan",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What was the Carpa Nan in the Incan Empire?",
+    "answer": "A 25,000-mile network of roads and bridges built with labor and used mainly by the government and military.",
+    "why": "Linking rugged mountain provinces enabled rapid troop movement, messaging, and imperial cohesion."
+  },
+  {
+    "id": "apwh_1.4_carpa_nan",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What was the primary purpose of the 25,000-mile Carpa Nan road and bridge system?",
+    "options": [
+      "To carry wheeled merchant carts between Mayan lowland cities",
+      "To irrigate hillside potato terraces during dry Andean seasons",
+      "To connect North American mound cities directly with central Mexico",
+      "To link mountainous provinces for government and military travel"
+    ],
+    "answer": 3,
+    "why": "Engineered across steep peaks and gorges, the Carpa Nan bound the sprawling Incan state together."
+  },
+  {
+    "id": "apwh_1.4_inca_decline_pizarro",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What weakened the Incan Empire before Spanish conquistador Francisco Pizarro conquered its core in 1533?",
+    "answer": "A civil war of succession after Huayna Capac's death and European-introduced diseases; outposts lasted until 1572.",
+    "why": "Internal dynastic division and epidemic losses left the Incan military vulnerable when Pizarro arrived in 1532."
+  },
+  {
+    "id": "apwh_1.4_inca_decline_pizarro",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What internal crisis weakened the Incan Empire when Francisco Pizarro arrived in 1532?",
+    "options": [
+      "A succession civil war after Huayna Capac died, plus European diseases",
+      "A prolonged drought that forced the abandonment of Cuzco before 1500",
+      "Mass rebellions by pochteca merchants opposing luxury cloth tribute",
+      "Joint invasions by Mayan city-states expanding southward from Guatemala"
+    ],
+    "answer": 0,
+    "why": "Civil war after Huayna Capac's death and European diseases helped Pizarro topple the core in 1533."
+  },
+  {
+    "id": "apwh_1.4_olmec_continuities",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "What Olmec cultural continuities appeared in later Mesoamerican civilizations like the Maya and Aztecs?",
+    "answer": "The feathered snake-god, pottery motifs, ritual sacrifices, pyramids, and ball courts.",
+    "why": "Shared religious symbols and architecture show deep cultural continuity across Mesoamerica over centuries."
+  },
+  {
+    "id": "apwh_1.4_olmec_continuities",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "Which cultural elements passed from the earlier Olmecs into both Mayan and Aztec civilizations?",
+    "options": [
+      "Matrilineal Great Sun chiefs, earthen mounds, and river hunting",
+      "The feathered snake-god, pottery art, pyramids, and ball courts",
+      "Mit'a labor drafts, knotted quipu cords, and sun-god Inti temples",
+      "Sandstone cliff homes, stone-and-clay pueblos, and desert cisterns"
+    ],
+    "answer": 1,
+    "why": "Many historians trace shared Mesoamerican religion, art, and architecture back to Olmec roots."
+  },
+  {
+    "id": "apwh_1.4_aztec_vs_inca_labor",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did the Aztec and Incan empires differ in extracting resources from conquered peoples?",
+    "answer": "The Aztecs demanded goods tribute via local rulers, while the Inca demanded mandatory mit'a labor under state bureaucracy.",
+    "why": "Both built massive empires, yet the Inca relied on direct labor service while the Aztecs relied on tribute flows."
+  },
+  {
+    "id": "apwh_1.4_aztec_vs_inca_labor",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "How did resource extraction from conquered peoples differ between the Aztec and Incan empires?",
+    "options": [
+      "Aztecs used centralized mit'a labor while Incas collected cloth tribute",
+      "Both empires abolished taxes and funded states solely through sea tolls",
+      "Aztecs collected goods tribute while Incas required mandatory mit'a labor",
+      "Incas relied on pochteca taxes while Aztecs drafted men to build roads"
+    ],
+    "answer": 2,
+    "why": "Contrasting Aztec tribute with Incan mit'a highlights diverse imperial state-building in the Americas."
+  },
+  {
+    "id": "apwh_1.4_maya_vs_aztec_inca_gov",
+    "subtopic": "1.4",
+    "type": "flashcard",
+    "prompt": "How did Mayan political organization differ from that of the Aztecs and Incas?",
+    "answer": "The Maya remained decentralized independent city-states, whereas the Aztecs and Incas formed unified empires under powerful kings.",
+    "why": "State-building in the Americas ranged from fragmented city-states to vast continental empires."
+  },
+  {
+    "id": "apwh_1.4_maya_vs_aztec_inca_gov",
+    "subtopic": "1.4",
+    "type": "multiple-choice",
+    "prompt": "What was a major political difference between the Maya and the later Aztec and Incan states?",
+    "options": [
+      "The Maya unified all of South America while the Inca ruled one city",
+      "The Maya outlawed kingship while the Aztecs elected merchant councils",
+      "The Maya maintained standing armies while the Aztecs banned all warfare",
+      "The Maya formed separate city-states; Aztecs and Incas built empires"
+    ],
+    "answer": 3,
+    "why": "Unlike centralized Aztec and Incan empires, Mayan civilization stayed divided into competing city-states."
+  }
+]

@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "apwh_1.1_song_dates",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "When did the Song Dynasty rule China, and which dynasty did it replace?",
+    "answer": "It ruled from 960 to 1279, replacing the Tang Dynasty.",
+    "why": "Song China lasted over three centuries and became the wealthiest, most innovative empire of the 13th century."
+  },
+  {
+    "id": "apwh_1.1_song_dates",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which dates mark the reign of China's Song Dynasty?",
+    "options": [
+      "960 to 1279, after the Tang Dynasty",
+      "618 to 907, after the Sui Dynasty",
+      "1279 to 1368, after the Yuan Dynasty",
+      "1368 to 1644, after the Ming Dynasty"
+    ],
+    "answer": 0,
+    "why": "The Song replaced the Tang in 960 and ruled for over three centuries until 1279."
+  },
+  {
+    "id": "apwh_1.1_jin_empire",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which rival state seized northern China from the Song Dynasty?",
+    "answer": "The Jin Empire, founded by invading pastoralists from Manchuria.",
+    "why": "Although reduced to southern China, the Song remained prosperous and culturally vibrant."
+  },
+  {
+    "id": "apwh_1.1_jin_empire",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Who conquered northern China from the Song Dynasty and established the Jin Empire?",
+    "options": [
+      "Arab cavalry advancing along Silk Roads",
+      "Invading pastoralists from Manchuria",
+      "Samurai armies crossing from Japan",
+      "Vietnamese rebels pushing northward"
+    ],
+    "answer": 1,
+    "why": "Manchurian pastoralists took northern lands from the Song, shrinking its territory but not ending its wealth."
+  },
+  {
+    "id": "apwh_1.1_imperial_bureaucracy",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was China's imperial bureaucracy, and when did it originate?",
+    "answer": "A vast body of appointed officials executing state policy, continuous since the Qin Dynasty (221–207 BCE).",
+    "why": "Its survival across dynasties showed strong political continuity in Chinese governance."
+  },
+  {
+    "id": "apwh_1.1_imperial_bureaucracy",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why is the Song imperial bureaucracy considered a major political continuity?",
+    "options": [
+      "It relied on hereditary dukes like medieval Europe",
+      "It rotated power annually among merchant guilds",
+      "Appointed officials had enforced policy since the Qin",
+      "Military generals had directed local villages since the Han"
+    ],
+    "answer": 2,
+    "why": "China's system of appointed bureaucratic officials dated back to the Qin Dynasty (221–207 BCE)."
+  },
+  {
+    "id": "apwh_1.1_song_taizu",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Emperor Song Taizu reform access to China's government jobs?",
+    "answer": "He expanded educational opportunities so lower-class young men could prepare for civil service exams.",
+    "why": "Wider schooling broadened the talent pool available to administer the Song empire."
+  },
+  {
+    "id": "apwh_1.1_song_taizu",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What key reform did Emperor Song Taizu enact to strengthen the Song bureaucracy?",
+    "options": [
+      "He restricted court offices exclusively to titled nobles",
+      "He replaced written exams with military combat trials",
+      "He invited foreign Buddhist monks to govern provinces",
+      "He expanded schooling for lower-class men taking exams"
+    ],
+    "answer": 3,
+    "why": "Song Taizu widened educational access so young men from poorer families could compete on civil service exams."
+  },
+  {
+    "id": "apwh_1.1_civil_service_exam",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What knowledge formed the basis of Song China's civil service examinations?",
+    "answer": "Mastery of Confucian texts and classical teachings.",
+    "why": "Testing Confucian classics tied administrative authority directly to Confucian moral order."
+  },
+  {
+    "id": "apwh_1.1_civil_service_exam",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What subject matter was tested on China's civil service examinations?",
+    "options": [
+      "Confucian classical texts and ethics",
+      "Islamic shariah law and Arabic grammar",
+      "Military tactics and siege engineering",
+      "Commercial accounting and banking law"
+    ],
+    "answer": 0,
+    "why": "Scoring well on Confucian-based exams granted young men prestigious posts in the imperial bureaucracy."
+  },
+  {
+    "id": "apwh_1.1_meritocracy",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why was China's Song bureaucratic hiring system called a meritocracy?",
+    "answer": "Officials earned posts through exam merit rather than birth, allowing unusual upward social mobility.",
+    "why": "Although the poor remained underrepresented, no contemporary system offered more mobility."
+  },
+  {
+    "id": "apwh_1.1_meritocracy",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Song China's meritocracy affect social mobility?",
+    "options": [
+      "It guaranteed equal representation for poor peasant families",
+      "It enabled more upward mobility than contemporary systems",
+      "It completely eliminated wealth differences across China",
+      "It allowed women to qualify for high ministerial posts"
+    ],
+    "answer": 1,
+    "why": "Even though poorer men were underrepresented, earning posts by exam merit created rare upward mobility."
+  },
+  {
+    "id": "apwh_1.1_bureaucracy_cost",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did expanding the bureaucracy eventually weaken the late Song Dynasty?",
+    "answer": "Creating too many handsomely paid official posts drove up state costs and drained China's surplus wealth.",
+    "why": "An institution that first stabilized Song rule later became a severe fiscal burden."
+  },
+  {
+    "id": "apwh_1.1_bureaucracy_cost",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What economic problem resulted from the Song Dynasty's oversized bureaucracy?",
+    "options": [
+      "Officials refused to collect taxes from southern ports",
+      "Scholar-officials banned private iron and silk workshops",
+      "Generous official salaries drained state surplus wealth",
+      "Bureaucrats dismantled the Grand Canal to cut expenses"
+    ],
+    "answer": 2,
+    "why": "By multiplying bureaucratic jobs and paying officials generously, the Song exhausted state surpluses."
+  },
+  {
+    "id": "apwh_1.1_grand_canal",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did expanding the Grand Canal transform Song China's economy?",
+    "answer": "The 30,000-mile internal waterway offered cheap transport, making Song China the world's top trading area.",
+    "why": "Linking northern and southern China integrated regional markets and accelerated domestic commerce."
+  },
+  {
+    "id": "apwh_1.1_grand_canal",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What economic role did the Grand Canal play during the Song Dynasty?",
+    "options": [
+      "It diverted ocean ships directly to European ports",
+      "It served mainly as a defensive moat against nomads",
+      "It restricted domestic trade to imperial tribute fleets",
+      "It provided cheap internal transport uniting Chinese trade"
+    ],
+    "answer": 3,
+    "why": "Extending over 30,000 miles, the Grand Canal fueled vibrant internal trade across Song China."
+  },
+  {
+    "id": "apwh_1.1_gunpowder_guns",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What military breakthrough did Song innovators achieve with gunpowder?",
+    "answer": "They created the first guns; gunpowder and firearm technology later spread across Eurasia via Silk Roads.",
+    "why": "Although gunpowder predated the Song, weaponizing it into guns reshaped Eurasian warfare."
+  },
+  {
+    "id": "apwh_1.1_gunpowder_guns",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did gunpowder technology develop and spread during the Song era?",
+    "options": [
+      "Song innovators built early guns, spreading on Silk Roads",
+      "Song sailors imported early cannons from Italian merchants",
+      "Song emperors restricted gunpowder solely to coal mining",
+      "Song artisans first invented gunpowder after Mongol rule"
+    ],
+    "answer": 0,
+    "why": "Gunpowder predated the Song, but Song innovators made the first guns, which traders spread across Eurasia."
+  },
+  {
+    "id": "apwh_1.1_champa_rice",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was Champa rice, and how did it boost Song agriculture?",
+    "answer": "A fast-ripening, drought-resistant Vietnamese strain enabling double-cropping and farming hills and lowlands.",
+    "why": "Two harvests per year and newly arable terrain produced massive food surpluses."
+  },
+  {
+    "id": "apwh_1.1_champa_rice",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why did Champa rice dramatically increase Song China's food supply?",
+    "options": [
+      "It required zero water and grew across northern deserts",
+      "It ripened quickly, resisted drought, and double-cropped",
+      "It replaced wheat across Europe through Silk Road trade",
+      "It grew wild in coastal marshes without human cultivation"
+    ],
+    "answer": 1,
+    "why": "Imported from the Champa Kingdom in Vietnam, it allowed summer and winter harvests on previously unfarmed land."
+  },
+  {
+    "id": "apwh_1.1_agri_methods",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which farming techniques alongside Champa rice raised Song crop yields?",
+    "answer": "Manure fertilizer, irrigation ditches, water wheels, pumps, terraces, and buffalo- or ox-pulled heavy plows.",
+    "why": "Combining better soil, water control, and heavier plows opened previously unusable land."
+  },
+  {
+    "id": "apwh_1.1_agri_methods",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which agricultural innovation helped Song farmers cultivate previously unusable land?",
+    "options": [
+      "Steam-powered tractors fueled by mined northern coal",
+      "Three-field crop rotation imported from Frankish estates",
+      "Heavy plows pulled by oxen or water buffalo with irrigation",
+      "Slash-and-burn clearing practiced by nomadic pastoralists"
+    ],
+    "answer": 2,
+    "why": "Manure, terraces, pumps, water wheels, and heavy animal-drawn plows sharply expanded arable output."
+  },
+  {
+    "id": "apwh_1.1_population_boom",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How much did China's share of world population grow during the Song Dynasty?",
+    "answer": "It rose from about 25 percent to nearly 40 percent of the total world population.",
+    "why": "Abundant harvests from Champa rice and intensive farming powered rapid demographic expansion."
+  },
+  {
+    "id": "apwh_1.1_population_boom",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Song agricultural surpluses affect China's share of global population?",
+    "options": [
+      "It stayed constant at roughly 15 percent of humanity",
+      "It fell sharply due to urban crowding and plagues",
+      "It dropped slightly after northern losses to the Jin",
+      "It climbed from about 25 percent to nearly 40 percent"
+    ],
+    "answer": 3,
+    "why": "Over three centuries of Song rule, abundant food drove China's population to nearly 40% of the world total."
+  },
+  {
+    "id": "apwh_1.1_coal_iron",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did China's discovery of coal ('black earth') affect its manufacturing?",
+    "answer": "Discovered in the 4th century BCE, coal enabled Song China to produce vast quantities of cast iron goods.",
+    "why": "Fueling ironworks with coal gave China unmatched premodern manufacturing capacity."
+  },
+  {
+    "id": "apwh_1.1_coal_iron",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What industrial advantage did coal ('black earth') provide to Song China?",
+    "options": [
+      "It enabled large-scale production of cast iron goods",
+      "It powered steam engines inside urban textile factories",
+      "It replaced silk as China's chief luxury export abroad",
+      "It served as the primary fuel for long-distance warships"
+    ],
+    "answer": 0,
+    "why": "Long before 18th-century steam machines, coal allowed China to lead the world in cast iron manufacturing."
+  },
+  {
+    "id": "apwh_1.1_steel_production",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Chinese artisans make steel, and what was it used for?",
+    "answer": "They removed carbon from cast iron to make steel for bridges, gates, anchors, pagodas, figurines, and farm tools.",
+    "why": "Stronger steel tools also reinforced agricultural productivity alongside construction and trade."
+  },
+  {
+    "id": "apwh_1.1_steel_production",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did steel manufacturing support multiple sectors of Song Chinese society?",
+    "options": [
+      "It was reserved strictly for minting imperial palace coins",
+      "It strengthened bridges, anchors, pagodas, and farm tools",
+      "It was traded solely as raw ore to northern Korean smelters",
+      "It replaced woodblock plates in printing Confucian classics"
+    ],
+    "answer": 1,
+    "why": "Removing carbon from cast iron yielded steel used across infrastructure, shipping, religion, and agriculture."
+  },
+  {
+    "id": "apwh_1.1_proto_industrialization",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was proto-industrialization in Song China?",
+    "answer": "Economic change where rural households and communities used simple tools to make more goods than they could sell.",
+    "why": "Unlike later factory industrialization, it relied on dispersed home- and community-based workshops."
+  },
+  {
+    "id": "apwh_1.1_proto_industrialization",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Song proto-industrialization differ from later modern industrialization?",
+    "options": [
+      "It forbade rural workers from producing goods for markets",
+      "It depended entirely on enslaved plantation labor forces",
+      "It used home or community workshops with simple tools",
+      "It operated mechanized steam factories in major seaports"
+    ],
+    "answer": 2,
+    "why": "Song proto-industrialization generated massive rural output without mechanized factories."
+  },
+  {
+    "id": "apwh_1.1_artisans",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What role did artisans play in Song China's manufacturing economy?",
+    "answer": "Skilled craftworkers made steel, porcelain, and silk in dispersed workshops supervised by the imperial state.",
+    "why": "Free peasant and artisanal labor formed the backbone of Song China's commercial boom."
+  },
+  {
+    "id": "apwh_1.1_artisans",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did artisans contribute to Song China's manufacturing output?",
+    "options": [
+      "They worked exclusively inside imperial palace workshops",
+      "They farmed Champa rice on terraced imperial state estates",
+      "They banned maritime export of Chinese luxury commodities",
+      "They made steel, porcelain, and silk in dispersed shops"
+    ],
+    "answer": 3,
+    "why": "Supervised by the imperial government, skilled artisans supplied domestic and overseas markets."
+  },
+  {
+    "id": "apwh_1.1_porcelain",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why was Chinese porcelain so highly prized in foreign markets?",
+    "answer": "It was lightweight yet strong, and its light color made it easy to paint with elaborate designs.",
+    "why": "Along with silk and tea, porcelain became a signature luxury export across maritime networks."
+  },
+  {
+    "id": "apwh_1.1_porcelain",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What qualities made Chinese porcelain a top export across Afro-Eurasia?",
+    "options": [
+      "It was lightweight, durable, and easy to paint finely",
+      "It was heavier than iron and ideal for ship ballast",
+      "It could be melted down and recast as silver coinage",
+      "It resisted gunpowder blasts on naval warships"
+    ],
+    "answer": 0,
+    "why": "Porcelain's strength, lightness, and pale surface suited intricate painted designs prized abroad."
+  },
+  {
+    "id": "apwh_1.1_maritime_nav",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which naval innovations let Song sailors navigate open oceans out of sight of land?",
+    "answer": "The magnetic compass, larger redesigned cargo ships, and printed paper navigation charts.",
+    "why": "Less reliance on celestial viewing helped China dominate trade across the South China Sea."
+  },
+  {
+    "id": "apwh_1.1_maritime_nav",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which combination of technologies allowed Song mariners to sail open waters?",
+    "options": [
+      "Lateen sails, European astrolabes, and wooden galleys",
+      "Compass, larger cargo ships, and printed sea charts",
+      "Steam turbines, iron hulls, and copper-plated rudders",
+      "Star charts carved on bamboo and coastal signal fires"
+    ],
+    "answer": 1,
+    "why": "Printed charts and the compass freed sailors from keeping land or the night sky constantly in sight."
+  },
+  {
+    "id": "apwh_1.1_commercialization",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Song China's economy shift, and what were its chief exports?",
+    "answer": "It shifted from local consumption to market production, exporting porcelain, textiles, and tea via free labor.",
+    "why": "Song China became the world's most commercialized society while relying on free peasants and artisans."
+  },
+  {
+    "id": "apwh_1.1_commercialization",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What were the chief exports of Song China's increasingly commercialized economy?",
+    "options": [
+      "Cotton, sugar, and woollen cloth",
+      "Horses, silver bullion, and olive oil",
+      "Porcelain, textiles, and tea",
+      "Pepper, cloves, and nutmeg"
+    ],
+    "answer": 2,
+    "why": "Porcelain, silk textiles, and tea led Song exports as production shifted toward regional and global markets."
+  },
+  {
+    "id": "apwh_1.1_paid_public_works",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did the Song change labor on public projects like roads and canals?",
+    "answer": "Instead of requiring unpaid forced labor, the government paid workers for public construction projects.",
+    "why": "Paying wages injected more currency into circulation and stimulated commercial growth."
+  },
+  {
+    "id": "apwh_1.1_paid_public_works",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did paying workers for public projects affect the Song economy?",
+    "options": [
+      "It drove peasants away from farming Champa rice",
+      "It ended the need for collecting maritime customs",
+      "It forced merchants to abandon silver and copper coins",
+      "It increased money in circulation and boosted commerce"
+    ],
+    "answer": 3,
+    "why": "Replacing unpaid corvee labor with paid wages expanded the money supply and sped up economic exchange."
+  },
+  {
+    "id": "apwh_1.1_paper_money",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did Song China adopt paper money and credit notes ('flying cash')?",
+    "answer": "Carrying heavy metal coins was impractical for long-distance trade, so paper bills eased commercial transactions.",
+    "why": "Paper currency reflected the unprecedented scale of China's commercialized market economy."
+  },
+  {
+    "id": "apwh_1.1_paper_money",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What commercial need drove the use of paper money and 'flying cash' in China?",
+    "options": [
+      "Easing long-distance trade without heavy metal coins",
+      "Paying European Crusaders who guarded Silk Road oases",
+      "Replacing Confucian texts as proof of gentry ranking",
+      "Eliminating customs duties on foreign port merchants"
+    ],
+    "answer": 0,
+    "why": "Lightweight paper bills and credit notes lowered transaction costs in China's booming trade networks."
+  },
+  {
+    "id": "apwh_1.1_tributary_system",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was China's tributary system, and which neighbors participated by Song times?",
+    "answer": "An arrangement where states like Japan, Korea, and Southeast Asian kingdoms paid goods/money to honor the emperor.",
+    "why": "Begun under the Han Dynasty, it asserted Chinese supremacy while fostering stability and regional trade."
+  },
+  {
+    "id": "apwh_1.1_tributary_system",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What dual effect did China's tributary system have across East and Southeast Asia?",
+    "options": [
+      "It closed Chinese ports and halted foreign merchant travel",
+      "It affirmed Chinese power while promoting trade and peace",
+      "It placed Japanese shoguns directly in charge of Guangzhou",
+      "It abolished local kings in Korea and Vietnam permanently"
+    ],
+    "answer": 1,
+    "why": "Tribute payments symbolized China's political prestige while stimulating profitable diplomatic trade."
+  },
+  {
+    "id": "apwh_1.1_kowtow",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was the kowtow ritual in Chinese diplomacy?",
+    "answer": "A ceremonial bow in which tributary envoys touched their heads to the floor when greeting the Chinese emperor.",
+    "why": "Performing the kowtow visibly acknowledged the emperor's superior rank in the tributary order."
+  },
+  {
+    "id": "apwh_1.1_kowtow",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What did foreign envoys demonstrate by performing the kowtow?",
+    "options": [
+      "Equality between foreign kings and the Chinese emperor",
+      "Conversion to Chan Buddhism inside imperial monasteries",
+      "Deference to the Chinese emperor by bowing to the floor",
+      "Exemption from paying customs duties at Hangzhou"
+    ],
+    "answer": 2,
+    "why": "Touching one's head to the floor formalized respect and hierarchy within China's tributary system."
+  },
+  {
+    "id": "apwh_1.1_zheng_he_tribute",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did China later send out massive fleets led by Zheng He?",
+    "answer": "To demonstrate the emperor's power abroad and collect tribute across maritime trade networks.",
+    "why": "Zheng He's voyages projected China's tributary system across the Indian Ocean world."
+  },
+  {
+    "id": "apwh_1.1_zheng_he_tribute",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What was a primary political purpose of Zheng He's maritime expeditions?",
+    "options": [
+      "To conquer Western Europe before the Portuguese sailed",
+      "To escort Xuanzang back to India's Nalanda University",
+      "To establish permanent feudal estates in Japan and Korea",
+      "To display imperial power and receive foreign tribute"
+    ],
+    "answer": 3,
+    "why": "China dispatched Zheng He's huge fleets to showcase imperial might and secure tributary ties."
+  },
+  {
+    "id": "apwh_1.1_urbanization",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How urbanized was Song China compared to the rest of the world?",
+    "answer": "At its height, Song China was the world's most urbanized society, with several cities exceeding 100,000 people.",
+    "why": "Agricultural surpluses and booming commerce supported vast cosmopolitan urban centers."
+  },
+  {
+    "id": "apwh_1.1_urbanization",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What distinguished Song China's level of urbanization in the postclassical world?",
+    "options": [
+      "It was the most urbanized land, with multiple 100,000+ cities",
+      "Its cities shrank as peasants returned solely to village farms",
+      "Only the imperial capital exceeded 20,000 permanent residents",
+      "Urban growth occurred strictly along the northern Manchurian border"
+    ],
+    "answer": 0,
+    "why": "Food surpluses and vibrant trade enabled several Chinese metropolises to pass 100,000 inhabitants."
+  },
+  {
+    "id": "apwh_1.1_major_cities",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which three major cosmopolitan cities anchored Song Chinese trade and administration?",
+    "answer": "Hangzhou (southern end of the Grand Canal), Chang'an (ancient capital), and Guangzhou (major port city).",
+    "why": "These bustling cities hosted foreign merchants, vast markets, and diverse urban entertainment."
+  },
+  {
+    "id": "apwh_1.1_major_cities",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why was Hangzhou especially vital to Song China's commercial network?",
+    "options": [
+      "It sat at the western oasis gateway into Persia",
+      "It lay at the southern end of the Grand Canal",
+      "It served as the main military base of the Jin",
+      "It was the only city permitted to mint copper coins"
+    ],
+    "answer": 1,
+    "why": "Hangzhou connected Grand Canal internal commerce with foreign merchants and thriving weekly markets."
+  },
+  {
+    "id": "apwh_1.1_scholar_gentry",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Who were the scholar gentry, and how did they reshape Song society?",
+    "answer": "A new Confucian-educated bureaucratic class that outnumbered hereditary aristocrats to become China's top class.",
+    "why": "Bureaucratic expansion elevated educated exam-passers above traditional landed nobles."
+  },
+  {
+    "id": "apwh_1.1_scholar_gentry",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did the rise of the scholar gentry alter China's social hierarchy?",
+    "options": [
+      "Hereditary military lords replaced civilian administrators",
+      "Wealthy maritime merchants rose above imperial officials",
+      "Confucian-educated bureaucrats outnumbered landed aristocrats",
+      "Buddhist abbots assumed control of county tax courts"
+    ],
+    "answer": 2,
+    "why": "Expanding the civil service made the Confucian-trained scholar gentry China's most influential class."
+  },
+  {
+    "id": "apwh_1.1_class_hierarchy",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did merchants rank below farmers and artisans in Confucian China?",
+    "answer": "Confucianism prized physical effort and creating value, viewing merchants as exchangers who made nothing new.",
+    "why": "Despite growing wealthy from trade, merchants sat beneath scholar gentry, farmers, and artisans."
+  },
+  {
+    "id": "apwh_1.1_class_hierarchy",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why did traditional Chinese society place merchants below farmers and artisans?",
+    "options": [
+      "Merchants were banned from paying taxes in paper currency",
+      "Merchants refused to learn Chinese characters or literature",
+      "Merchants were exclusively foreigners from India and Arabia",
+      "Confucianism viewed trading as not physically creating value"
+    ],
+    "answer": 3,
+    "why": "Confucian ethics honored productive labor by farmers and artisans over mere exchange by merchants."
+  },
+  {
+    "id": "apwh_1.1_poor_aid",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did the Song government address poverty among indebted peasants and the urban poor?",
+    "answer": "It provided state aid to the poor and established public hospitals offering free medical care.",
+    "why": "Public welfare measures helped maintain social stability alongside China's rapid urbanization."
+  },
+  {
+    "id": "apwh_1.1_poor_aid",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What welfare measures did the Song state provide for poorer subjects?",
+    "options": [
+      "Poor relief aid and public hospitals with free care",
+      "Guaranteed farmland grants carved from gentry estates",
+      "Automatic bureaucratic posts without taking written exams",
+      "Complete exemption from military or tax obligations"
+    ],
+    "answer": 0,
+    "why": "Song authorities aided impoverished residents and funded public hospitals giving free treatment."
+  },
+  {
+    "id": "apwh_1.1_confucian_women",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Confucian traditions shape the status of women in Tang and Song China?",
+    "answer": "They blended respect for women with expected deference to men, strengthening patriarchy during Tang and Song rule.",
+    "why": "Social norms emphasized female subordination within the household and public hierarchy."
+  },
+  {
+    "id": "apwh_1.1_confucian_women",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did women's social position change under Tang and Song Confucian norms?",
+    "options": [
+      "Women gained equal eligibility for civil service exams",
+      "Patriarchy strengthened, expecting women to defer to men",
+      "Women controlled most urban merchant guilds in Hangzhou",
+      "Confucian scholars abolished arranged aristocratic marriages"
+    ],
+    "answer": 1,
+    "why": "While teaching respect for women, Confucian patriarchy tightened expectations of female deference."
+  },
+  {
+    "id": "apwh_1.1_foot_binding",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was foot binding, and what were its social effects in Song China?",
+    "answer": "Wrapping young aristocratic girls' feet tightly to stunt growth; it signaled high status but restricted mobility.",
+    "why": "Common among elite families seeking suitors, it confined women out of public life until banned in 1912."
+  },
+  {
+    "id": "apwh_1.1_foot_binding",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What dual effect did foot binding have on aristocratic women in Song China?",
+    "options": [
+      "It improved agricultural stamina while lowering bride prices",
+      "It gave women access to temples while barring court roles",
+      "It signaled elite marriage status while limiting mobility",
+      "It spread equally among peasant women and palace courtiers"
+    ],
+    "answer": 2,
+    "why": "Bound feet marked aristocratic status prized by suitors yet physically restricted women's public participation."
+  },
+  {
+    "id": "apwh_1.1_woodblock_printing",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "When did China develop woodblock printing, and how was it used in the Song era?",
+    "answer": "Developed in the 7th century (first work: a Buddhist scripture), Song China printed farming booklets and texts.",
+    "why": "Woodblock printing enabled mass copying of texts and art without laborious hand-copying."
+  },
+  {
+    "id": "apwh_1.1_woodblock_printing",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What was an important practical use of woodblock printing during the Song Dynasty?",
+    "options": [
+      "Printing European Latin Bibles for Silk Road diplomats",
+      "Issuing written citizenship ballots for rural villages",
+      "Producing iron plates for Manchurian cavalry armor",
+      "Distributing farming booklets across rice-growing regions"
+    ],
+    "answer": 3,
+    "why": "First used in the 7th century for Buddhist scripture, printing later spread efficient farming guides."
+  },
+  {
+    "id": "apwh_1.1_paper_literacy",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did paper (2nd c. CE) and printing shape literature in Tang and Song China?",
+    "answer": "They widened book access for elites, making well-rounded Confucian scholar-bureaucrats top producers of literature.",
+    "why": "Although most peasants remained illiterate, educated classes read and wrote poetry prodigiously."
+  },
+  {
+    "id": "apwh_1.1_paper_literacy",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Who were the main producers and consumers of literature in Tang and Song China?",
+    "options": [
+      "Confucian scholar-bureaucrats and privileged elites",
+      "Rural peasant farmers living along the Grand Canal",
+      "Foreign merchants stationed at Guangzhou's docks",
+      "Hereditary samurai visitors from Heian Japan"
+    ],
+    "answer": 0,
+    "why": "Paper and printing boosted literacy among elite scholar-officials who both wrote and read extensively."
+  },
+  {
+    "id": "apwh_1.1_buddhism_arrival",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Buddhism reach China, and when did it become widespread?",
+    "answer": "It arrived from India via the Silk Roads, grew after the Han Dynasty, and became widespread under the Tang.",
+    "why": "Merchants and traveling monks carried Buddhist teachings across Central Asia into China."
+  },
+  {
+    "id": "apwh_1.1_buddhism_arrival",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Along what route and era did Buddhism gain widespread popularity in China?",
+    "options": [
+      "By Indian Ocean warships during the Qin Dynasty",
+      "Via the Silk Roads, becoming widespread under the Tang",
+      "From Japanese envoys during the late Song Dynasty",
+      "Across Manchurian steppes during the Jin conquests"
+    ],
+    "answer": 1,
+    "why": "Buddhism entered via the Silk Roads from India and flourished widely during the Tang Dynasty."
+  },
+  {
+    "id": "apwh_1.1_xuanzang",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did the 7th-century monk Xuanzang boost Buddhism in China?",
+    "answer": "He traveled to India for 17 years, studied at Nalanda University, and translated Buddhist scriptures into Chinese.",
+    "why": "His translations made Indian Buddhist scholarship widely accessible across China."
+  },
+  {
+    "id": "apwh_1.1_xuanzang",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What made the 7th-century Chinese monk Xuanzang historically significant?",
+    "options": [
+      "He led Tang military campaigns against Vietnamese rebels",
+      "He invented woodblock printing inside Hangzhou monasteries",
+      "He pilgrimaged to India and translated Buddhist texts",
+      "He wrote the first Neo-Confucian exam commentary"
+    ],
+    "answer": 2,
+    "why": "Returning after 17 years in India, Xuanzang spent his life translating Buddhist writings into Chinese."
+  },
+  {
+    "id": "apwh_1.1_four_noble_truths",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which core beliefs are shared by Theravada, Mahayana, and Tibetan Buddhism?",
+    "answer": "The Four Noble Truths (ending craving alleviates suffering) and the Eightfold Path leading to nirvana.",
+    "why": "Despite regional variations in practice, all major Buddhist branches share these foundational doctrines."
+  },
+  {
+    "id": "apwh_1.1_four_noble_truths",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which teachings unite Theravada, Mahayana, and Tibetan branches of Buddhism?",
+    "options": [
+      "Filial piety toward elders and strict caste duties",
+      "Monotheistic worship of Allah and annual pilgrimage",
+      "Ancestor divination and loyalty to a shogun",
+      "The Four Noble Truths and the Eightfold Path"
+    ],
+    "answer": 3,
+    "why": "All three branches teach that overcoming desire via the Eightfold Path leads to enlightenment."
+  },
+  {
+    "id": "apwh_1.1_theravada",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What characterizes Theravada Buddhism, and where was it strongest?",
+    "answer": "It emphasized personal spiritual growth through silent meditation and self-discipline; strongest in Southeast Asia.",
+    "why": "Theravada centered on individual monastic discipline rather than universal salvation."
+  },
+  {
+    "id": "apwh_1.1_theravada",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which feature and region are associated with Theravada Buddhism?",
+    "options": [
+      "Personal meditation and self-discipline in Southeast Asia",
+      "Collective service for all beings in China and Korea",
+      "Ritual chanting and monastic lamas across Tibet",
+      "Syncretic fusion with Daoism in Tang urban centers"
+    ],
+    "answer": 0,
+    "why": "Theravada Buddhism stressed personal spiritual discipline and became dominant in Southeast Asia."
+  },
+  {
+    "id": "apwh_1.1_mahayana",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What characterizes Mahayana Buddhism, and where was it strongest?",
+    "answer": "It focused on spiritual growth for all beings and on service; strongest in China and Korea.",
+    "why": "Its emphasis on universal compassion and service helped Buddhism appeal broadly across East Asia."
+  },
+  {
+    "id": "apwh_1.1_mahayana",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Mahayana Buddhism differ in focus from Theravada Buddhism?",
+    "options": [
+      "It rejected the Four Noble Truths and monastic life",
+      "It emphasized spiritual growth for all beings and service",
+      "It centered primarily on ritual chanting in Tibet",
+      "It prohibited translating scriptures out of Sanskrit"
+    ],
+    "answer": 1,
+    "why": "Mahayana stressed collective spiritual growth and service, flourishing especially in China and Korea."
+  },
+  {
+    "id": "apwh_1.1_tibetan_buddhism",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What practice was emphasized in Tibetan Buddhism?",
+    "answer": "It focused especially on chanting and became strongest in Tibet.",
+    "why": "Tibetan Buddhism represented a distinct regional adaptation of Indian Buddhist traditions."
+  },
+  {
+    "id": "apwh_1.1_tibetan_buddhism",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which distinctive practice characterized Tibetan Buddhism?",
+    "options": [
+      "Complete rejection of monasteries and written texts",
+      "Silent solitary meditation without vocal rituals",
+      "A strong focus on chanting, centered in Tibet",
+      "Exclusive study of Confucian filial classics"
+    ],
+    "answer": 2,
+    "why": "Among the three main branches, Tibetan Buddhism was noted for its emphasis on chanting."
+  },
+  {
+    "id": "apwh_1.1_daoism_buddhism",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Buddhist monks make Indian Buddhism relatable to Chinese audiences?",
+    "answer": "They linked Buddhist concepts to Daoism, translating the Indian idea of dharma as dao ('the way').",
+    "why": "Framing foreign ideas in native Daoist vocabulary eased Buddhism's cultural acceptance in China."
+  },
+  {
+    "id": "apwh_1.1_daoism_buddhism",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did monks bridge Indian Buddhism and native Chinese thought?",
+    "options": [
+      "They replaced Buddhist meditation with civil service exams",
+      "They banned Daoist shrines inside Tang capital cities",
+      "They claimed Buddha had been an early Qin emperor",
+      "They linked concepts to Daoism, rendering dharma as dao"
+    ],
+    "answer": 3,
+    "why": "Using familiar Daoist terms like dao ('the way') helped Chinese people embrace Buddhist teachings."
+  },
+  {
+    "id": "apwh_1.1_chan_zen",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What is Chan (Zen) Buddhism, and what did it emphasize?",
+    "answer": "A syncretic blend of Buddhism and Daoism emphasizing direct experience and meditation over formal scripture study.",
+    "why": "Originating in China as Chan, it also spread to Japan as Zen Buddhism."
+  },
+  {
+    "id": "apwh_1.1_chan_zen",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What core approach defined syncretic Chan (Zen) Buddhism?",
+    "options": [
+      "Direct experience and meditation over scripture study",
+      "Strict memorization of Confucian imperial legal ordinances",
+      "Exclusive reliance on royal patronage and palace tax grants",
+      "Mandatory pilgrimage to Nalanda University in northern India"
+    ],
+    "answer": 0,
+    "why": "Blending Buddhist doctrine with Daoism, Chan (Zen) prioritized meditation and direct personal insight."
+  },
+  {
+    "id": "apwh_1.1_tang_buddhism_backlash",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did Tang officials crack down on Buddhist monasteries, and what was the result?",
+    "answer": "Leaders resented a foreign faith drawing people from native traditions; they closed monasteries, yet Chan stayed popular.",
+    "why": "Confucians and Daoists grew jealous of Buddhist wealth and influence in the 'Middle Kingdom.'"
+  },
+  {
+    "id": "apwh_1.1_tang_buddhism_backlash",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What happened after Tang leaders closed Buddhist monasteries and seized their lands?",
+    "options": [
+      "Buddhism vanished entirely from Chinese daily life",
+      "Chan Buddhism remained popular among ordinary Chinese",
+      "Song emperors banned all Confucian exams in protest",
+      "Buddhist monks overthrew the Tang imperial court"
+    ],
+    "answer": 1,
+    "why": "Despite Tang land seizures and closures, Chan Buddhism retained strong grassroots popularity."
+  },
+  {
+    "id": "apwh_1.1_filial_piety",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What is filial piety, and how did it aid Song governance?",
+    "answer": "The Confucian duty to subordinate personal desires to the male family head and ruler, reinforcing social order.",
+    "why": "Respect for elders and authority at home naturally supported loyalty to the Song emperor."
+  },
+  {
+    "id": "apwh_1.1_filial_piety",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did the Confucian ideal of filial piety support Song Dynasty rule?",
+    "options": [
+      "It encouraged peasants to revolt against corrupt lords",
+      "It granted wives equal authority over family estates",
+      "It taught obedience to male family heads and the ruler",
+      "It replaced written tax codes with Buddhist charity"
+    ],
+    "answer": 2,
+    "why": "Subordinating individual wishes to elders and the ruler helped the Song maintain political stability."
+  },
+  {
+    "id": "apwh_1.1_neo_confucianism",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What was Neo-Confucianism, and where did it spread?",
+    "answer": "A syncretic system (evolving 770–840) blending rational Confucian ethics with Daoist and Buddhist ideas; spread across East Asia.",
+    "why": "Emphasizing ethics over abstract mysteries, it became hugely influential in China, Japan, Korea, and Vietnam."
+  },
+  {
+    "id": "apwh_1.1_neo_confucianism",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Neo-Confucianism reflect cultural syncretism in East Asia?",
+    "options": [
+      "It merged Islamic shariah with Daoist nature rituals",
+      "It replaced Confucian ethics with Indian Hindu yoga",
+      "It fused Japanese Shinto with Tibetan monastic chants",
+      "It blended Confucian ethics with Buddhist and Daoist ideas"
+    ],
+    "answer": 3,
+    "why": "Neo-Confucianism absorbed abstract Daoist and Buddhist themes while keeping a rational ethical core."
+  },
+  {
+    "id": "apwh_1.1_zhu_xi",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Who was Zhu Xi, and what was his lasting impact on Song China?",
+    "answer": "A 12th-century Song philosopher who codified Neo-Confucianism and shaped the standard civil service exam canon.",
+    "why": "His synthesis of Neo-Confucian classics guided Chinese education and bureaucracy for centuries."
+  },
+  {
+    "id": "apwh_1.1_zhu_xi",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What was the major achievement of Song scholar Zhu Xi?",
+    "options": [
+      "Codifying Neo-Confucianism for education and exams",
+      "Leading the Manchurian invasion that founded the Jin",
+      "Designing the first magnetic compass for Song fleets",
+      "Composing the Heian court novel The Tale of Genji"
+    ],
+    "answer": 0,
+    "why": "Zhu Xi systematized Neo-Confucian thought, cementing its role in imperial examinations."
+  },
+  {
+    "id": "apwh_1.1_sinification",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What is sinification in East Asian history?",
+    "answer": "The assimilation of Chinese cultural, political, and religious traditions by neighboring societies.",
+    "why": "Japan, Korea, and Vietnam each adopted Chinese elements while working to keep distinct identities."
+  },
+  {
+    "id": "apwh_1.1_sinification",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What process is described by the term 'sinification'?",
+    "options": [
+      "The conquest of northern China by Manchurian nomads",
+      "Neighboring states assimilating Chinese traditions",
+      "The shift from rural farming to urban guild commerce",
+      "The translation of Arabic treatises into Chinese"
+    ],
+    "answer": 1,
+    "why": "China's neighbors selectively absorbed Chinese writing, beliefs, and statecraft through sinification."
+  },
+  {
+    "id": "apwh_1.1_japan_geography",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did Japan have more control over sinification than Korea or Vietnam?",
+    "answer": "Because a sea separated Japan from China, allowing Japan to choose what Chinese elements to adopt.",
+    "why": "Unlike Korea and Vietnam, Japan shared no land border with China and avoided direct Chinese conquest."
+  },
+  {
+    "id": "apwh_1.1_japan_geography",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What geographic factor let Japan regulate its cultural borrowing from China?",
+    "options": [
+      "Tall mountain ranges along the Manchurian border",
+      "Dense tropical jungles blocking overland armies",
+      "The sea separating Japan from the Chinese mainland",
+      "Vast northern deserts controlled by Jin nomads"
+    ],
+    "answer": 2,
+    "why": "Being an island nation separated by water let Japan interact with China on its own terms."
+  },
+  {
+    "id": "apwh_1.1_shotoku_taishi",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Prince Shotoku Taishi (574–622) influence early Japanese culture?",
+    "answer": "He promoted Buddhism and Confucianism alongside native Shinto, while Japan adopted woodblock printing from China.",
+    "why": "Shotoku fostered selective sinification without erasing Japan's indigenous Shinto traditions."
+  },
+  {
+    "id": "apwh_1.1_shotoku_taishi",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which cultural policy was promoted by Japan's Prince Shotoku Taishi?",
+    "options": [
+      "Banning Buddhism to preserve indigenous Shinto shrines",
+      "Abolishing the emperor to establish military shogunates",
+      "Replacing spoken Japanese with classical Chinese entirely",
+      "Promoting Buddhism and Confucianism alongside Shinto"
+    ],
+    "answer": 3,
+    "why": "Under Shotoku Taishi, Japan blended Chinese Buddhism, Confucianism, and printing with native Shinto."
+  },
+  {
+    "id": "apwh_1.1_heian_japan",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What characterized Japan's Heian period (794–1185)?",
+    "answer": "Japan emulated Chinese traditions in politics, art, and literature while also creating original Japanese court culture.",
+    "why": "The Heian era marked a golden age of courtly elegance before military feudalism took hold."
+  },
+  {
+    "id": "apwh_1.1_heian_japan",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did the Heian period (794–1185) reflect Japan's relationship with China?",
+    "options": [
+      "Japan echoed Chinese arts and politics while innovating",
+      "Japan became a directly governed province of Song China",
+      "Japan severed all diplomatic and literary links with China",
+      "Japan replaced court literature with European knightly epics"
+    ],
+    "answer": 0,
+    "why": "Heian courtiers admired Chinese models yet forged distinct Japanese literary and artistic forms."
+  },
+  {
+    "id": "apwh_1.1_tale_of_genji",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What is The Tale of Genji, and who wrote it?",
+    "answer": "Composed in the 11th century by Murasaki Shikibu, it is the world's first novel, about a Japanese prince's court life.",
+    "why": "It showcased Japan's original literary creativity emerging during the Heian period."
+  },
+  {
+    "id": "apwh_1.1_tale_of_genji",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why is Murasaki Shikibu's The Tale of Genji historically landmark?",
+    "options": [
+      "It served as the official law code of the Minamoto clan",
+      "It was the world's first novel, depicting Heian court life",
+      "It introduced Chinese woodblock printing to Southeast Asia",
+      "It translated Buddhist scriptures from Sanskrit to Japanese"
+    ],
+    "answer": 1,
+    "why": "Written in 11th-century Heian Japan, it pioneered the novel form by portraying courtly romances."
+  },
+  {
+    "id": "apwh_1.1_minamoto_shogun",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Japanese governance shift under the Minamoto clan in 1192?",
+    "answer": "After Heian decline, the Minamoto installed a military ruler (shogun), leaving the emperor with little real power.",
+    "why": "Unlike China's centralized civilian bureaucracy, Japan entered four centuries of decentralized military rule."
+  },
+  {
+    "id": "apwh_1.1_minamoto_shogun",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What political change occurred in Japan when the Minamoto clan took charge in 1192?",
+    "options": [
+      "They adopted China's Confucian civil service exam system",
+      "They centralized all imperial taxes directly under the court",
+      "They installed a military shogun while emperors lost power",
+      "They ended feudalism and created urban merchant republics"
+    ],
+    "answer": 2,
+    "why": "From 1192 onward, real authority shifted to military shoguns and regional lords rather than the emperor."
+  },
+  {
+    "id": "apwh_1.1_japan_feudalism",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What were the three main hereditary tiers of Japanese feudalism?",
+    "answer": "Landowning daimyo aristocrats, samurai warrior-protectors, and peasant serfs—all with very little social mobility.",
+    "why": "Like European feudalism, Japanese society relied on hereditary hierarchies without strong central rule."
+  },
+  {
+    "id": "apwh_1.1_japan_feudalism",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Japanese feudalism resemble medieval European feudalism?",
+    "options": [
+      "Both selected provincial governors via merit-based exams",
+      "Both granted landowning rights equally to peasant serfs",
+      "Both relied on centralized imperial tax bureaucracies",
+      "Both had hereditary hierarchies with little mobility"
+    ],
+    "answer": 3,
+    "why": "Daimyo, samurai, and serfs in Japan paralleled Europe's nobles, knights, and serfs in rigidity."
+  },
+  {
+    "id": "apwh_1.1_daimyo_vs_europe",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Japanese daimyo power differ from that of European feudal nobles?",
+    "answer": "Daimyo controlled vast lands with more real power than the emperor or shogun, whereas European monarchs topped nobles.",
+    "why": "Regional daimyo rivalries kept Japan fragmented until strong shoguns unified it in the 17th century."
+  },
+  {
+    "id": "apwh_1.1_daimyo_vs_europe",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What key power difference distinguished Japanese feudalism from European feudalism?",
+    "options": [
+      "Daimyo outpowered rulers more than European nobles did",
+      "Japanese emperors exercised tighter central rule than kings",
+      "Samurai owned all rice estates while daimyo served as serfs",
+      "European knights held higher legal rank than feudal monarchs"
+    ],
+    "answer": 0,
+    "why": "In practice, Japan's regional daimyo exercised greater autonomy than Europe's feudal nobility."
+  },
+  {
+    "id": "apwh_1.1_bushido_vs_chivalry",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Japan's samurai code of bushido differ from European chivalry?",
+    "answer": "Bushido stressed frugality, loyalty, martial arts, and honor unto death; chivalry stressed God, countrymen, and courtly love.",
+    "why": "Both warrior codes defined elite conduct, yet reflected distinct cultural values."
+  },
+  {
+    "id": "apwh_1.1_bushido_vs_chivalry",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which values defined Japan's samurai code of bushido?",
+    "options": [
+      "Courtly love, gentleness, and devotion to Christian churches",
+      "Frugality, loyalty, martial arts, and honor unto death",
+      "Commercial enterprise, wealth display, and maritime trade",
+      "Pacifism, silent meditation, and rejection of weapons"
+    ],
+    "answer": 1,
+    "why": "Unlike European chivalry's courtly love and religious duty, bushido prized martial skill, frugality, and loyalty."
+  },
+  {
+    "id": "apwh_1.1_korea_geography",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Korea's geography and tributary ties shape its adoption of Chinese culture?",
+    "answer": "Sharing a land border led Korea to centralize like China, with elites studying Confucianism and peasants embracing Buddhism.",
+    "why": "Direct territorial proximity made Korea's political and cultural borrowing deeper than Japan's."
+  },
+  {
+    "id": "apwh_1.1_korea_geography",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How were Confucianism and Buddhism socially distributed in sinified Korea?",
+    "options": [
+      "Peasants studied Confucian classics while elites chose Shinto",
+      "Both elites and peasants rejected Chinese religious traditions",
+      "Educated elites studied Confucianism; peasants favored Buddhism",
+      "Only Buddhist monks were permitted to hold Korean offices"
+    ],
+    "answer": 2,
+    "why": "Close tributary ties led Korean elites to adopt Confucian scholarship while Buddhism drew the peasantry."
+  },
+  {
+    "id": "apwh_1.1_korea_writing",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did Korea eventually invent its own writing system in the 15th century?",
+    "answer": "Chinese characters fit Korean awkwardly because the two spoken languages were structurally very different.",
+    "why": "Adopting Chinese script first showed sinification, while creating a native script reflected cultural independence."
+  },
+  {
+    "id": "apwh_1.1_korea_writing",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Why did Koreans find the adopted Chinese writing system awkward to use?",
+    "options": [
+      "China forbade tributary kingdoms from printing Confucian texts",
+      "Woodblock printing did not function with Korean ink",
+      "Korean nobles refused to learn any written language at all",
+      "Chinese and Korean were structurally very different languages"
+    ],
+    "answer": 3,
+    "why": "Structural linguistic differences eventually motivated Korea to develop its own native script in the 15th century."
+  },
+  {
+    "id": "apwh_1.1_korea_aristocracy",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Why did Koryo Korea's civil service exam fail to create a true meritocracy like China's?",
+    "answer": "Korea's powerful landed aristocracy blocked peasants from taking the exam, keeping offices elite-controlled.",
+    "why": "Unlike China's scholar gentry outnumbering nobles, Korean aristocrats preserved hereditary privilege."
+  },
+  {
+    "id": "apwh_1.1_korea_aristocracy",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "How did Koryo Korea's civil service exam system differ from Song China's?",
+    "options": [
+      "Korean aristocrats barred peasants from taking exams",
+      "Korea opened its exams equally to women and urban merchants",
+      "Korea tested military archery rather than Confucian classics",
+      "Korean exams were administered directly by Song officials"
+    ],
+    "answer": 0,
+    "why": "Because landed elites held greater clout in Korea, they kept civil service exams closed to peasants."
+  },
+  {
+    "id": "apwh_1.1_vietnam_borrowing",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "Which Chinese practices did Vietnam adopt despite its adversarial ties with China?",
+    "answer": "Vietnam adapted the Chinese writing system, architectural styles, and a merit-based bureaucracy of educated men.",
+    "why": "Even while fighting Chinese domination, Vietnam experienced lasting sinification through trade and contact."
+  },
+  {
+    "id": "apwh_1.1_vietnam_borrowing",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which elements of Chinese civilization did Vietnam adopt?",
+    "options": [
+      "Foot binding, polygyny, and centralized imperial villages",
+      "Chinese writing, architecture, and an educated bureaucracy",
+      "Hereditary samurai clans and the military shogunate",
+      "Exclusion of peasants from village political loyalties"
+    ],
+    "answer": 1,
+    "why": "Despite resisting Chinese rule, Vietnam borrowed writing, architecture, and educated bureaucratic models."
+  },
+  {
+    "id": "apwh_1.1_vietnam_women",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Vietnamese family life and women's status differ from Confucian China?",
+    "answer": "Vietnam favored nuclear families; women had greater marital independence and rejected foot binding and polygyny.",
+    "why": "Stronger female autonomy helped fuel Vietnamese cultural resistance against Chinese norms."
+  },
+  {
+    "id": "apwh_1.1_vietnam_women",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which Chinese customs were notably rejected by Vietnamese women?",
+    "options": [
+      "Wet-rice agriculture and iron farming tools",
+      "Buddhist meditation and local village festivals",
+      "Foot binding and polygyny (having multiple wives)",
+      "Nuclear households and independent village markets"
+    ],
+    "answer": 2,
+    "why": "Preferring nuclear families, Vietnamese women preserved greater independence than Chinese Confucian norms allowed."
+  },
+  {
+    "id": "apwh_1.1_vietnam_village_loyalty",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Vietnamese scholar-officials differ from Chinese scholar-bureaucrats?",
+    "answer": "Vietnamese villages stayed independent without centralization; officials owed loyalty to peasants and even led revolts.",
+    "why": "Rather than serving a distant emperor unconditionally, officials sided with rural communities against oppression."
+  },
+  {
+    "id": "apwh_1.1_vietnam_village_loyalty",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "To whom did Vietnamese scholar-officials owe their primary allegiance?",
+    "options": [
+      "Directly to the Song imperial court in southern China",
+      "To hereditary landed daimyo commanding private armies",
+      "To coastal merchant guilds controlling porcelain exports",
+      "To village peasants, even leading anti-state revolts"
+    ],
+    "answer": 3,
+    "why": "In decentralized Vietnam, educated officials backed independent villages rather than an all-powerful emperor."
+  },
+  {
+    "id": "apwh_1.1_vietnam_guerrilla",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "How did Vietnamese rebels expel China's occupying Tang army in the 8th century?",
+    "answer": "They used guerrilla warfare aided by deep knowledge of their local terrain as the Tang Dynasty weakened.",
+    "why": "Vietnam maintained a far more adversarial, military resistance to Chinese control than Korea or Japan."
+  },
+  {
+    "id": "apwh_1.1_vietnam_guerrilla",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "What military tactic helped Vietnamese rebels drive out Tang occupying forces?",
+    "options": [
+      "Guerrilla warfare aided by deep local terrain knowledge",
+      "Massive open-sea naval blockades along the Grand Canal",
+      "Cavalry alliances formed with Manchurian Jin pastoralists",
+      "Early gunpowder cannons imported from European Crusaders"
+    ],
+    "answer": 0,
+    "why": "As the Tang weakened in the 8th century, terrain-based guerrilla tactics expelled Chinese forces."
+  },
+  {
+    "id": "apwh_1.1_syncretism",
+    "subtopic": "1.1",
+    "type": "flashcard",
+    "prompt": "What does 'syncretic' mean, and which two East Asian belief systems exemplify it?",
+    "answer": "Fusing elements of different faiths or philosophies; Chan (Zen) Buddhism and Neo-Confucianism are key examples.",
+    "why": "Cultural blending allowed foreign Buddhism and native Chinese traditions to reinforce one another."
+  },
+  {
+    "id": "apwh_1.1_syncretism",
+    "subtopic": "1.1",
+    "type": "multiple-choice",
+    "prompt": "Which pair best exemplifies syncretic belief systems in East Asia?",
+    "options": [
+      "Theravada Buddhism and traditional Shinto shrines",
+      "Chan (Zen) Buddhism and Neo-Confucianism",
+      "Legalism and European knightly chivalry",
+      "Polygyny and the imperial tributary kowtow"
+    ],
+    "answer": 1,
+    "why": "Chan merged Buddhism with Daoism, while Neo-Confucianism blended Confucian ethics with Daoism and Buddhism."
+  }
+]

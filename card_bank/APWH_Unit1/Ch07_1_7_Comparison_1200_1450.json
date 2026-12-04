@@ -1,0 +1,618 @@
+[
+  {
+    "id": "apwh_1.7_global_centralization_trend",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "What overarching political trend occurred across core regions of the world from 1200 to 1450?",
+    "answer": "States in core regions grew larger and more centralized while smaller states declined and nomadic influence began to wane by 1450.",
+    "why": "Despite regional diversity, state consolidation became a dominant global pattern."
+  },
+  {
+    "id": "apwh_1.7_global_centralization_trend",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which broad political trend characterized core civilizations across Afro-Eurasia and the Americas from 1200 to 1450?",
+    "options": [
+      "Core states grew larger and more centralized as smaller states declined",
+      "All major empires fragmented into isolated agricultural village networks",
+      "Nomadic pastoralists permanently replaced every settled coastal monarchy",
+      "Secular democratic republics replaced hereditary rulers across Eurasia"
+    ],
+    "answer": 0,
+    "why": "State-building generally favored larger, stronger states by the 15th century."
+  },
+  {
+    "id": "apwh_1.7_centralized_vs_decentralized",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did centralized empires contrast with decentralized polities between 1200 and 1450?",
+    "answer": "Centralized states (Song China, Inca, Delhi Sultanate) contrasted with decentralized feudal Europe, feudal Japan, Maya, and Hausa.",
+    "why": "Illustrates political diversity despite the broader trend toward consolidation."
+  },
+  {
+    "id": "apwh_1.7_centralized_vs_decentralized",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which pairing correctly contrasts a centralized state with a decentralized polity (1200–1450)?",
+    "options": [
+      "Hausa Kingdoms (centralized) vs. Song China (decentralized)",
+      "Song China (centralized) vs. feudal Europe (decentralized)",
+      "Maya city-states (centralized) vs. Inca Empire (decentralized)",
+      "Feudal Japan (centralized) vs. Delhi Sultanate (decentralized)"
+    ],
+    "answer": 1,
+    "why": "Song China maintained a vast bureaucracy while Europe and Japan were feudal."
+  },
+  {
+    "id": "apwh_1.7_japan_decentralization_exception",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Japan's political trajectory (1200–1450) differ from most other regions?",
+    "answer": "Unlike Western Europe, China, or Mali, Japan moved away from centralization and became more decentralized and feudal.",
+    "why": "Japan was a major counterexample to global political centralization."
+  },
+  {
+    "id": "apwh_1.7_japan_decentralization_exception",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which state diverged from the 1200–1450 global centralization trend by becoming more decentralized and feudal?",
+    "options": [
+      "The Song Dynasty",
+      "The Mali Empire",
+      "Medieval Japan",
+      "The Inca Empire"
+    ],
+    "answer": 2,
+    "why": "While Europe centralized away from feudalism, Japan shifted toward feudal rule."
+  },
+  {
+    "id": "apwh_1.7_americas_centralization_contrast",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did the Aztec and Inca empires compare with the rest of the Americas (1200–1450)?",
+    "answer": "The Aztecs built a military tributary empire and the Incas used the mit'a system, while most of the Americas lacked centralized states.",
+    "why": "Centralized empires remained regional exceptions in the pre-1450 Americas."
+  },
+  {
+    "id": "apwh_1.7_americas_centralization_contrast",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did state-building in the Aztec and Inca empires differ from most other regions of the Americas?",
+    "options": [
+      "They governed strictly through maritime trade leagues across oceans",
+      "They rejected military force and tribute in favor of village councils",
+      "They borrowed Confucian civil service exams directly from China",
+      "They formed centralized empires where most regions stayed decentralized"
+    ],
+    "answer": 3,
+    "why": "Aztec tribute and Inca mit'a stood out amid largely decentralized Americas."
+  },
+  {
+    "id": "apwh_1.7_south_se_asia_land_vs_maritime",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did state-building in the Chola and Vijayanagara states differ from the Delhi Sultanate?",
+    "answer": "The Chola Kingdom and Vijayanagara Empire built strong states through trade, whereas the Delhi Sultanate was more land-based.",
+    "why": "Shows maritime commerce versus territorial conquest within South Asia."
+  },
+  {
+    "id": "apwh_1.7_south_se_asia_land_vs_maritime",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did the Delhi Sultanate's state-building base differ from the Chola Kingdom and Vijayanagara Empire?",
+    "options": [
+      "Delhi was more land-based, whereas Chola and Vijayanagara relied on trade",
+      "Delhi relied on sea fleets, whereas Chola and Vijayanagara avoided ports",
+      "Delhi practiced Hinduism, whereas Chola and Vijayanagara enforced Shariah",
+      "Delhi operated decentralized villages, whereas Chola was strictly nomadic"
+    ],
+    "answer": 0,
+    "why": "Northern India's Delhi Sultanate relied on land armies rather than sea trade."
+  },
+  {
+    "id": "apwh_1.7_west_vs_east_europe_centralization",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did political centralization in Western Europe compare with Eastern Europe (1200–1450)?",
+    "answer": "Feudal ties weakened as centralized monarchies emerged more clearly in Western Europe (England, France) than in Eastern Europe.",
+    "why": "Mongol domination and geography delayed Eastern European state consolidation."
+  },
+  {
+    "id": "apwh_1.7_west_vs_east_europe_centralization",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Where in Europe was the shift from feudalism to centralized monarchy clearest between 1200 and 1450?",
+    "options": [
+      "In Mongol-controlled principalities of Eastern Europe",
+      "In the Western European kingdoms of England and France",
+      "In the decentralized Viking settlements of Scandinavia",
+      "In the Ottoman-ruled mountain villages of the Balkans"
+    ],
+    "answer": 1,
+    "why": "England and France developed royal bureaucracies and armies earlier than the east."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_new_in_old",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "Which states exemplify new empires arising on lands formerly controlled by another empire?",
+    "answer": "The Mamluk and Seljuk empires rose on former Abbasid lands, and the Delhi Sultanate rose on former Gupta territory.",
+    "why": "Demonstrates political succession inside core Afro-Eurasian regions."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_new_in_old",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which group of states arose on territory formerly controlled by the Abbasid Caliphate or Gupta Empire?",
+    "options": [
+      "The Aztec Empire, Inca Empire, and Cahokia chiefdom",
+      "Great Zimbabwe, Ethiopia, and the Hausa Kingdoms",
+      "The Mamluk Empire, Seljuk Empire, and Delhi Sultanate",
+      "Norman England, Kievan Rus, and feudal Japan"
+    ],
+    "answer": 2,
+    "why": "Successor Muslim states built new polities on older imperial heartlands."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_revival",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "Which states exemplify new leadership continuing or reviving an earlier empire's traditions?",
+    "answer": "The Song Dynasty built on the Han, the Mali Empire continued Ghana's legacy, and the Holy Roman Empire invoked Rome.",
+    "why": "Rulers used prestigious historical models to claim legitimacy and continuity."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_revival",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which set of states illustrates leaders continuing or reviving the model of an earlier empire?",
+    "options": [
+      "Aztec, Inca, and Swahili coastal city-states",
+      "Mamluk Egypt, Seljuk Turks, and Khmer Empire",
+      "Hausa Kingdoms, Maya city-states, and Venice",
+      "Song (Han), Mali (Ghana), and HRE (Rome)"
+    ],
+    "answer": 3,
+    "why": "Each drew directly on the institutions or prestige of an earlier empire."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_synthesis",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "What examples illustrate state-building through synthesis of foreign and local traditions?",
+    "answer": "Japan blending Chinese and local customs, the Delhi Sultanate combining Islamic and Hindu traditions, and Neo-Confucianism.",
+    "why": "Adaptation rather than simple copying strengthened cross-cultural state-building."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_synthesis",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which examples best demonstrate state-building through the synthesis of different cultural traditions?",
+    "options": [
+      "Japan (Chinese/local), Delhi Sultanate (Islamic/Hindu), and Neo-Confucianism",
+      "Norman England (Viking/Inca), Mali (Roman/Hindu), and Kievan Rus (Aztec/Greek)",
+      "Song China (feudal/Islamic), Ethiopia (Confucian/Bantu), and Venice (Maya/Arab)",
+      "Aztec Empire (Mongol/Latin), Great Zimbabwe (Han/Norse), and France (Buddhism/Shariah)"
+    ],
+    "answer": 0,
+    "why": "States adapted foreign philosophies and institutions to local realities."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_expansion",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "Which polities exemplified state-building by expanding an existing state's scope via conquest or trade?",
+    "answer": "The Aztecs in Mesoamerica, the Incas in South America, East African city-states, and Southeast Asian city-states.",
+    "why": "Shows growth in territorial or commercial reach across diverse regions."
+  },
+  {
+    "id": "apwh_1.7_four_state_building_expansion",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which polities expanded their scope through conquest or maritime trade between 1200 and 1450?",
+    "options": [
+      "The declining Abbasid Caliphate and fragmented Kievan Rus",
+      "Aztecs, Incas, and East African and SE Asian city-states",
+      "Isolated Alpine monasteries and rural European serf manors",
+      "The collapsed Gupta Empire and ancient Roman Republic"
+    ],
+    "answer": 1,
+    "why": "Both American empires and Indian Ocean city-states expanded influence."
+  },
+  {
+    "id": "apwh_1.7_islam_state_building",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Islam support state-building across diverse regions from 1200 to 1450?",
+    "answer": "Shared Islamic beliefs and the common language of Arabic legitimized rulers from West Africa to the Middle East and Southeast Asia.",
+    "why": "Provided a unifying legal, linguistic, and spiritual bond across wide empires."
+  },
+  {
+    "id": "apwh_1.7_islam_state_building",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What dual tools made Islam especially effective for legitimizing rulers from West Africa to Southeast Asia?",
+    "options": [
+      "Feudal land charters and European knightly chivalry",
+      "Confucian civil exams and Chinese block printing",
+      "Shared religious beliefs and the common Arabic language",
+      "Mit'a labor drafts and centralized mountain roads"
+    ],
+    "answer": 2,
+    "why": "Common faith and Arabic unified administration and commerce across regions."
+  },
+  {
+    "id": "apwh_1.7_confucian_bureaucracy_east_asia",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Confucianism and Neo-Confucianism strengthen state-building across East Asia?",
+    "answer": "Song China relied on an unmatched Confucian civil bureaucracy, while Neo-Confucianism helped Korean and Japanese rulers justify power.",
+    "why": "Created durable administrative capacity in China and ideological legitimacy abroad."
+  },
+  {
+    "id": "apwh_1.7_confucian_bureaucracy_east_asia",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What set the Song Dynasty's state apparatus apart from all other governments between 1200 and 1450?",
+    "options": [
+      "Its reliance on autonomous papal bishops to enforce imperial taxes",
+      "Its decentralized network of self-governing pastoralist clans",
+      "Its exclusive use of Turkic slave soldiers to manage cities",
+      "Its vast Confucian civil service bureaucracy governing a huge area"
+    ],
+    "answer": 3,
+    "why": "No other contemporary state matched Song China's bureaucratic reach."
+  },
+  {
+    "id": "apwh_1.7_hindu_buddhist_state_building",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Hinduism and Buddhism contribute to state-building in South and Southeast Asia?",
+    "answer": "Rulers in South and Southeast Asia drew on Hindu and Buddhist traditions to justify authority and unify diverse populations.",
+    "why": "Paralleled how Islam and Confucianism legitimized states elsewhere in Eurasia."
+  },
+  {
+    "id": "apwh_1.7_hindu_buddhist_state_building",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What role did Hinduism and Buddhism play in South and Southeast Asian kingdoms (1200–1450)?",
+    "options": [
+      "Rulers used them to justify power and unify states",
+      "Rulers banned both faiths to adopt European Roman Catholicism",
+      "They prevented kings from engaging in Indian Ocean maritime trade",
+      "They eliminated all social hierarchies across South Asian kingdoms"
+    ],
+    "answer": 0,
+    "why": "Religious patronage reinforced royal legitimacy in kingdoms like Khmer and Chola."
+  },
+  {
+    "id": "apwh_1.7_church_vs_state_europe",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did the Roman Catholic Church's role in European state-building differ from religion elsewhere in Eurasia?",
+    "answer": "Amid weak medieval states, the Church first organized society, then sometimes acted as a rival to rising states like France and the HRE.",
+    "why": "Unlike Confucian bureaucrats, the pope commanded independent institutional power."
+  },
+  {
+    "id": "apwh_1.7_church_vs_state_europe",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did the Catholic Church's political role shift in Europe between 1200 and 1450?",
+    "options": [
+      "It dissolved permanently once feudal lords built stone castles",
+      "It shifted from organizing society to rivaling rising states",
+      "It became a subordinate civil-service branch of French kings",
+      "It united all European kingdoms under a single papal emperor"
+    ],
+    "answer": 1,
+    "why": "As France and the HRE grew stronger, Church and state frequently clashed."
+  },
+  {
+    "id": "apwh_1.7_missionary_vs_military_diffusion",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "What forces drove the spread of major religions across Afro-Eurasia from 1200 to 1450?",
+    "answer": "Missionaries and trade spread Islam, Buddhism, and Christianity, while Central Asian military invasions also increased Islam in South Asia.",
+    "why": "Combined peaceful conversion and trade with conquest, reducing local faiths."
+  },
+  {
+    "id": "apwh_1.7_missionary_vs_military_diffusion",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did missionary faiths like Islam, Buddhism, and Christianity affect local religions (1200–1450)?",
+    "options": [
+      "They halted all long-distance trade across the Sahara and Indian Ocean",
+      "They completely eliminated Hinduism across northern and southern India",
+      "Missionary work and trade caused local religions to decline in many areas",
+      "They restricted conversion strictly to royal families and urban scholars"
+    ],
+    "answer": 2,
+    "why": "Proselytizing religions expanded via merchants, missionaries, and armies."
+  },
+  {
+    "id": "apwh_1.7_hindu_islam_south_asia",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did the arrival of Islam shape religious relations in South Asia?",
+    "answer": "Although invasions and trade brought Muslim converts, Hinduism remained predominant, producing intermittent conflict and tolerance.",
+    "why": "South Asia developed a complex multi-religious society rather than full conversion."
+  },
+  {
+    "id": "apwh_1.7_hindu_islam_south_asia",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What long-term religious pattern emerged in South Asia after Islamic expansion?",
+    "options": [
+      "Buddhism became the sole state religion under the Delhi Sultanate",
+      "Hinduism disappeared rapidly across the Indian subcontinent",
+      "Islam failed to gain any converts outside coastal Arabian ports",
+      "Hinduism stayed predominant amid cycles of conflict and tolerance"
+    ],
+    "answer": 3,
+    "why": "Most South Asians stayed Hindu, creating alternating tension and accommodation."
+  },
+  {
+    "id": "apwh_1.7_coerced_labor_comparison",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did European serfdom, Inca mit'a, and Afro-Eurasian slavery compare as labor systems?",
+    "answer": "Serfs were bound to lords' manors, Inca subjects owed rotating state labor (mit'a), and slaves were owned persons often taken in war or debt.",
+    "why": "Different states relied on distinct coerced labor systems to fund power."
+  },
+  {
+    "id": "apwh_1.7_coerced_labor_comparison",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did the Inca mit'a system differ from medieval European serfdom?",
+    "options": [
+      "Mit'a was rotating state labor; serfs were tied to manors",
+      "Mit'a paid daily silver wages, whereas European serfs ruled independent towns",
+      "Mit'a applied only to foreign war captives, whereas serfs rotated annually",
+      "Mit'a operated solely in coastal ports, whereas serfs manned royal navies"
+    ],
+    "answer": 0,
+    "why": "Inca labor tax served centralized public projects rather than feudal landlords."
+  },
+  {
+    "id": "apwh_1.7_champa_rice_song_manufacturing",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did cross-cultural agricultural trade make Song China the world's top manufacturer?",
+    "answer": "Champa rice from Vietnam fed a surging urban population that drove record output of porcelain, silk, steel, and iron.",
+    "why": "Made the Song Dynasty China's strongest state since the Han Dynasty."
+  },
+  {
+    "id": "apwh_1.7_champa_rice_song_manufacturing",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did Vietnamese Champa rice indirectly expand Song China's manufacturing economy?",
+    "options": [
+      "It replaced silk as China's sole export across Central Asia",
+      "It fed larger cities producing porcelain, silk, and iron",
+      "It eliminated the need for Confucian bureaucrats in northern cities",
+      "It forced Chinese peasants to abandon farming for nomadic herding"
+    ],
+    "answer": 1,
+    "why": "Higher rice yields freed labor for urban industry and commercial growth."
+  },
+  {
+    "id": "apwh_1.7_paper_diffusion_literacy",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did the diffusion of Chinese papermaking transform Afro-Eurasia by the 13th century?",
+    "answer": "Invented in 2nd-century BCE China, paper reached Europe by the 13th century, raising literacy and scholarship across Afro-Eurasia.",
+    "why": "Supported intellectual centers like Baghdad's House of Wisdom and European learning."
+  },
+  {
+    "id": "apwh_1.7_paper_diffusion_literacy",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What was a major cultural impact of papermaking spreading from China to the Islamic world and Europe?",
+    "options": [
+      "Oral storytelling replaced written laws inside imperial capitals",
+      "Only military generals were permitted to own books or scrolls",
+      "Higher literacy and advances in mathematics and medicine",
+      "Complete collapse of Baghdad's House of Wisdom by 1200"
+    ],
+    "answer": 2,
+    "why": "Cheaper writing materials expanded literacy and scholarly exchange across Eurasia."
+  },
+  {
+    "id": "apwh_1.7_gunpowder_origins_needham",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "What did scholar Joseph Needham establish regarding the history of gunpowder and guns?",
+    "answer": "Refuting Western doubts, Needham proved China invented gunpowder and early guns by the 10th century before diffusion west in the 13th c.",
+    "why": "Corrected earlier European bias claiming China used gunpowder only for fireworks."
+  },
+  {
+    "id": "apwh_1.7_gunpowder_origins_needham",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What historical misconception did British scholar Joseph Needham overturn in Science and Civilization in China?",
+    "options": [
+      "The belief that Europe invented the three-field agricultural system",
+      "The claim that Mongols never entered Eastern Europe or Russia",
+      "The idea that Champa rice originated in the Andes Mountains",
+      "The claim that China used gunpowder only for fireworks, not early guns"
+    ],
+    "answer": 3,
+    "why": "Needham demonstrated China built the first guns centuries before Europe."
+  },
+  {
+    "id": "apwh_1.7_europe_asia_violent_peaceful_contact",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did violent and peaceful contacts with Asia affect European state-building (1200–1450)?",
+    "answer": "Muslim Spain, the Crusades, Mongol conquests, and trade transferred ideas to Europe, slowly aiding state-building despite serfdom's drag.",
+    "why": "Cross-cultural contact laid the groundwork for rapid European state growth after 1450."
+  },
+  {
+    "id": "apwh_1.7_europe_asia_violent_peaceful_contact",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What slowed European state-building between 1200 and 1450 despite growing contacts with Asia?",
+    "options": [
+      "The persistence of the manorial system and serfdom",
+      "The complete absence of trade with the Middle East",
+      "Strict enforcement of Confucian civil service exams",
+      "Total isolation from Muslim Spain and the Levant"
+    ],
+    "answer": 0,
+    "why": "Manorialism and serfdom slowed centralization until after 1450."
+  },
+  {
+    "id": "apwh_1.7_mongol_eurasian_impact",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Mongol rule reshape Afro-Eurasian connectivity in the 13th century?",
+    "answer": "Mongol pastoralists built history's largest land empire, creating political stability that expanded trade and direct Europe-China contact.",
+    "why": "Pax Mongolica enabled unprecedented commercial and technological transfers."
+  },
+  {
+    "id": "apwh_1.7_mongol_eurasian_impact",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What key economic effect resulted from Mongol political dominance across 13th-century Eurasia?",
+    "options": [
+      "Permanent closure of overland Silk Road routes between Asia and Europe",
+      "Expanded Eurasian trade and renewed direct Europe-China contact",
+      "Immediate abolition of all Indian Ocean maritime shipping networks",
+      "Replacement of urban commerce with self-sufficient feudal manors"
+    ],
+    "answer": 1,
+    "why": "Mongol stability lowered barriers to long-distance merchants and travelers."
+  },
+  {
+    "id": "apwh_1.7_mongols_vs_turks",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did Mongol empire-building differ from Turkic empire-building (1200–1450)?",
+    "answer": "Unified Mongol clans launched one coordinated campaign, while separate Turkic groups (Seljuks, Ottomans) built empires lasting past 1450.",
+    "why": "Both came from Central Asian steppes, yet differed in unity and longevity."
+  },
+  {
+    "id": "apwh_1.7_mongols_vs_turks",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "What was a key political difference between Mongol and Turkic empire-building after 1200?",
+    "options": [
+      "Mongols originated in West Africa while Turks originated in Italy",
+      "Mongols built separate sea states while Turks unified under one khan",
+      "Unified Mongols built one empire; separate Turkic groups built several",
+      "Mongol rule lasted well past 1800 while Turkic states vanished by 1300"
+    ],
+    "answer": 2,
+    "why": "Different Turkic peoples created separate, long-lived states in Anatolia, Persia, and India."
+  },
+  {
+    "id": "apwh_1.7_decline_of_nomads",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "Why did nomadic peoples' role in commerce and cultural exchange decline by the 15th century?",
+    "answer": "As centralized states strengthened, organized groups of merchants and trading companies replaced nomads as primary commercial connectors.",
+    "why": "Marked the end of nomadic steppe dominance over Eurasian cross-cultural exchange."
+  },
+  {
+    "id": "apwh_1.7_decline_of_nomads",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Who increasingly replaced nomadic peoples as the main facilitators of long-distance commerce by 1450?",
+    "options": [
+      "Isolated feudal knights tied to rural manors",
+      "Decentralized kin-based village chiefs",
+      "Monastic clergy enforcing Latin literacy",
+      "Organized merchant groups and trading companies"
+    ],
+    "answer": 3,
+    "why": "State-backed merchants and trading organizations superseded steppe intermediaries."
+  },
+  {
+    "id": "apwh_1.7_patriarchy_religion_mixed",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did religion have a mixed effect on patriarchy across societies from 1200 to 1450?",
+    "answer": "Although religion often reinforced patriarchy, Christian convents and South Asian Buddhist and Jain orders gave women learning and leadership.",
+    "why": "Monastic communities offered rare intellectual autonomy within male-dominated societies."
+  },
+  {
+    "id": "apwh_1.7_patriarchy_religion_mixed",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which religious institutions provided women with rare opportunities for learning and leadership (1200–1450)?",
+    "options": [
+      "Christian convents and South Asian Buddhist and Jain communities",
+      "Confucian civil service academies in Song Dynasty China",
+      "The French Estates-General and English House of Lords",
+      "Seljuk Turkic military camps and feudal knighthood orders"
+    ],
+    "answer": 0,
+    "why": "Religious communities in Europe and South Asia opened paths for female leadership."
+  },
+  {
+    "id": "apwh_1.7_women_china_vs_other_regions",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did women's autonomy in Song China compare with women's status in Africa and Southeast Asia?",
+    "answer": "Chinese women lost independence as foot binding spread, whereas women in Islamic Africa, Southeast Asia, and griotte roles kept higher autonomy.",
+    "why": "Demonstrates wide regional variation within generally patriarchal societies."
+  },
+  {
+    "id": "apwh_1.7_women_china_vs_other_regions",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which custom illustrated a decline in women's physical independence in Song Dynasty China?",
+    "options": [
+      "Admission of women into monastic convents",
+      "The growing spread of foot binding",
+      "Women serving as wedding storytellers",
+      "Women participating in urban merchant guilds"
+    ],
+    "answer": 1,
+    "why": "Foot binding restricted elite women's mobility, contrasting with higher autonomy elsewhere."
+  },
+  {
+    "id": "apwh_1.7_abbasid_fragmentation_turkic",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "What political pattern followed the fragmentation of the Abbasid Caliphate?",
+    "answer": "New Islamic states—mostly Turkic-dominated like the Seljuks, Mamluks, and Delhi Sultanate—arose across Africa, the Middle East, and Spain.",
+    "why": "Demonstrated continuity of Islamic rule alongside political diversity and innovation."
+  },
+  {
+    "id": "apwh_1.7_abbasid_fragmentation_turkic",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "Which group dominated most of the new Islamic political entities emerging after the Abbasid Caliphate fragmented?",
+    "options": [
+      "Norman knights from northern France",
+      "Bantu chiefs from west-central Africa",
+      "Turkic peoples from Central Asia",
+      "Venetian merchants from northern Italy"
+    ],
+    "answer": 2,
+    "why": "Turkic dynasties led major successor Islamic states across Afro-Eurasia."
+  },
+  {
+    "id": "apwh_1.7_mali_vs_ghana",
+    "subtopic": "1.7",
+    "type": "flashcard",
+    "prompt": "How did the Mali Empire compare to the earlier Ghana Empire in West Africa?",
+    "answer": "Building on Ghana's trans-Saharan gold trade foundation, Mali became larger and more centrally administered.",
+    "why": "Exemplifies African state-building expanding in scale and administrative reach."
+  },
+  {
+    "id": "apwh_1.7_mali_vs_ghana",
+    "subtopic": "1.7",
+    "type": "multiple-choice",
+    "prompt": "How did the Mali Empire build upon the earlier Kingdom of Ghana in West Africa?",
+    "options": [
+      "Mali abandoned trans-Saharan trade in favor of Indian Ocean ports",
+      "Mali replaced centralized monarchy with kin-based village councils",
+      "Mali rejected Islam to revive ancient Ethiopian Christian churches",
+      "Mali created a larger and more centrally administered empire"
+    ],
+    "answer": 3,
+    "why": "Mali expanded Ghana's trade wealth into a bigger, stronger centralized state."
+  }
+]
