@@ -35,20 +35,20 @@
 
   // Complete Finals + AP World Unit 1 Dec 31 Long-Term Memory Baseline Rollout
   const SCHEDULE_DAYS = [
-    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 + Bio Ch 16 + Phys Ch 4 + 1 Arabic + 1 Eng' },
-    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 & 6.4 + CS Ch 1, 7–8 + 1 Arabic' },
-    { day: 2,  date: 'Dec 3',  label: 'Chem 6.1–6.3 & 7.1–7.2 + 1 Arabic + 1 Eng + Reviews' },
-    { day: 3,  date: 'Dec 4 (Fri)', label: 'Finals Focus: Chem Ch 1, 5, 7.3, 12.5 + Bio Ch 1–2, 16, 17.1–17.2 + Phys Ch 1 + light 4 AP World U1 + 1 Arabic' },
-    { day: 4,  date: 'Dec 5 (Sat)', label: 'Finals Focus: Chem Ch 3 + Bio Ch 3–6, 16, 17.3–17.4 + Phys Ch 3 + light 4 AP World U1 + 1 Arabic + 1 Eng' },
-    { day: 5,  date: 'Dec 6',  label: 'Weekend Finals Consolidation & Weak-Card Sweep + light 4 AP World U1 + 1 Arabic' },
-    { day: 6,  date: 'Dec 7',  label: 'Chem 12.3–12.4 + Bio Ch 7–8 + Phys Ch 2 + light 4 AP World U1 + 1 Arabic' },
-    { day: 7,  date: 'Dec 8',  label: 'Chem 12.1–12.2 + Day+7 Reviews + light 4 AP World U1 + 1 Arabic + 1 Eng' },
-    { day: 8,  date: 'Dec 9',  label: 'Chem Ch 2 + Bio Ch 9–10 + CS Ch 2–3 + light 4 AP World U1 + 1 Arabic' },
-    { day: 9,  date: 'Dec 10', label: 'Chem Ch 8 Periodic Table + light 4 AP World U1 + 1 Arabic + 1 Eng' },
-    { day: 10, date: 'Dec 11', label: 'Bio Ch 11–13 + Finals Weak-Card Sweep + light 4 AP World U1 + 1 Arabic' },
-    { day: 11, date: 'Dec 12', label: 'CS Ch 4, 9–10 + light 4 AP World U1 + 1 Arabic + 1 Eng' },
-    { day: 12, date: 'Dec 13', label: 'Bio Ch 14–15 + Chem Ch 9 Metals + light 4 AP World U1 + 1 Arabic' },
-    { day: 13, date: 'Dec 14', label: 'Bio Ch 18 + Final IGCSE Sweep + light 4 AP World U1 + 1 Arabic' },
+    { day: 0,  date: 'Dec 1',  label: 'Chem Ch 11 (Organic) + Bio Ch 16 + Phys Ch 4 + 1 Arabic + 1 Eng' },
+    { day: 1,  date: 'Dec 2',  label: 'Chem Ch 4 (Electrochem) & 6.4 (Redox) + CS Ch 1, 7–8 + 1 Arabic' },
+    { day: 2,  date: 'Dec 3',  label: 'Chem 7.1–7.2 (Acids/Bases/Oxides) + 1 Arabic + 1 Eng + Reviews' },
+    { day: 3,  date: 'Dec 4 (Fri)', label: 'This Week Weak-Spot Focus: Chem 12.5, 7.3, 5 (Energetics), 4, 6.4, 11 + Bio Ch 1–2 + Phys Ch 1–2 & 4 + 4 AP World U1 + 1 Arabic' },
+    { day: 4,  date: 'Dec 5 (Sat)', label: 'This Week Full Coverage: Chem weak spots review + Bio Ch 3–6 + Phys Ch 3 (completes Phys Ch 1–4!) + 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 5,  date: 'Dec 6 (Sun)', label: 'Weekend Consolidation: Chem (4, 5, 6.4, 7, 11, 12.5) + Bio (1–6) + Phys (1–4) review + 4 AP World U1 + 1 Arabic' },
+    { day: 6,  date: 'Dec 7',  label: 'Bio Ch 7–8 & Ch 17 + Spaced Reviews (Phys 1–4 & Chem weak spots) + 4 AP World U1 + 1 Arabic' },
+    { day: 7,  date: 'Dec 8',  label: 'Solidify Chem Basics: Chem Ch 1 + Day+7 Reviews + 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 8,  date: 'Dec 9',  label: 'Solidify Chem Basics: Chem Ch 2 + Bio Ch 9–10 + CS Ch 2–3 + 4 AP World U1 + 1 Arabic' },
+    { day: 9,  date: 'Dec 10', label: 'Chem Ch 3 & 6.1–6.3 + 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 10, date: 'Dec 11', label: 'Solidify Chem Basics: Chem Ch 8 (Periodic Table) + Bio Ch 11–13 + 4 AP World U1 + 1 Arabic' },
+    { day: 11, date: 'Dec 12', label: 'Solidify Chem Basics: Chem Ch 9 (Metals) + CS Ch 4, 9–10 + 4 AP World U1 + 1 Arabic + 1 Eng' },
+    { day: 12, date: 'Dec 13', label: 'Chem 12.1–12.4 + Bio Ch 14–15 + 4 AP World U1 + 1 Arabic' },
+    { day: 13, date: 'Dec 14', label: 'Bio Ch 18 + Full IGCSE Finals Sweep + 4 AP World U1 + 1 Arabic' },
     { day: 14, date: 'Dec 15–27', label: 'Post-Finals AP World Unit 1 Baseline Ramp: full rollout of Topics 1.1–1.7 (all facts big & small) + spaced reviews.' },
     { day: 27, date: 'Dec 28–31', label: 'AP World Unit 1 Long-Term Memory Lock-In (0 new U1 facts — pure spaced consolidation ready for Jan 1!).' }
   ];
@@ -589,6 +589,8 @@
         kept.push(id);
         continue;
       }
+      // If a schedule update shifted an untouched card to a future week (e.g., Chem basics next week), prune it cleanly!
+      if ((card.day ?? 0) > state.activeDay) { changed = true; continue; }
       if (unseenTotal >= maxUnseen) { changed = true; continue; }
       if (card.tag === 'arab') {
         if (unseenArab < maxArab) { kept.push(id); unseenArab++; unseenTotal++; }

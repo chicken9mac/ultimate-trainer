@@ -31,40 +31,39 @@ def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
         return 14 + (ch_num % 7)  # Post-finals chapters stay tucked under Menu -> Topics until Dec 15+ or 1-tap Add!
     s = str(subtopic)
     if subj_code == "0620":
-        # Weekend mastery targets (Ch 1, 3, 4, 5, 6.4, 7, 11, 12.5) all live by Fri/Sat (Days 0-4)!
+        # THIS WEEK (Days 0-5): High-level weak spots ONLY -> Ch 12.5, Ch 7, Ch 4, Ch 6.4, Ch 11 (Organic), Ch 5 (Energetics)!
+        # NEXT WEEK (Days 7-12): Solidify basics -> Ch 1, Ch 2, Ch 3, Ch 6.1-6.3, Ch 8 (Periodic Table), Ch 9 (Metals), Ch 12.1-12.4!
         if ch_num == 11: return 0
         if ch_num == 4: return 1
-        if ch_num == 6: return 1 if s.startswith("6.4") else 2
+        if ch_num == 6: return 1 if s.startswith("6.4") else 9
         if ch_num == 7: return 2 if s.startswith(("7.1", "7.2")) else 3
         if ch_num == 12:
             if s.startswith("12.5"): return 3
-            if s.startswith(("12.3", "12.4")): return 6
-            return 7
-        if ch_num == 5: return 3  # Chemical Energetics ready this weekend!
-        if ch_num == 1: return 3  # States of Matter ready this weekend!
-        if ch_num == 3: return 4  # Stoichiometry ready Saturday!
-        if ch_num == 2: return 8
-        if ch_num == 8: return 9
-        if ch_num == 9: return 12
+            return 12
+        if ch_num == 5: return 3  # Chemical Energetics active this week!
+        if ch_num == 1: return 7  # Next week: solidify basics
+        if ch_num == 2: return 8  # Next week: solidify basics
+        if ch_num == 3: return 9  # Next week
+        if ch_num == 8: return 10 # Next week: Periodic Table
+        if ch_num == 9: return 11 # Next week: Metals
         return 13
     if subj_code == "0610":
-        # Exact weekend Bio plan: Ch 16 review + Friday (Day 3) Ch 1-2 & Ch 17 basics + Saturday (Day 4) Ch 3-6 & Ch 17.3-17.4!
+        # THIS WEEK: Bio Ch 1-6 (Fri Ch 1-2, Sat Ch 3-6) + ongoing Ch 16 reviews; Ch 7-15, 17-18 next week!
         if ch_num == 16: return 0
         if ch_num in (1, 2): return 3
-        if ch_num == 17: return 3 if s.startswith(("17.1", "17.2")) else 4
         if ch_num in (3, 4, 5, 6): return 4
-        if ch_num in (7, 8): return 6
+        if ch_num in (7, 8, 17): return 6
         if ch_num in (9, 10): return 8
         if ch_num in (11, 12, 13): return 10
         if ch_num in (14, 15): return 12
         if ch_num == 18: return 13
         return 14
     if subj_code == "0625":
-        # Phys Ch 1, 3, 4 active for weekend mastery!
+        # THIS WEEK: ALL of Phys Ch 1-4 active (get every concept down now, then review over time)!
         if ch_num == 4: return 0
         if ch_num == 1: return 3
+        if ch_num == 2: return 3
         if ch_num == 3: return 4
-        if ch_num == 2: return 6
         return 14
     if subj_code == "0478":
         if ch_num in (1, 7, 8): return 1
