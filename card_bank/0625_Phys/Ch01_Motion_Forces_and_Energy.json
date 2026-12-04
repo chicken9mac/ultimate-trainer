@@ -5,8 +5,8 @@
   "chapterTitle": "Motion, Forces and Energy",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 82,
-  "totalVariants": 164,
+  "totalConcepts": 104,
+  "totalVariants": 186,
   "cards": [
     {
       "id": "phys_0625_1.1_measuring_multiples",
@@ -27,7 +27,8 @@
       "variantId": "phys_0625_1.1_measuring_multiples_v1",
       "type": "flashcard",
       "prompt": "How do you accurately measure a pendulum's period or one paper sheet's thickness?",
-      "answer": "Measure a large multiple (e.g. 20 oscillations or 500 sheets) and divide by the number.<br>This reduces percentage error from reaction time or ruler resolution."
+      "answer": "Measure a large multiple (e.g. 20 oscillations or 500 sheets) and divide by the count.",
+      "why": "Dividing across many repeats reduces percentage error from reaction time or ruler resolution."
     },
     {
       "id": "phys_0625_1.1_measuring_multiples",
@@ -74,8 +75,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_reading_instruments_v1",
       "type": "flashcard",
-      "prompt": "How do you avoid parallax error when reading a ruler or measuring cylinder?",
-      "answer": "Place your eye perpendicular to the scale mark.<br>For water in a measuring cylinder, read the bottom of the meniscus at eye level."
+      "prompt": "How do you avoid parallax error when reading a ruler or scale?",
+      "answer": "Position your eye directly perpendicular (at 90°) to the scale mark being read."
     },
     {
       "id": "phys_0625_1.1_reading_instruments",
@@ -105,6 +106,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_1.1_reading_instruments_b",
+      "variantId": "phys_0625_1.1_reading_instruments_b_v1",
+      "subject": "0625",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "How should you read the volume of water in a measuring cylinder accurately?",
+      "answer": "Place your eye level with the surface and read the scale at the bottom of the meniscus.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.1_scalar_vs_vector_def",
       "subject": "0625",
       "subtopic": "1.1",
@@ -122,8 +134,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_scalar_vs_vector_def_v1",
       "type": "flashcard",
-      "prompt": "Define a scalar quantity and a vector quantity.",
-      "answer": "Scalar: a quantity with magnitude (size) only.<br>Vector: a quantity with both magnitude and direction."
+      "prompt": "Define a scalar quantity.",
+      "answer": "A physical quantity that has magnitude (size) only, with no direction."
     },
     {
       "id": "phys_0625_1.1_scalar_vs_vector_def",
@@ -153,6 +165,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_1.1_scalar_vs_vector_def_b",
+      "variantId": "phys_0625_1.1_scalar_vs_vector_def_b_v1",
+      "subject": "0625",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "Define a vector quantity.",
+      "answer": "A physical quantity that has both magnitude (size) and direction.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.1_scalar_vector_examples",
       "subject": "0625",
       "subtopic": "1.1",
@@ -170,8 +193,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_scalar_vector_examples_v1",
       "type": "flashcard",
-      "prompt": "List the CIE 0625 syllabus examples of scalars and vectors.",
-      "answer": "Scalars: distance, speed, time, mass, energy, temperature.<br>Vectors: force, weight, velocity, acceleration, momentum, electric & gravitational field strength."
+      "prompt": "List six common examples of scalar quantities.",
+      "answer": "Distance, speed, time, mass, energy, and temperature."
     },
     {
       "id": "phys_0625_1.1_scalar_vector_examples",
@@ -191,7 +214,7 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_scalar_vector_examples_v2",
       "type": "multiple-choice",
-      "prompt": "Which group contains ONLY CIE 0625 vector quantities?",
+      "prompt": "Which group contains ONLY vector quantities?",
       "options": [
         "Weight, momentum, electric field strength",
         "Mass, velocity, gravitational field strength",
@@ -199,6 +222,17 @@
         "Energy, force, distance"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_1.1_scalar_vector_examples_b",
+      "variantId": "phys_0625_1.1_scalar_vector_examples_b_v1",
+      "subject": "0625",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "List six common examples of vector quantities.",
+      "answer": "Force, weight, velocity, acceleration, momentum, and electric or gravitational field strength.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.1_perpendicular_vectors",
@@ -314,8 +348,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_speed_vs_velocity_v1",
       "type": "flashcard",
-      "prompt": "Define speed and velocity, and state the speed equation.",
-      "answer": "Speed: distance travelled per unit time (v = s / t, scalar).<br>Velocity: speed in a given direction (vector)."
+      "prompt": "Define speed and state the speed equation.",
+      "answer": "Distance travelled per unit time: v = s / t (scalar quantity)."
     },
     {
       "id": "phys_0625_1.2_speed_vs_velocity",
@@ -343,6 +377,17 @@
         "Its speed is constant, but its velocity is changing"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_1.2_speed_vs_velocity_b",
+      "variantId": "phys_0625_1.2_speed_vs_velocity_b_v1",
+      "subject": "0625",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "Define velocity and state whether it is scalar or vector.",
+      "answer": "Speed in a given direction (vector quantity).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.2_average_speed",
@@ -410,8 +455,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_distance_time_graph_v1",
       "type": "flashcard",
-      "prompt": "What does the gradient of a distance-time graph show, including horizontal and straight sloped lines?",
-      "answer": "Gradient = speed.<br>Horizontal line = at rest (speed 0); straight sloped line = constant speed."
+      "prompt": "What does the gradient of a distance–time graph represent?",
+      "answer": "Speed (horizontal line = at rest; straight sloped line = constant speed)."
     },
     {
       "id": "phys_0625_1.2_distance_time_graph",
@@ -458,8 +503,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_distance_time_graph_curve_v1",
       "type": "flashcard",
-      "prompt": "What does a curved line on a distance-time graph show when it gets steeper or shallower?",
-      "answer": "Curving steeper (increasing gradient) = accelerating.<br>Curving shallower (decreasing gradient) = decelerating."
+      "prompt": "On a distance–time graph, what does a curve getting steeper show?",
+      "answer": "Increasing gradient, meaning the object is accelerating (speeding up)."
     },
     {
       "id": "phys_0625_1.2_distance_time_graph_curve",
@@ -487,6 +532,17 @@
         "Decelerating (speed is decreasing)"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_1.2_distance_time_graph_curve_b",
+      "variantId": "phys_0625_1.2_distance_time_graph_curve_b_v1",
+      "subject": "0625",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "On a distance–time graph, what does a curve getting shallower show?",
+      "answer": "Decreasing gradient, meaning the object is decelerating (slowing down).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.2_speed_time_graph",
@@ -602,8 +658,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_acceleration_def_v1",
       "type": "flashcard",
-      "prompt": "Define acceleration and state its equation and SI unit.",
-      "answer": "Change in velocity per unit time.<br>a = (v - u) / t = delta v / delta t; unit: m/s^2."
+      "prompt": "Define acceleration.",
+      "answer": "Change in velocity per unit time (vector quantity)."
     },
     {
       "id": "phys_0625_1.2_acceleration_def",
@@ -631,6 +687,17 @@
         "1.7 m/s^2"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_1.2_acceleration_def_b",
+      "variantId": "phys_0625_1.2_acceleration_def_b_v1",
+      "subject": "0625",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "State the equation and SI unit for acceleration.",
+      "answer": "a = (v − u) / t = Δv / Δt; SI unit: m/s².",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.2_deceleration",
@@ -747,7 +814,7 @@
       "variantId": "phys_0625_1.2_terminal_velocity_v1",
       "type": "flashcard",
       "prompt": "Explain how a falling object in air reaches terminal velocity.",
-      "answer": "Weight accelerates it downward; as speed rises, air resistance increases.<br>When air resistance equals weight, resultant force = 0 and it falls at constant terminal velocity."
+      "answer": "Weight accelerates it downwards; air resistance grows with speed until air resistance = weight (zero resultant force), giving constant terminal velocity."
     },
     {
       "id": "phys_0625_1.2_terminal_velocity",
@@ -794,8 +861,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_parachute_opening_v1",
       "type": "flashcard",
-      "prompt": "What happens to a skydiver's forces and motion right after opening a parachute?",
-      "answer": "Air resistance suddenly exceeds weight, giving an upward resultant force that decelerates the skydiver.<br>Air resistance drops as speed falls until it equals weight at a lower terminal velocity."
+      "prompt": "What happens to the forces and motion immediately when a falling skydiver opens a parachute?",
+      "answer": "Air resistance suddenly exceeds weight, giving an upward resultant force that decelerates the skydiver."
     },
     {
       "id": "phys_0625_1.2_parachute_opening",
@@ -825,6 +892,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_1.2_parachute_opening_b",
+      "variantId": "phys_0625_1.2_parachute_opening_b_v1",
+      "subject": "0625",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "After a skydiver decelerates with an open parachute, how do they reach a new terminal velocity?",
+      "answer": "As speed drops, air resistance decreases until it equals weight again, giving a new lower terminal velocity.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.3_mass_def",
       "subject": "0625",
       "subtopic": "1.3",
@@ -842,8 +920,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.3_mass_def_v1",
       "type": "flashcard",
-      "prompt": "Define mass in CIE 0625 wording and state its SI unit.",
-      "answer": "A measure of the quantity of matter in an object at rest relative to the observer.<br>SI unit: kilogram (kg); scalar, constant everywhere."
+      "prompt": "Define mass and state its SI unit.",
+      "answer": "A measure of the quantity of matter in an object at rest relative to the observer (SI unit: kg; scalar)."
     },
     {
       "id": "phys_0625_1.3_mass_def",
@@ -891,7 +969,7 @@
       "variantId": "phys_0625_1.3_weight_def_v1",
       "type": "flashcard",
       "prompt": "Define weight and state its SI unit.",
-      "answer": "The gravitational force acting on an object that has mass.<br>SI unit: newton (N); vector quantity."
+      "answer": "The gravitational force acting on an object that has mass (SI unit: newton, N; vector)."
     },
     {
       "id": "phys_0625_1.3_weight_def",
@@ -938,8 +1016,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.3_gravitational_field_strength_v1",
       "type": "flashcard",
-      "prompt": "Define gravitational field strength g, state its equation, and link it to free fall.",
-      "answer": "Force per unit mass: g = W / m (in N/kg).<br>Near Earth g = 9.8 N/kg, which is equivalent to free-fall acceleration (9.8 m/s^2)."
+      "prompt": "Define gravitational field strength g and state its equation and SI unit.",
+      "answer": "Force per unit mass: g = W / m (SI unit: N/kg)."
     },
     {
       "id": "phys_0625_1.3_gravitational_field_strength",
@@ -967,6 +1045,17 @@
         "60 N"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_1.3_gravitational_field_strength_b",
+      "variantId": "phys_0625_1.3_gravitational_field_strength_b_v1",
+      "subject": "0625",
+      "subtopic": "1.3",
+      "type": "flashcard",
+      "prompt": "State the value of gravitational field strength g near Earth and how it links to free fall.",
+      "answer": "g = 9.8 N/kg, which is numerically equivalent to the acceleration of free fall (9.8 m/s²).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.3_comparing_masses_balance",
@@ -1035,7 +1124,7 @@
       "variantId": "phys_0625_1.4_density_def_v1",
       "type": "flashcard",
       "prompt": "Define density and state its equation and SI unit.",
-      "answer": "Mass per unit volume: rho = m / V.<br>SI unit: kg/m^3 (also commonly g/cm^3)."
+      "answer": "Mass per unit volume: ρ = m / V (SI unit: kg/m³; also g/cm³)."
     },
     {
       "id": "phys_0625_1.4_density_def",
@@ -1227,7 +1316,7 @@
       "variantId": "phys_0625_1.5_spring_constant_v1",
       "type": "flashcard",
       "prompt": "Define the spring constant k and state its equation and SI unit.",
-      "answer": "Force per unit extension: k = F / x (within the limit of proportionality).<br>SI unit: N/m (or N/cm)."
+      "answer": "Force per unit extension: k = F / x (within the limit of proportionality); SI unit: N/m (or N/cm)."
     },
     {
       "id": "phys_0625_1.5_spring_constant",
@@ -1370,8 +1459,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.5_newtons_second_law_v1",
       "type": "flashcard",
-      "prompt": "State the equation linking resultant force, mass, and acceleration, and the direction of acceleration.",
-      "answer": "F = m * a (N = kg * m/s^2).<br>Force and acceleration are always in the same direction."
+      "prompt": "State the equation linking resultant force, mass, and acceleration.",
+      "answer": "F = m × a (where F is in N, m in kg, and a in m/s²)."
     },
     {
       "id": "phys_0625_1.5_newtons_second_law",
@@ -1399,6 +1488,17 @@
         "3.0 m/s^2"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_1.5_newtons_second_law_b",
+      "variantId": "phys_0625_1.5_newtons_second_law_b_v1",
+      "subject": "0625",
+      "subtopic": "1.5",
+      "type": "flashcard",
+      "prompt": "How does the direction of an object's acceleration relate to the direction of the resultant force?",
+      "answer": "Acceleration is always in the exact same direction as the resultant force.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.5_circular_motion",
@@ -1466,8 +1566,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.5_circular_force_dir_v1",
       "type": "flashcard",
-      "prompt": "Why is an object moving in a circle at constant speed accelerating, and which way does the force act?",
-      "answer": "Its direction continuously changes, so velocity changes.<br>Resultant force and acceleration act perpendicular to velocity, towards the centre."
+      "prompt": "Why is an object moving in a circle at constant speed still accelerating?",
+      "answer": "Its direction of motion continuously changes, so its velocity is continuously changing."
     },
     {
       "id": "phys_0625_1.5_circular_force_dir",
@@ -1495,6 +1595,17 @@
         "Resultant force and acceleration are zero"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_1.5_circular_force_dir_b",
+      "variantId": "phys_0625_1.5_circular_force_dir_b_v1",
+      "subject": "0625",
+      "subtopic": "1.5",
+      "type": "flashcard",
+      "prompt": "In which direction do the resultant force and acceleration act during uniform circular motion?",
+      "answer": "Perpendicular to the velocity, directed towards the centre of the circle.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.5_solid_friction",
@@ -1562,8 +1673,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.5_fluid_drag_v1",
       "type": "flashcard",
-      "prompt": "What is drag (air resistance) in liquids and gases, and how does speed affect it?",
-      "answer": "A resistive force acting on an object moving through a fluid (liquid or gas).<br>Drag increases as the object's speed increases."
+      "prompt": "What is drag (including air resistance)?",
+      "answer": "A resistive force acting opposite to motion on an object moving through a fluid (liquid or gas)."
     },
     {
       "id": "phys_0625_1.5_fluid_drag",
@@ -1593,6 +1704,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_1.5_fluid_drag_b",
+      "variantId": "phys_0625_1.5_fluid_drag_b_v1",
+      "subject": "0625",
+      "subtopic": "1.5",
+      "type": "flashcard",
+      "prompt": "How does an object's speed affect the drag force acting on it in a fluid?",
+      "answer": "Drag increases as the object's speed increases.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.5_moment_of_force",
       "subject": "0625",
       "subtopic": "1.5",
@@ -1611,7 +1733,7 @@
       "variantId": "phys_0625_1.5_moment_of_force_v1",
       "type": "flashcard",
       "prompt": "Define the moment of a force and state its equation and SI unit.",
-      "answer": "The turning effect of a force.<br>Moment = force x perpendicular distance from pivot (M = F * d); unit: N m."
+      "answer": "The turning effect of a force: M = F × d (force × perpendicular distance from pivot); SI unit: N m."
     },
     {
       "id": "phys_0625_1.5_moment_of_force",
@@ -1707,7 +1829,7 @@
       "variantId": "phys_0625_1.5_equilibrium_conditions_v1",
       "type": "flashcard",
       "prompt": "State the two conditions required for an object to be in complete equilibrium.",
-      "answer": "1. No resultant force acting on the object.<br>2. No resultant moment (turning effect) about any pivot."
+      "answer": "No resultant force acting on the object, and no resultant moment (turning effect) about any pivot."
     },
     {
       "id": "phys_0625_1.5_equilibrium_conditions",
@@ -1948,7 +2070,7 @@
       "variantId": "phys_0625_1.6_momentum_def_v1",
       "type": "flashcard",
       "prompt": "Define momentum and state its equation and SI unit.",
-      "answer": "Momentum = mass x velocity (p = m * v).<br>SI unit: kg m/s (or N s); vector quantity."
+      "answer": "Momentum = mass × velocity (p = m × v); SI unit: kg m/s (or N s); vector quantity."
     },
     {
       "id": "phys_0625_1.6_momentum_def",
@@ -1996,7 +2118,7 @@
       "variantId": "phys_0625_1.6_impulse_def_v1",
       "type": "flashcard",
       "prompt": "Define impulse and state its equation and SI unit.",
-      "answer": "Impulse = force x time for which force acts = change in momentum.<br>Impulse = F * delta t = delta(mv); unit: N s (or kg m/s)."
+      "answer": "Impulse = force × time = change in momentum (FΔt = Δ(mv)); SI unit: N s (or kg m/s)."
     },
     {
       "id": "phys_0625_1.6_impulse_def",
@@ -2044,7 +2166,7 @@
       "variantId": "phys_0625_1.6_conservation_momentum_v1",
       "type": "flashcard",
       "prompt": "State the principle of conservation of momentum.",
-      "answer": "In a closed system (no external resultant force), total momentum before a collision or explosion equals total momentum after.<br>m1 u1 + m2 u2 = m1 v1 + m2 v2."
+      "answer": "In a closed system (no external force), total momentum before equals total momentum after: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂."
     },
     {
       "id": "phys_0625_1.6_conservation_momentum",
@@ -2187,7 +2309,7 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_energy_stores_v1",
       "type": "flashcard",
-      "prompt": "List the seven CIE 0625 energy stores.",
+      "prompt": "List the seven main energy stores.",
       "answer": "Kinetic, gravitational potential, chemical, elastic (strain), nuclear, electrostatic, and internal (thermal)."
     },
     {
@@ -2208,7 +2330,7 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_energy_stores_v2",
       "type": "multiple-choice",
-      "prompt": "Which list contains ONLY valid CIE 0625 energy stores?",
+      "prompt": "Which list contains ONLY valid energy stores?",
       "options": [
         "Kinetic, heating, waves, electrical",
         "Gravitational, radiation, mechanical, thermal",
@@ -2235,8 +2357,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_energy_transfers_v1",
       "type": "flashcard",
-      "prompt": "List the four CIE 0625 energy transfer pathways.",
-      "answer": "1. Mechanical work (forces)<br>2. Electrical currents<br>3. Heating (conduction/convection)<br>4. Propagation of waves (light/sound/EM)."
+      "prompt": "List the four energy transfer pathways.",
+      "answer": "Mechanical work (forces), electrical currents, heating, and propagation of waves (light/sound/EM)."
     },
     {
       "id": "phys_0625_1.7_energy_transfers",
@@ -2379,8 +2501,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_work_done_v1",
       "type": "flashcard",
-      "prompt": "State the link between work done and energy transferred, and the mechanical work equation.",
-      "answer": "Mechanical/electrical work done equals energy transferred.<br>W = F * d = delta E (d = distance in direction of force; unit: J)."
+      "prompt": "How is work done related to energy transferred?",
+      "answer": "Mechanical or electrical work done equals the amount of energy transferred (W = ΔE; unit: J)."
     },
     {
       "id": "phys_0625_1.7_work_done",
@@ -2408,6 +2530,17 @@
         "45 J"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_1.7_work_done_b",
+      "variantId": "phys_0625_1.7_work_done_b_v1",
+      "subject": "0625",
+      "subtopic": "1.7",
+      "type": "flashcard",
+      "prompt": "State the equation for mechanical work done and what d represents.",
+      "answer": "W = F × d, where d is the distance moved in the direction of the force.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.7_conservation_sankey",
@@ -2523,8 +2656,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_energy_resources_sun_v1",
       "type": "flashcard",
-      "prompt": "Which three CIE 0625 energy resources do NOT originate from the Sun?",
-      "answer": "Geothermal, nuclear, and tidal energy do not originate from solar radiation."
+      "prompt": "Which three energy resources do NOT originate from radiation from the Sun?",
+      "answer": "Geothermal, nuclear, and tidal energy."
     },
     {
       "id": "phys_0625_1.7_energy_resources_sun",
@@ -2619,8 +2752,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_efficiency_v1",
       "type": "flashcard",
-      "prompt": "State both CIE equations for percentage efficiency.",
-      "answer": "Efficiency = (useful energy output / total energy input) x 100%<br>OR (useful power output / total power input) x 100%."
+      "prompt": "State the equation for percentage efficiency in terms of energy or power.",
+      "answer": "Efficiency = (useful energy output / total energy input) × 100%, or (useful power output / total power input) × 100%."
     },
     {
       "id": "phys_0625_1.7_efficiency",
@@ -2668,7 +2801,7 @@
       "variantId": "phys_0625_1.7_power_v1",
       "type": "flashcard",
       "prompt": "Define power and state its equations and SI unit.",
-      "answer": "Work done (or energy transferred) per unit time.<br>P = W / t = delta E / t; SI unit: watt (W = J/s)."
+      "answer": "Work done (or energy transferred) per unit time: P = W / t = ΔE / t; SI unit: watt (W = J/s)."
     },
     {
       "id": "phys_0625_1.7_power",
@@ -2716,7 +2849,7 @@
       "variantId": "phys_0625_1.8_solid_pressure_v1",
       "type": "flashcard",
       "prompt": "Define pressure and state its equation and SI unit.",
-      "answer": "Force per unit area: p = F / A.<br>SI unit: pascal (Pa), where 1 Pa = 1 N/m^2."
+      "answer": "Force per unit area: p = F / A; SI unit: pascal (Pa), where 1 Pa = 1 N/m²."
     },
     {
       "id": "phys_0625_1.8_solid_pressure",
@@ -2811,8 +2944,8 @@
       "imageOn": null,
       "variantId": "phys_0625_1.8_liquid_pressure_v1",
       "type": "flashcard",
-      "prompt": "State the equation for change in pressure beneath a liquid surface and what it depends on.",
-      "answer": "delta p = rho * g * delta h (rho = liquid density, g = 9.8 N/kg, delta h = depth).<br>Independent of container shape or cross-sectional area."
+      "prompt": "State the equation for change in pressure beneath the surface of a liquid.",
+      "answer": "Δp = ρgΔh (ρ = liquid density, g = 9.8 N/kg, Δh = change in depth)."
     },
     {
       "id": "phys_0625_1.8_liquid_pressure",
@@ -2842,6 +2975,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_1.8_liquid_pressure_b",
+      "variantId": "phys_0625_1.8_liquid_pressure_b_v1",
+      "subject": "0625",
+      "subtopic": "1.8",
+      "type": "flashcard",
+      "prompt": "Does the pressure at depth h in a liquid depend on the container's shape or cross-sectional area?",
+      "answer": "No — liquid pressure depends only on depth h, liquid density ρ, and gravitational field strength g.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.1_trap_fiducial_mark",
       "subject": "0625",
       "subtopic": "1.1",
@@ -2858,8 +3002,8 @@
       "variantId": "phys_0625_1.1_trap_fiducial_mark_v1",
       "type": "flashcard",
       "prompt": "Where should a fiducial mark be placed when timing a pendulum, and why?",
-      "answer": "At the centre (lowest/equilibrium point) of the swing, because the bob moves fastest there so the transit instant is judged most accurately.<br>Start the stopwatch on count '0' as the bob passes the mark.",
-      "why": "Mark schemes penalise placing the fiducial mark at the extreme ends where the bob momentarily stops and timing uncertainty is largest."
+      "answer": "At the centre (lowest/equilibrium point) of the swing, where the bob moves fastest so the transit instant is clearest.",
+      "why": "At the extreme ends the bob momentarily stops, increasing timing uncertainty."
     },
     {
       "id": "phys_0625_1.1_trap_fiducial_mark",
@@ -2888,6 +3032,17 @@
       "why": "Maximum speed at the centre makes the exact crossing moment sharpest, minimising random timing error."
     },
     {
+      "id": "phys_0625_1.1_trap_fiducial_mark_b",
+      "variantId": "phys_0625_1.1_trap_fiducial_mark_b_v1",
+      "subject": "0625",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "When timing 20 oscillations of a pendulum past a fiducial mark, what count should you start the stopwatch on?",
+      "answer": "Start the stopwatch on count \"0\" as the bob passes the mark, then count 1, 2, ..., 20.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.1_trap_experimental_accuracy",
       "subject": "0625",
       "subtopic": "1.1",
@@ -2903,9 +3058,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_trap_experimental_accuracy_v1",
       "type": "flashcard",
-      "prompt": "How do you justify whether two slightly different experimental results support a hypothesis?",
-      "answer": "Quote both values and compare them (typically within ~10%).<br>State whether they agree or disagree 'within the limits of experimental accuracy' (never just say 'human error').",
-      "why": "Mark schemes require both numerical justification and the exact phrase 'within the limits of experimental accuracy'."
+      "prompt": "How do you justify whether two slightly different experimental values agree?",
+      "answer": "Quote and compare both values (typically within ~10%) and state if they agree \"within the limits of experimental accuracy\".",
+      "why": "Always support conclusions with numerical comparison rather than vague \"human error\"."
     },
     {
       "id": "phys_0625_1.1_trap_experimental_accuracy",
@@ -2995,9 +3150,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_trap_set_square_vertical_v1",
       "type": "flashcard",
-      "prompt": "Why is a set square used alongside a metre rule spring or height experiments?",
-      "answer": "Place the set square against the bench to check the rule is vertical, and slide it horizontally from the pointer to the scale to avoid parallax.",
-      "why": "Mark schemes award marks specifically for using a set square to ensure verticality and horizontal pointer alignment."
+      "prompt": "Why is a set square used alongside a metre rule in spring or height experiments?",
+      "answer": "Place it against the bench to check the rule is vertical, and align it horizontally from pointer to scale to avoid parallax.",
+      "why": "Ensures a truly vertical scale and level eye alignment with the pointer."
     },
     {
       "id": "phys_0625_1.1_trap_set_square_vertical",
@@ -3023,7 +3178,7 @@
         "To stop the spring oscillating"
       ],
       "answer": 0,
-      "why": "Mark schemes award marks specifically for using a set square to ensure verticality and horizontal pointer alignment."
+      "why": "A set square ensures the metre rule is truly vertical and aligns the pointer horizontally with the scale."
     },
     {
       "id": "phys_0625_1.1_trap_vector_scale_drawing",
@@ -3041,9 +3196,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_trap_vector_scale_drawing_v1",
       "type": "flashcard",
-      "prompt": "How do you find the resultant of two vectors at a non-90-degree angle graphically?",
-      "answer": "Choose a clear scale, draw both vectors to scale at the given angle (head-to-tail triangle or parallelogram), and measure the resultant diagonal's length and angle.<br>Mark arrows on every vector and state both magnitude and direction.",
-      "why": "CIE 1.1.5 Supplement awards separate marks for scale, arrows, magnitude, and angle — missing arrows or direction loses marks."
+      "prompt": "How do you construct a scale drawing to find the resultant of two vectors at a non-90° angle?",
+      "answer": "Choose a clear scale, draw both vectors to scale at the given angle (head-to-tail triangle or parallelogram), and draw the resultant.",
+      "why": "Convert the measured resultant length back using the chosen scale."
     },
     {
       "id": "phys_0625_1.1_trap_vector_scale_drawing",
@@ -3061,7 +3216,7 @@
       "imageOn": null,
       "variantId": "phys_0625_1.1_trap_vector_scale_drawing_v2",
       "type": "multiple-choice",
-      "prompt": "Two forces of 5.0 N and 5.0 N act at 60 degrees to each other. How must their resultant be found in CIE 0625?",
+      "prompt": "Two forces of 5.0 N and 5.0 N act at 60° to each other. How is their resultant found graphically?",
       "options": [
         "Add them directly: 5.0 + 5.0 = 10.0 N",
         "Use Pythagoras: √(5² + 5²) = 7.1 N",
@@ -3070,6 +3225,17 @@
       ],
       "answer": 2,
       "why": "Pythagoras only works for 90 degrees; any other angle requires a scale vector diagram showing magnitude and direction."
+    },
+    {
+      "id": "phys_0625_1.1_trap_vector_scale_drawing_b",
+      "variantId": "phys_0625_1.1_trap_vector_scale_drawing_b_v1",
+      "subject": "0625",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "What four details must be included to complete a vector scale drawing?",
+      "answer": "A stated scale, directional arrows on every vector, the resultant magnitude, and the resultant angle/direction.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.2_trap_speed_time_curve",
@@ -3179,9 +3345,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.2_trap_dt_vs_vt_horizontal_v1",
       "type": "flashcard",
-      "prompt": "Compare what a horizontal line (above zero) means on a distance-time graph vs a speed-time graph.",
-      "answer": "Distance-time graph: stationary (at rest).<br>Speed-time graph: CONSTANT NON-ZERO SPEED (still moving forwards!).",
-      "why": "Note the distinction between a flat speed-time line with 'at rest'; it actually means constant speed."
+      "prompt": "What does a horizontal line above zero represent on a distance–time graph?",
+      "answer": "The object is stationary (at rest, speed = 0).",
+      "why": "Distance does not change over time, so the gradient (speed) is zero."
     },
     {
       "id": "phys_0625_1.2_trap_dt_vs_vt_horizontal",
@@ -3208,6 +3374,18 @@
       ],
       "answer": 0,
       "why": "Note the distinction between a flat speed-time line with 'at rest'; it actually means constant speed."
+    },
+    {
+      "id": "phys_0625_1.2_trap_dt_vs_vt_horizontal_b",
+      "variantId": "phys_0625_1.2_trap_dt_vs_vt_horizontal_b_v1",
+      "subject": "0625",
+      "subtopic": "1.2",
+      "type": "flashcard",
+      "prompt": "What does a horizontal line above zero represent on a speed–time graph?",
+      "answer": "Constant non-zero speed (still moving forwards with zero acceleration).",
+      "why": "Speed stays steady at a non-zero value rather than dropping to rest.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.2_trap_vt_downward_slope",
@@ -3363,9 +3541,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.5_trap_length_vs_extension_v1",
       "type": "flashcard",
-      "prompt": "In Hooke's law (F = kx), what must x represent when given the total spring length?",
-      "answer": "Hooke's law applies to EXTENSION (x = L - L0), NOT total length L.<br>A load vs total-length graph has a non-zero intercept equal to the unstretched length L0.",
-      "why": "Plugging total spring length into F = kx instead of subtracting the unstretched length L0 is a classic past papers blunder."
+      "prompt": "In Hooke's law (F = kx), what must x represent when given the total length of a spring?",
+      "answer": "Extension x = L − L₀ (stretched length minus unstretched length), NOT total length L.",
+      "why": "Only extension is directly proportional to applied load within the limit of proportionality."
     },
     {
       "id": "phys_0625_1.5_trap_length_vs_extension",
@@ -3394,6 +3572,17 @@
       "why": "4.0 N gives 4.0 cm extension (1.0 cm/N), so 6.0 N gives 6.0 cm extension; total length = 12 + 6 = 18 cm."
     },
     {
+      "id": "phys_0625_1.5_trap_length_vs_extension_b",
+      "variantId": "phys_0625_1.5_trap_length_vs_extension_b_v1",
+      "subject": "0625",
+      "subtopic": "1.5",
+      "type": "flashcard",
+      "prompt": "What does the non-zero intercept represent on a graph of load against TOTAL spring length?",
+      "answer": "The unstretched (original) length L₀ of the spring when load = 0.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_1.5_trap_ruler_weight_moment",
       "subject": "0625",
       "subtopic": "1.5",
@@ -3409,9 +3598,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.5_trap_ruler_weight_moment_v1",
       "type": "flashcard",
-      "prompt": "When a uniform metre rule is pivoted away from its 50 cm mark, what extra moment must you include?",
-      "answer": "The weight of the metre rule acting vertically downwards at its centre of gravity (the 50 cm mark).<br>Always measure perpendicular distances from the PIVOT, not from the 0 cm end.",
-      "why": "2022-2024 mark schemes flag omitting the ruler's own weight at the 50 cm mark as the #1 moments calculation error."
+      "prompt": "When a uniform metre rule is pivoted away from its 50 cm mark, what extra moment must be included?",
+      "answer": "The weight of the metre rule itself acting vertically downwards at its centre of gravity (the 50 cm mark).",
+      "why": "For a uniform rule, the centre of gravity is at its midpoint."
     },
     {
       "id": "phys_0625_1.5_trap_ruler_weight_moment",
@@ -3438,6 +3627,17 @@
       ],
       "answer": 1,
       "why": "ACW moment = 1.5 x (40 - 10) = 45 N cm; ruler weight acts at 50 cm (10 cm from pivot), so W = 45 / 10 = 4.5 N."
+    },
+    {
+      "id": "phys_0625_1.5_trap_ruler_weight_moment_b",
+      "variantId": "phys_0625_1.5_trap_ruler_weight_moment_b_v1",
+      "subject": "0625",
+      "subtopic": "1.5",
+      "type": "flashcard",
+      "prompt": "When calculating moments on a pivoted metre rule, where must every perpendicular distance be measured from?",
+      "answer": "From the pivot point, NOT from the 0 cm end of the rule.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.5_trap_circular_acceleration",
@@ -3685,9 +3885,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_renewable_reliability_v1",
       "type": "flashcard",
-      "prompt": "Compare reliability and environmental impact of wind/solar, hydroelectric, fossil fuels, and nuclear.",
-      "answer": "Wind/solar: renewable but weather-dependent.<br>Hydro: renewable & reliable. Fossil fuels: emit CO2. Nuclear: no CO2 but radioactive waste.",
-      "why": "CIE 0625 compares reliability, renewability, and environmental effects across energy resources."
+      "prompt": "Describe the renewability and reliability of wind and solar energy resources.",
+      "answer": "Renewable with no CO₂ emitted during operation, but unreliable because output depends on weather and daylight.",
+      "why": "Intermittent output requires backup supply or energy storage."
     },
     {
       "id": "phys_0625_1.7_renewable_reliability",
@@ -3713,7 +3913,40 @@
         "Geothermal energy originates from the Sun and emits greenhouse gases"
       ],
       "answer": 1,
-      "why": "CIE 0625 compares reliability, renewability, and environmental effects across energy resources."
+      "why": "Hydroelectric power is renewable and reliable, whereas wind/solar are intermittent and fossil fuels emit CO₂."
+    },
+    {
+      "id": "phys_0625_1.7_renewable_reliability_b",
+      "variantId": "phys_0625_1.7_renewable_reliability_b_v1",
+      "subject": "0625",
+      "subtopic": "1.7",
+      "type": "flashcard",
+      "prompt": "Describe the renewability, reliability, and impact of hydroelectric power.",
+      "answer": "Renewable, reliable (quick startup), and emits no CO₂, but flooding reservoirs damages habitats.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_1.7_renewable_reliability_c",
+      "variantId": "phys_0625_1.7_renewable_reliability_c_v1",
+      "subject": "0625",
+      "subtopic": "1.7",
+      "type": "flashcard",
+      "prompt": "Describe the renewability, reliability, and impact of fossil fuels.",
+      "answer": "Non-renewable but reliable and high energy output; burning them emits CO₂ (global warming) and SO₂ (acid rain).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_1.7_renewable_reliability_d",
+      "variantId": "phys_0625_1.7_renewable_reliability_d_v1",
+      "subject": "0625",
+      "subtopic": "1.7",
+      "type": "flashcard",
+      "prompt": "Describe the renewability, reliability, and impact of nuclear fission power.",
+      "answer": "Non-renewable (finite uranium), reliable with no CO₂ emissions, but produces hazardous long-lived radioactive waste.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.7_renewable_def",
@@ -3731,9 +3964,9 @@
       "imageOn": null,
       "variantId": "phys_0625_1.7_renewable_def_v1",
       "type": "flashcard",
-      "prompt": "Distinguish renewable from non-renewable energy resources with CIE 0625 examples.",
-      "answer": "Renewable replenish naturally (solar, wind, hydro, wave, tidal, geothermal, biofuels).<br>Non-renewable are finite (fossil fuels, nuclear fission).",
-      "why": "Nuclear fission uses finite uranium fuel and is classified as non-renewable in CIE 0625."
+      "prompt": "Define a renewable energy resource and give four examples.",
+      "answer": "An energy source replenished naturally at least as fast as it is used (e.g. solar, wind, hydroelectric, geothermal, tidal, biofuels).",
+      "why": "Renewable sources will not run out on human timescales."
     },
     {
       "id": "phys_0625_1.7_renewable_def",
@@ -3759,7 +3992,19 @@
         "Coal, oil, uranium, geothermal"
       ],
       "answer": 0,
-      "why": "Nuclear fission uses finite uranium fuel and is classified as non-renewable in CIE 0625."
+      "why": "Nuclear fission uses finite uranium fuel and is therefore classified as non-renewable."
+    },
+    {
+      "id": "phys_0625_1.7_renewable_def_b",
+      "variantId": "phys_0625_1.7_renewable_def_b_v1",
+      "subject": "0625",
+      "subtopic": "1.7",
+      "type": "flashcard",
+      "prompt": "Define a non-renewable energy resource and give two examples.",
+      "answer": "A finite energy source that cannot be replenished as fast as it is used: fossil fuels (coal, oil, gas) and nuclear fission (uranium).",
+      "why": "Nuclear fission uses finite uranium ore, so it is non-renewable.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_1.7_fusion_challenge",
@@ -3779,7 +4024,7 @@
       "type": "flashcard",
       "prompt": "Why is nuclear fusion not yet used for commercial electricity generation on Earth?",
       "answer": "It requires extremely high temperature and pressure to overcome electrostatic repulsion between positive nuclei, which is difficult to sustain.",
-      "why": "CIE 0625 1.7 requires knowing that fusion on Earth needs extreme temperature and pressure."
+      "why": "Positive nuclei strongly repel each other, demanding extreme temperature and pressure to fuse."
     },
     {
       "id": "phys_0625_1.7_fusion_challenge",
@@ -3805,7 +4050,7 @@
         "Fusion cannot release thermal energy"
       ],
       "answer": 0,
-      "why": "CIE 0625 1.7 requires knowing that fusion on Earth needs extreme temperature and pressure."
+      "why": "Nuclear fusion on Earth requires sustaining extreme temperature and pressure to overcome nuclear repulsion."
     },
     {
       "id": "phys_0625_1.8_trap_total_pressure_units",

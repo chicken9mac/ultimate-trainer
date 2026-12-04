@@ -5,8 +5,8 @@
   "chapterTitle": "Atoms, Elements and Compounds",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 41,
-  "totalVariants": 82,
+  "totalConcepts": 54,
+  "totalVariants": 95,
   "cards": [
     {
       "id": "chem_0620_2.1_element_def",
@@ -542,8 +542,8 @@
       "subject": "0620",
       "subtopic": "2.2",
       "type": "flashcard",
-      "prompt": "How does electronic configuration relate to Group (I–VIII) and Period number?",
-      "answer": "Group I–VII = outer electrons; Group VIII = full outer shell (2 or 8).<br>Period = number of occupied shells.",
+      "prompt": "How does electronic configuration relate to the Group number (I–VIII)?",
+      "answer": "Group I–VII equals outer-shell electrons; Group VIII has a full outer shell (2 or 8).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -581,6 +581,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.2_group_period_shells_b",
+      "variantId": "chem_0620_2.2_group_period_shells_b_v1",
+      "subject": "0620",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "How does electronic configuration relate to the Period number?",
+      "answer": "The Period number equals the number of occupied electron shells.",
       "image": null,
       "imageOn": null
     },
@@ -878,8 +889,8 @@
       "subject": "0620",
       "subtopic": "2.4",
       "type": "flashcard",
-      "prompt": "How are cations and anions formed from atoms?",
-      "answer": "Cations (+): atoms (usually metals) lose electrons.<br>Anions (−): atoms (usually non-metals) gain electrons.",
+      "prompt": "How is a cation (positive ion) formed from an atom?",
+      "answer": "An atom (usually a metal) loses one or more electrons.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -921,13 +932,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_2.4_cation_vs_anion_b",
+      "variantId": "chem_0620_2.4_cation_vs_anion_b_v1",
+      "subject": "0620",
+      "subtopic": "2.4",
+      "type": "flashcard",
+      "prompt": "How is an anion (negative ion) formed from an atom?",
+      "answer": "An atom (usually a non-metal) gains one or more electrons.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_2.4_dot_cross_rules",
       "variantId": "chem_0620_2.4_dot_cross_rules_v1",
       "subject": "0620",
       "subtopic": "2.4",
       "type": "flashcard",
-      "prompt": "State three key mark-scheme rules for drawing an ionic dot-and-cross diagram.",
-      "answer": "1. Use distinct symbols (dots vs crosses) for each element.<br>2. Put each ion in square brackets.<br>3. Write the charge outside each bracket.",
+      "prompt": "What conventions must be shown on an ionic dot-and-cross diagram?",
+      "answer": "Distinct dots and crosses for each element, square brackets around each ion, and the ion charge outside.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1119,7 +1141,7 @@
       "subtopic": "2.4",
       "type": "flashcard",
       "prompt": "Why do ionic compounds conduct electricity when molten or aqueous, but not when solid?",
-      "answer": "Solid: ions are fixed in the lattice and cannot move.<br>Molten/aqueous: ions are free to move and carry charge.",
+      "answer": "Solid: ions are fixed in the lattice and cannot move. Molten or aqueous: ions are mobile and carry charge.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1166,8 +1188,8 @@
       "subject": "0620",
       "subtopic": "2.5",
       "type": "flashcard",
-      "prompt": "Define a covalent bond and state what electron arrangement bonded atoms achieve.",
-      "answer": "A pair of electrons shared between two atoms, giving each atom a noble gas electronic configuration (full outer shell).",
+      "prompt": "Define a covalent bond.",
+      "answer": "A pair of electrons shared between two atoms.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1209,13 +1231,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_2.5_covalent_bond_def_b",
+      "variantId": "chem_0620_2.5_covalent_bond_def_b_v1",
+      "subject": "0620",
+      "subtopic": "2.5",
+      "type": "flashcard",
+      "prompt": "What electron arrangement do atoms achieve by forming covalent bonds?",
+      "answer": "A noble gas electronic configuration (a full outer electron shell).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_2.5_single_double_bonds",
       "variantId": "chem_0620_2.5_single_double_bonds_v1",
       "subject": "0620",
       "subtopic": "2.5",
       "type": "flashcard",
-      "prompt": "State the number of shared electron pairs between the main atoms in Cl₂, O₂, and C₂H₄ (C=C).",
-      "answer": "Cl₂: 1 shared pair (single).<br>O₂: 2 shared pairs (double).<br>C₂H₄: 2 shared pairs between the two C atoms.",
+      "prompt": "How many shared electron pairs are between the atoms in a Cl₂ molecule?",
+      "answer": "1 shared pair (a single covalent bond, Cl–Cl).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1253,6 +1286,28 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.5_single_double_bonds_b",
+      "variantId": "chem_0620_2.5_single_double_bonds_b_v1",
+      "subject": "0620",
+      "subtopic": "2.5",
+      "type": "flashcard",
+      "prompt": "How many shared electron pairs are between the atoms in an O₂ molecule?",
+      "answer": "2 shared pairs (a double covalent bond, O=O).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.5_single_double_bonds_c",
+      "variantId": "chem_0620_2.5_single_double_bonds_c_v1",
+      "subject": "0620",
+      "subtopic": "2.5",
+      "type": "flashcard",
+      "prompt": "How many shared electron pairs are between the two carbon atoms in ethene (C₂H₄)?",
+      "answer": "2 shared pairs (a double covalent bond, C=C).",
       "image": null,
       "imageOn": null
     },
@@ -1598,8 +1653,8 @@
       "subject": "0620",
       "subtopic": "2.6",
       "type": "flashcard",
-      "prompt": "Describe the structure of diamond and explain why it is used in cutting tools.",
-      "answer": "Giant covalent tetrahedral lattice with each C bonded to 4 other C atoms; many strong covalent bonds make it extremely hard.",
+      "prompt": "Describe the giant covalent structure of diamond.",
+      "answer": "A giant tetrahedral covalent lattice where each carbon atom is covalently bonded to 4 others.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1641,13 +1696,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_2.6_diamond_structure_use_b",
+      "variantId": "chem_0620_2.6_diamond_structure_use_b_v1",
+      "subject": "0620",
+      "subtopic": "2.6",
+      "type": "flashcard",
+      "prompt": "Why is diamond used in cutting tools?",
+      "answer": "Many strong covalent bonds throughout its giant tetrahedral lattice make it extremely hard.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_2.6_sio2_structure_props",
       "variantId": "chem_0620_2.6_sio2_structure_props_v1",
       "subject": "0620",
       "subtopic": "2.6",
       "type": "flashcard",
-      "prompt": "Describe the structure of silicon(IV) oxide (SiO₂) and state three properties it shares with diamond.",
-      "answer": "Giant tetrahedral covalent lattice: each Si bonded to 4 O, each O to 2 Si.<br>Properties: very hard, very high m.p., non-conductor.",
+      "prompt": "Describe the giant covalent structure of silicon(IV) oxide (SiO₂).",
+      "answer": "A giant tetrahedral covalent lattice where each Si bonds to 4 O atoms and each O bonds to 2 Si atoms.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1685,6 +1751,18 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.6_sio2_structure_props_b",
+      "variantId": "chem_0620_2.6_sio2_structure_props_b_v1",
+      "subject": "0620",
+      "subtopic": "2.6",
+      "type": "flashcard",
+      "prompt": "State three physical properties that silicon(IV) oxide (SiO₂) shares with diamond.",
+      "answer": "Very hard, very high melting point, and does not conduct electricity.",
+      "why": "Both have giant tetrahedral covalent lattices with no delocalised electrons.",
       "image": null,
       "imageOn": null
     },
@@ -1848,9 +1926,9 @@
       "imageOn": null,
       "variantId": "chem_0620_2.3_trap_isotopes_physical_vs_chemical_v1",
       "type": "flashcard",
-      "prompt": "Compare the chemical properties and physical properties of two isotopes of the same element (e.g. ³⁵Cl and ³⁷Cl).",
-      "answer": "Chemical properties: identical (same electronic configuration).<br>Physical properties: slightly different (different mass, density, and rate of diffusion).",
-      "why": "Mark schemes students who think isotopes have either identical physical properties or different chemical reactions."
+      "prompt": "How do the chemical properties of isotopes of the same element compare, and why?",
+      "answer": "Identical, because they have the same electronic configuration.",
+      "why": "Chemical reactions depend only on outer-shell electrons, not neutron count."
     },
     {
       "id": "chem_0620_2.3_trap_isotopes_physical_vs_chemical",
@@ -1879,6 +1957,18 @@
       "why": "Same electron arrangement gives identical chemistry, while extra neutrons change mass-dependent physical properties."
     },
     {
+      "id": "chem_0620_2.3_trap_isotopes_physical_vs_chemical_b",
+      "variantId": "chem_0620_2.3_trap_isotopes_physical_vs_chemical_b_v1",
+      "subject": "0620",
+      "subtopic": "2.3",
+      "type": "flashcard",
+      "prompt": "How do the physical properties of isotopes of the same element compare, and why?",
+      "answer": "Slightly different (e.g. density and diffusion rate), because they have different masses.",
+      "why": "Different neutron numbers change atomic mass without altering bonding.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3",
       "subject": "0620",
       "subtopic": "2.5",
@@ -1894,9 +1984,9 @@
       "imageOn": null,
       "variantId": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3_v1",
       "type": "flashcard",
-      "prompt": "In dot-and-cross diagrams of NH₃, H₂O, HCl, and CH₃OH, what is the #1 mark-scheme mistake students make?",
-      "answer": "Omitting non-bonding (lone) outer electrons: N in NH₃ has 1 lone pair; O in H₂O/CH₃OH has 2 lone pairs; Cl in HCl has 3 lone pairs.",
-      "why": "Syllabus 2.5 explicitly examines NH₃, HCl, H₂O, and CH₃OH; missing lone pairs loses the outer-shell mark."
+      "prompt": "How many lone pairs of outer electrons does nitrogen have in NH₃?",
+      "answer": "1 lone pair (2 non-bonding outer electrons) plus 3 bonding pairs.",
+      "why": "Nitrogen (Group V) has 5 outer electrons: 3 shared with H, leaving 1 lone pair."
     },
     {
       "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3",
@@ -1925,6 +2015,30 @@
       "why": "Oxygen (Group VI) has 6 outer electrons: 2 are shared (one with C, one with H) leaving 4 non-bonding electrons (2 lone pairs)."
     },
     {
+      "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3_b",
+      "variantId": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3_b_v1",
+      "subject": "0620",
+      "subtopic": "2.5",
+      "type": "flashcard",
+      "prompt": "How many lone pairs of outer electrons does oxygen have in H₂O and CH₃OH?",
+      "answer": "2 lone pairs (4 non-bonding outer electrons) plus 2 bonding pairs.",
+      "why": "Oxygen (Group VI) has 6 outer electrons: 2 shared in bonds, leaving 2 lone pairs.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3_c",
+      "variantId": "chem_0620_2.5_trap_lone_pairs_ch3oh_nh3_c_v1",
+      "subject": "0620",
+      "subtopic": "2.5",
+      "type": "flashcard",
+      "prompt": "How many lone pairs of outer electrons does chlorine have in HCl?",
+      "answer": "3 lone pairs (6 non-bonding outer electrons) plus 1 bonding pair.",
+      "why": "Chlorine (Group VII) has 7 outer electrons: 1 shared with H, leaving 3 lone pairs.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_2.6_trap_structure_bonding_table",
       "subject": "0620",
       "subtopic": "2.6",
@@ -1940,9 +2054,9 @@
       "imageOn": null,
       "variantId": "chem_0620_2.6_trap_structure_bonding_table_v1",
       "type": "flashcard",
-      "prompt": "How do melting point and electrical conductivity distinguish giant ionic, simple molecular, giant covalent, and metallic substances?",
-      "answer": "Giant ionic: high m.p., conducts molten/aq ONLY.<br>Simple molecular: low m.p., never conducts.<br>Giant covalent: high m.p., never conducts (except graphite).<br>Metallic: high m.p., conducts solid & molten.",
-      "why": "Property-table identification appears in almost every practical paper."
+      "prompt": "What melting point and electrical conductivity identify a giant ionic structure?",
+      "answer": "High melting point; conducts electricity only when molten or aqueous, never when solid.",
+      "why": "Ions are fixed in the solid lattice but move freely when molten or dissolved."
     },
     {
       "id": "chem_0620_2.6_trap_structure_bonding_table",
@@ -1969,6 +2083,42 @@
       ],
       "answer": 0,
       "why": "A very high melting point with zero conductivity even when molten rules out ionic and metallic, confirming giant covalent."
+    },
+    {
+      "id": "chem_0620_2.6_trap_structure_bonding_table_b",
+      "variantId": "chem_0620_2.6_trap_structure_bonding_table_b_v1",
+      "subject": "0620",
+      "subtopic": "2.6",
+      "type": "flashcard",
+      "prompt": "What melting point and electrical conductivity identify a simple molecular structure?",
+      "answer": "Low melting point; never conducts electricity in any state.",
+      "why": "Weak intermolecular forces melt easily; neutral molecules have no mobile charge carriers.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.6_trap_structure_bonding_table_c",
+      "variantId": "chem_0620_2.6_trap_structure_bonding_table_c_v1",
+      "subject": "0620",
+      "subtopic": "2.6",
+      "type": "flashcard",
+      "prompt": "What melting point and electrical conductivity identify a giant covalent structure?",
+      "answer": "Very high melting point; does not conduct electricity (except graphite).",
+      "why": "Strong covalent bonds require huge energy to break; only graphite has delocalised electrons.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_2.6_trap_structure_bonding_table_d",
+      "variantId": "chem_0620_2.6_trap_structure_bonding_table_d_v1",
+      "subject": "0620",
+      "subtopic": "2.6",
+      "type": "flashcard",
+      "prompt": "What melting point and electrical conductivity identify a metallic structure?",
+      "answer": "High melting point; conducts electricity when both solid and molten.",
+      "why": "Delocalised electrons move freely through the lattice in both solid and liquid states.",
+      "image": null,
+      "imageOn": null
     }
   ]
 }

@@ -5,8 +5,8 @@
   "chapterTitle": "The Periodic Table",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 28,
-  "totalVariants": 56,
+  "totalConcepts": 35,
+  "totalVariants": 63,
   "cards": [
     {
       "id": "chem_0620_8.1_periodic_table_proton_number",
@@ -62,8 +62,8 @@
       "subject": "0620",
       "subtopic": "8.1",
       "type": "flashcard",
-      "prompt": "What do the period number and group number tell you about an element's electronic configuration?",
-      "answer": "Period number = number of occupied electron shells.<br>Group number (I–VII) = outer-shell electrons (Group VIII = full outer shell: 2 for He, 8 for others).",
+      "prompt": "What does the period number tell you about an element's electronic configuration?",
+      "answer": "The number of occupied electron shells in an atom of that element.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -101,6 +101,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_8.1_periods_vs_groups_b",
+      "variantId": "chem_0620_8.1_periods_vs_groups_b_v1",
+      "subject": "0620",
+      "subtopic": "8.1",
+      "type": "flashcard",
+      "prompt": "What does the group number (I–VIII) tell you about an element's electronic configuration?",
+      "answer": "Groups I–VII: number of outer-shell electrons. Group VIII: full outer shell (2 for He, 8 for others).",
       "image": null,
       "imageOn": null
     },
@@ -590,8 +601,8 @@
       "subject": "0620",
       "subtopic": "8.3",
       "type": "flashcard",
-      "prompt": "State the appearance (state and colour) of Cl2, Br2, and I2 at r.t.p.",
-      "answer": "Cl2: pale yellow-green gas.<br>Br2: red-brown liquid.<br>I2: grey-black solid.",
+      "prompt": "State the physical state and colour of chlorine (Cl₂) at r.t.p.",
+      "answer": "Pale yellow-green gas.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -629,6 +640,28 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_8.3_halogen_appearance_rtp_b",
+      "variantId": "chem_0620_8.3_halogen_appearance_rtp_b_v1",
+      "subject": "0620",
+      "subtopic": "8.3",
+      "type": "flashcard",
+      "prompt": "State the physical state and colour of bromine (Br₂) at r.t.p.",
+      "answer": "Red-brown liquid.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_8.3_halogen_appearance_rtp_c",
+      "variantId": "chem_0620_8.3_halogen_appearance_rtp_c_v1",
+      "subject": "0620",
+      "subtopic": "8.3",
+      "type": "flashcard",
+      "prompt": "State the physical state and colour of iodine (I₂) at r.t.p.",
+      "answer": "Grey-black solid.",
       "image": null,
       "imageOn": null
     },
@@ -782,8 +815,8 @@
       "subject": "0620",
       "subtopic": "8.3",
       "type": "flashcard",
-      "prompt": "What happens when aqueous bromine is added to KI(aq), and when I2 is added to KBr(aq)?",
-      "answer": "Br2 + 2KI -> 2KBr + I2 (turns brown); I2 + KBr -> no reaction (I2 is less reactive than Br2).",
+      "prompt": "What happens when aqueous bromine (Br₂) is added to aqueous potassium iodide (KI)?",
+      "answer": "Br₂ displaces I⁻ to form brown iodine: Br₂ + 2KI → 2KBr + I₂.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -821,6 +854,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_8.3_halogen_displacement_br2_i_b",
+      "variantId": "chem_0620_8.3_halogen_displacement_br2_i_b_v1",
+      "subject": "0620",
+      "subtopic": "8.3",
+      "type": "flashcard",
+      "prompt": "What happens when aqueous iodine (I₂) is added to aqueous potassium bromide (KBr), and why?",
+      "answer": "No reaction, because iodine is less reactive than bromine and cannot displace Br⁻.",
       "image": null,
       "imageOn": null
     },
@@ -1166,8 +1210,8 @@
       "subject": "0620",
       "subtopic": "8.5",
       "type": "flashcard",
-      "prompt": "State one use each for argon and neon.",
-      "answer": "Argon: inert atmosphere in light bulbs/welding.<br>Neon: glowing advertising signs.",
+      "prompt": "State a common use of argon and why it is suitable.",
+      "answer": "Providing an inert atmosphere in filament lamps and welding, because it is unreactive.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1209,6 +1253,17 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_8.5_noble_gas_use_argon_neon_b",
+      "variantId": "chem_0620_8.5_noble_gas_use_argon_neon_b_v1",
+      "subject": "0620",
+      "subtopic": "8.5",
+      "type": "flashcard",
+      "prompt": "State a common use of neon.",
+      "answer": "Glowing advertising signs (emits bright red-orange light when electric current passes through it).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_8.2_trap_group1_water_eq_alkaline",
       "subject": "0620",
       "subtopic": "8.2",
@@ -1224,9 +1279,9 @@
       "imageOn": null,
       "variantId": "chem_0620_8.2_trap_group1_water_eq_alkaline_v1",
       "type": "flashcard",
-      "prompt": "Write the balanced equation for sodium reacting with cold water and state why the solution turns thymolphthalein blue.",
-      "answer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g).<br>NaOH(aq) is a strong alkali containing OH⁻ ions, turning thymolphthalein blue.",
-      "why": "Note the distinction between NaO instead of NaOH or forget to balance with 2Na + 2H₂O."
+      "prompt": "Write the balanced symbol equation for sodium reacting with cold water.",
+      "answer": "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)",
+      "why": "Group I metals form soluble metal hydroxides (NaOH, not NaO) plus hydrogen gas."
     },
     {
       "id": "chem_0620_8.2_trap_group1_water_eq_alkaline",
@@ -1255,6 +1310,17 @@
       "why": "Lithium has low density (floats), evolves H₂ gas (fizzes), and forms alkaline LiOH(aq) turning thymolphthalein blue."
     },
     {
+      "id": "chem_0620_8.2_trap_group1_water_eq_alkaline_b",
+      "variantId": "chem_0620_8.2_trap_group1_water_eq_alkaline_b_v1",
+      "subject": "0620",
+      "subtopic": "8.2",
+      "type": "flashcard",
+      "prompt": "Why does the solution formed when sodium reacts with water turn thymolphthalein blue?",
+      "answer": "Aqueous sodium hydroxide (NaOH) is an alkali containing OH⁻ ions, and thymolphthalein is blue in alkali.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_8.3_trap_halogen_displacement_redox",
       "subject": "0620",
       "subtopic": "8.3",
@@ -1270,9 +1336,9 @@
       "imageOn": null,
       "variantId": "chem_0620_8.3_trap_halogen_displacement_redox_v1",
       "type": "flashcard",
-      "prompt": "Write the ionic equation for Cl₂(aq) + 2KI(aq) → 2KCl(aq) + I₂(aq) and identify the oxidising and reducing agents.",
-      "answer": "Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq).<br>Cl₂ gains e⁻ (reduced = oxidising agent); I⁻ loses e⁻ (oxidised = reducing agent).",
-      "why": "Halogen displacement ionic equations + redox agent roles are classic Extended mark schemes."
+      "prompt": "Write the ionic equation for Cl₂(aq) + 2KI(aq) → 2KCl(aq) + I₂(aq).",
+      "answer": "Cl₂(aq) + 2I⁻(aq) → 2Cl⁻(aq) + I₂(aq)",
+      "why": "K⁺ ions are unchanged spectator ions on both sides."
     },
     {
       "id": "chem_0620_8.3_trap_halogen_displacement_redox",
@@ -1301,6 +1367,17 @@
       "why": "Each Br⁻ loses an electron (2Br⁻ → Br₂ + 2e⁻), so Br⁻ is oxidised and acts as the reducing agent."
     },
     {
+      "id": "chem_0620_8.3_trap_halogen_displacement_redox_b",
+      "variantId": "chem_0620_8.3_trap_halogen_displacement_redox_b_v1",
+      "subject": "0620",
+      "subtopic": "8.3",
+      "type": "flashcard",
+      "prompt": "In Cl₂ + 2I⁻ → 2Cl⁻ + I₂, identify the oxidising agent and reducing agent.",
+      "answer": "Cl₂ is the oxidising agent (gains e⁻, reduced); I⁻ is the reducing agent (loses e⁻, oxidised).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_8.5_trap_noble_gas_bp_density_trend",
       "subject": "0620",
       "subtopic": "8.5",
@@ -1318,7 +1395,7 @@
       "type": "flashcard",
       "prompt": "How do boiling point and density change going DOWN Group VIII (He → Ne → Ar → Kr → Xe)?",
       "answer": "Both boiling point and density INCREASE going down Group VIII (larger atomic mass and stronger intermolecular forces).",
-      "why": "The exam contrasts Group I (m.p. decreases down group) against Group VII & Group VIII (b.p. and density increase down group)."
+      "why": "Atomic mass increases down Group VIII, strengthening intermolecular forces between atoms."
     },
     {
       "id": "chem_0620_8.5_trap_noble_gas_bp_density_trend",

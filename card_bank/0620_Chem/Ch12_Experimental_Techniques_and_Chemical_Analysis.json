@@ -5,8 +5,8 @@
   "chapterTitle": "Experimental Techniques and Chemical Analysis",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 56,
-  "totalVariants": 112,
+  "totalConcepts": 83,
+  "totalVariants": 139,
   "cards": [
     {
       "id": "chem_0620_12.1_apparatus_time_temp_mass",
@@ -14,8 +14,8 @@
       "subject": "0620",
       "subtopic": "12.1",
       "type": "flashcard",
-      "prompt": "Name the laboratory apparatus used to measure time, temperature, and mass.",
-      "answer": "Time: stop-watch.<br>Temperature: thermometer.<br>Mass: balance.",
+      "prompt": "Name the laboratory apparatus used to measure time.",
+      "answer": "A stop-watch.",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -53,6 +53,28 @@
       "failures": 1,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_apparatus_time_temp_mass_b",
+      "variantId": "chem_0620_12.1_apparatus_time_temp_mass_b_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Name the laboratory apparatus used to measure temperature.",
+      "answer": "A thermometer.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_apparatus_time_temp_mass_c",
+      "variantId": "chem_0620_12.1_apparatus_time_temp_mass_c_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Name the laboratory apparatus used to measure mass.",
+      "answer": "A balance.",
       "image": null,
       "imageOn": null
     },
@@ -254,8 +276,8 @@
       "subject": "0620",
       "subtopic": "12.1",
       "type": "flashcard",
-      "prompt": "Define: solvent, solute, saturated solution, residue, and filtrate.",
-      "answer": "Solvent dissolves solute; saturated holds max solute at that temp; residue stays on filter paper; filtrate passes through.",
+      "prompt": "Define a solvent.",
+      "answer": "A substance that dissolves a solute to form a solution.",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -293,6 +315,50 @@
       "failures": 1,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_solution_terminology_b",
+      "variantId": "chem_0620_12.1_solution_terminology_b_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Define a solute.",
+      "answer": "A substance that dissolves in a solvent to form a solution.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_solution_terminology_c",
+      "variantId": "chem_0620_12.1_solution_terminology_c_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Define a saturated solution.",
+      "answer": "A solution containing the maximum concentration of a solute dissolved in the solvent at a specified temperature.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_solution_terminology_d",
+      "variantId": "chem_0620_12.1_solution_terminology_d_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Define residue in filtration.",
+      "answer": "The insoluble solid that remains trapped on the filter paper.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_solution_terminology_e",
+      "variantId": "chem_0620_12.1_solution_terminology_e_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Define filtrate in filtration.",
+      "answer": "The liquid or solution that passes through the filter paper.",
       "image": null,
       "imageOn": null
     },
@@ -446,8 +512,8 @@
       "subject": "0620",
       "subtopic": "12.3",
       "type": "flashcard",
-      "prompt": "In paper chromatography, why is the baseline drawn in pencil and kept ABOVE the solvent level?",
-      "answer": "Pencil graphite is insoluble (won't run/smudge); keeping spots above solvent stops them dissolving straight into the solvent.",
+      "prompt": "In paper chromatography, why is the baseline drawn in pencil rather than ink?",
+      "answer": "Pencil graphite is insoluble in the solvent, so it will not dissolve, run, or smudge into the chromatogram.",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -485,6 +551,17 @@
       "failures": 1,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.3_chromatography_pencil_baseline_b",
+      "variantId": "chem_0620_12.3_chromatography_pencil_baseline_b_v1",
+      "subject": "0620",
+      "subtopic": "12.3",
+      "type": "flashcard",
+      "prompt": "In paper chromatography, why must the sample spots on the baseline stay ABOVE the solvent level?",
+      "answer": "So the sample spots do not dissolve directly into the pool of solvent at the bottom of the beaker.",
       "image": null,
       "imageOn": null
     },
@@ -542,8 +619,8 @@
       "subject": "0620",
       "subtopic": "12.3",
       "type": "flashcard",
-      "prompt": "Write the formula for Rf and explain how a chromatogram shows if a substance is pure.",
-      "answer": "Rf = distance travelled by substance / distance travelled by solvent (measured from baseline; 0 ≤ Rf ≤ 1, no units). A pure substance gives only 1 spot.",
+      "prompt": "State the formula for calculating an Rf value in chromatography.",
+      "answer": "Rf = distance travelled by substance / distance travelled by solvent (measured from baseline; 0 ≤ Rf ≤ 1).",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -585,13 +662,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_12.3_chromatography_rf_formula_b",
+      "variantId": "chem_0620_12.3_chromatography_rf_formula_b_v1",
+      "subject": "0620",
+      "subtopic": "12.3",
+      "type": "flashcard",
+      "prompt": "How does a paper chromatogram show whether a substance is pure?",
+      "answer": "A pure substance produces only one single spot; a mixture separates into two or more spots.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.4_filtration_crystallisation",
       "variantId": "chem_0620_12.4_filtration_crystallisation_v1",
       "subject": "0620",
       "subtopic": "12.4",
       "type": "flashcard",
-      "prompt": "When do you use filtration versus crystallisation?",
-      "answer": "Filtration separates an insoluble solid from a liquid; crystallisation obtains a soluble solid from its solution.",
+      "prompt": "When is filtration used as a separation technique?",
+      "answer": "To separate an insoluble solid from a liquid.",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -629,6 +717,17 @@
       "failures": 1,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.4_filtration_crystallisation_b",
+      "variantId": "chem_0620_12.4_filtration_crystallisation_b_v1",
+      "subject": "0620",
+      "subtopic": "12.4",
+      "type": "flashcard",
+      "prompt": "When is crystallisation used as a separation technique?",
+      "answer": "To obtain a pure soluble solid from its aqueous solution.",
       "image": null,
       "imageOn": null
     },
@@ -686,8 +785,8 @@
       "subject": "0620",
       "subtopic": "12.4",
       "type": "flashcard",
-      "prompt": "When is fractional distillation used in the lab, and what extra apparatus does it need?",
-      "answer": "To separate miscible liquids with close boiling points (e.g. ethanol + water); uses a fractionating column.",
+      "prompt": "When is fractional distillation used in the laboratory?",
+      "answer": "To separate a mixture of miscible liquids with close boiling points (e.g. ethanol and water).",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -729,13 +828,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_12.4_fractional_distillation_lab_b",
+      "variantId": "chem_0620_12.4_fractional_distillation_lab_b_v1",
+      "subject": "0620",
+      "subtopic": "12.4",
+      "type": "flashcard",
+      "prompt": "What extra piece of apparatus is added to simple distillation to perform fractional distillation?",
+      "answer": "A fractionating column packed with glass beads.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.4_purity_mp_bp_test",
       "variantId": "chem_0620_12.4_purity_mp_bp_test_v1",
       "subject": "0620",
       "subtopic": "12.4",
       "type": "flashcard",
       "prompt": "How do melting and boiling points identify a pure substance vs an impure mixture?",
-      "answer": "Pure: sharp, exact m.p./b.p.<br>Impure: melts/boils over a range (impurities lower m.p. and raise b.p.).",
+      "answer": "Pure substances have a sharp, exact m.p./b.p.; impure mixtures melt/boil over a range (lower m.p., higher b.p.).",
       "mastery": 0.15,
       "stability": 0.15,
       "difficulty": 0.52,
@@ -1118,8 +1228,8 @@
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the results for Al3+(aq) with aqueous NaOH and with aqueous NH3 (few drops and excess).",
-      "answer": "NaOH: white ppt, soluble in excess (colourless).<br>NH3: white ppt, insoluble in excess.",
+      "prompt": "State the observation for Al³⁺(aq) with a few drops and then excess aqueous NaOH.",
+      "answer": "White precipitate, soluble in excess NaOH giving a colourless solution.",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -1161,13 +1271,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_12.5_cation_al3_b",
+      "variantId": "chem_0620_12.5_cation_al3_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "State the observation for Al³⁺(aq) with a few drops and then excess aqueous NH₃.",
+      "answer": "White precipitate, insoluble in excess NH₃.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.5_cation_zn2",
       "variantId": "chem_0620_12.5_cation_zn2_v1",
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the results for Zn2+(aq) with aqueous NaOH and with aqueous NH3 (few drops and excess).",
-      "answer": "NaOH: white ppt, soluble in excess (colourless).<br>NH3: white ppt, soluble in excess (colourless).",
+      "prompt": "State the observation for Zn²⁺(aq) with a few drops and then excess aqueous NaOH.",
+      "answer": "White precipitate, soluble in excess NaOH giving a colourless solution.",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -1209,13 +1330,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_12.5_cation_zn2_b",
+      "variantId": "chem_0620_12.5_cation_zn2_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "State the observation for Zn²⁺(aq) with a few drops and then excess aqueous NH₃.",
+      "answer": "White precipitate, soluble in excess NH₃ giving a colourless solution.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.5_cation_ca2",
       "variantId": "chem_0620_12.5_cation_ca2_v1",
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the results for Ca2+(aq) with aqueous NaOH and with aqueous NH3.",
-      "answer": "NaOH: white ppt, insoluble in excess.<br>NH3: no ppt (or very slight white ppt).",
+      "prompt": "State the observation for Ca²⁺(aq) with a few drops and then excess aqueous NaOH.",
+      "answer": "White precipitate, insoluble in excess NaOH.",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -1253,6 +1385,17 @@
       "failures": 2,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.5_cation_ca2_b",
+      "variantId": "chem_0620_12.5_cation_ca2_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "State the observation for Ca²⁺(aq) with aqueous NH₃.",
+      "answer": "No precipitate (or very slight white precipitate).",
       "image": null,
       "imageOn": null
     },
@@ -1310,8 +1453,8 @@
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the results for Cu2+(aq) with aqueous NaOH and with aqueous NH3 (few drops and excess).",
-      "answer": "NaOH: light blue ppt, insoluble in excess.<br>NH3: light blue ppt, soluble in excess -> dark blue solution.",
+      "prompt": "State the observation for Cu²⁺(aq) with a few drops and then excess aqueous NaOH.",
+      "answer": "Light blue precipitate, insoluble in excess NaOH.",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -1349,6 +1492,17 @@
       "failures": 2,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.5_cation_cu2_b",
+      "variantId": "chem_0620_12.5_cation_cu2_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "State the observation for Cu²⁺(aq) with a few drops and then excess aqueous NH₃.",
+      "answer": "Light blue precipitate, soluble in excess NH₃ giving a dark blue solution.",
       "image": null,
       "imageOn": null
     },
@@ -1454,8 +1608,8 @@
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the results for Cr3+(aq) with aqueous NaOH and with aqueous NH3 (few drops and excess).",
-      "answer": "NaOH: green ppt, soluble in excess (green solution).<br>NH3: green ppt, insoluble in excess.",
+      "prompt": "State the observation for Cr³⁺(aq) with a few drops and then excess aqueous NaOH.",
+      "answer": "Green precipitate, soluble in excess NaOH giving a green solution.",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -1493,6 +1647,17 @@
       "failures": 2,
       "repsSinceLast": 10,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.5_cation_cr3_b",
+      "variantId": "chem_0620_12.5_cation_cr3_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "State the observation for Cr³⁺(aq) with a few drops and then excess aqueous NH₃.",
+      "answer": "Green precipitate, insoluble in excess NH₃.",
       "image": null,
       "imageOn": null
     },
@@ -1790,8 +1955,8 @@
       "subject": "0620",
       "subtopic": "12.5",
       "type": "flashcard",
-      "prompt": "State the chemical test and positive result for sulfite ions (SO3^2-).",
-      "answer": "Add a small volume of acidified aqueous KMnO4 -> colour changes from purple to colourless (warming with dilute acid also releases SO2 giving the same change).",
+      "prompt": "State the chemical test and positive result for sulfite ions (SO₃²⁻).",
+      "answer": "Add acidified aqueous KMnO₄: turns purple to colourless (warming with dilute acid also releases SO₂ giving the same change).",
       "mastery": 0.1,
       "stability": 0.1,
       "difficulty": 0.62,
@@ -2136,9 +2301,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_burette_reading_concordant_v1",
       "type": "flashcard",
-      "prompt": "State three rules for reading a burette and calculating a mean titre.",
-      "answer": "1. Scale reads DOWNWARDS (0.00 at top); read bottom of meniscus at eye level to 2 d.p. (.00/.05).<br>2. Titre = final − initial reading.<br>3. Average ONLY concordant titres (within 0.1–0.2 cm³; ignore rough).",
-      "why": "Reading a burette upwards (e.g. 24.6 instead of 23.4) and averaging the rough titre are top the exam mark-losers."
+      "prompt": "How should a burette scale be read accurately?",
+      "answer": "Scale reads downwards (0.00 at top); read the bottom of the meniscus at eye level to 2 d.p. (.00 or .05 cm³).",
+      "why": "Reading upwards instead of downwards from the 0.00 top mark produces inverted volumes."
     },
     {
       "id": "chem_0620_12.1_trap_burette_reading_concordant",
@@ -2165,6 +2330,28 @@
       ],
       "answer": 3,
       "why": "Exclude the non-concordant rough titre (25.40) and average only concordant values: (24.80 + 24.70 + 24.80)/3 = 24.77 cm³."
+    },
+    {
+      "id": "chem_0620_12.1_trap_burette_reading_concordant_b",
+      "variantId": "chem_0620_12.1_trap_burette_reading_concordant_b_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "How do you calculate the titre volume from burette readings?",
+      "answer": "Titre = final burette reading − initial burette reading.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.1_trap_burette_reading_concordant_c",
+      "variantId": "chem_0620_12.1_trap_burette_reading_concordant_c_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Which titres should be averaged when calculating a mean titre?",
+      "answer": "Average only concordant titres (within 0.1–0.2 cm³ of each other) and exclude the rough titre.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_12.2_trap_titration_rinsing",
@@ -2238,7 +2425,7 @@
       "type": "flashcard",
       "prompt": "In a temperature-change experiment, why is a polystyrene cup with a lid used instead of a glass beaker?",
       "answer": "Polystyrene is a good thermal insulator (reduces heat loss to/gain from surroundings); the lid reduces heat loss by evaporation/convection.",
-      "why": "Writing vague 'to make it more accurate' scores ZERO; you must mention thermal insulation / reducing heat transfer."
+      "why": "Polystyrene reduces conduction while the lid limits heat loss by convection and evaporation."
     },
     {
       "id": "chem_0620_12.1_trap_polystyrene_cup_lid",
@@ -2283,8 +2470,8 @@
       "variantId": "chem_0620_12.1_trap_heat_to_constant_mass_v1",
       "type": "flashcard",
       "prompt": "How do you ensure a hydrated salt is completely dehydrated (or a carbonate completely decomposed) by 'heating to constant mass'?",
-      "answer": "Heat the solid, cool (in a desiccator), and weigh.<br>Reheat, cool, and reweigh — repeat until two consecutive mass readings are identical.",
-      "why": "Stopping after one heating or saying 'heat until dry' loses the the exam method marks."
+      "answer": "Heat, cool (in a desiccator), and weigh; repeat reheating, cooling, and weighing until two consecutive masses are identical.",
+      "why": "Two identical consecutive masses confirm that all water or gas has been completely driven off."
     },
     {
       "id": "chem_0620_12.1_trap_heat_to_constant_mass",
@@ -2328,9 +2515,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.1_trap_water_bath_safety_v1",
       "type": "flashcard",
-      "prompt": "Give two reasons why a hot water bath is used instead of direct heating with a Bunsen burner.",
-      "answer": "1. Prevents flammable organic liquids (e.g. ethanol) from catching fire.<br>2. Provides gentle, even heating (keeps temperature ≤ 100 °C to prevent decomposition/spitting).",
-      "why": "Frequently tested when heating ethanol (oxidation/esterification) or recrystallising organic solids."
+      "prompt": "Why is a hot water bath used instead of a Bunsen burner when heating flammable liquids like ethanol?",
+      "answer": "It avoids a naked flame, preventing flammable organic liquids from catching fire.",
+      "why": "Essential when heating ethanol during oxidation or esterification."
     },
     {
       "id": "chem_0620_12.1_trap_water_bath_safety",
@@ -2359,6 +2546,17 @@
       "why": "Ethanol vapour is highly flammable, so an electric/hot water bath removes the ignition hazard."
     },
     {
+      "id": "chem_0620_12.1_trap_water_bath_safety_b",
+      "variantId": "chem_0620_12.1_trap_water_bath_safety_b_v1",
+      "subject": "0620",
+      "subtopic": "12.1",
+      "type": "flashcard",
+      "prompt": "Besides fire safety, what thermal advantage does a hot water bath provide over a Bunsen flame?",
+      "answer": "Gentle, even heating capped at ≤ 100 °C, preventing spitting or thermal decomposition.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.3_trap_chromatography_lid_insoluble",
       "subject": "0620",
       "subtopic": "12.3",
@@ -2374,9 +2572,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.3_trap_chromatography_lid_insoluble_v1",
       "type": "flashcard",
-      "prompt": "In paper chromatography: (a) why place a lid on the beaker, and (b) what does a spot staying on the baseline mean (and how do you separate it)?",
-      "answer": "(a) Lid stops volatile solvent evaporating.<br>(b) Spot on baseline is insoluble in that solvent — repeat using a different solvent (e.g. ethanol instead of water).",
-      "why": "Two classic the exam/6 chromatography questions that appear almost every year."
+      "prompt": "In paper chromatography, why is a lid placed over the beaker?",
+      "answer": "To prevent a volatile solvent from evaporating and keep the atmosphere saturated with solvent vapour.",
+      "why": "Stops the solvent front drying out unevenly during separation."
     },
     {
       "id": "chem_0620_12.3_trap_chromatography_lid_insoluble",
@@ -2405,6 +2603,17 @@
       "why": "A substance that does not move from the origin has zero solubility in that solvent (Rf = 0)."
     },
     {
+      "id": "chem_0620_12.3_trap_chromatography_lid_insoluble_b",
+      "variantId": "chem_0620_12.3_trap_chromatography_lid_insoluble_b_v1",
+      "subject": "0620",
+      "subtopic": "12.3",
+      "type": "flashcard",
+      "prompt": "In chromatography, what does a spot staying on the baseline mean, and how can you separate it?",
+      "answer": "The substance is insoluble in that solvent; repeat using a different solvent (e.g. ethanol instead of water).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.4_trap_distillation_setup",
       "subject": "0620",
       "subtopic": "12.4",
@@ -2420,9 +2629,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.4_trap_distillation_setup_v1",
       "type": "flashcard",
-      "prompt": "State three apparatus rules for simple/fractional distillation: thermometer bulb, condenser water flow, and anti-bumping granules.",
-      "answer": "1. Thermometer bulb level with side-arm (measures vapour b.p.).<br>2. Cold water enters condenser at BOTTOM and exits at TOP.<br>3. Anti-bumping granules ensure smooth, even boiling.",
-      "why": "The exam loves showing a 'spot-the-2-errors' distillation diagram with inverted condenser water and submerged thermometer!"
+      "prompt": "Where should the thermometer bulb be positioned in a distillation apparatus, and why?",
+      "answer": "Level with the condenser side-arm, so it measures the exact boiling point of the vapour passing into the condenser.",
+      "why": "Submerging the bulb in the liquid measures liquid temperature rather than distillate vapour temperature."
     },
     {
       "id": "chem_0620_12.4_trap_distillation_setup",
@@ -2451,6 +2660,28 @@
       "why": "Bulb at the side-arm measures the exact vapour boiling point; water in at the bottom keeps the jacket full for counter-current cooling."
     },
     {
+      "id": "chem_0620_12.4_trap_distillation_setup_b",
+      "variantId": "chem_0620_12.4_trap_distillation_setup_b_v1",
+      "subject": "0620",
+      "subtopic": "12.4",
+      "type": "flashcard",
+      "prompt": "Which way must cooling water flow through a Liebig condenser, and why?",
+      "answer": "Cold water enters at the BOTTOM and exits at the TOP so the jacket stays completely filled for efficient cooling.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.4_trap_distillation_setup_c",
+      "variantId": "chem_0620_12.4_trap_distillation_setup_c_v1",
+      "subject": "0620",
+      "subtopic": "12.4",
+      "type": "flashcard",
+      "prompt": "Why are anti-bumping granules added to the flask before distillation?",
+      "answer": "To promote smooth, even boiling and prevent violent bumping of the liquid.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.5_trap_acidify_hno3_why",
       "subject": "0620",
       "subtopic": "12.5",
@@ -2466,9 +2697,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.5_trap_acidify_hno3_why_v1",
       "type": "flashcard",
-      "prompt": "Why must you acidify with dilute HNO₃ before adding AgNO₃ (halides) or Ba(NO₃)₂ (sulfates), and why NOT use HCl or H₂SO₄?",
-      "answer": "HNO₃ removes interfering CO₃²⁻/SO₃²⁻ ions that would form false white precipitates.<br>Never use HCl before AgNO₃ (adds Cl⁻ → false white AgCl) or H₂SO₄ before Ba(NO₃)₂ (adds SO₄²⁻ → false white BaSO₄).",
-      "why": "One of the highest-frequency the exam & the exam qualitative analysis detail questions."
+      "prompt": "Why must you acidify with dilute HNO₃ before testing for halides (AgNO₃) or sulfates (Ba(NO₃)₂)?",
+      "answer": "HNO₃ removes interfering carbonate (CO₃²⁻) or sulfite (SO₃²⁻) ions that would form false white precipitates.",
+      "why": "Acidification ensures any white precipitate comes only from halide or sulfate ions."
     },
     {
       "id": "chem_0620_12.5_trap_acidify_hno3_why",
@@ -2497,6 +2728,28 @@
       "why": "Acidifying with HCl adds chloride ions to the test tube, guaranteeing a white AgCl precipitate even if the sample had none."
     },
     {
+      "id": "chem_0620_12.5_trap_acidify_hno3_why_b",
+      "variantId": "chem_0620_12.5_trap_acidify_hno3_why_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "Why must you NOT use HCl to acidify a sample before testing for halide ions with AgNO₃?",
+      "answer": "HCl introduces Cl⁻ ions, which would form a false white AgCl precipitate.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.5_trap_acidify_hno3_why_c",
+      "variantId": "chem_0620_12.5_trap_acidify_hno3_why_c_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "Why must you NOT use H₂SO₄ to acidify a sample before testing for sulfate ions with Ba(NO₃)₂?",
+      "answer": "H₂SO₄ introduces SO₄²⁻ ions, which would form a false white BaSO₄ precipitate.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.5_trap_no3_vs_nh4",
       "subject": "0620",
       "subtopic": "12.5",
@@ -2513,8 +2766,8 @@
       "variantId": "chem_0620_12.5_trap_no3_vs_nh4_v1",
       "type": "flashcard",
       "prompt": "Both NH₄⁺ and NO₃⁻ tests produce ammonia gas with NaOH(aq). How do the two tests differ?",
-      "answer": "NH₄⁺: add NaOH(aq) and warm ONLY → NH₃ evolved.<br>NO₃⁻: add NaOH(aq) + aluminium foil and warm → Al reduces NO₃⁻ to NH₃.",
-      "why": "Note the distinction between the aluminium foil in the nitrate test or accidentally add it to the ammonium test."
+      "answer": "NH₄⁺: warm with NaOH(aq) alone → NH₃. NO₃⁻: warm with NaOH(aq) + aluminium foil → Al reduces NO₃⁻ to NH₃.",
+      "why": "Aluminium acts as a reducing agent to convert nitrate ions (NO₃⁻) into ammonia (NH₃)."
     },
     {
       "id": "chem_0620_12.5_trap_no3_vs_nh4",
@@ -2560,7 +2813,7 @@
       "type": "flashcard",
       "prompt": "Why is distilled water used instead of tap water when dissolving solid samples for qualitative analysis?",
       "answer": "Distilled water contains fewer chemical impurities; tap water contains dissolved ions (e.g. Cl⁻, SO₄²⁻, Ca²⁺) that can give false precipitates.",
-      "why": "Explicit 2026–2028 syllabus 10.1.3 statement that appears regularly qualitative analysis questions."
+      "why": "Dissolved tap-water ions can react with test reagents to produce false-positive precipitates."
     },
     {
       "id": "chem_0620_12.5_trap_distilled_vs_tap_water",
@@ -2604,9 +2857,9 @@
       "imageOn": null,
       "variantId": "chem_0620_12.5_trap_gas_collection_methods_v1",
       "type": "flashcard",
-      "prompt": "Match each gas collection method to the gas property required: (a) upward delivery, (b) downward delivery, (c) over water.",
-      "answer": "(a) Upward delivery: less dense than air (H₂, NH₃).<br>(b) Downward delivery: denser than air (CO₂, Cl₂, SO₂, HCl).<br>(c) Over water: insoluble/sparingly soluble (H₂, O₂ — NOT NH₃, HCl, SO₂).",
-      "why": "The exam regularly asks why NH₃ or HCl cannot be collected over water (too soluble) or which inverted/upright jar collects H₂ vs CO₂."
+      "prompt": "Which gas property makes upward delivery (inverted gas jar) suitable, and give two examples?",
+      "answer": "Gases less dense than air, such as hydrogen (H₂) and ammonia (NH₃).",
+      "why": "Less dense gases rise and displace denser air downwards out of the inverted jar."
     },
     {
       "id": "chem_0620_12.5_trap_gas_collection_methods",
@@ -2635,6 +2888,28 @@
       "why": "NH₃ (Mr 17 < air ~29) rises into an inverted tube (upward delivery) and dissolves rapidly in water."
     },
     {
+      "id": "chem_0620_12.5_trap_gas_collection_methods_b",
+      "variantId": "chem_0620_12.5_trap_gas_collection_methods_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "Which gas property makes downward delivery (upright gas jar) suitable, and give two examples?",
+      "answer": "Gases denser than air, such as CO₂, Cl₂, SO₂, and HCl.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_12.5_trap_gas_collection_methods_c",
+      "variantId": "chem_0620_12.5_trap_gas_collection_methods_c_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "Which gas property makes collection over water suitable, and which gases CANNOT use it?",
+      "answer": "Insoluble or sparingly soluble gases (e.g. H₂, O₂); very soluble gases like NH₃, HCl, and SO₂ cannot use it.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_12.5_trap_drying_gases_nh3_h2so4",
       "subject": "0620",
       "subtopic": "12.5",
@@ -2650,8 +2925,8 @@
       "imageOn": null,
       "variantId": "chem_0620_12.5_trap_drying_gases_nh3_h2so4_v1",
       "type": "flashcard",
-      "prompt": "Why can concentrated H₂SO₄ dry Cl₂, CO₂, or HCl gas, but CANNOT be used to dry ammonia (NH₃) gas?",
-      "answer": "NH₃ is an alkaline gas, so it reacts with acidic concentrated H₂SO₄ (forming ammonium sulfate).<br>Dry NH₃ with basic calcium oxide (CaO) instead.",
+      "prompt": "Why CANNOT concentrated H₂SO₄ be used to dry ammonia (NH₃) gas?",
+      "answer": "NH₃ is an alkaline gas, so it reacts with acidic concentrated H₂SO₄ to form ammonium sulfate.",
       "why": ""
     },
     {
@@ -2679,6 +2954,17 @@
       ],
       "answer": 1,
       "why": "CaO is a basic drying agent so it absorbs water without reacting with alkaline NH₃ (unlike acidic H₂SO₄)."
+    },
+    {
+      "id": "chem_0620_12.5_trap_drying_gases_nh3_h2so4_b",
+      "variantId": "chem_0620_12.5_trap_drying_gases_nh3_h2so4_b_v1",
+      "subject": "0620",
+      "subtopic": "12.5",
+      "type": "flashcard",
+      "prompt": "What drying agent is used to dry alkaline ammonia (NH₃) gas?",
+      "answer": "Basic calcium oxide (CaO), which absorbs water without reacting with NH₃.",
+      "image": null,
+      "imageOn": null
     }
   ]
 }

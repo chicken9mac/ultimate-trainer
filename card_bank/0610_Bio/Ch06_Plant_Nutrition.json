@@ -5,8 +5,8 @@
   "chapterTitle": "Plant Nutrition",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 40,
-  "totalVariants": 80,
+  "totalConcepts": 42,
+  "totalVariants": 82,
   "cards": [
     {
       "id": "bio_0610_6.1_photosynthesis_def",
@@ -158,8 +158,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "Where is chlorophyll found and what energy transfer does it perform?",
-      "answer": "Found in chloroplasts; transfers energy from light into chemical energy for synthesising carbohydrates.",
+      "prompt": "What energy transfer does chlorophyll perform inside chloroplasts?",
+      "answer": "Chlorophyll absorbs light energy and transfers it into chemical energy for synthesising carbohydrates.",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -302,8 +302,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "In what form are carbohydrates transported in phloem vs stored in plant cells?",
-      "answer": "Transported as sucrose in the phloem; stored as insoluble starch in cells.",
+      "prompt": "In what form are carbohydrates transported in plant phloem?",
+      "answer": "Transported as sucrose (soluble and unreactive) through phloem tubes.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -315,7 +315,30 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Sucrose is less reactive than glucose, making it ideal for long-distance translocation."
+    },
+    {
+      "id": "bio_0610_6.1_glucose_use_resp_sucrose_nectar_b",
+      "variantId": "bio_0610_6.1_glucose_use_resp_sucrose_nectar_b_v1",
+      "subject": "0610",
+      "subtopic": "6.1",
+      "type": "flashcard",
+      "prompt": "In what form are carbohydrates stored inside plant cells?",
+      "answer": "Stored as insoluble starch (which does not affect cell water potential or osmosis).",
+      "mastery": 0.38,
+      "stability": 0.28,
+      "difficulty": 0.52,
+      "urgency": 4,
+      "examUrgency": 3,
+      "examTime": "2026-12-28T08:00:00+03:00",
+      "success": 1,
+      "failures": 1,
+      "repsSinceLast": 8,
+      "lastRating": 3,
+      "image": null,
+      "imageOn": null,
+      "why": "Because starch is insoluble, storing it does not draw excess water into cells by osmosis."
     },
     {
       "id": "bio_0610_6.1_glucose_use_resp_sucrose_nectar",
@@ -591,8 +614,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "How do you investigate whether carbon dioxide is necessary for photosynthesis?",
-      "answer": "Enclose a destarched leaf in a flask with soda lime or potassium hydroxide (KOH) to absorb CO2, alongside a control flask with water, then test both for starch.",
+      "prompt": "How do you test whether carbon dioxide is necessary for photosynthesis?",
+      "answer": "Place a destarched leaf in a flask with soda lime or KOH (absorbs CO₂) alongside a water control, expose to light, and test for starch.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -604,7 +627,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Only the control leaf with CO₂ turns blue-black with iodine."
     },
     {
       "id": "bio_0610_6.1_photosynthesis_controls",
@@ -639,8 +663,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "How do you investigate whether light is necessary for photosynthesis?",
-      "answer": "Cover part of a destarched leaf with opaque black foil/card, expose the plant to light, then test the leaf with iodine (only uncovered area turns blue-black).",
+      "prompt": "How do you test whether light is necessary for photosynthesis?",
+      "answer": "Cover part of a destarched leaf with black foil, expose to light, then test with iodine (only the uncovered part turns blue-black).",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -652,7 +676,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "The covered region acts as an internal control receiving no light."
     },
     {
       "id": "bio_0610_6.1_photosynthesis_controls_p2",
@@ -831,8 +856,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "On a photosynthesis rate vs light intensity graph, what limits rate on the rising slope vs the plateau?",
-      "answer": "On the rising slope, light intensity is limiting; on the flat plateau, another factor (CO2 concentration or temperature) is limiting.",
+      "prompt": "On a graph of photosynthesis rate against light intensity, what limits the rate on the rising slope?",
+      "answer": "Light intensity is the limiting factor (increasing light directly increases the rate of photosynthesis).",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -844,7 +869,30 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Whenever increasing a factor increases the rate, that factor is limiting."
+    },
+    {
+      "id": "bio_0610_6.1_limiting_factor_light_b",
+      "variantId": "bio_0610_6.1_limiting_factor_light_b_v1",
+      "subject": "0610",
+      "subtopic": "6.1",
+      "type": "flashcard",
+      "prompt": "On a graph of photosynthesis rate against light intensity, what limits the rate on the flat plateau?",
+      "answer": "Another factor (carbon dioxide concentration or temperature) is limiting, so extra light has no effect.",
+      "mastery": 0.55,
+      "stability": 0.42,
+      "difficulty": 0.38,
+      "urgency": 3,
+      "examUrgency": 3,
+      "examTime": "2026-12-28T08:00:00+03:00",
+      "success": 2,
+      "failures": 0,
+      "repsSinceLast": 7,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "why": "Raising CO₂ concentration or temperature lifts the plateau to a higher maximum rate."
     },
     {
       "id": "bio_0610_6.1_limiting_factor_light",
@@ -976,8 +1024,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "What colour does red hydrogencarbonate indicator turn with a green plant in bright light, and why?",
-      "answer": "Turns PURPLE (low CO2), because photosynthesis uses CO2 faster than respiration releases it.",
+      "prompt": "What colour does red hydrogencarbonate indicator turn with a green plant in bright light?",
+      "answer": "Turns PURPLE (low CO₂), because photosynthesis absorbs CO₂ faster than respiration releases it.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1024,8 +1072,8 @@
       "subject": "0610",
       "subtopic": "6.1",
       "type": "flashcard",
-      "prompt": "What colour does red hydrogencarbonate indicator turn with a green plant in darkness, and why?",
-      "answer": "Turns YELLOW (high CO2), because photosynthesis stops in the dark while respiration continues, releasing CO2.",
+      "prompt": "What colour does red hydrogencarbonate indicator turn with a green plant in darkness?",
+      "answer": "Turns YELLOW (high CO₂), because photosynthesis stops in darkness while respiration keeps releasing CO₂.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1562,9 +1610,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.1_trap_destarching_and_ethanol_safety_v1",
       "type": "flashcard",
-      "prompt": "Why must a potted plant be kept in darkness for 24–48 h before a starch photosynthesis experiment?",
-      "answer": "To destarch the leaves (existing starch is used up in respiration with no photosynthesis) so any starch found later was made DURING the test.",
-      "why": "Both destarching rationale and ethanol fire safety are high-frequency questions mark-scheme points."
+      "prompt": "Why must a potted plant be destarched in the dark for 24–48 hours before a photosynthesis investigation?",
+      "answer": "So all previously stored starch is used up in respiration, ensuring any starch found afterwards was made during the experiment.",
+      "why": "Destarching confirms that a positive iodine test reflects only photosynthesis during the trial."
     },
     {
       "id": "bio_0610_6.1_trap_destarching_and_ethanol_safety",
@@ -1608,9 +1656,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.1_trap_destarching_and_ethanol_safety_p2_v1",
       "type": "flashcard",
-      "prompt": "Why must the Bunsen burner be turned OFF when heating a leaf in ethanol during the starch test?",
-      "answer": "Ethanol is highly flammable, so it must be heated safely in a hot water bath with all naked flames extinguished.",
-      "why": "Both destarching rationale and ethanol fire safety are high-frequency questions mark-scheme points."
+      "prompt": "When decolorising a leaf in hot ethanol during a starch test, why must you turn off the Bunsen burner and use a water bath?",
+      "answer": "Ethanol is highly flammable and would ignite near a naked flame; a hot water bath heats it safely.",
+      "why": "Hot ethanol dissolves out green chlorophyll so iodine's blue-black colour is clearly visible."
     },
     {
       "id": "bio_0610_6.1_trap_destarching_and_ethanol_safety_p2",
@@ -1654,9 +1702,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield_v1",
       "type": "flashcard",
-      "prompt": "In a pondweed experiment, why is measuring O2 volume in a gas syringe/capillary more accurate than counting bubbles?",
-      "answer": "Gas bubbles vary in size and may emerge too rapidly to count accurately; measuring volume gives an exact quantity of O2.",
-      "why": "The exam loves asking how to control CO2/temperature and why counting oxygen bubbles is an error source."
+      "prompt": "In a pondweed experiment, why is measuring O₂ volume in a gas syringe more accurate than counting bubbles?",
+      "answer": "Gas bubbles vary in size and may emerge too fast to count accurately; a gas syringe measures exact O₂ volume.",
+      "why": "Measuring volume removes subjective counting errors and bubble-size variation."
     },
     {
       "id": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield",
@@ -1700,9 +1748,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield_p2_v1",
       "type": "flashcard",
-      "prompt": "In a pondweed light-intensity experiment, why is sodium hydrogencarbonate (NaHCO3) added to the water?",
-      "answer": "To provide an excess supply of dissolved CO2 so carbon dioxide is NOT a limiting factor.",
-      "why": "The exam loves asking how to control CO2/temperature and why counting oxygen bubbles is an error source."
+      "prompt": "In a pondweed light-intensity experiment, why is sodium hydrogencarbonate (NaHCO₃) added to the water?",
+      "answer": "To provide excess dissolved CO₂ so carbon dioxide is NOT a limiting factor.",
+      "why": "Keeping CO₂ in excess ensures light intensity is the only variable affecting the rate."
     },
     {
       "id": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield_p2",
@@ -1746,9 +1794,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield_p3_v1",
       "type": "flashcard",
-      "prompt": "In a pondweed light-intensity experiment, why place a glass water tank (or use an LED) between lamp and plant?",
-      "answer": "The glass water tank absorbs heat from the lamp so water temperature remains constant and does not confound results.",
-      "why": "The exam loves asking how to control CO2/temperature and why counting oxygen bubbles is an error source."
+      "prompt": "In a pondweed light-intensity experiment, why place a glass water tank between the lamp and plant?",
+      "answer": "The glass water tank absorbs heat from the lamp so water temperature stays constant and does not confound results.",
+      "why": "Alternatively, using a cool LED lamp prevents temperature from varying with lamp distance."
     },
     {
       "id": "bio_0610_6.1_trap_pondweed_nahco3_heat_shield_p3",
@@ -1838,9 +1886,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.2_trap_guard_cells_chloroplasts_pigment_v1",
       "type": "flashcard",
-      "prompt": "Which epidermal cells in a dicot leaf contain chloroplasts, and which do NOT?",
-      "answer": "Guard cells are the ONLY epidermal cells containing chloroplasts; regular upper and lower epidermal cells lack chloroplasts.",
-      "why": "2023–2025 mark schemes flag mixing up chlorophyll vs chloroplast and claiming all epidermal cells lack chloroplasts."
+      "prompt": "Which epidermal cells in a dicot leaf contain chloroplasts?",
+      "answer": "Guard cells are the ONLY epidermal cells with chloroplasts; regular upper and lower epidermal cells lack them.",
+      "why": "Transparent epidermal cells let sunlight pass through directly to the palisade mesophyll below."
     },
     {
       "id": "bio_0610_6.2_trap_guard_cells_chloroplasts_pigment",
@@ -1884,9 +1932,9 @@
       "imageOn": null,
       "variantId": "bio_0610_6.2_trap_guard_cells_chloroplasts_pigment_p2_v1",
       "type": "flashcard",
-      "prompt": "Distinguish between chloroplasts and chlorophyll in CIE 0610 wording.",
-      "answer": "Chloroplasts are organelles where photosynthesis happens; chlorophyll is the green pigment inside them that absorbs/transfers light energy into chemical energy (never 'makes energy').",
-      "why": "2023–2025 mark schemes flag mixing up chlorophyll vs chloroplast and claiming all epidermal cells lack chloroplasts."
+      "prompt": "Distinguish between chloroplasts and chlorophyll.",
+      "answer": "Chloroplasts are organelles where photosynthesis occurs; chlorophyll is the green pigment inside them that absorbs light energy.",
+      "why": "Chlorophyll transfers light energy into chemical energy—never write that it 'makes energy'."
     },
     {
       "id": "bio_0610_6.2_trap_guard_cells_chloroplasts_pigment_p2",

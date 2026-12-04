@@ -1176,8 +1176,8 @@
       "imageOn": null,
       "variantId": "bio_0610_4.1_trap_benedicts_non_reducing_heating_v1",
       "type": "flashcard",
-      "prompt": "What happens when pure sucrose solution is heated with Benedict's solution, and why?",
-      "answer": "It stays BLUE because sucrose is a non-reducing sugar (unlike glucose and maltose, which give green to brick-red).",
+      "prompt": "What happens when pure sucrose solution is heated with Benedict's solution?",
+      "answer": "It stays BLUE because sucrose is a non-reducing sugar (unlike glucose and maltose, which turn green to brick-red).",
       "why": ""
     },
     {
@@ -1222,8 +1222,8 @@
       "imageOn": null,
       "variantId": "bio_0610_4.1_trap_benedicts_non_reducing_heating_p2_v1",
       "type": "flashcard",
-      "prompt": "Which of the five standard CIE 0610 food tests requires heating?",
-      "answer": "ONLY Benedict's test for reducing sugars (~80 °C hot water bath). Iodine, Biuret, ethanol emulsion, and DCPIP do NOT require heating.",
+      "prompt": "Which of the five standard biological food tests requires heating?",
+      "answer": "ONLY Benedict's test for reducing sugars (~80 °C water bath). Iodine, Biuret, ethanol emulsion, and DCPIP need no heating.",
       "why": ""
     },
     {
@@ -1269,8 +1269,8 @@
       "variantId": "bio_0610_4.1_trap_dcpip_inverse_volume_v1",
       "type": "flashcard",
       "prompt": "Juice X takes 6 drops to decolourise 2 cm³ DCPIP; Juice Y takes 18 drops. Which is more concentrated?",
-      "answer": "Juice X has a 3× HIGHER vitamin C concentration: FEWER drops / smaller volume to decolourise DCPIP means MORE concentrated vitamin C.",
-      "why": "Students repeatedly invert this relationship tables and lose both conclusion and calculation marks."
+      "answer": "Juice X has 3× higher vitamin C concentration: fewer drops to decolourise DCPIP means MORE concentrated vitamin C.",
+      "why": "Vitamin C volume needed is inversely proportional to its concentration."
     },
     {
       "id": "bio_0610_4.1_trap_dcpip_inverse_volume",
@@ -1316,7 +1316,7 @@
       "type": "flashcard",
       "prompt": "Why do different proteins (e.g. enzymes, antibodies) have different 3D shapes and functions?",
       "answer": "Different sequences of amino acids cause protein chains to fold into different specific 3D shapes.",
-      "why": "Syllabus 4.1 specifically requires the 1:3 glycerol-to-fatty-acid structure and the link between amino acid sequence and protein shape."
+      "why": "A protein's specific 3D shape determines what molecules (substrates, antigens) can bind to it."
     },
     {
       "id": "bio_0610_4.1_lipid_ratio_protein_sequence",
@@ -1362,7 +1362,7 @@
       "type": "flashcard",
       "prompt": "State the exact subunit composition of one fat or oil molecule.",
       "answer": "1 glycerol molecule joined to 3 fatty acid molecules.",
-      "why": "Syllabus 4.1 specifically requires the 1:3 glycerol-to-fatty-acid structure and the link between amino acid sequence and protein shape."
+      "why": "Lipase breaks each fat molecule back down into 1 glycerol and 3 fatty acid molecules."
     },
     {
       "id": "bio_0610_4.1_lipid_ratio_protein_sequence_p2",

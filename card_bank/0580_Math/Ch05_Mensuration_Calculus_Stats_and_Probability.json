@@ -5,9 +5,19 @@
     "subject": "0580",
     "subtopic": "5.3",
     "type": "flashcard",
-    "prompt": "State the formulas for Arc Length vs TOTAL Perimeter of a sector of radius r and angle θ.",
-    "answer": "Arc length = (θ / 360) × 2πr.\nTotal Perimeter of sector = (θ / 360) × 2πr + 2r (curved arc PLUS the two straight radii!).",
-    "why": "Forgetting to add + 2r when asked for the perimeter of a sector is one of the highest-frequency mark schemes."
+    "prompt": "State the formula for the arc length of a sector with radius r and central angle θ.",
+    "answer": "Arc length = (θ / 360) × 2πr.",
+    "why": "The arc is the fraction θ/360 of the full circumference 2πr."
+  },
+  {
+    "id": "math_0580_5.3_arc_length_and_sector_perimeter_b",
+    "variantId": "math_0580_5.3_arc_length_and_sector_perimeter_b_v1",
+    "subject": "0580",
+    "subtopic": "5.3",
+    "type": "flashcard",
+    "prompt": "State the formula for the TOTAL perimeter of a sector with radius r and central angle θ.",
+    "answer": "Perimeter = (θ / 360) × 2πr + 2r (curved arc plus both straight radii).",
+    "why": "The boundary of a sector consists of the curved arc and two straight sides of length r."
   },
   {
     "id": "math_0580_5.3_arc_length_and_sector_perimeter",
@@ -57,9 +67,29 @@
     "subject": "0580",
     "subtopic": "5.4",
     "type": "flashcard",
-    "prompt": "State the Curved Surface Area (CSA) and Total Surface Area (TSA) formulas for a solid cone, and how to find slant height l.",
-    "answer": "CSA = πrl | TSA = πrl + πr² (curved surface + circular base).\nSlant height l = √(r² + h²) via Pythagoras — NEVER substitute vertical height h into πrl!",
-    "why": "Substituting vertical height h instead of slant height l (or forgetting the flat circular base πr² for TSA) are the top two cone mistakes."
+    "prompt": "State the Curved Surface Area (CSA) formula for a cone of radius r and slant height l.",
+    "answer": "CSA = πrl (always use slant height l, never perpendicular height h).",
+    "why": "The curved lateral face slopes along slant height l."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_c",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_c_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "How do you calculate the slant height l of a cone from its base radius r and vertical height h?",
+    "answer": "l = √(r² + h²) using Pythagoras.",
+    "why": "The radius r, perpendicular height h, and slant height l form a right-angled triangle."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_b",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_b_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "State the Total Surface Area (TSA) formula for a solid cone of radius r and slant height l.",
+    "answer": "TSA = πrl + πr² (curved surface area plus the flat circular base).",
+    "why": "A solid cone has two surfaces: the curved lateral face (πrl) and its circular base (πr²)."
   },
   {
     "id": "math_0580_5.4_cone_slant_height_tsa",
@@ -109,9 +139,19 @@
     "subject": "0580",
     "subtopic": "5.4",
     "type": "flashcard",
-    "prompt": "When a flat circular sector (radius R, angle θ) is rolled into a hollow cone (base radius r, slant height l), how do their dimensions link?",
-    "answer": "1. Sector radius R becomes the cone's SLANT HEIGHT l (so l = R).\n2. Sector arc length becomes the cone's BASE CIRCUMFERENCE: (θ/360) × 2πR = 2πr → r = (θ/360) × R.",
-    "why": "Setting the sector arc length equal to 2πr immediately gives the cone's base radius r, after which h = √(l² − r²) gives the height."
+    "prompt": "When a flat sector (radius R, angle θ) is rolled into a cone, what does sector radius R become?",
+    "answer": "The sector radius R becomes the cone's slant height l (so l = R).",
+    "why": "The straight edges of the sector join along the slanted side of the cone."
+  },
+  {
+    "id": "math_0580_5.4_cone_slant_height_tsa_p3_b",
+    "variantId": "math_0580_5.4_cone_slant_height_tsa_p3_b_v1",
+    "subject": "0580",
+    "subtopic": "5.4",
+    "type": "flashcard",
+    "prompt": "When a sector (radius R, angle θ) is rolled into a cone, how do you find the cone's base radius r?",
+    "answer": "Equate sector arc length to base circumference: (θ/360) × 2πR = 2πr → r = (θ/360) × R.",
+    "why": "The curved arc of the sector curls completely around to form the circular base edge."
   },
   {
     "id": "math_0580_5.4_cone_slant_height_tsa_p3",
@@ -187,9 +227,9 @@
     "subject": "0580",
     "subtopic": "5.4",
     "type": "flashcard",
-    "prompt": "How do you find the volume of a cone FRUSTUM (a cone with the top small cone sliced off)?",
-    "answer": "Volume = V_large_cone − V_small_cone (NEVER average the two radii!).\nUse similar triangles r/R = h_small/h_large to find missing height, or similarity factor k = r/R → V_frustum = V_large × (1 − k³).",
-    "why": "Because volume scales as k³, subtracting the removed similar top cone is exact while averaging radii always underestimates."
+    "prompt": "How do you find the volume of a cone frustum (a cone with the top cone sliced off)?",
+    "answer": "V_frustum = V_large − V_small. Find missing height via similar triangles r/R = h_small/h_large, or use V_large(1 − k³).",
+    "why": "The removed top cone is mathematically similar to the full cone with length ratio k = r/R and volume ratio k³."
   },
   {
     "id": "math_0580_5.4_frustum_volume_and_csa",
@@ -213,9 +253,9 @@
     "subject": "0580",
     "subtopic": "2.12",
     "type": "flashcard",
-    "prompt": "Differentiate y = 3x⁴ − 5x + 7 + 4/x² with respect to x by rewriting the fraction using a negative index first.",
-    "answer": "First rewrite 4/x² as 4x⁻².\ndy/dx = 12x³ − 5 + 0 − 8x⁻³ = 12x³ − 5 − 8/x³.\nTRAP: Subtracting 1 from −2 gives −3 (NOT −1!).",
-    "why": "Turning x⁻² into −2x⁻¹ instead of −2x⁻³, or forgetting that constants differentiate to 0."
+    "prompt": "Differentiate y = 3x⁴ − 5x + 7 + 4/x² with respect to x.",
+    "answer": "Rewrite 4/x² as 4x⁻².\ndy/dx = 12x³ − 5 − 8x⁻³ = 12x³ − 5 − 8/x³.",
+    "why": "Subtracting 1 from −2 gives −3 (not −1), and any constant differentiates to 0."
   },
   {
     "id": "math_0580_2.12_diff_power_rule_rewrite",
@@ -239,9 +279,9 @@
     "subject": "0580",
     "subtopic": "2.12",
     "type": "flashcard",
-    "prompt": "What are the 2 steps to find the COORDINATES of the stationary (turning) points of y = f(x)?",
-    "answer": "1. Differentiate, set dy/dx = 0, and solve for x.\n2. Substitute EACH x back into the ORIGINAL y equation (NOT into dy/dx!) to get the full coordinates (x, y).",
-    "why": "Stopping after finding x-values, or substituting x back into dy/dx (which trivially gives 0!), forfeits final marks."
+    "prompt": "What are the 2 steps to find the coordinates of stationary points of y = f(x)?",
+    "answer": "1. Differentiate, set dy/dx = 0, and solve for x.\n2. Substitute each x into the ORIGINAL y = f(x) to get (x, y).",
+    "why": "Always substitute x back into y = f(x), not into dy/dx (which trivially gives 0)."
   },
   {
     "id": "math_0580_2.12_stationary_points_both_coords",
@@ -265,9 +305,19 @@
     "subject": "0580",
     "subtopic": "2.12",
     "type": "flashcard",
-    "prompt": "How do you prove whether a stationary point is a local MAXIMUM or MINIMUM using the second derivative d²y/dx² (or gradient test)?",
-    "answer": "• d²y/dx² > 0 (positive) → local MINIMUM (gradient changes − → 0 → +).\n• d²y/dx² < 0 (negative) → local MAXIMUM (gradient changes + → 0 → −).\n(If d²y/dx² = 0, use the gradient sign test slightly left and right of x.)",
-    "why": "The sign feels reversed to many students: positive d²y/dx² means a U-shaped cup (MINIMUM), negative means an arch (MAXIMUM)."
+    "prompt": "How does the second derivative d²y/dx² confirm a stationary point is a local MINIMUM?",
+    "answer": "d²y/dx² > 0 (positive) → local MINIMUM (gradient changes from negative to 0 to positive).",
+    "why": "A positive second derivative means the gradient is increasing, forming a U-shaped cup."
+  },
+  {
+    "id": "math_0580_2.12_nature_of_stationary_points_b",
+    "variantId": "math_0580_2.12_nature_of_stationary_points_b_v1",
+    "subject": "0580",
+    "subtopic": "2.12",
+    "type": "flashcard",
+    "prompt": "How does the second derivative d²y/dx² confirm a stationary point is a local MAXIMUM?",
+    "answer": "d²y/dx² < 0 (negative) → local MAXIMUM (gradient changes from positive to 0 to negative).",
+    "why": "A negative second derivative means the gradient is decreasing, forming an arch. If d²y/dx² = 0, test gradients left/right."
   },
   {
     "id": "math_0580_2.12_nature_of_stationary_points",
@@ -291,9 +341,9 @@
     "subject": "0580",
     "subtopic": "2.12",
     "type": "flashcard",
-    "prompt": "What are the 3 steps to find the equation of the TANGENT to y = f(x) at x = a?",
-    "answer": "1. Find the y-coordinate: y₁ = f(a).\n2. Find the NUMERIC gradient: m_T = dy/dx evaluated at x = a (never leave x inside m!).\n3. Substitute (a, y₁) and m_T into y − y₁ = m_T(x − a).",
-    "why": "Leaving the algebraic derivative formula (like 2x − 3) as the gradient instead of evaluating it at x = a is a frequent calculus error."
+    "prompt": "State the 3 steps to find the equation of the tangent to y = f(x) at x = a.",
+    "answer": "1. Find y₁ = f(a).\n2. Evaluate numeric gradient m_T = dy/dx at x = a.\n3. Substitute (a, y₁) and m_T into y − y₁ = m_T(x − a).",
+    "why": "Always evaluate dy/dx at x = a to get a numeric gradient—never leave x inside m_T."
   },
   {
     "id": "math_0580_2.12_tangent_and_normal_equations",
@@ -317,9 +367,9 @@
     "subject": "0580",
     "subtopic": "2.12",
     "type": "flashcard",
-    "prompt": "How do you find the equation of the NORMAL to y = f(x) at x = a once you know the tangent gradient m_T?",
-    "answer": "The normal is PERPENDICULAR to the tangent at (a, f(a)), so its gradient is the negative reciprocal:\nm_N = −1 / m_T.\nThen substitute (a, y₁) and m_N into y − y₁ = m_N(x − a).",
-    "why": "Remember the normal passes through the exact same curve point (a, f(a)), with gradient −1 / m_T."
+    "prompt": "How do you find the equation of the normal to y = f(x) at x = a once you know tangent gradient m_T?",
+    "answer": "Find normal gradient m_N = −1 / m_T (negative reciprocal), then substitute (a, f(a)) and m_N into y − y₁ = m_N(x − a).",
+    "why": "The normal is perpendicular to the tangent at the exact same curve point (a, f(a))."
   },
   {
     "id": "math_0580_2.12_tangent_and_normal_equations_p2",
@@ -343,9 +393,19 @@
     "subject": "0580",
     "subtopic": "9.7",
     "type": "flashcard",
-    "prompt": "What does bar HEIGHT vs bar AREA represent in an IGCSE histogram with unequal class widths?",
-    "answer": "• Bar HEIGHT = Frequency Density = Frequency ÷ Class Width.\n• Bar AREA = Frequency = Frequency Density × Class Width.\nAlways label the vertical axis 'Frequency Density' (NEVER plot raw frequency!).",
-    "why": "Plotting frequency on the y-axis or inverting FD = class width ÷ frequency are the #1 histogram errors."
+    "prompt": "What does bar HEIGHT represent in a histogram with unequal class widths?",
+    "answer": "Bar height = Frequency Density = Frequency ÷ Class Width (label the vertical axis 'Frequency Density').",
+    "why": "Dividing by class width ensures bar height reflects density rather than raw frequency."
+  },
+  {
+    "id": "math_0580_9.7_histogram_frequency_density_b",
+    "variantId": "math_0580_9.7_histogram_frequency_density_b_v1",
+    "subject": "0580",
+    "subtopic": "9.7",
+    "type": "flashcard",
+    "prompt": "What does bar AREA represent in a histogram with unequal class widths?",
+    "answer": "Bar area = Frequency = Frequency Density × Class Width.",
+    "why": "In any histogram, the area of each bar is directly proportional to the class frequency."
   },
   {
     "id": "math_0580_9.7_histogram_frequency_density",
@@ -369,9 +429,9 @@
     "subject": "0580",
     "subtopic": "9.7",
     "type": "flashcard",
-    "prompt": "A histogram has NO numbers on its vertical axis, but you are told one bar's frequency (e.g. bar 0–10 has frequency 20 and height 4 cm). How do you find another bar's frequency?",
-    "answer": "Calibrate the scale using the known bar: FD = 20 ÷ 10 = 2 → so 4 cm represents FD = 2 (1 cm = FD of 0.5).\nFor any other bar: read FD from height, then Frequency = FD × Class Width (or use area-proportionality: total cm² ↔ frequency).",
-    "why": "Using height directly without scaling by class width fails whenever bars have unequal widths."
+    "prompt": "A histogram has an unlabelled y-axis, but bar 0–10 has frequency 20 and height 4 cm. How do you find another bar's frequency?",
+    "answer": "Calibrate scale: FD = 20 ÷ 10 = 2, so 4 cm = FD 2 (1 cm = 0.5 FD). For another bar: Frequency = FD × Class Width.",
+    "why": "Always scale by class width (or area proportionality) because bar heights alone do not equal frequency."
   },
   {
     "id": "math_0580_9.7_histogram_scale_trap",
@@ -395,9 +455,19 @@
     "subject": "0580",
     "subtopic": "9.6",
     "type": "flashcard",
-    "prompt": "Which x-coordinates MUST be used when plotting a Cumulative Frequency curve, and where does it start?",
-    "answer": "Plot running totals against the UPPER CLASS BOUNDARIES (NEVER midpoints or lower boundaries!).\nAnchor the start at (lowest lower boundary, 0), and join points with a smooth S-shaped curve.",
-    "why": "Cumulative frequency counts everything 'less than or equal to' the upper boundary — plotting at midpoints shifts every reading left and loses marks."
+    "prompt": "Which x-coordinates must be used when plotting a Cumulative Frequency curve?",
+    "answer": "Plot running totals against the UPPER CLASS BOUNDARIES (never midpoints or lower boundaries).",
+    "why": "Cumulative frequency counts all values less than or equal to each upper class boundary."
+  },
+  {
+    "id": "math_0580_9.6_cumulative_frequency_plotting_b",
+    "variantId": "math_0580_9.6_cumulative_frequency_plotting_b_v1",
+    "subject": "0580",
+    "subtopic": "9.6",
+    "type": "flashcard",
+    "prompt": "At what starting point should a Cumulative Frequency curve be anchored?",
+    "answer": "Anchor at (lowest lower class boundary, 0), then draw a smooth S-shaped curve through the plotted points.",
+    "why": "Zero items fall below the lowest class boundary, grounding the start of the curve at y = 0."
   },
   {
     "id": "math_0580_9.6_cumulative_frequency_plotting",
@@ -421,9 +491,29 @@
     "subject": "0580",
     "subtopic": "9.6",
     "type": "flashcard",
-    "prompt": "From a cumulative frequency curve with total frequency N, how do you read off the Median, Quartiles, IQR, and pth percentile?",
-    "answer": "Read horizontally from the y-axis to the curve, then down to the x-axis:\n• Median: at y = 0.5N\n• LQ (Q₁): at y = 0.25N | UQ (Q₃): at y = 0.75N | IQR = Q₃ − Q₁ (difference of x-values!)\n• pth percentile: at y = (p/100) × N.",
-    "why": "Never subtract the y-axis cumulative frequencies (0.75N − 0.25N) for the IQR — always subtract the corresponding x-axis data values Q₃ − Q₁."
+    "prompt": "From a cumulative frequency curve with total frequency N, how do you read the Median?",
+    "answer": "Go across from y = 0.5N (half of N) to the curve, then read straight down to the x-axis.",
+    "why": "The median is the 50th percentile—the x-axis data value with half the observations below it."
+  },
+  {
+    "id": "math_0580_9.6_cf_median_iqr_percentiles_b",
+    "variantId": "math_0580_9.6_cf_median_iqr_percentiles_b_v1",
+    "subject": "0580",
+    "subtopic": "9.6",
+    "type": "flashcard",
+    "prompt": "From a cumulative frequency curve (total N), how do you find the quartiles Q₁, Q₃, and IQR?",
+    "answer": "Read x-values at y = 0.25N (Q₁) and y = 0.75N (Q₃); then IQR = Q₃ − Q₁ (difference of x-values).",
+    "why": "Always subtract x-axis data values (Q₃ − Q₁), never the y-axis cumulative frequencies."
+  },
+  {
+    "id": "math_0580_9.6_cf_median_iqr_percentiles_c",
+    "variantId": "math_0580_9.6_cf_median_iqr_percentiles_c_v1",
+    "subject": "0580",
+    "subtopic": "9.6",
+    "type": "flashcard",
+    "prompt": "From a cumulative frequency curve (total N), how do you find the pth percentile?",
+    "answer": "Go across from y = (p / 100) × N to the curve, then read down to the corresponding x-axis value.",
+    "why": "The pth percentile is the data value below which p% of observations lie."
   },
   {
     "id": "math_0580_9.6_cf_median_iqr_percentiles",
@@ -447,9 +537,9 @@
     "subject": "0580",
     "subtopic": "9.6",
     "type": "flashcard",
-    "prompt": "On a cumulative frequency curve with total frequency N, how do you find how many items scored MORE than a value k?",
-    "answer": "Read CF(k) from the curve (which counts items ≤ k), then subtract from the total N:\nNumber scoring MORE than k = N − CF(k).",
-    "why": "Cumulative frequency always accumulates from the bottom up (≤ k), so 'more than k' or 'greater than k' requires subtracting from N."
+    "prompt": "On a cumulative frequency curve (total N), how do you find how many items scored MORE than value k?",
+    "answer": "Read CF(k) from the curve (items ≤ k), then subtract from total: Number > k = N − CF(k).",
+    "why": "Cumulative frequency accumulates from the bottom up (≤ k), so subtract from N for 'more than k'."
   },
   {
     "id": "math_0580_9.6_cf_median_iqr_percentiles_p2",
@@ -473,9 +563,9 @@
     "subject": "0580",
     "subtopic": "9.3",
     "type": "flashcard",
-    "prompt": "How do you calculate an ESTIMATE of the mean from a grouped frequency table, and which x-value and denominator must you use?",
-    "answer": "Estimated Mean = Σ(class midpoint × frequency) ÷ Σfrequency.\nTRAPS: (1) Always use MIDPOINTS (not upper boundaries); (2) divide by TOTAL FREQUENCY Σf (NEVER by the number of rows/classes!).",
-    "why": "Dividing by the number of classes (e.g. 5 rows) instead of total frequency Σf is a perennial the exam blunder."
+    "prompt": "How do you calculate an estimate of the mean from a grouped frequency table?",
+    "answer": "Estimated Mean = Σ(class midpoint × frequency) ÷ Σfrequency (use midpoints and divide by total frequency Σf).",
+    "why": "Midpoints represent each interval, and dividing by Σf (not the number of rows) averages across all data points."
   },
   {
     "id": "math_0580_9.3_grouped_mean_vs_modal_class",
@@ -499,9 +589,29 @@
     "subject": "0580",
     "subtopic": "8.3",
     "type": "flashcard",
-    "prompt": "What are the exact rules for a probability tree diagram 'WITHOUT replacement'?",
-    "answer": "1. On the 2nd draw, ALL denominators drop by 1.\n2. Decrease a numerator by 1 ONLY if that same colour/item was picked on the 1st draw.\n3. MULTIPLY along branches (AND); ADD between distinct winning routes (OR).",
-    "why": "Forgetting to reduce denominators (leaving /12 instead of /11) or omitting the reverse order (RB + BR)."
+    "prompt": "On a probability tree diagram 'without replacement', how do the 2nd-draw fractions change?",
+    "answer": "All 2nd-draw denominators decrease by 1; decrease a numerator by 1 ONLY if that same item was picked first.",
+    "why": "Removing one item reduces the total pool by 1, and reduces only the chosen category's count by 1."
+  },
+  {
+    "id": "math_0580_8.3_tree_diagram_without_replacement_b",
+    "variantId": "math_0580_8.3_tree_diagram_without_replacement_b_v1",
+    "subject": "0580",
+    "subtopic": "8.3",
+    "type": "flashcard",
+    "prompt": "On a probability tree diagram, how do you combine probabilities along branches for sequential events (AND)?",
+    "answer": "MULTIPLY the probabilities along the branches of that route.",
+    "why": "Sequential outcomes along a single path require both events to happen in order."
+  },
+  {
+    "id": "math_0580_8.3_tree_diagram_without_replacement_c",
+    "variantId": "math_0580_8.3_tree_diagram_without_replacement_c_v1",
+    "subject": "0580",
+    "subtopic": "8.3",
+    "type": "flashcard",
+    "prompt": "On a probability tree diagram, how do you combine probabilities of separate winning routes (OR)?",
+    "answer": "ADD the probabilities of all distinct winning routes together (e.g. P(RB) + P(BR)).",
+    "why": "Different paths on a tree diagram are mutually exclusive outcomes."
   },
   {
     "id": "math_0580_8.3_tree_diagram_without_replacement",
@@ -553,7 +663,7 @@
     "type": "flashcard",
     "prompt": "How does the phrase 'GIVEN THAT event B happened' change a probability calculation P(A | B)?",
     "answer": "Shrink the sample space (denominator) ONLY to event B:\nP(A | B) = n(A ∩ B) / n(B) (or P(A ∩ B) / P(B)).\nNEVER divide by the grand total N!",
-    "why": "Dividing by the full class total instead of the restricted 'given' subgroup."
+    "why": "Given B has occurred, only outcomes inside B remain possible, so n(B) is the new denominator."
   },
   {
     "id": "math_0580_8.4_conditional_prob_given_that",
@@ -603,9 +713,39 @@
     "subject": "0580",
     "subtopic": "1.2",
     "type": "flashcard",
-    "prompt": "What do the four core IGCSE set symbols A ∪ B, A ∩ B, A', and (A ∪ B)' represent on a Venn diagram?",
-    "answer": "• A ∪ B (union): in A, or B, or BOTH.\n• A ∩ B (intersection): in BOTH A and B.\n• A' (complement): everything NOT in A (includes 'B only' AND outside).\n• (A ∪ B)': outside BOTH circles (neither A nor B).",
-    "why": "Candidates routinely confuse A ∩ B' ('A only') with (A ∪ B)' ('neither A nor B'), or forget that A' includes elements inside B but outside A."
+    "prompt": "What does the set symbol A ∪ B represent on a Venn diagram?",
+    "answer": "Union of A and B: elements in A, or in B, or in BOTH.",
+    "why": "The union combines everything inside either circle."
+  },
+  {
+    "id": "math_0580_1.2_venn_diagram_notation_fill_p2_b",
+    "variantId": "math_0580_1.2_venn_diagram_notation_fill_p2_b_v1",
+    "subject": "0580",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What does the set symbol A ∩ B represent on a Venn diagram?",
+    "answer": "Intersection of A and B: elements in BOTH A and B (the overlapping region).",
+    "why": "An element belongs to the intersection only if it satisfies both A and B simultaneously."
+  },
+  {
+    "id": "math_0580_1.2_venn_diagram_notation_fill_p2_c",
+    "variantId": "math_0580_1.2_venn_diagram_notation_fill_p2_c_v1",
+    "subject": "0580",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What does the set symbol A' represent on a Venn diagram?",
+    "answer": "Complement of A: everything NOT in A (includes both 'B only' and the outside region).",
+    "why": "A' covers the entire universal set outside circle A, including elements that belong only to B."
+  },
+  {
+    "id": "math_0580_1.2_venn_diagram_notation_fill_p2_d",
+    "variantId": "math_0580_1.2_venn_diagram_notation_fill_p2_d_v1",
+    "subject": "0580",
+    "subtopic": "1.2",
+    "type": "flashcard",
+    "prompt": "What does the set symbol (A ∪ B)' represent on a Venn diagram?",
+    "answer": "Everything outside BOTH circles (neither in A nor in B).",
+    "why": "Do not confuse (A ∪ B)' ('neither A nor B') with A ∩ B' ('A only')."
   },
   {
     "id": "math_0580_1.2_venn_diagram_notation_fill_p2",
@@ -629,9 +769,9 @@
     "subject": "0580",
     "subtopic": "8.3",
     "type": "flashcard",
-    "prompt": "How do you calculate the EXPECTED FREQUENCY (expected number of times an event occurs) over N trials?",
-    "answer": "Expected Frequency = Probability × Number of trials (N).\nWrite your final answer as a NUMBER (e.g. 50), NEVER as a fraction like 50/200!",
-    "why": "Writing 84/240 instead of 84 confuses probability with expected frequency and loses the final answer mark."
+    "prompt": "How do you calculate the expected frequency of an event over N trials?",
+    "answer": "Expected Frequency = Probability × N. Write the answer as a number (e.g. 50), not a fraction like 50/200.",
+    "why": "Expected frequency is a predicted count of occurrences, whereas probability is a value from 0 to 1."
   },
   {
     "id": "math_0580_8.3_expected_frequency_vs_prob",
@@ -655,9 +795,9 @@
     "subject": "0580",
     "subtopic": "8.3",
     "type": "flashcard",
-    "prompt": "Which notation formats are ACCEPTED — and which are FORBIDDEN — for a probability answer on Cambridge IGCSE 0580?",
-    "answer": "ACCEPTED (value from 0 to 1): exact fraction (e.g. 3/8), decimal (0.375), or percentage (37.5%).\nFORBIDDEN (0 marks): ratios (like '3: 5' or '3: 8') and words (like '3 in 8' or '3 out of 8').",
-    "why": "CIE mark schemes explicitly award zero marks for probability written as a ratio or in words like '3 out of 8'."
+    "prompt": "Which three numerical formats are accepted for writing a probability?",
+    "answer": "Exact fraction (e.g. 3/8), decimal (0.375), or percentage (37.5%) — always equivalent to a value from 0 to 1.",
+    "why": "Never write probabilities as ratios (3 : 5) or in words (3 out of 8)."
   },
   {
     "id": "math_0580_8.3_expected_frequency_vs_prob_p2",

@@ -9,8 +9,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Upgrade the flat sentence 'The street suddenly became quiet' using a natural descriptive phrase for stillness.",
-      "answer": "<b>a hush settled over [the street]</b><br><i>Example:</i> As dusk fell, a hush settled over the market square, leaving only the soft creak of wooden shutters.",
-      "why": "Replaces a dull 'be' verb with gentle movement ('settled over'), building quiet tension and atmosphere without sounding forced."
+      "answer": "<b>a hush settled over [the street]</b><br><i>Example:</i> At dusk, a hush settled over the square, leaving only the creak of shutters.",
+      "why": "Replaces a flat 'be' verb with gentle movement ('settled over'), building quiet tension and atmosphere."
     },
     {
       "id": "eng_0500_phrase_hush_settled",
@@ -35,8 +35,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Upgrade 'Bright orange sunlight shone on the old courtyard' with a concise visual lighting phrase.",
-      "answer": "<b>bathed in [amber/pale/harsh] light</b><br><i>Example:</i> By late afternoon, the old courtyard was bathed in amber light that softened its cracked stone walls.",
-      "why": "Captures both colour and enveloping warmth in four words; swap the adjective ('pale', 'fluorescent', 'golden') to match any mood."
+      "answer": "<b>bathed in [amber/pale/harsh] light</b><br><i>Example:</i> By late afternoon, the courtyard was bathed in amber light across its stone walls.",
+      "why": "Captures colour and enveloping light concisely; swap the adjective ('pale', 'golden', 'harsh') to match any mood."
     },
     {
       "id": "eng_0500_phrase_bathed_in_light",
@@ -61,8 +61,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Give a natural descriptive phrase to show a room feels thick with scent, heat, or unspoken tension.",
-      "answer": "<b>the air hung heavy with [scent/silence/expectation]</b><br><i>Example:</i> Inside the bakery, the air hung heavy with the warm scent of cardamom and toasted sesame.",
-      "why": "Gives invisible atmosphere physical weight—works effortlessly for sensory settings (smell, humidity) or tense narrative scenes."
+      "answer": "<b>the air hung heavy with [scent/tension]</b><br><i>Example:</i> Inside the bakery, the air hung heavy with cardamom and toasted sesame.",
+      "why": "Gives invisible atmosphere physical weight—effective for sensory settings or tense narrative scenes."
     },
     {
       "id": "eng_0500_phrase_air_hung_heavy",
@@ -87,8 +87,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "How can you show a building, face, or object looks old and weathered without simply writing 'it looked very old'?",
-      "answer": "<b>wore the marks of [time/weather/years]</b><br><i>Example:</i> The fisherman's wooden boat wore the marks of decades at sea, its blue paint flaking to grey.",
-      "why": "Subtle personification that suggests history and character in just a few words, inviting a concrete visual detail straight after."
+      "answer": "<b>wore the marks of [time/weather]</b><br><i>Example:</i> The wooden boat wore the marks of decades at sea, its blue paint flaking grey.",
+      "why": "Subtle personification suggesting history and character, inviting a concrete visual detail straight after."
     },
     {
       "id": "eng_0500_phrase_wore_marks_of",
@@ -112,9 +112,9 @@
       "subject": "0500",
       "subtopic": "1.2",
       "type": "flashcard",
-      "prompt": "Give a restrained, phrase for a subtle sensory detail or slight hint of emotion (instead of 'a little bit of').",
-      "answer": "<b>a faint trace of [smoke/warmth/amusement]</b><br><i>Example:</i> Despite her stern tone, a faint trace of amusement lingered at the corner of her mouth.",
-      "why": "Understatement scores highly in 0500 composition—it makes descriptions and character reactions feel observant rather than exaggerated."
+      "prompt": "Give a restrained phrase for a subtle sensory detail or slight hint of emotion (instead of 'a little bit of').",
+      "answer": "<b>a faint trace of [smoke/warmth/amusement]</b><br><i>Example:</i> Despite her stern tone, a faint trace of amusement tugged at her mouth.",
+      "why": "Understatement makes descriptions and character reactions feel observant rather than exaggerated."
     },
     {
       "id": "eng_0500_phrase_faint_trace",
@@ -139,8 +139,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Give a crisp verb phrase for a sudden sound or beam of light breaking an established mood.",
-      "answer": "<b>cut through the [silence/gloom/chatter]</b><br><i>Example:</i> A single train whistle cut through the early-morning stillness, startling a flock of pigeons from the eaves.",
-      "why": "Creates sharp sensory contrast with a strong active verb, instantly shifting the pace of a descriptive paragraph."
+      "answer": "<b>cut through the [silence/gloom]</b><br><i>Example:</i> A single train whistle cut through the dawn stillness, startling pigeons from the eaves.",
+      "why": "Creates sharp sensory contrast with a strong active verb, shifting the pace of a descriptive paragraph."
     },
     {
       "id": "eng_0500_phrase_cut_through",
@@ -164,9 +164,9 @@
       "subject": "0500",
       "subtopic": "1.2",
       "type": "flashcard",
-      "prompt": "Give a versatile phrase to highlight a sharp difference between two settings, moods, or realities (instead of 'was very different from').",
-      "answer": "<b>stood in stark contrast to</b><br><i>Example:</i> The spotless glass atrium stood in stark contrast to the cramped, dimly lit alley behind it.",
-      "why": "Works smoothly in descriptive writing (juxtaposing scenes) and directed writing (contrasting promises with reality)."
+      "prompt": "Give a concise phrase to highlight a sharp difference between two settings, moods, or realities.",
+      "answer": "<b>stood in stark contrast to</b><br><i>Example:</i> The spotless glass atrium stood in stark contrast to the dim alley behind it.",
+      "why": "Works smoothly for juxtaposing scenes in description or contrasting promises with reality in argument."
     },
     {
       "id": "eng_0500_phrase_stark_contrast",
@@ -217,8 +217,8 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Upgrade 'I felt really nervous and scared' using a natural 'show, don't tell' physical phrase.",
-      "answer": "<b>a knot tightened in my chest</b> (or <b>stomach</b>)<br><i>Example:</i> As my name was called first, a knot tightened in my chest and my palms grew cold.",
-      "why": "Shows anxiety through an immediate physical sensation instead of naming the emotion flatly—a hallmark of top-band narrative writing."
+      "answer": "<b>a knot tightened in my chest</b><br><i>Example:</i> As my name was called first, a knot tightened in my chest and my palms grew cold.",
+      "why": "Shows anxiety through an immediate physical sensation rather than naming the emotion flatly."
     },
     {
       "id": "eng_0500_phrase_knot_tightened",
@@ -243,7 +243,7 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Give a natural narrative phrase to show a character is suddenly unable to speak from shock, guilt, or emotion.",
-      "answer": "<b>the words caught in [my/her] throat</b><br><i>Example:</i> I opened my mouth to apologise, but the words caught in my throat when I saw the torn photograph.",
+      "answer": "<b>the words caught in [my/her] throat</b><br><i>Example:</i> I opened my mouth to apologise, but the words caught in my throat.",
       "why": "More authentic and restrained than melodramatic clichés like 'I was completely speechless with shock'."
     },
     {
@@ -295,7 +295,7 @@
       "subtopic": "1.2",
       "type": "flashcard",
       "prompt": "Upgrade 'I suddenly realised that...' with a smoother narrative phrase for a moment of dawning awareness.",
-      "answer": "<b>it dawned on [me/him] that</b><br><i>Example:</i> Halfway down the stairwell, it finally dawned on me that the silence wasn't peaceful—the building was empty.",
+      "answer": "<b>it dawned on [me/him] that</b><br><i>Example:</i> Halfway down the stairs, it dawned on me that the building was completely empty.",
       "why": "Captures the gradual click of realisation far more naturally than overused 'suddenly I realised'."
     },
     {
@@ -346,9 +346,9 @@
       "subject": "0500",
       "subtopic": "1.2",
       "type": "flashcard",
-      "prompt": "Give a crisp paired phrase for directed writing (articles, reports, letters) that concedes an obvious first impression before revealing a deeper truth.",
-      "answer": "<b>at first glance,... yet on closer inspection</b><br><i>Example:</i> At first glance, the four-day school week sounds liberating; yet on closer inspection, it squeezes vital practical lessons into exhausting days.",
-      "why": "Instantly signals balanced, evaluative thinking—mark schemes reward students who weigh surface appeal against deeper evidence."
+      "prompt": "Give a paired phrase for evaluative writing that concedes a first impression before revealing a deeper truth.",
+      "answer": "<b>at first glance,... yet on closer inspection</b><br><i>Example:</i> At first glance the plan looks cheap, yet on closer inspection it doubles costs.",
+      "why": "Signals balanced, evaluative thinking by weighing surface appeal against deeper evidence."
     },
     {
       "id": "eng_0500_phrase_first_glance_closer_inspection",

@@ -5,8 +5,8 @@
   "chapterTitle": "Waves",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 51,
-  "totalVariants": 102,
+  "totalConcepts": 96,
+  "totalVariants": 147,
   "cards": [
     {
       "id": "phys_0625_3.1_wave_transfer_wavefront",
@@ -26,8 +26,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_wave_transfer_wavefront_v1",
       "type": "flashcard",
-      "prompt": "What do waves transfer without transferring, and what is a wavefront?",
-      "answer": "Waves transfer energy without transferring matter.<br>Wavefront: a line joining adjacent points on a wave that are in phase (e.g. crests)."
+      "prompt": "What do waves transfer without transferring matter?",
+      "answer": "Waves transfer energy without transferring matter."
     },
     {
       "id": "phys_0625_3.1_wave_transfer_wavefront",
@@ -57,6 +57,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_3.1_wave_transfer_wavefront_b",
+      "variantId": "phys_0625_3.1_wave_transfer_wavefront_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Define a wavefront.",
+      "answer": "A line joining adjacent points on a wave that are in phase (e.g. along a wave crest).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.1_wavelength_amplitude",
       "subject": "0625",
       "subtopic": "3.1",
@@ -74,8 +85,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_wavelength_amplitude_v1",
       "type": "flashcard",
-      "prompt": "Define wavelength and amplitude of a wave.",
-      "answer": "Wavelength (lambda): distance between two consecutive crests (or points in phase), in m.<br>Amplitude: maximum displacement from the rest position, in m."
+      "prompt": "Define the wavelength (λ) of a wave and state its SI unit.",
+      "answer": "The distance between two consecutive crests (or adjacent points in phase); SI unit: metre (m)."
     },
     {
       "id": "phys_0625_3.1_wavelength_amplitude",
@@ -105,6 +116,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.1_wavelength_amplitude_b",
+      "variantId": "phys_0625_3.1_wavelength_amplitude_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Define the amplitude of a wave and state its SI unit.",
+      "answer": "The maximum displacement of a point on a wave from its rest (equilibrium) position; SI unit: metre (m).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.1_frequency_wavespeed",
       "subject": "0625",
       "subtopic": "3.1",
@@ -122,8 +144,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_frequency_wavespeed_v1",
       "type": "flashcard",
-      "prompt": "Define frequency and wave speed, with their SI units.",
-      "answer": "Frequency (f): number of complete waves passing a point per second, in hertz (Hz).<br>Wave speed (v): distance travelled by a wave per unit time, in m/s."
+      "prompt": "Define the frequency (f) of a wave and state its SI unit.",
+      "answer": "The number of complete waves (oscillations) passing a point per second; SI unit: hertz (Hz)."
     },
     {
       "id": "phys_0625_3.1_frequency_wavespeed",
@@ -151,6 +173,17 @@
         "5.0 Hz"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_3.1_frequency_wavespeed_b",
+      "variantId": "phys_0625_3.1_frequency_wavespeed_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Define wave speed (v) and state its SI unit.",
+      "answer": "The distance travelled by a wave per unit time; SI unit: m/s.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.1_wave_equation",
@@ -218,8 +251,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_transverse_waves_v1",
       "type": "flashcard",
-      "prompt": "Define a transverse wave and give three CIE 0625 examples.",
-      "answer": "Vibration is perpendicular (at right angles) to direction of energy transfer.<br>Examples: electromagnetic waves, water waves, seismic S-waves."
+      "prompt": "Define a transverse wave.",
+      "answer": "A wave in which vibrations are perpendicular (at right angles) to the direction of energy transfer."
     },
     {
       "id": "phys_0625_3.1_transverse_waves",
@@ -249,6 +282,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.1_transverse_waves_b",
+      "variantId": "phys_0625_3.1_transverse_waves_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Give three examples of transverse waves.",
+      "answer": "Electromagnetic waves (e.g. light), water waves, and seismic S-waves.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.1_longitudinal_waves",
       "subject": "0625",
       "subtopic": "3.1",
@@ -266,8 +310,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_longitudinal_waves_v1",
       "type": "flashcard",
-      "prompt": "Define a longitudinal wave and give two CIE 0625 examples.",
-      "answer": "Vibration is parallel to direction of energy transfer (forming compressions and rarefactions).<br>Examples: sound waves, seismic P-waves."
+      "prompt": "Define a longitudinal wave.",
+      "answer": "A wave in which vibrations are parallel to the direction of energy transfer (forming compressions and rarefactions)."
     },
     {
       "id": "phys_0625_3.1_longitudinal_waves",
@@ -295,6 +339,17 @@
         "In vertical circles only"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_3.1_longitudinal_waves_b",
+      "variantId": "phys_0625_3.1_longitudinal_waves_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Give two examples of longitudinal waves.",
+      "answer": "Sound waves and seismic P-waves.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.1_ripple_tank_refraction",
@@ -362,8 +417,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.1_diffraction_gap_v1",
       "type": "flashcard",
-      "prompt": "What is diffraction, and when is spreading through a gap greatest?",
-      "answer": "Spreading of waves as they pass through a gap or past an edge.<br>Spreading is greatest when gap width is similar to (or smaller than) the wavelength."
+      "prompt": "Define diffraction of waves.",
+      "answer": "The spreading out of waves as they pass through a gap or past an edge."
     },
     {
       "id": "phys_0625_3.1_diffraction_gap",
@@ -391,6 +446,17 @@
         "15 cm"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_3.1_diffraction_gap_b",
+      "variantId": "phys_0625_3.1_diffraction_gap_b_v1",
+      "subject": "0625",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "When is the diffraction spreading of waves passing through a gap greatest?",
+      "answer": "When the gap width is similar to (or smaller than) the wavelength of the waves.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.1_diffraction_edge",
@@ -459,8 +525,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_law_of_reflection_v1",
       "type": "flashcard",
-      "prompt": "State the law of reflection and define the normal.",
-      "answer": "Angle of incidence (i) = angle of reflection (r).<br>The normal is an imaginary line drawn perpendicular (90 degrees) to the surface at the point of incidence."
+      "prompt": "State the law of reflection.",
+      "answer": "The angle of incidence (i) equals the angle of reflection (r)."
     },
     {
       "id": "phys_0625_3.2_law_of_reflection",
@@ -488,6 +554,17 @@
         "70 degrees"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_3.2_law_of_reflection_b",
+      "variantId": "phys_0625_3.2_law_of_reflection_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Define the normal in ray optics.",
+      "answer": "An imaginary line drawn perpendicular (90°) to a surface at the point where a ray strikes it.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.2_plane_mirror_image",
@@ -555,8 +632,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_refraction_direction_v1",
       "type": "flashcard",
-      "prompt": "How does a light ray bend when entering glass from air, and when leaving glass into air?",
-      "answer": "Air to glass (slower/denser): bends towards the normal (r < i).<br>Glass to air (faster/less dense): bends away from the normal (r > i)."
+      "prompt": "Which way does a light ray bend when entering glass from air at an angle?",
+      "answer": "It slows down and bends towards the normal (r < i)."
     },
     {
       "id": "phys_0625_3.2_refraction_direction",
@@ -584,6 +661,17 @@
         "Speeds up and bends towards the normal"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_3.2_refraction_direction_b",
+      "variantId": "phys_0625_3.2_refraction_direction_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Which way does a light ray bend when leaving glass into air at an angle?",
+      "answer": "It speeds up and bends away from the normal (r > i).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.2_refractive_index_speed",
@@ -699,8 +787,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_critical_angle_v1",
       "type": "flashcard",
-      "prompt": "Define critical angle c and state its equation with refractive index n.",
-      "answer": "Angle of incidence in the denser medium that produces a 90-degree angle of refraction (along the boundary).<br>sin(c) = 1 / n."
+      "prompt": "Define the critical angle (c) for light travelling from a denser to a less dense medium.",
+      "answer": "The angle of incidence in the optically denser medium that produces a 90° angle of refraction along the boundary."
     },
     {
       "id": "phys_0625_3.2_critical_angle",
@@ -730,6 +818,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_3.2_critical_angle_b",
+      "variantId": "phys_0625_3.2_critical_angle_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "State the equation linking critical angle (c) and refractive index (n).",
+      "answer": "sin(c) = 1 / n",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_tir_conditions",
       "subject": "0625",
       "subtopic": "3.2",
@@ -748,7 +847,7 @@
       "variantId": "phys_0625_3.2_tir_conditions_v1",
       "type": "flashcard",
       "prompt": "State the two conditions required for total internal reflection (TIR).",
-      "answer": "1. Light travels from an optically denser medium towards a less dense medium (e.g. glass to air).<br>2. Angle of incidence is greater than the critical angle (i > c)."
+      "answer": "Light travels from an optically denser to a less dense medium, and the angle of incidence exceeds the critical angle (i > c)."
     },
     {
       "id": "phys_0625_3.2_tir_conditions",
@@ -795,8 +894,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_optical_fibres_v1",
       "type": "flashcard",
-      "prompt": "How do optical fibres transmit light in telecommunications, and give two advantages over copper cables?",
-      "answer": "Light undergoes repeated total internal reflection along the glass core.<br>Advantages: higher data rate, less signal loss/attenuation, immune to electrical interference."
+      "prompt": "How do optical fibres transmit light signals along a glass core?",
+      "answer": "Light undergoes repeated total internal reflection along the inside of the glass core."
     },
     {
       "id": "phys_0625_3.2_optical_fibres",
@@ -826,6 +925,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.2_optical_fibres_b",
+      "variantId": "phys_0625_3.2_optical_fibres_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "State two advantages of optical fibres over copper cables for telecommunications.",
+      "answer": "Higher data transmission rate, less signal loss (attenuation), and immunity to electrical interference.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_converging_diverging_lenses",
       "subject": "0625",
       "subtopic": "3.2",
@@ -843,8 +953,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_converging_diverging_lenses_v1",
       "type": "flashcard",
-      "prompt": "Describe the action of thin converging and thin diverging lenses on parallel light rays.",
-      "answer": "Converging (convex) lens bends parallel rays inwards to meet at the principal focus.<br>Diverging (concave) lens spreads parallel rays outwards as if from a virtual focus."
+      "prompt": "Describe the action of a thin converging (convex) lens on parallel light rays.",
+      "answer": "It refracts parallel light rays inwards so they converge and meet at the principal focus."
     },
     {
       "id": "phys_0625_3.2_converging_diverging_lenses",
@@ -874,6 +984,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.2_converging_diverging_lenses_b",
+      "variantId": "phys_0625_3.2_converging_diverging_lenses_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Describe the action of a thin diverging (concave) lens on parallel light rays.",
+      "answer": "It spreads parallel light rays outwards so they appear to diverge from a virtual principal focus.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_lens_focal_length",
       "subject": "0625",
       "subtopic": "3.2",
@@ -891,8 +1012,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_lens_focal_length_v1",
       "type": "flashcard",
-      "prompt": "Define principal focus (focal point) and focal length of a thin converging lens.",
-      "answer": "Principal focus (F): point where rays parallel to the principal axis converge after passing through the lens.<br>Focal length (f): distance from optical centre to F."
+      "prompt": "Define the principal focus (F) of a thin converging lens.",
+      "answer": "The point where light rays parallel to the principal axis converge after passing through the lens."
     },
     {
       "id": "phys_0625_3.2_lens_focal_length",
@@ -922,6 +1043,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_3.2_lens_focal_length_b",
+      "variantId": "phys_0625_3.2_lens_focal_length_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Define the focal length (f) of a thin lens.",
+      "answer": "The distance from the optical centre of the lens to the principal focus (F).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_real_vs_virtual_image",
       "subject": "0625",
       "subtopic": "3.2",
@@ -939,8 +1071,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_real_vs_virtual_image_v1",
       "type": "flashcard",
-      "prompt": "Distinguish between a real image and a virtual image.",
-      "answer": "Real image: formed where light rays actually meet; can be projected onto a screen.<br>Virtual image: rays only appear to diverge from it; cannot be formed on a screen."
+      "prompt": "Define a real image.",
+      "answer": "An image formed where light rays actually meet; it can be projected onto a screen."
     },
     {
       "id": "phys_0625_3.2_real_vs_virtual_image",
@@ -970,6 +1102,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_3.2_real_vs_virtual_image_b",
+      "variantId": "phys_0625_3.2_real_vs_virtual_image_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Define a virtual image.",
+      "answer": "An image from which light rays only appear to diverge; it cannot be projected onto a screen.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_magnifying_glass",
       "subject": "0625",
       "subtopic": "3.2",
@@ -987,8 +1130,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_magnifying_glass_v1",
       "type": "flashcard",
-      "prompt": "Where must an object be placed for a converging lens to act as a magnifying glass, and what image forms?",
-      "answer": "Object placed closer than the focal length (u < f).<br>Image is virtual, upright, magnified, and on the same side as the object."
+      "prompt": "Where must an object be placed for a thin converging lens to act as a magnifying glass?",
+      "answer": "Closer to the lens than its focal length (object distance u < f)."
     },
     {
       "id": "phys_0625_3.2_magnifying_glass",
@@ -1018,6 +1161,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_3.2_magnifying_glass_b",
+      "variantId": "phys_0625_3.2_magnifying_glass_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Describe the image formed when a thin converging lens is used as a magnifying glass (u < f).",
+      "answer": "Virtual, upright, enlarged (magnified), and on the same side as the object.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_short_sightedness",
       "subject": "0625",
       "subtopic": "3.2",
@@ -1035,8 +1189,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_short_sightedness_v1",
       "type": "flashcard",
-      "prompt": "What happens in short-sightedness and which lens corrects it?",
-      "answer": "Distant light focuses in front of the retina (cannot see distant objects clearly).<br>Corrected by a diverging lens, which spreads rays slightly so they focus on the retina."
+      "prompt": "What causes short-sightedness (myopia) in the eye?",
+      "answer": "Light from distant objects focuses in front of the retina, so distant objects appear blurred."
     },
     {
       "id": "phys_0625_3.2_short_sightedness",
@@ -1066,6 +1220,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_3.2_short_sightedness_b",
+      "variantId": "phys_0625_3.2_short_sightedness_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Which type of lens corrects short-sightedness, and how does it work?",
+      "answer": "A diverging (concave) lens spreads incoming rays slightly so the eye focuses them back onto the retina.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_long_sightedness",
       "subject": "0625",
       "subtopic": "3.2",
@@ -1083,8 +1248,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_long_sightedness_v1",
       "type": "flashcard",
-      "prompt": "What happens in long-sightedness and which lens corrects it?",
-      "answer": "Near light focuses behind the retina (cannot see near objects clearly).<br>Corrected by a converging lens, which bends rays inwards more so they focus on the retina."
+      "prompt": "What causes long-sightedness (hypermetropia) in the eye?",
+      "answer": "Light from near objects focuses behind the retina, so nearby objects appear blurred."
     },
     {
       "id": "phys_0625_3.2_long_sightedness",
@@ -1114,6 +1279,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_3.2_long_sightedness_b",
+      "variantId": "phys_0625_3.2_long_sightedness_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Which type of lens corrects long-sightedness, and how does it work?",
+      "answer": "A converging (convex) lens bends incoming rays inwards more so the eye focuses them onto the retina.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_dispersion_monochromatic",
       "subject": "0625",
       "subtopic": "3.2",
@@ -1131,8 +1307,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_dispersion_monochromatic_v1",
       "type": "flashcard",
-      "prompt": "Explain dispersion of white light by a prism and define monochromatic light.",
-      "answer": "Different colours refract by different amounts: red bends least (lowest f), violet bends most (highest f).<br>Order: ROYGBIV. Monochromatic = light of a single frequency."
+      "prompt": "Explain why a glass prism disperses white light into a spectrum of colours.",
+      "answer": "Different colours refract by different amounts: red (lowest frequency) bends least and violet (highest frequency) bends most."
     },
     {
       "id": "phys_0625_3.2_dispersion_monochromatic",
@@ -1160,6 +1336,17 @@
         "Violet"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_3.2_dispersion_monochromatic_b",
+      "variantId": "phys_0625_3.2_dispersion_monochromatic_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Define monochromatic light.",
+      "answer": "Light of a single frequency (and single wavelength in a given medium).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.3_em_spectrum_order",
@@ -1275,8 +1462,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_uses_low_freq_v1",
       "type": "flashcard",
-      "prompt": "State CIE 0625 uses of radio waves, microwaves, and infrared.",
-      "answer": "Radio: TV/radio, astronomy, RFID.<br>Microwaves: satellite TV, mobile phones, microwave ovens.<br>Infrared: grills, remote controls, intruder alarms, thermal imaging, optical fibres."
+      "prompt": "State three common uses of radio waves.",
+      "answer": "Radio and television broadcasting, astronomy, and RFID (radio-frequency identification)."
     },
     {
       "id": "phys_0625_3.3_em_uses_low_freq",
@@ -1306,6 +1493,28 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.3_em_uses_low_freq_b",
+      "variantId": "phys_0625_3.3_em_uses_low_freq_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State three common uses of microwaves.",
+      "answer": "Satellite television, mobile (cell) phones, and microwave ovens.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.3_em_uses_low_freq_c",
+      "variantId": "phys_0625_3.3_em_uses_low_freq_c_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State three common uses of infrared radiation.",
+      "answer": "Electric grills, remote controls, intruder alarms, thermal imaging, and optical fibres.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.3_em_uses_high_freq",
       "subject": "0625",
       "subtopic": "3.3",
@@ -1323,8 +1532,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_uses_high_freq_v1",
       "type": "flashcard",
-      "prompt": "State CIE 0625 uses of visible light, ultraviolet, X-rays, and gamma rays.",
-      "answer": "Visible: vision, photography, illumination.<br>UV: security marking, sterilising water.<br>X-rays: medical imaging, baggage scanners. Gamma: sterilising, cancer treatment."
+      "prompt": "State three common uses of visible light.",
+      "answer": "Human vision, photography, and illumination."
     },
     {
       "id": "phys_0625_3.3_em_uses_high_freq",
@@ -1354,6 +1563,39 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.3_em_uses_high_freq_b",
+      "variantId": "phys_0625_3.3_em_uses_high_freq_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State two common uses of ultraviolet (UV) radiation.",
+      "answer": "Security marking (detecting fake banknotes) and sterilising water.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.3_em_uses_high_freq_c",
+      "variantId": "phys_0625_3.3_em_uses_high_freq_c_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State two common uses of X-rays.",
+      "answer": "Medical imaging (bone radiographs) and airport security baggage scanners.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.3_em_uses_high_freq_d",
+      "variantId": "phys_0625_3.3_em_uses_high_freq_d_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State two common uses of gamma rays.",
+      "answer": "Sterilising food and medical equipment, and treating/detecting cancer.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.3_em_hazards_micro_ir",
       "subject": "0625",
       "subtopic": "3.3",
@@ -1371,8 +1613,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_hazards_micro_ir_v1",
       "type": "flashcard",
-      "prompt": "State the CIE 0625 hazards of excessive microwaves and infrared.",
-      "answer": "Microwaves: internal heating of body cells.<br>Infrared: skin burns."
+      "prompt": "State the main health hazard of excessive microwave radiation.",
+      "answer": "Internal heating of body cells."
     },
     {
       "id": "phys_0625_3.3_em_hazards_micro_ir",
@@ -1392,7 +1634,7 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_hazards_micro_ir_v2",
       "type": "multiple-choice",
-      "prompt": "What is the main CIE 0625 hazard of excessive exposure to microwaves?",
+      "prompt": "What is the main health hazard of excessive exposure to microwaves?",
       "options": [
         "Skin cancer",
         "Surface cataracts only",
@@ -1400,6 +1642,17 @@
         "Internal heating of body cells"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_3.3_em_hazards_micro_ir_b",
+      "variantId": "phys_0625_3.3_em_hazards_micro_ir_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State the main health hazard of excessive infrared radiation.",
+      "answer": "Skin burns (surface heating of tissue).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.3_em_hazards_uv_xray_gamma",
@@ -1419,8 +1672,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_hazards_uv_xray_gamma_v1",
       "type": "flashcard",
-      "prompt": "State the CIE 0625 hazards of excessive UV, X-rays, and gamma rays.",
-      "answer": "UV: damage to surface cells and eyes, leading to skin cancer and eye conditions.<br>X-rays & gamma rays: cell mutation/damage leading to cancer."
+      "prompt": "State the main health hazards of excessive ultraviolet (UV) radiation.",
+      "answer": "Damage to surface cells and eyes, leading to skin cancer and eye conditions."
     },
     {
       "id": "phys_0625_3.3_em_hazards_uv_xray_gamma",
@@ -1450,6 +1703,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_3.3_em_hazards_uv_xray_gamma_b",
+      "variantId": "phys_0625_3.3_em_hazards_uv_xray_gamma_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State the main health hazard of excessive X-rays and gamma rays.",
+      "answer": "Cell damage and genetic mutation, leading to cancer.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.3_em_satellites",
       "subject": "0625",
       "subtopic": "3.3",
@@ -1467,8 +1731,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_satellites_v1",
       "type": "flashcard",
-      "prompt": "Which EM waves communicate with satellites, and compare geostationary vs low-orbit satellites?",
-      "answer": "Microwaves (penetrate atmosphere).<br>Geostationary: high orbit, fixed above one point (satellite TV). Low-orbit: lower altitude, shorter signal delay (phones/weather)."
+      "prompt": "Which region of the electromagnetic spectrum is used for satellite communication, and why?",
+      "answer": "Microwaves, because they can penetrate the Earth's atmosphere without significant reflection or absorption."
     },
     {
       "id": "phys_0625_3.3_em_satellites",
@@ -1498,6 +1762,28 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_3.3_em_satellites_b",
+      "variantId": "phys_0625_3.3_em_satellites_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Describe the orbit and main use of a geostationary satellite.",
+      "answer": "High equatorial orbit matching Earth's 24-hour rotation so it stays fixed above one point (used for satellite TV).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.3_em_satellites_c",
+      "variantId": "phys_0625_3.3_em_satellites_c_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Describe low-Earth-orbit satellites and their main advantages/uses.",
+      "answer": "Lower altitude orbit giving shorter signal delay and stronger signals (used for satellite phones and weather/imaging).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.3_em_comms_short_range",
       "subject": "0625",
       "subtopic": "3.3",
@@ -1515,8 +1801,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_comms_short_range_v1",
       "type": "flashcard",
-      "prompt": "Which EM waves are used by mobile phones, Wi-Fi, Bluetooth, and optical fibres?",
-      "answer": "Mobile phones & Wi-Fi: microwaves.<br>Bluetooth: radio waves (or low-energy microwaves).<br>Optical fibres: visible light and infrared."
+      "prompt": "Which EM waves are used by mobile phones, Wi-Fi, and Bluetooth?",
+      "answer": "Mobile phones and Wi-Fi use microwaves; Bluetooth uses radio waves (or low-energy microwaves)."
     },
     {
       "id": "phys_0625_3.3_em_comms_short_range",
@@ -1546,6 +1832,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_3.3_em_comms_short_range_b",
+      "variantId": "phys_0625_3.3_em_comms_short_range_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Which regions of the EM spectrum are used to transmit signals in optical fibres?",
+      "answer": "Visible light and short-wavelength infrared.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.3_analogue_vs_digital",
       "subject": "0625",
       "subtopic": "3.3",
@@ -1563,8 +1860,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_analogue_vs_digital_v1",
       "type": "flashcard",
-      "prompt": "Distinguish analogue vs digital signals and give two benefits of digital transmission.",
-      "answer": "Analogue varies continuously; digital uses discrete values (0s and 1s).<br>Benefits: can be regenerated cleanly (removing noise), higher data transmission rate."
+      "prompt": "Distinguish between an analogue signal and a digital signal.",
+      "answer": "An analogue signal varies continuously; a digital signal takes only discrete values (such as 0 and 1)."
     },
     {
       "id": "phys_0625_3.3_analogue_vs_digital",
@@ -1594,6 +1891,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_3.3_analogue_vs_digital_b",
+      "variantId": "phys_0625_3.3_analogue_vs_digital_b_v1",
+      "subject": "0625",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "State two advantages of transmitting signals digitally rather than in analogue form.",
+      "answer": "Digital signals can be regenerated cleanly (removing noise) and allow a higher rate of data transmission.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.4_sound_production",
       "subject": "0625",
       "subtopic": "3.4",
@@ -1611,8 +1919,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_sound_production_v1",
       "type": "flashcard",
-      "prompt": "How is sound produced, and why can sound NOT travel through a vacuum?",
-      "answer": "Produced by vibrating sources.<br>Sound is a mechanical longitudinal wave requiring particles (a medium) to vibrate and pass on energy."
+      "prompt": "How are sound waves produced?",
+      "answer": "By vibrating sources, which set neighbouring particles in the medium vibrating."
     },
     {
       "id": "phys_0625_3.4_sound_production",
@@ -1642,6 +1950,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_3.4_sound_production_b",
+      "variantId": "phys_0625_3.4_sound_production_b_v1",
+      "subject": "0625",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "Why can sound NOT travel through a vacuum?",
+      "answer": "Sound is a mechanical longitudinal wave that requires particles of a medium to vibrate and pass on energy.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.4_compressions_rarefactions",
       "subject": "0625",
       "subtopic": "3.4",
@@ -1659,8 +1978,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_compressions_rarefactions_v1",
       "type": "flashcard",
-      "prompt": "Define compressions and rarefactions in a sound wave.",
-      "answer": "Compression: region where air particles are closer together (higher pressure).<br>Rarefaction: region where air particles are further apart (lower pressure)."
+      "prompt": "Define a compression in a sound wave.",
+      "answer": "A region where air particles are closer together than normal, creating higher pressure."
     },
     {
       "id": "phys_0625_3.4_compressions_rarefactions",
@@ -1690,6 +2009,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_3.4_compressions_rarefactions_b",
+      "variantId": "phys_0625_3.4_compressions_rarefactions_b_v1",
+      "subject": "0625",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "Define a rarefaction in a sound wave.",
+      "answer": "A region where air particles are spread further apart than normal, creating lower pressure.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.4_audible_range_ultrasound",
       "subject": "0625",
       "subtopic": "3.4",
@@ -1707,8 +2037,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_audible_range_ultrasound_v1",
       "type": "flashcard",
-      "prompt": "State the human audible frequency range and define ultrasound.",
-      "answer": "Audible range: 20 Hz to 20 000 Hz (20 kHz).<br>Ultrasound: sound waves with a frequency higher than 20 kHz."
+      "prompt": "State the approximate frequency range of sound audible to healthy humans.",
+      "answer": "20 Hz to 20 000 Hz (20 kHz)."
     },
     {
       "id": "phys_0625_3.4_audible_range_ultrasound",
@@ -1738,6 +2068,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_3.4_audible_range_ultrasound_b",
+      "variantId": "phys_0625_3.4_audible_range_ultrasound_b_v1",
+      "subject": "0625",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "Define ultrasound.",
+      "answer": "Sound waves with a frequency higher than 20 kHz (above human hearing).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.4_speed_of_sound_media",
       "subject": "0625",
       "subtopic": "3.4",
@@ -1755,8 +2096,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_speed_of_sound_media_v1",
       "type": "flashcard",
-      "prompt": "State the approximate speed of sound in air and compare its speed in solids, liquids, and gases.",
-      "answer": "In air: 330 to 350 m/s.<br>Speed order: fastest in solids, slower in liquids, slowest in gases (particles closer = faster transfer)."
+      "prompt": "State the approximate speed of sound in air at room temperature.",
+      "answer": "330 to 350 m/s."
     },
     {
       "id": "phys_0625_3.4_speed_of_sound_media",
@@ -1784,6 +2125,17 @@
         "Steel (solid)"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_3.4_speed_of_sound_media_b",
+      "variantId": "phys_0625_3.4_speed_of_sound_media_b_v1",
+      "subject": "0625",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "Compare the speed of sound in solids, liquids, and gases, and explain why.",
+      "answer": "Fastest in solids, slower in liquids, slowest in gases, because closer particles transfer vibrations faster.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.4_measure_speed_sound",
@@ -1947,8 +2299,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_echo_pulse_equation_v1",
       "type": "flashcard",
-      "prompt": "Define an echo and state the pulse-echo distance equation.",
-      "answer": "Echo: a reflection of a sound wave from a surface.<br>Distance to reflector: d = (v * t) / 2 (dividing by 2 for the round trip)."
+      "prompt": "Define an echo.",
+      "answer": "A reflection of a sound wave from a surface."
     },
     {
       "id": "phys_0625_3.4_echo_pulse_equation",
@@ -1978,6 +2330,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_3.4_echo_pulse_equation_b",
+      "variantId": "phys_0625_3.4_echo_pulse_equation_b_v1",
+      "subject": "0625",
+      "subtopic": "3.4",
+      "type": "flashcard",
+      "prompt": "State the pulse-echo equation for the distance d to a reflecting surface.",
+      "answer": "d = (v × t) / 2 (dividing by 2 accounts for the round trip out and back).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.4_ultrasound_uses",
       "subject": "0625",
       "subtopic": "3.4",
@@ -1995,8 +2358,8 @@
       "imageOn": null,
       "variantId": "phys_0625_3.4_ultrasound_uses_v1",
       "type": "flashcard",
-      "prompt": "List three CIE 0625 uses of ultrasound.",
-      "answer": "1. Medical prenatal/soft-tissue scanning (non-ionising).<br>2. Sonar (measuring sea depth/fish).<br>3. Non-destructive testing of materials (detecting cracks)."
+      "prompt": "List three common uses of ultrasound.",
+      "answer": "Medical prenatal/soft-tissue scanning (non-ionising), sonar (sea depth/fish), and non-destructive testing for internal cracks."
     },
     {
       "id": "phys_0625_3.4_ultrasound_uses",
@@ -2103,9 +2466,19 @@
       "id": "phys_0625_3.1_ray_wavefront_angle",
       "subtopic": "3.1",
       "type": "flashcard",
-      "prompt": "What is the angle between a wave ray and its wavefronts, and what changes on reflection?",
-      "answer": "Rays are always perpendicular (90°) to wavefronts. On reflection, speed, wavelength, and frequency all stay unchanged.",
+      "prompt": "What is the geometric angle between a wave ray and its wavefronts?",
+      "answer": "Always perpendicular (90°) to the wavefronts.",
       "why": "Only the direction of travel changes during reflection."
+    },
+    {
+      "id": "phys_0625_3.1_ray_wavefront_angle_b",
+      "variantId": "phys_0625_3.1_ray_wavefront_angle_b_v1",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "When a wave reflects off a barrier, what happens to its speed, wavelength, and frequency?",
+      "answer": "Speed, wavelength, and frequency all stay unchanged; only the direction of travel changes.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.1_trap_wavefront_refraction",
@@ -2203,9 +2576,9 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_converging_lens_cases_v1",
       "type": "flashcard",
-      "prompt": "State the real-image characteristics of a thin converging lens for u > 2f, u = 2f, and f < u < 2f, plus the two key construction rays.",
-      "answer": "u > 2f: real, inverted, diminished (camera). u = 2f: real, inverted, same size. f < u < 2f: real, inverted, enlarged (projector).<br>Rays: (1) parallel to axis -> refracts through F; (2) through optical centre -> straight on undeviated.",
-      "why": "CIE 3.2.3 requires exact image terminology (enlarged/same size/diminished, upright/inverted, real/virtual) for all object positions."
+      "prompt": "Describe the image formed by a thin converging lens when the object is beyond 2f (u > 2f).",
+      "answer": "Real, inverted, and diminished (used in a camera).",
+      "why": "Light rays converge between f and 2f on the opposite side of the lens."
     },
     {
       "id": "phys_0625_3.2_converging_lens_cases",
@@ -2234,6 +2607,39 @@
       "why": "With f < u < 2f (10 cm < 15 cm < 20 cm), a converging lens produces a real, inverted, enlarged image beyond 2f."
     },
     {
+      "id": "phys_0625_3.2_converging_lens_cases_b",
+      "variantId": "phys_0625_3.2_converging_lens_cases_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Describe the image formed by a thin converging lens when the object is at 2f (u = 2f).",
+      "answer": "Real, inverted, and the same size as the object (formed at 2f on the other side).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.2_converging_lens_cases_c",
+      "variantId": "phys_0625_3.2_converging_lens_cases_c_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "Describe the image formed by a thin converging lens when the object is between f and 2f (f < u < 2f).",
+      "answer": "Real, inverted, and enlarged (used in a projector).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_3.2_converging_lens_cases_d",
+      "variantId": "phys_0625_3.2_converging_lens_cases_d_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "State the two key construction rays used to locate an image formed by a thin converging lens.",
+      "answer": "(1) Ray parallel to axis refracts through F; (2) ray through the optical centre passes straight through undeviated.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_3.2_diverging_lens_image",
       "subject": "0625",
       "subtopic": "3.2",
@@ -2249,9 +2655,9 @@
       "imageOn": null,
       "variantId": "phys_0625_3.2_diverging_lens_image_v1",
       "type": "flashcard",
-      "prompt": "Describe the image formed by a thin diverging lens and how to locate it with a ray diagram.",
-      "answer": "Always virtual, upright, and diminished, located on the same side as the object (between the object and lens).<br>Draw (1) ray through optical centre (straight), (2) parallel ray diverging as if from near F; extrapolate backwards with dashed lines to meet.",
-      "why": "CIE 3.2.3.8 Supplement explicitly requires drawing and interpreting ray diagrams for diverging lenses."
+      "prompt": "Describe the image always formed by a thin diverging (concave) lens.",
+      "answer": "Virtual, upright, and diminished, formed on the same side as the object (between object and lens).",
+      "why": "Diverging lenses spread rays outwards so real rays never intersect after passing through."
     },
     {
       "id": "phys_0625_3.2_diverging_lens_image",
@@ -2278,6 +2684,17 @@
       ],
       "answer": 2,
       "why": "A diverging lens always diverges rays so they appear to originate from a smaller, upright, virtual image on the object side."
+    },
+    {
+      "id": "phys_0625_3.2_diverging_lens_image_b",
+      "variantId": "phys_0625_3.2_diverging_lens_image_b_v1",
+      "subject": "0625",
+      "subtopic": "3.2",
+      "type": "flashcard",
+      "prompt": "State the two construction rays used to locate the virtual image in a thin diverging lens ray diagram.",
+      "answer": "Draw (1) straight ray through optical centre, (2) parallel ray diverging as if from near F; extend backwards with dashed lines.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_3.2_trap_half_covered_lens",
@@ -2431,7 +2848,7 @@
       "imageOn": null,
       "variantId": "phys_0625_3.3_em_comms_reasons_v2",
       "type": "multiple-choice",
-      "prompt": "According to CIE 0625, why are microwaves suitable for mobile phones and wireless internet (Wi-Fi)?",
+      "prompt": "Why are microwaves suitable for mobile phones and wireless internet (Wi-Fi)?",
       "options": [
         "They are blocked completely by all walls and need huge aerials",
         "They travel faster than visible light in a vacuum",

@@ -106,7 +106,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What was Georges Clemenceau's primary aim at Versailles?",
-    "answer": "To make France safe from any possible German attack in the future by weakening Germany as much as possible economically, militarily, and territorially, and securing financial reparations.",
+    "answer": "Make France safe from future German attack by severely weakening Germany's army, economy, and land, plus heavy reparations.",
     "why": ""
   },
   {
@@ -196,7 +196,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why didn't Clemenceau trust Lloyd George during the negotiations?",
-    "answer": "Clemenceau felt Lloyd George was hypocritical—willing to go easy on Germany in Europe (leaving France vulnerable on land), while demanding harsh colonial and naval terms internationally to suit Britain.",
+    "answer": "He felt Lloyd George was hypocritical: soft on Germany in Europe (leaving France exposed) while demanding harsh naval/colonial limits for Britain.",
     "why": ""
   },
   {
@@ -456,7 +456,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why did critics argue that the Treaty of Versailles punished the wrong people in Germany?",
-    "answer": "Kaiser Wilhelm II, who took Germany into the war, had abdicated and fled to the Netherlands in November 1918; the new democratic Weimar Republic had to sign the treaty and bear the humiliation.",
+    "answer": "Kaiser Wilhelm II had abdicated in Nov 1918, leaving the brand-new democratic Weimar Republic to sign the treaty and take the blame.",
     "why": ""
   },
   {
@@ -515,8 +515,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which 1919 peace treaty dealt with Austria, and when was it signed?",
-    "answer": "The Treaty of St Germain, signed in September 1919.",
+    "prompt": "Which 1919 peace treaty dealt with Austria?",
+    "answer": "The Treaty of St Germain (signed September 1919).",
     "why": ""
   },
   {
@@ -535,8 +535,16 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which territories did Austria lose under the Treaty of St Germain (1919)?",
-    "answer": "Wealthy industrial regions of Bohemia and Moravia went to the new state of Czechoslovakia; Dalmatia, Bosnia, and Herzegovina joined the new Yugoslavia; Galicia went to Poland; and South Tyrol, Trentino, and Istria were ceded to Italy.",
+    "prompt": "Which Austrian territories went to Czechoslovakia and Yugoslavia under St Germain (1919)?",
+    "answer": "Bohemia and Moravia went to Czechoslovakia; Dalmatia, Bosnia, and Herzegovina went to Yugoslavia.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q049_49_b",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "Which Austrian territories went to Poland and Italy under St Germain (1919)?",
+    "answer": "Galicia went to Poland; South Tyrol, Trentino, and Istria went to Italy.",
     "why": ""
   },
   {
@@ -575,8 +583,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which peace treaty dealt with Hungary, and when was it signed?",
-    "answer": "The Treaty of Trianon, signed in June 1920.",
+    "prompt": "Which 1920 peace treaty dealt with Hungary?",
+    "answer": "The Treaty of Trianon (signed June 1920).",
     "why": ""
   },
   {
@@ -586,7 +594,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Which territories did Hungary lose under the Treaty of Trianon (1920)?",
-    "answer": "Slovakia, Ruthenia, and Bratislava went to Czechoslovakia; Croatia and Slovenia to Yugoslavia; Transylvania and part of the Banat to Romania (losing raw materials and population).",
+    "answer": "Slovakia and Ruthenia to Czechoslovakia; Croatia and Slovenia to Yugoslavia; Transylvania to Romania.",
     "why": ""
   },
   {
@@ -615,8 +623,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which peace treaty dealt with Bulgaria, and when was it signed?",
-    "answer": "The Treaty of Neuilly, signed in November 1919.",
+    "prompt": "Which 1919 peace treaty dealt with Bulgaria?",
+    "answer": "The Treaty of Neuilly (signed November 1919).",
     "why": ""
   },
   {
@@ -655,8 +663,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which peace treaty dealt with the Ottoman Empire (Turkey), and when was it signed?",
-    "answer": "The Treaty of Sèvres, signed in August 1920.",
+    "prompt": "Which 1920 peace treaty originally dealt with the Ottoman Empire (Turkey)?",
+    "answer": "The Treaty of Sèvres (signed August 1920).",
     "why": ""
   },
   {
@@ -666,7 +674,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What competing Allied motives shaped the Treaty of Sèvres (1920)?",
-    "answer": "Italy demanded Turkish land as reward for joining the Entente in 1915; Britain sought Middle Eastern oil fields in Iraq and Iran; US President Wilson hoped for Armenian independence.",
+    "answer": "Italy wanted Turkish land promised in 1915; Britain wanted Middle Eastern oil (Iraq); Wilson hoped for Armenian independence.",
     "why": ""
   },
   {
@@ -726,7 +734,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What happened during the Turkish War of Independence (1920–22)?",
-    "answer": "Mustafa Kemal's nationalists forced Greek troops out of Smyrna, negotiated a French withdrawal, and reached a British compromise after the 1922 armistice (while Armenia joined the USSR).",
+    "answer": "Mustafa Kemal's nationalists drove Greek forces out of Smyrna and forced France and Britain to withdraw or compromise by 1922.",
     "why": ""
   },
   {
@@ -735,8 +743,8 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Which treaty replaced the Treaty of Sèvres in July 1923, and what lands did it recognise as Turkish?",
-    "answer": "The Treaty of Lausanne (July 1923), which recognised Smyrna, Anatolia, and Eastern Thrace as sovereign Turkish territory.",
+    "prompt": "Which July 1923 treaty replaced Sèvres, and what lands did it confirm as Turkish?",
+    "answer": "The Treaty of Lausanne (July 1923), recognising Smyrna, Anatolia, and Eastern Thrace as Turkish.",
     "why": ""
   },
   {
@@ -795,8 +803,16 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "What triggered the 1920 Kapp Putsch, and how was it defeated?",
-    "answer": "It was triggered by the government's attempt to disband the Freikorps to comply with Versailles army limits, and was defeated by a general strike of Berlin workers.",
+    "prompt": "What triggered the 1920 Kapp Putsch in Germany?",
+    "answer": "Weimar's attempt to disband the Freikorps to meet Versailles army limits.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_q060_60_p2_b",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "How was the 1920 Kapp Putsch defeated?",
+    "answer": "Berlin workers launched a general strike that paralysed water, power, and transport.",
     "why": ""
   },
   {
@@ -836,7 +852,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "How did Chancellor Gustav Stresemann end the Ruhr crisis and hyperinflation in late 1923?",
-    "answer": "Appointed in August 1923, he called off passive resistance in the Ruhr, burned the worthless old paper marks, and launched a temporary currency called the Rentenmark (October 1923).",
+    "answer": "He ended passive resistance in the Ruhr, scrapped worthless marks, and introduced a new currency — the Rentenmark (Oct 1923).",
     "why": ""
   },
   {
@@ -876,7 +892,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "How did WWI's impact on France shape Clemenceau's demands in 1919?",
-    "answer": "France suffered the highest military and civilian death toll plus catastrophic devastation of its northeast countryside and towns, driving demands for harsh security and reparations.",
+    "answer": "France suffered huge casualties and devastated northeast towns/farmland, driving demands for harsh security and reparations.",
     "why": ""
   },
   {
@@ -896,7 +912,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What territorial demands did Georges Clemenceau initially push for at Versailles?",
-    "answer": "An independent Rhineland buffer state, return of Alsace-Lorraine, ownership of the Saar industrial coalfields, a share of Germany's colonies, and ideally breaking Germany into smaller states.",
+    "answer": "An independent Rhineland, return of Alsace-Lorraine, Saar coalfields, German colonies, and ideally splitting Germany up.",
     "why": ""
   },
   {
@@ -916,7 +932,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why was Lloyd George more moderate in private than his 'squeeze Germany' election pledge?",
-    "answer": "He wanted Germany's economy to recover as a major British trading partner, and feared crippling poverty would spark a Bolshevik-style communist revolution (like Russia in 1917).",
+    "answer": "He wanted Germany to recover as a British trading partner and feared poverty would spark a Bolshevik-style revolution.",
     "why": ""
   },
   {
@@ -926,7 +942,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why are Britain's military and colonial demands at Versailles seen as self-interested?",
-    "answer": "While opposing total destruction of Germany's army, Britain demanded drastic naval limits (6 battleships, 0 submarines) and German colonies to remove its main naval rival and expand its empire to its peak size.",
+    "answer": "Britain softened land terms yet demanded tiny naval limits (6 battleships, 0 U-boats) and German colonies to protect its empire.",
     "why": ""
   },
   {
@@ -966,7 +982,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why did France still feel vulnerable despite Alsace-Lorraine, reparations, and a demilitarised Rhineland?",
-    "answer": "Clemenceau gave up an independent Rhineland for an Anglo-American Treaty of Guarantee; when the US Senate rejected Versailles, Britain also withdrew, leaving France without formal military backing.",
+    "answer": "Clemenceau traded an independent Rhineland for an Anglo-American security guarantee, which collapsed when the US Senate rejected Versailles.",
     "why": ""
   },
   {
@@ -976,7 +992,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Which aspects of the 1919 peace settlement pleased Woodrow Wilson?",
-    "answer": "Creation of the League of Nations, avoiding France's extreme demand to break up Germany, and self-determination for new Eastern European states (Poland, Czechoslovakia, Yugoslavia).",
+    "answer": "The League of Nations, preventing Germany's break-up, and self-determination for Poland, Czechoslovakia, and Yugoslavia.",
     "why": ""
   },
   {
@@ -996,7 +1012,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why did Germans call Versailles reparations and territorial losses a 'double punishment'?",
-    "answer": "Germany signed a 'blank cheque' in 1919 (set at £6.6 billion in 1921) while losing key industrial regions (Alsace-Lorraine iron ore, Saar coal, Upper Silesia industry) needed to pay.",
+    "answer": "Germany faced £6.6 billion in reparations while losing the industrial regions (Alsace-Lorraine, Saar, Upper Silesia) needed to pay.",
     "why": ""
   },
   {
@@ -1016,7 +1032,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "How did Versailles fuel right-wing putsches in Germany between 1920 and 1923?",
-    "answer": "Anger over the treaty sparked the 1920 Kapp Putsch (by disbanded Freikorps) and Hitler's November 1923 Munich Putsch, while the 100,000-man army cap left Weimar too weak to suppress extremists easily.",
+    "answer": "Treaty anger sparked the 1920 Kapp Putsch and 1923 Munich Putsch, while the 100,000-man army cap left Weimar weak.",
     "why": ""
   },
   {
@@ -1026,7 +1042,7 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What sequence of events unfolded during the 1923 Ruhr Crisis?",
-    "answer": "After paying £50 million in 1921, Germany defaulted in 1922; French and Belgian troops occupied the Ruhr in Jan 1923; Weimar ordered passive resistance (French forces killed >100 workers) and printed money to pay strikers.",
+    "answer": "Germany defaulted (1922) → France/Belgium occupied the Ruhr (Jan 1923) → Weimar ordered passive resistance and printed money to pay strikers.",
     "why": ""
   },
   {
@@ -1112,8 +1128,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why did Germans claim the Treaty of Versailles betrayed the November 1918 Armistice?",
-    "answer": "Germans signed the November 1918 Armistice expecting a fair peace based on Wilson's Fourteen Points, yet Versailles imposed a punitive Diktat and denied self-determination to Germans.",
-    "why": "0470 the exam(b) regularly tests why Germans felt cheated by Versailles after agreeing to the Armistice."
+    "answer": "Germans signed the Nov 1918 Armistice expecting Wilson's Fourteen Points, but got a dictated treaty denying them self-determination.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq1_fourteen_points_specifics_p2",
@@ -1190,8 +1206,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What were the exact terms of the Treaty of Versailles regarding the Rhineland?",
-    "answer": "It remained German territory, but the west bank and a 50 km strip east of the Rhine were permanently demilitarised (no German troops or fortifications). Allied troops occupied the west bank for 15 years at Germany's expense.",
-    "why": "Students wrongly say France annexed the Rhineland—it stayed German, demilitarised, and temporarily Allied-occupied."
+    "answer": "Stayed German territory, permanently demilitarised (west bank + 50 km east strip), and Allied-occupied for 15 years at Germany's cost.",
+    "why": "France did not annex the Rhineland; it remained German land."
   },
   {
     "id": "hist_0470_kq1_rhineland_exact_terms",
@@ -1216,8 +1232,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What exact naval and command limits did the Treaty of Versailles impose on Germany?",
-    "answer": "The Navy was capped at 15,000 sailors, 6 battleships (<10,000 tonnes), 6 light cruisers, 12 destroyers, 12 torpedo boats, and zero submarines; the German General Staff was abolished.",
-    "why": "Specific naval figures strengthen 4-mark answers on Versailles military terms."
+    "answer": "15,000 sailors, 6 battleships, 6 light cruisers, 12 destroyers, 12 torpedo boats, zero submarines, and no General Staff.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq1_military_fine_print_scapa_flow",
@@ -1268,8 +1284,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What was David Lloyd George's Fontainebleau Memorandum (March 1919)?",
-    "answer": "A secret document written at the Paris Peace Conference warning Clemenceau that an overly harsh treaty would drive a bitter Germany into Communism or a future war of revenge, urging moderate terms so Germany could recover and trade.",
-    "why": "Classic 0470 past-the exam-mark and 6-mark question showing the clash between British moderation and French security demands."
+    "answer": "Lloyd George's March 1919 warning that a harsh treaty would drive Germany to Communism or revenge war, urging moderate terms.",
+    "why": "Highlights Britain's push for moderation versus French security demands."
   },
   {
     "id": "hist_0470_kq1_fontainebleau_memorandum",
@@ -1294,8 +1310,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "Why did Italian PM Vittorio Orlando walk out of Paris in April 1919, sparking 'mutilated victory' anger?",
-    "answer": "Britain and France had promised Italy Dalmatia and colonial gains in the secret 1915 Treaty of London, but Wilson applied self-determination and gave Dalmatia and Fiume to Yugoslavia instead—fuelling Mussolini's rise.",
-    "why": "Explains why even a victorious Allied power (Italy) resented the 1919 peace treaties—key for KQ1 and KQ3 links."
+    "answer": "Britain and France promised Dalmatia in the 1915 Treaty of London, but Wilson gave Dalmatia and Fiume to Yugoslavia instead.",
+    "why": "Resentment over 'mutilated victory' helped fuel Mussolini's rise."
   },
   {
     "id": "hist_0470_kq1_italy_orlando_mutilated_victory",
@@ -1319,9 +1335,9 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "What was the 1919 League of Nations Mandate System, and why did Wilson accept it as a compromise?",
-    "answer": "Confiscated German and Ottoman colonies were assigned to Allied powers (mostly Britain, France, Japan, South Africa, Australia) to govern 'in trust' toward eventual self-rule, preventing outright annexation.",
-    "why": "Tests how mandates bridged Wilson's anti-imperialism and Anglo-French colonial demands."
+    "prompt": "What was the 1919 League of Nations Mandate System?",
+    "answer": "German and Ottoman colonies were assigned to Allied powers (e.g. Britain, France) to govern 'in trust' toward eventual self-rule.",
+    "why": "It bridged Wilson's anti-imperialism and Anglo-French colonial demands."
   },
   {
     "id": "hist_0470_kq1_mandate_system",
@@ -1371,9 +1387,17 @@
     "subject": "0470",
     "subtopic": "KQ1",
     "type": "flashcard",
-    "prompt": "Why were the Treaties of St Germain (1919) and Trianon (1920) accused of violating Wilson's principle of self-determination?",
-    "answer": "St Germain placed 3 million German speakers (Sudeten Germans) inside Czechoslovakia and barred Austria from uniting with Germany; Trianon stripped Hungary of two-thirds of its land and left 3 million ethnic Hungarians under Romanian, Czech, and Yugoslav rule.",
-    "why": "High-scoring the exam(c) evidence proving self-determination was applied selectively against the defeated Central Powers."
+    "prompt": "How did the Treaty of St Germain (1919) violate self-determination?",
+    "answer": "It placed 3 million Sudeten Germans inside Czechoslovakia and banned Austria from uniting with Germany (Anschluss).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq1_st_germain_trianon_minorities_b",
+    "subtopic": "KQ1",
+    "type": "flashcard",
+    "prompt": "How did the Treaty of Trianon (1920) violate self-determination?",
+    "answer": "It stripped Hungary of two-thirds of its land and left 3 million ethnic Hungarians under Romanian, Czech, and Yugoslav rule.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq1_st_germain_trianon_minorities",
@@ -1398,8 +1422,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "How did the Treaty of Lausanne (July 1923) overturn the Treaty of Sèvres (1920)?",
-    "answer": "Lausanne returned Anatolia, Smyrna, and Eastern Thrace to Turkey, cancelled all reparations, removed all military limits (Sèvres had capped Turkey's army at 50,000), and restored Turkish sovereignty over the Straits.",
-    "why": "Tests the exact revisions Turkey won under Mustafa Kemal at Lausanne."
+    "answer": "Returned Anatolia, Smyrna, and Eastern Thrace to Turkey, cancelled reparations, removed army caps, and restored control of the Straits.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq1_sevres_vs_lausanne_trap",
@@ -1528,8 +1552,8 @@
     "subtopic": "KQ1",
     "type": "flashcard",
     "prompt": "What was the 'Stab-in-the-Back' myth (Dolchstoßlegende) promoted by German generals after 1918?",
-    "answer": "Generals like Hindenburg and Ludendorff falsely claimed the German army had been undefeated in November 1918 and was betrayed on the home front by politicians signing the Armistice.",
-    "why": "Core 0470 term explaining why nationalists blamed Weimar democracy rather than the Kaiser or army for defeat."
+    "answer": "German generals falsely claimed the army was undefeated in 1918 and betrayed at home by politicians who signed the Armistice.",
+    "why": "Shifted blame onto Weimar democracy rather than the Kaiser or army."
   },
   {
     "id": "hist_0470_kq1_stab_in_the_back_november_criminals_p2",

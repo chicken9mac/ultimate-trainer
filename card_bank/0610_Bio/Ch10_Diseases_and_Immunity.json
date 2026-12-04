@@ -497,7 +497,7 @@
       "subject": "0610",
       "subtopic": "10.1",
       "type": "flashcard",
-      "prompt": "Define active immunity in CIE 0610 wording.",
+      "prompt": "Define active immunity.",
       "answer": "Defence against a pathogen by antibody production in the body.",
       "mastery": 0.55,
       "stability": 0.42,
@@ -593,8 +593,8 @@
       "subject": "0610",
       "subtopic": "10.1",
       "type": "flashcard",
-      "prompt": "Describe what antibodies are and how they act on pathogens.",
-      "answer": "Proteins produced by lymphocytes that bind to antigens, leading to direct destruction of pathogens or marking them for destruction by phagocytes.",
+      "prompt": "How do antibodies defend the body against pathogens?",
+      "answer": "Antibodies (proteins made by lymphocytes) bind complementary antigens, destroying pathogens directly or marking them for phagocytes.",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -881,7 +881,7 @@
       "subject": "0610",
       "subtopic": "10.1",
       "type": "flashcard",
-      "prompt": "Define passive immunity and state whether memory cells are produced.",
+      "prompt": "Define passive immunity.",
       "answer": "Short-term defence against a pathogen by antibodies acquired from another individual; NO memory cells are produced.",
       "mastery": 0.55,
       "stability": 0.42,
@@ -929,8 +929,8 @@
       "subject": "0610",
       "subtopic": "10.1",
       "type": "flashcard",
-      "prompt": "Explain the importance of breast-feeding and the placenta in infant passive immunity.",
-      "answer": "Mother's antibodies cross the placenta before birth and are passed in breast milk after birth, giving immediate protection while the infant's immune system matures.",
+      "prompt": "Explain the importance of the placenta and breast-feeding in infant passive immunity.",
+      "answer": "Mother's antibodies cross the placenta before birth and pass in breast milk after birth, protecting the infant while its immunity matures.",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -977,7 +977,7 @@
       "subject": "0610",
       "subtopic": "10.1",
       "type": "flashcard",
-      "prompt": "State the type of pathogen that causes cholera and how it is transmitted.",
+      "prompt": "Name the pathogen that causes cholera and its route of transmission.",
       "answer": "Caused by a bacterium (Vibrio cholerae), transmitted in contaminated water.",
       "mastery": 0.55,
       "stability": 0.42,
@@ -1026,7 +1026,7 @@
       "subtopic": "10.1",
       "type": "flashcard",
       "prompt": "Explain how the cholera toxin causes diarrhoea and dehydration.",
-      "answer": "Toxin causes secretion of chloride ions into the small intestine -> lowers water potential -> water moves into gut by osmosis -> diarrhoea, dehydration & ion loss.",
+      "answer": "Toxin triggers chloride ion secretion into the small intestine, lowering water potential so water moves into the gut by osmosis.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1038,7 +1038,8 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Osmotic water loss into the gut causes watery diarrhoea, dehydration, and loss of mineral ions."
     },
     {
       "id": "bio_0610_10.1_cholera_toxin",
@@ -1083,9 +1084,9 @@
       "imageOn": null,
       "variantId": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph_v1",
       "type": "flashcard",
-      "prompt": "Describe the blood antibody concentration graph following passive immunity (injected antibodies).",
-      "answer": "Immediate high peak at injection/transfer, followed by a steady decline back to zero because NO memory cells are produced.",
-      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency questions immunity questions."
+      "prompt": "On a graph of antibody concentration against time, how does passive immunity differ from active immunity?",
+      "answer": "Passive immunity starts immediately at a high antibody peak and falls steadily to zero; active immunity rises after a lag and forms memory cells.",
+      "why": "Passive antibodies are injected or transferred ready-made and gradually break down without renewal."
     },
     {
       "id": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph",
@@ -1130,8 +1131,8 @@
       "variantId": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph_p2_v1",
       "type": "flashcard",
       "prompt": "Compare the secondary active immune response graph to the primary response on re-exposure.",
-      "answer": "Due to memory cells, the secondary response has a shorter delay, MUCH faster rise, higher peak antibody concentration, and stays high longer.",
-      "why": "Interpreting antibody-concentration-vs-time graphs is one of the highest-frequency questions immunity questions."
+      "answer": "Due to memory cells, the secondary response has a shorter delay, much faster rise, higher peak antibody level, and lasts longer.",
+      "why": "Memory cells from the first exposure divide rapidly to make complementary antibodies on re-infection."
     },
     {
       "id": "bio_0610_10.1_trap_primary_vs_secondary_immune_graph_p2",
@@ -1176,8 +1177,8 @@
       "variantId": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes_v1",
       "type": "flashcard",
       "prompt": "Distinguish between antibodies and antibiotics.",
-      "answer": "Antibodies: specific proteins made by lymphocytes that act against bacteria AND viruses. Antibiotics: medicinal drugs that kill bacteria ONLY (ineffective against viruses).",
-      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic past papers traps."
+      "answer": "Antibodies: proteins made by lymphocytes acting against bacteria and viruses. Antibiotics: drugs killing bacteria ONLY (not viruses).",
+      "why": "Viruses lack cell walls and replicate inside host cells, so antibiotics do not affect them."
     },
     {
       "id": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes",
@@ -1221,9 +1222,9 @@
       "imageOn": null,
       "variantId": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes_p2_v1",
       "type": "flashcard",
-      "prompt": "Distinguish the immune roles of lymphocytes vs phagocytes (and antigens).",
-      "answer": "Antigens are surface proteins on pathogens. Lymphocytes produce complementary antibodies against antigens; phagocytes engulf and digest pathogens (never make antibodies).",
-      "why": "Mixing up antibodies vs antibiotics or claiming phagocytes produce antibodies are classic past papers traps."
+      "prompt": "Distinguish the immune roles of lymphocytes, phagocytes, and antigens.",
+      "answer": "Antigens: pathogen surface proteins. Lymphocytes: make complementary antibodies. Phagocytes: engulf and digest pathogens.",
+      "why": "Only lymphocytes produce antibodies; phagocytes destroy pathogens by phagocytosis."
     },
     {
       "id": "bio_0610_10.1_trap_antibodies_vs_antibiotics_phagocytes_p2",

@@ -26,7 +26,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "How did the League of Nations decide what to do over Upper Silesia?",
-    "answer": "They organised a peaceful plebiscite (vote) of the local population and partitioned the region accordingly (roughly two-thirds/industrial areas to Germany, one-third/rural areas to Poland, with economic safeguards).",
+    "answer": "Held a peaceful plebiscite (1921) and partitioned Upper Silesia (~2/3 industrial to Germany, ~1/3 rural to Poland) with trade safeguards.",
     "why": ""
   },
   {
@@ -135,8 +135,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "When was the Locarno Treaty signed, and what did Germany agree to in it?",
-    "answer": "1925; Germany accepted its western borders as set out in the Treaty of Versailles (paving the way for Germany to join the League in 1926).",
+    "prompt": "What did Germany agree to in the 1925 Locarno Treaties?",
+    "answer": "Germany accepted its western borders set by Versailles (paving the way to join the League in 1926).",
     "why": ""
   },
   {
@@ -145,8 +145,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "When was the Kellogg-Briand Pact signed, and what did its 65 signatory nations promise?",
-    "answer": "1928 (27th August 1928); 65 countries signed promising not to use force/war as an instrument of national policy to settle disputes.",
+    "prompt": "What did 65 nations promise in the 1928 Kellogg–Briand Pact?",
+    "answer": "Not to use war as an instrument of national policy to settle international disputes (August 1928).",
     "why": ""
   },
   {
@@ -236,7 +236,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "Italy broke the Covenant of the League by bombarding and invading Corfu in 1923. Why did Mussolini claim he acted?",
-    "answer": "Because Greece did not immediately pay the 50 million lire compensation Mussolini demanded for the death of Tellini or hand over the murderers (whose identities Greece did not know).",
+    "answer": "Greece refused to pay Mussolini's 50 million lire demand immediately or hand over General Tellini's unknown killers.",
     "why": ""
   },
   {
@@ -265,8 +265,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "In what year did the Washington Naval Conference take place, and what was agreed?",
-    "answer": "1921; the USA, Japan, Britain, and France agreed to limit the size of their navies (in a 5:5:3:1.75 ratio), which was the furthest disarmament progressed in the 1920s.",
+    "prompt": "What was agreed at the 1921 Washington Naval Conference?",
+    "answer": "USA, Britain, Japan, and France limited warship tonnage (5:5:3:1.75 ratio) — the peak of 1920s disarmament.",
     "why": ""
   },
   {
@@ -346,7 +346,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "Why did the League not impose economic or military sanctions against Japan over Manchuria?",
-    "answer": "Britain and France did not want to risk losing trade in the Far East during the Great Depression or send troops and warships halfway across the world, and economic sanctions would have been ineffective without the USA.",
+    "answer": "Britain and France feared losing Far East trade in the Depression, wouldn't send forces so far, and sanctions lacked US backing.",
     "why": ""
   },
   {
@@ -476,7 +476,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "What were the four main aims of the League of Nations?",
-    "answer": "(1) Discourage aggression from any nation; (2) encourage international cooperation in business and trade; (3) encourage disarmament; (4) improve living and working conditions worldwide.",
+    "answer": "1) Discourage aggression; 2) encourage trade cooperation; 3) encourage disarmament; 4) improve global living and working conditions.",
     "why": ""
   },
   {
@@ -505,8 +505,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Why was Germany absent from the League in 1920, and when was it a member?",
-    "answer": "Germany was barred under the Treaty of Versailles until it proved peaceful; it joined in 1926 and left in 1933.",
+    "prompt": "Why was Germany excluded from the League in 1920, and what years was it a member?",
+    "answer": "Barred by Versailles until proving peaceful; it joined in 1926 and Hitler walked out in 1933.",
     "why": ""
   },
   {
@@ -515,8 +515,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Why was the USSR absent from the League in 1920, and when was it a member?",
-    "answer": "It was excluded as a revolutionary communist state and distrusted Britain and France for aiding the Whites in the Russian Civil War; it joined in 1934 and was expelled in December 1939.",
+    "prompt": "Why was the USSR excluded from the League in 1920, and when was it a member?",
+    "answer": "Excluded as a communist state (and distrusted the West over the Russian Civil War); joined 1934, expelled Dec 1939.",
     "why": ""
   },
   {
@@ -525,8 +525,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Which major powers were NOT ALLOWED to join the League in 1920, and why?",
-    "answer": "Germany (barred by the Allies over WWI war guilt) and the USSR (excluded by Western anti-communism).",
+    "prompt": "Which two major powers were barred from joining the League in 1920?",
+    "answer": "Germany (blamed for WWI) and the USSR (excluded by Western anti-communism).",
     "why": ""
   },
   {
@@ -535,8 +535,8 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Which major powers CHOSE not to join the League in 1920, and why?",
-    "answer": "The USA (isolationism and fear of being dragged into European wars) and the USSR (hostility toward capitalist powers).",
+    "prompt": "Which major power chose NOT to join the League in 1920, and why?",
+    "answer": "The USA — the Senate preferred isolationism and refused to be dragged into European wars.",
     "why": ""
   },
   {
@@ -706,7 +706,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "Why did Britain and France have far greater leverage to stop Italy in Abyssinia than Japan in Manchuria?",
-    "answer": "Abyssinia bordered British and French East African colonies, and Britain and France controlled the Suez Canal carrying Mussolini's troops; closing Suez and banning oil would have paralysed the invasion.",
+    "answer": "Abyssinia bordered British/French colonies, and Britain/France controlled the Suez Canal — closing Suez and banning oil would have halted Italy.",
     "why": ""
   },
   {
@@ -725,9 +725,9 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Where was the Permanent Court of International Justice (PCIJ) based, and what were its role and limit?",
-    "answer": "Based at The Hague (15 judges), it settled legal border and shipping disputes if both sides agreed, but had no power to enforce its rulings.",
-    "why": "4-mark questions on League structure regularly test the PCIJ alongside the Assembly and Council."
+    "prompt": "What was the role and main limit of the Permanent Court of International Justice (PCIJ)?",
+    "answer": "Based at The Hague (15 judges), it settled legal border/shipping disputes by consent, but could not enforce rulings.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_secretariat_pcij_mandates",
@@ -804,7 +804,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "Why did the 1924 Geneva Protocol fail to strengthen the League of Nations?",
-    "answer": "A newly elected British Conservative government refused to sign it, fearing Britain would be forced to enforce disputes and dragged into foreign wars—leaving the League's loophole open.",
+    "answer": "A new British Conservative government refused to sign, fearing Britain would be dragged into enforcing foreign disputes.",
     "why": ""
   },
   {
@@ -856,7 +856,7 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "How did the League of Nations resolve the 1924–25 dispute over oil-rich Mosul?",
-    "answer": "Claimed by both Turkey and British-mandated Iraq, Mosul was awarded to Iraq in 1925 and Turkey peacefully accepted—a peacekeeping success, though critics suspected British bias.",
+    "answer": "Awarded oil-rich Mosul to British-mandated Iraq (1925) over Turkey's claim, and Turkey peacefully accepted.",
     "why": "Adds a strong 1920s success case study beyond Aaland and Bulgaria (c) essays."
   },
   {
@@ -908,8 +908,8 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "How did the League of Nations rescue Austria (1922) and Hungary (1923) from economic collapse?",
-    "answer": "The League's Economic and Financial Organisation arranged international rescue loans, sent financial experts to Vienna and Budapest, stabilised their currencies, and balanced their budgets—preventing hyperinflation and revolution.",
-    "why": "Frequently credited in 0470 mark schemes as a major 1920s success that students almost always forget."
+    "answer": "The League arranged international rescue loans and sent financial advisers to stabilise their currencies and balance budgets.",
+    "why": "Prevented hyperinflation and economic collapse in Central Europe."
   },
   {
     "id": "hist_0470_kq2_austria_hungary_financial_rescues",
@@ -986,8 +986,8 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "What were the hidden weaknesses of the 1925 Locarno Treaties?",
-    "answer": "Negotiated OUTSIDE the League (sidelining its authority), Locarno saw Germany guarantee its western borders but refuse to guarantee its eastern borders with Poland and Czechoslovakia.",
-    "why": "Essential 6-mark/10-mark nuance: Stresemann left the door open to revise Germany's eastern borders later."
+    "answer": "Negotiated outside the League, and Germany guaranteed only its western borders — leaving eastern borders (Poland/Czechoslovakia) open.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_locarno_kellogg_briand_traps",
@@ -1063,9 +1063,9 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "Who led the League's International Labour Organization (ILO), and what reforms did it achieve?",
-    "answer": "Led by Albert Thomas, it brought governments, employers, and workers together annually, banned poisonous white lead in paint, restricted child labour, and promoted a 48-hour week.",
-    "why": "Specific details (Albert Thomas, white lead, child labour, 48-hour week) strengthen 4-mark and 10-mark answers."
+    "prompt": "What key workplace reforms did the League's ILO achieve under Albert Thomas?",
+    "answer": "Banned poisonous white lead in paint, restricted child labour, and promoted a 48-hour working week.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_ilo_limits_p2",
@@ -1089,9 +1089,9 @@
     "subject": "0470",
     "subtopic": "KQ2",
     "type": "flashcard",
-    "prompt": "What was the 'Nansen Passport', and what did Fridtjof Nansen's Refugees Commission achieve?",
-    "answer": "Introduced in 1922, the Nansen Passport gave stateless refugees legal travel/work ID; Nansen's commission aided 400,000+ POWs and 1.5 million refugees.",
-    "why": "Concrete statistics (Nansen Passport, 400,000+ POWs, 1.5M refugees) anchor top-band humanitarian answers."
+    "prompt": "What was the 'Nansen Passport' (1922) created by the League's Refugees Commission?",
+    "answer": "An international ID letting stateless refugees travel and work; Nansen's commission aided 400,000+ POWs and 1.5M refugees.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_health_refugees_limits",
@@ -1246,8 +1246,8 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "Besides Hitler's walkout and French fears, what other flaws doomed the 1932–34 Disarmament Conference?",
-    "answer": "Powers couldn't agree on 'offensive' vs 'defensive' weapons; resolutions banning civilian bombing and chemical weapons lacked enforcement; Britain later undermined collective limits via the 1935 Anglo-German Naval Agreement.",
-    "why": "Shows multiple structural and Anglo-French flaws behind the failure of disarmament."
+    "answer": "States couldn't define offensive vs defensive weapons, bans lacked enforcement, and Britain signed the 1935 Anglo-German Naval Agreement.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_disarmament_conference_failures_p2",
@@ -1272,8 +1272,8 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "How did the Great Depression and Japanese army aims drive the 1931 invasion of Manchuria?",
-    "answer": "The Depression slashed Japanese silk exports to the USA by 50%, causing mass hardship; Japan's hawkish Kwantung Army wanted Manchuria's coal, iron, and farmland for Japan's growing population.",
-    "why": "Explains *why* Japan invaded—a 6-mark staple on the Manchurian Crisis."
+    "answer": "The Depression halved Japanese silk exports to the USA, pushing the Kwantung Army to seize Manchuria's coal, iron, and farmland.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq2_manchuria_motives_jehol",
@@ -1376,8 +1376,8 @@
     "subtopic": "KQ2",
     "type": "flashcard",
     "prompt": "What did Article 16 of the League of Nations Covenant require against an illegal aggressor?",
-    "answer": "It required automatic trade and financial relations to be severed (collective economic sanctions) against any nation resorting to illegal war, though members rarely enforced it fully.",
-    "why": "Precision on Covenant articles separates top-band KQ2 responses from generic descriptions."
+    "answer": "Automatic collective economic sanctions (severing trade and finance) against any state resorting to illegal war.",
+    "why": "In practice, members rarely enforced Article 16 fully."
   },
   {
     "id": "hist_0470_kq2_article10_vs_article16",

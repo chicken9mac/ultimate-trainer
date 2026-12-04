@@ -91,27 +91,46 @@ def assign_day(subj_code, ch_num, subtopic, idx_in_group, total_in_group):
         return 12
     return 0
 
-def infer_media(subj_code, ch_num, subtopic, prompt_text, ans_len=0):
-    """Attach ONLY our 9 clean raster JPEGs when strictly relevant AND answer is concise (no coded SVGs, no long-answer + photo overload!)."""
-    if ans_len > 240:
-        return None
-    t = prompt_text.lower()
-    if subj_code == "0610":
-        if ch_num == 16:
-            if any(w in t for w in ("insect-pollinated", "anther", "stigma", "sepal", "carpel", "stamen")): return "flower"
-            if any(w in t for w in ("placenta", "umbilical")): return "placenta"
-        if ch_num == 17 and "meiosis" in t: return "meiosis"
-    elif subj_code == "0620":
-        if ch_num == 11 and any(w in t for w in ("fractionating", "fractional distillation", "bitumen", "refinery gas")): return "distillation"
-        if ch_num == 12 and any(w in t for w in ("chromatography", "baseline", "solvent front", "rf")): return "chromatography"
-    elif subj_code == "0625":
-        if ch_num == 4:
-            if any(w in t for w in ("split-ring", "commutator", "d.c. motor", "dc motor")): return "motor"
-            if any(w in t for w in ("fleming", "left-hand rule")): return "fleming"
-            if any(w in t for w in ("transformer", "step-up", "step-down", "soft iron core")): return "transformer"
-    elif subj_code == "0470":
-        if subtopic == "KQ5" and any(w in t for w in ("quarantine", "blockade", "missile crisis", "bay of pigs", "thirteen days")): return "cuba_map"
-    return None
+# Exact curated card-ID whitelist: ONLY attach a verified textbook/exam diagram when the visual
+# genuinely teaches a labeled structure, ray diagram, graph, or apparatus (ZERO substring accidents or fluff!).
+MEDIA_BY_ID = {
+    # Bio 0610
+    "0610_16_13": "flower",
+    "0610_16_14": "flower",
+    "0610_16_15": "flower",
+    "0610_16_34": "placenta",
+    "0610_17_14": "meiosis",
+    "0610_17_15": "meiosis",
+    "bio_0610_6.2_leaf_layers_order": "leaf_section",
+    "bio_0610_6.2_leaf_palisade_mesophyll": "leaf_section",
+    "bio_0610_6.2_leaf_spongy_mesophyll": "leaf_section",
+    "bio_0610_6.2_leaf_guard_cells_stomata": "leaf_section",
+    # Chem 0620
+    "chem_0620_5.1_endo_diagram_levels": "energy_profile",
+    "chem_0620_5.1_endo_diagram_arrows": "energy_profile",
+    "chem_0620_5.1_trap_catalyst_pathway_diagram": "energy_profile",
+    "chem_0620_11.3_fractional_distillation_principle": "distillation",
+    "chem_0620_11.3_fractional_distillation_trends": "distillation",
+    "chem_0620_12.3_chromatography_pencil_baseline": "chromatography",
+    "chem_0620_12.3_chromatography_rf_formula": "chromatography",
+    # Phys 0625
+    "phys_0625_3.1_wavelength_amplitude": "wave_graph",
+    "phys_0625_3.1_trap_graph_lambda_vs_T": "wave_graph",
+    "phys_0625_3.2_refraction_direction": "refraction",
+    "phys_0625_3.2_snells_law": "refraction",
+    "phys_0625_3.2_converging_lens_cases": "lens_ray",
+    "phys_0625_4.5_dc_motor_turning": "motor",
+    "phys_0625_4.5_dc_motor_commutator": "motor",
+    "phys_0625_4.5_flemings_lhr": "fleming",
+    "phys_0625_4.5_transformer_construction": "transformer",
+    "phys_0625_4.5_transformer_operation": "transformer",
+    # History 0470
+    "hist_0470_kq5_q055_13": "cuba_map",
+}
+
+def infer_media(cid):
+    """Attach ONLY our 14 verified textbook raster diagrams to the exact visual cards that genuinely need them."""
+    return MEDIA_BY_ID.get(cid)
 
 # Only raster photo/diagram files (.jpg/.png) — ZERO coded SVG/HTML diagrams!
 ASSET_FILES = {}
@@ -181,9 +200,7 @@ for folder in sorted(SUBJ_META.keys()):
                 eng_global_idx += 1
             else:
                 g["day"] = assign_day(subj_code, ch_num, g["sub"], sub_idx, sub_totals[g["sub"]])
-            txt = (g["fc"]["q"] if g["fc"] else "") + " " + (g["mcq"]["q"] if g["mcq"] else "")
-            ans_len = len(re.sub(r"<[^>]*>", "", g["fc"]["a"])) if g["fc"] else 0
-            med = infer_media(subj_code, ch_num, g["sub"], txt, ans_len)
+            med = infer_media(g["id"])
             if med and med in ASSET_FILES:
                 g["media"] = med
             if not g["init"]: del g["init"]

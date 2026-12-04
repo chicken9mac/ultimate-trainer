@@ -5,8 +5,8 @@
   "chapterTitle": "Acids, Bases and Salts",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 32,
-  "totalVariants": 64,
+  "totalConcepts": 41,
+  "totalVariants": 76,
   "cards": [
     {
       "id": "chem_0620_7.1_acid_plus_metal",
@@ -159,7 +159,7 @@
       "subtopic": "7.1",
       "type": "flashcard",
       "prompt": "State the colour of litmus in acidic and in alkaline solutions.",
-      "answer": "Acidic: red.<br>Alkaline: blue.",
+      "answer": "Acidic: red; alkaline: blue.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -207,7 +207,7 @@
       "subtopic": "7.1",
       "type": "flashcard",
       "prompt": "State the colour of thymolphthalein in acidic and in alkaline solutions.",
-      "answer": "Acidic: colourless.<br>Alkaline: blue.",
+      "answer": "Acidic: colourless; alkaline: blue.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -255,7 +255,7 @@
       "subtopic": "7.1",
       "type": "flashcard",
       "prompt": "State the colour of methyl orange in acidic and in alkaline solutions.",
-      "answer": "Acidic: red.<br>Alkaline: yellow.",
+      "answer": "Acidic: red; alkaline: yellow.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -542,8 +542,8 @@
       "subject": "0620",
       "subtopic": "7.1",
       "type": "flashcard",
-      "prompt": "Define an acid and a base in terms of proton transfer.",
-      "answer": "Acid: proton (H+) donor.<br>Base: proton (H+) acceptor.",
+      "prompt": "Define an acid in terms of proton transfer.",
+      "answer": "A proton (H⁺) donor.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -585,13 +585,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_7.1_proton_donor_acceptor_b",
+      "variantId": "chem_0620_7.1_proton_donor_acceptor_b_v1",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "flashcard",
+      "prompt": "Define a base in terms of proton transfer.",
+      "answer": "A proton (H⁺) acceptor.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_7.1_strong_vs_weak_acids",
       "variantId": "chem_0620_7.1_strong_vs_weak_acids_v1",
       "subject": "0620",
       "subtopic": "7.1",
       "type": "flashcard",
-      "prompt": "Distinguish between a strong acid (e.g. HCl) and a weak acid (e.g. CH3COOH) in aqueous solution.",
-      "answer": "Strong acid: completely dissociated in water (HCl -> H+ + Cl-).<br>Weak acid: partially dissociated (CH3COOH &lt;=&gt; CH3COO- + H+).",
+      "prompt": "Define a strong acid (e.g. HCl) in terms of dissociation in aqueous solution.",
+      "answer": "An acid that is completely dissociated into ions in aqueous solution (HCl → H⁺ + Cl⁻).",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -629,6 +640,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_7.1_strong_vs_weak_acids_b",
+      "variantId": "chem_0620_7.1_strong_vs_weak_acids_b_v1",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "flashcard",
+      "prompt": "Define a weak acid (e.g. CH₃COOH) in terms of dissociation in aqueous solution.",
+      "answer": "An acid that is only partially dissociated into ions in aqueous solution (CH₃COOH ⇌ CH₃COO⁻ + H⁺).",
       "image": null,
       "imageOn": null
     },
@@ -734,8 +756,8 @@
       "subject": "0620",
       "subtopic": "7.2",
       "type": "flashcard",
-      "prompt": "Name the two syllabus examples of amphoteric oxides.",
-      "answer": "Aluminium oxide (Al2O3) and zinc oxide (ZnO).",
+      "prompt": "Name two common examples of amphoteric oxides.",
+      "answer": "Aluminium oxide (Al₂O₃) and zinc oxide (ZnO).",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -1070,8 +1092,8 @@
       "subject": "0620",
       "subtopic": "7.3",
       "type": "flashcard",
-      "prompt": "Why is the insoluble metal oxide/carbonate added IN EXCESS to warm dilute acid, and what is the next step?",
-      "answer": "Added in excess to ensure all acid has reacted; then filter to remove unreacted solid.",
+      "prompt": "Why is an insoluble metal oxide or carbonate added in excess to warm dilute acid when making a salt?",
+      "answer": "To ensure that all of the acid has completely reacted.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -1109,6 +1131,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_7.3_salt_prep_excess_solid_steps_b",
+      "variantId": "chem_0620_7.3_salt_prep_excess_solid_steps_b_v1",
+      "subject": "0620",
+      "subtopic": "7.3",
+      "type": "flashcard",
+      "prompt": "After adding excess insoluble solid to warm acid, what is the next step to get a pure salt solution?",
+      "answer": "Filter the mixture to remove the unreacted excess solid, collecting the aqueous salt filtrate.",
       "image": null,
       "imageOn": null
     },
@@ -1310,8 +1343,8 @@
       "subject": "0620",
       "subtopic": "7.3",
       "type": "flashcard",
-      "prompt": "Define a hydrated substance and an anhydrous substance.",
-      "answer": "Hydrated: chemically combined with water.<br>Anhydrous: contains no water.",
+      "prompt": "Define a hydrated substance.",
+      "answer": "A substance that is chemically combined with water.",
       "mastery": 0.22,
       "stability": 0.18,
       "difficulty": 0.55,
@@ -1349,6 +1382,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_7.3_hydrated_vs_anhydrous_b",
+      "variantId": "chem_0620_7.3_hydrated_vs_anhydrous_b_v1",
+      "subject": "0620",
+      "subtopic": "7.3",
+      "type": "flashcard",
+      "prompt": "Define an anhydrous substance.",
+      "answer": "A substance that contains no water.",
       "image": null,
       "imageOn": null
     },
@@ -1416,8 +1460,8 @@
       "imageOn": null,
       "variantId": "chem_0620_7.1_trap_strong_weak_same_moles_v1",
       "type": "flashcard",
-      "prompt": "Compare 25 cm³ of 1.0 mol/dm³ HCl (strong) vs 25 cm³ of 1.0 mol/dm³ CH₃COOH (weak) reacting with excess Mg or titrated with NaOH.",
-      "answer": "Different: HCl has lower pH and faster initial rate (higher [H⁺]).<br>SAME: total H₂ gas volume and volume of NaOH needed to neutralise (equal total moles of acid!).",
+      "prompt": "How do 25 cm³ of 1.0 mol/dm³ HCl (strong) and CH₃COOH (weak) differ in pH and initial rate with Mg?",
+      "answer": "HCl has a lower pH and faster initial reaction rate because complete dissociation gives a higher [H⁺].",
       "why": ""
     },
     {
@@ -1447,6 +1491,17 @@
       "why": "Both solutions contain 0.0025 mol of monoprotic acid, so both require 0.0025 mol (25.0 cm³) of NaOH for complete neutralisation."
     },
     {
+      "id": "chem_0620_7.1_trap_strong_weak_same_moles_b",
+      "variantId": "chem_0620_7.1_trap_strong_weak_same_moles_b_v1",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "flashcard",
+      "prompt": "For equal volumes and concentrations of HCl and CH₃COOH, what stays the SAME with excess Mg or NaOH?",
+      "answer": "Total H₂ gas volume and NaOH volume needed to neutralise are identical (equal total moles of acid).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_7.3_trap_salt_reagent_choice",
       "subject": "0620",
       "subtopic": "7.3",
@@ -1464,7 +1519,7 @@
       "type": "flashcard",
       "prompt": "Why cannot CuSO₄ be prepared by reacting copper metal directly with dilute H₂SO₄?",
       "answer": "Copper is below hydrogen in the reactivity series, so it does not react with dilute acids (use excess CuO or CuCO₃ instead).",
-      "why": "Routinely pick 'Cu + H₂SO₄' or 'Na + HCl' in salt-preparation questions."
+      "why": "Use an insoluble copper base such as excess CuO or CuCO₃ with dilute H₂SO₄ instead."
     },
     {
       "id": "chem_0620_7.3_trap_salt_reagent_choice",
@@ -1508,9 +1563,9 @@
       "imageOn": null,
       "variantId": "chem_0620_7.3_trap_evaporate_to_dryness_v1",
       "type": "flashcard",
-      "prompt": "When preparing hydrated salt crystals (e.g. CuSO₄·5H₂O), why must you heat to crystallisation point and cool rather than evaporating to dryness?",
-      "answer": "Evaporating to dryness drives off water of crystallisation (giving anhydrous powder) and may thermally decompose the salt.",
-      "why": "The exam & 6 mark schemes penalise 'evaporate all the water' whenever crystals are requested."
+      "prompt": "Why heat to crystallisation point and cool rather than evaporating to dryness to make hydrated crystals?",
+      "answer": "Evaporating to dryness drives off water of crystallisation (forming anhydrous powder) and may decompose the salt.",
+      "why": "Cooling a hot saturated solution allows water of crystallisation to remain in the crystal lattice."
     },
     {
       "id": "chem_0620_7.3_trap_evaporate_to_dryness",
@@ -1567,8 +1622,8 @@
       "subject": "0620",
       "subtopic": "7.1",
       "type": "flashcard",
-      "prompt": "Write dissociation equations showing the difference between strong HCl(aq) and weak CH₃COOH(aq).",
-      "answer": "HCl(aq) → H⁺(aq) + Cl⁻(aq) (complete dissociation); CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (partial, reversible dissociation).",
+      "prompt": "Write the dissociation equation for the strong acid HCl(aq).",
+      "answer": "HCl(aq) → H⁺(aq) + Cl⁻(aq) (complete dissociation, single arrow).",
       "why": ""
     },
     {
@@ -1585,6 +1640,17 @@
       ],
       "answer": 0,
       "why": ""
+    },
+    {
+      "id": "chem_0620_7.1_strong_weak_equations_b",
+      "variantId": "chem_0620_7.1_strong_weak_equations_b_v1",
+      "subject": "0620",
+      "subtopic": "7.1",
+      "type": "flashcard",
+      "prompt": "Write the dissociation equation for the weak acid ethanoic acid, CH₃COOH(aq).",
+      "answer": "CH₃COOH(aq) ⇌ H⁺(aq) + CH₃COO⁻(aq) (partial, reversible dissociation).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_7.3_no_na_plus_acid_p2",

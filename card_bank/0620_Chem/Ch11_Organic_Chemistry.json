@@ -5,8 +5,8 @@
   "chapterTitle": "Organic Chemistry",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 51,
-  "totalVariants": 102,
+  "totalConcepts": 86,
+  "totalVariants": 138,
   "cards": [
     {
       "id": "chem_0620_11.1_general_formula_alkanes_alkenes",
@@ -14,8 +14,8 @@
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "State the general formulae of alkanes and alkenes.",
-      "answer": "Alkanes: CnH2n+2.<br>Alkenes: CnH2n.",
+      "prompt": "State the general formula of alkanes.",
+      "answer": "CₙH₂ₙ₊₂",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -57,13 +57,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.1_general_formula_alkanes_alkenes_b",
+      "variantId": "chem_0620_11.1_general_formula_alkanes_alkenes_b_v1",
+      "subject": "0620",
+      "subtopic": "11.1",
+      "type": "flashcard",
+      "prompt": "State the general formula of alkenes.",
+      "answer": "CₙH₂ₙ",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.1_general_formula_alcohols_acids",
       "variantId": "chem_0620_11.1_general_formula_alcohols_acids_v1",
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "State the general formulae of alcohols and carboxylic acids.",
-      "answer": "Alcohols: CnH2n+1OH.<br>Carboxylic acids: CnH2n+1COOH.",
+      "prompt": "State the general formula of alcohols.",
+      "answer": "CₙH₂ₙ₊₁OH",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -101,6 +112,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.1_general_formula_alcohols_acids_b",
+      "variantId": "chem_0620_11.1_general_formula_alcohols_acids_b_v1",
+      "subject": "0620",
+      "subtopic": "11.1",
+      "type": "flashcard",
+      "prompt": "State the general formula of carboxylic acids.",
+      "answer": "CₙH₂ₙ₊₁COOH",
       "image": null,
       "imageOn": null
     },
@@ -158,8 +180,8 @@
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "State the key features of a homologous series (including the exact difference between consecutive members).",
-      "answer": "Same functional group and general formula, similar chemical properties, trend in physical properties, and differ by a '-CH2- unit'.",
+      "prompt": "State four general characteristics of a homologous series.",
+      "answer": "Same functional group, same general formula, similar chemical properties, and a trend in physical properties.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -201,13 +223,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.1_homologous_series_ch2_unit_b",
+      "variantId": "chem_0620_11.1_homologous_series_ch2_unit_b_v1",
+      "subject": "0620",
+      "subtopic": "11.1",
+      "type": "flashcard",
+      "prompt": "By what exact group do consecutive members of a homologous series differ?",
+      "answer": "A −CH₂− unit.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.1_displayed_formula_oh_bond",
       "variantId": "chem_0620_11.1_displayed_formula_oh_bond_v1",
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "What is the #1 mark-scheme watch-out when drawing a displayed formula of an alcohol or carboxylic acid?",
-      "answer": "You MUST show EVERY covalent bond, including the O-H bond line (write -O-H, NEVER -OH).",
+      "prompt": "When drawing the displayed formula of an alcohol or carboxylic acid, how must the −OH group be drawn?",
+      "answer": "Show every covalent bond explicitly, including the O−H bond (−O−H, never condensed as −OH).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -227,7 +260,7 @@
       "subject": "0620",
       "subtopic": "11.1",
       "type": "multiple-choice",
-      "prompt": "Which error loses the displayed formula mark when drawing ethanol?",
+      "prompt": "Which drawing error makes a displayed formula of ethanol incomplete?",
       "options": [
         "Drawing a single bond between the two carbon atoms",
         "Drawing all C-H bonds as straight lines",
@@ -254,8 +287,8 @@
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "Distinguish between a saturated and an unsaturated hydrocarbon.",
-      "answer": "Saturated: all C-C bonds are single bonds.<br>Unsaturated: contains at least one C=C double (or triple) bond.",
+      "prompt": "Define a saturated hydrocarbon.",
+      "answer": "A hydrocarbon in which all carbon–carbon bonds are single covalent bonds (C−C).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -297,13 +330,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.1_saturated_vs_unsaturated_b",
+      "variantId": "chem_0620_11.1_saturated_vs_unsaturated_b_v1",
+      "subject": "0620",
+      "subtopic": "11.1",
+      "type": "flashcard",
+      "prompt": "Define an unsaturated hydrocarbon.",
+      "answer": "A hydrocarbon containing at least one carbon–carbon double (C=C) or triple bond.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.1_structural_isomers_c4h10",
       "variantId": "chem_0620_11.1_structural_isomers_c4h10_v1",
       "subject": "0620",
       "subtopic": "11.1",
       "type": "flashcard",
-      "prompt": "Define structural isomers and name the two structural isomers of C4H10.",
-      "answer": "Compounds with the same molecular formula but different structural formulae: butane and methylpropane.",
+      "prompt": "Define structural isomers.",
+      "answer": "Compounds with the same molecular formula but different structural formulae.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -341,6 +385,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.1_structural_isomers_c4h10_b",
+      "variantId": "chem_0620_11.1_structural_isomers_c4h10_b_v1",
+      "subject": "0620",
+      "subtopic": "11.1",
+      "type": "flashcard",
+      "prompt": "Name the two structural isomers of butane (C₄H₁₀).",
+      "answer": "Butane and methylpropane.",
       "image": null,
       "imageOn": null
     },
@@ -398,8 +453,8 @@
       "subject": "0620",
       "subtopic": "11.2",
       "type": "flashcard",
-      "prompt": "State the carbon-chain prefixes for 1–4 carbons and the suffixes for alkanes, alkenes, alcohols, and carboxylic acids.",
-      "answer": "Prefixes: meth-, eth-, prop-, but-.<br>Suffixes: -ane, -ene, -ol, -oic acid.",
+      "prompt": "State the carbon-chain prefixes for organic molecules containing 1, 2, 3, and 4 carbon atoms.",
+      "answer": "1: meth-, 2: eth-, 3: prop-, 4: but-.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -437,6 +492,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.2_organic_prefixes_suffixes_b",
+      "variantId": "chem_0620_11.2_organic_prefixes_suffixes_b_v1",
+      "subject": "0620",
+      "subtopic": "11.2",
+      "type": "flashcard",
+      "prompt": "State the naming suffixes for alkanes, alkenes, alcohols, and carboxylic acids.",
+      "answer": "Alkanes: -ane; alkenes: -ene; alcohols: -ol; carboxylic acids: -oic acid.",
       "image": null,
       "imageOn": null
     },
@@ -494,8 +560,8 @@
       "subject": "0620",
       "subtopic": "11.2",
       "type": "flashcard",
-      "prompt": "How many structural isomers exist for C4H9Cl? Name the two straight-chain isomers.",
-      "answer": "4 structural isomers total. Straight-chain: 1-chlorobutane and 2-chlorobutane.",
+      "prompt": "How many structural isomers exist for chlorobutane (C₄H₉Cl)?",
+      "answer": "4 structural isomers (2 straight-chain and 2 branched).",
       "mastery": 0.38,
       "stability": 0.25,
       "difficulty": 0.45,
@@ -533,6 +599,17 @@
       "failures": 2,
       "repsSinceLast": 7,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.2_c4h9cl_four_isomers_b",
+      "variantId": "chem_0620_11.2_c4h9cl_four_isomers_b_v1",
+      "subject": "0620",
+      "subtopic": "11.2",
+      "type": "flashcard",
+      "prompt": "Name the two straight-chain structural isomers of C₄H₉Cl.",
+      "answer": "1-chlorobutane and 2-chlorobutane.",
       "image": null,
       "imageOn": null
     },
@@ -638,8 +715,8 @@
       "subject": "0620",
       "subtopic": "11.3",
       "type": "flashcard",
-      "prompt": "Name the three fossil fuels and the main constituent of natural gas.",
-      "answer": "Fossil fuels: coal, natural gas, petroleum.<br>Main constituent of natural gas: methane (CH4).",
+      "prompt": "Name the three fossil fuels.",
+      "answer": "Coal, natural gas, and petroleum (crude oil).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -681,13 +758,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.3_fossil_fuels_methane_b",
+      "variantId": "chem_0620_11.3_fossil_fuels_methane_b_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "Name the main constituent of natural gas.",
+      "answer": "Methane (CH₄).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.3_hydrocarbons_definition",
       "variantId": "chem_0620_11.3_hydrocarbons_definition_v1",
       "subject": "0620",
       "subtopic": "11.3",
       "type": "flashcard",
-      "prompt": "Define a hydrocarbon and describe petroleum.",
-      "answer": "Hydrocarbon: compound containing hydrogen and carbon ONLY.<br>Petroleum: a mixture of hydrocarbons.",
+      "prompt": "Define a hydrocarbon.",
+      "answer": "A compound containing hydrogen and carbon atoms only.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -725,6 +813,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_hydrocarbons_definition_b",
+      "variantId": "chem_0620_11.3_hydrocarbons_definition_b_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "What is petroleum (crude oil)?",
+      "answer": "A mixture of hydrocarbons of different chain lengths and boiling points.",
       "image": null,
       "imageOn": null
     },
@@ -830,8 +929,8 @@
       "subject": "0620",
       "subtopic": "11.3",
       "type": "flashcard",
-      "prompt": "State one use each for refinery gas, gasoline (petrol), naphtha, and kerosene.",
-      "answer": "Refinery gas: heating/cooking; gasoline: car fuel; naphtha: chemical feedstock; kerosene: jet fuel.",
+      "prompt": "State a major use of the refinery gas fraction from petroleum.",
+      "answer": "Fuel for heating and cooking.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -873,13 +972,46 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.3_petroleum_fractions_light_b",
+      "variantId": "chem_0620_11.3_petroleum_fractions_light_b_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the gasoline (petrol) fraction from petroleum.",
+      "answer": "Fuel in cars.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_petroleum_fractions_light_c",
+      "variantId": "chem_0620_11.3_petroleum_fractions_light_c_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the naphtha fraction from petroleum.",
+      "answer": "Chemical feedstock for making chemicals and plastics.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_petroleum_fractions_light_d",
+      "variantId": "chem_0620_11.3_petroleum_fractions_light_d_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the kerosene (paraffin) fraction from petroleum.",
+      "answer": "Jet fuel for aircraft.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.3_petroleum_fractions_heavy",
       "variantId": "chem_0620_11.3_petroleum_fractions_heavy_v1",
       "subject": "0620",
       "subtopic": "11.3",
       "type": "flashcard",
-      "prompt": "State one use each for diesel/gas oil, fuel oil, lubricating oil, and bitumen.",
-      "answer": "Diesel: diesel engines; fuel oil: ships/home heating; lubricating oil: lubricants/waxes; bitumen: road surfaces.",
+      "prompt": "State a major use of the diesel oil (gas oil) fraction from petroleum.",
+      "answer": "Fuel in diesel engines.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -917,6 +1049,39 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_petroleum_fractions_heavy_b",
+      "variantId": "chem_0620_11.3_petroleum_fractions_heavy_b_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the fuel oil fraction from petroleum.",
+      "answer": "Fuel for ships and home heating systems.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_petroleum_fractions_heavy_c",
+      "variantId": "chem_0620_11.3_petroleum_fractions_heavy_c_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the lubricating oil fraction from petroleum.",
+      "answer": "Lubricants, waxes, and polishes.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.3_petroleum_fractions_heavy_d",
+      "variantId": "chem_0620_11.3_petroleum_fractions_heavy_d_v1",
+      "subject": "0620",
+      "subtopic": "11.3",
+      "type": "flashcard",
+      "prompt": "State a major use of the bitumen fraction from petroleum.",
+      "answer": "Making road surfaces (and roofing).",
       "image": null,
       "imageOn": null
     },
@@ -974,8 +1139,8 @@
       "subject": "0620",
       "subtopic": "11.4",
       "type": "flashcard",
-      "prompt": "State the products of complete combustion of an alkane and write the equation for methane.",
-      "answer": "Carbon dioxide + water.<br>CH4 + 2O2 -> CO2 + 2H2O.",
+      "prompt": "State the products of complete combustion of any alkane.",
+      "answer": "Carbon dioxide (CO₂) and water (H₂O).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1017,13 +1182,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.4_alkanes_complete_combustion_b",
+      "variantId": "chem_0620_11.4_alkanes_complete_combustion_b_v1",
+      "subject": "0620",
+      "subtopic": "11.4",
+      "type": "flashcard",
+      "prompt": "Write the balanced symbol equation for complete combustion of methane (CH₄).",
+      "answer": "CH₄ + 2O₂ → CO₂ + 2H₂O",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.4_alkanes_incomplete_combustion",
       "variantId": "chem_0620_11.4_alkanes_incomplete_combustion_v1",
       "subject": "0620",
       "subtopic": "11.4",
       "type": "flashcard",
-      "prompt": "What products form during incomplete combustion of alkanes (limited O2), and why is CO dangerous?",
-      "answer": "Carbon monoxide (CO) and/or carbon (soot) + water; CO is toxic because it reduces oxygen transport in blood.",
+      "prompt": "State the possible products of incomplete combustion of an alkane (in limited oxygen).",
+      "answer": "Carbon monoxide (CO) and/or carbon (soot) plus water (H₂O).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1065,13 +1241,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.4_alkanes_incomplete_combustion_b",
+      "variantId": "chem_0620_11.4_alkanes_incomplete_combustion_b_v1",
+      "subject": "0620",
+      "subtopic": "11.4",
+      "type": "flashcard",
+      "prompt": "Why is carbon monoxide (CO) formed in incomplete combustion dangerous?",
+      "answer": "CO is toxic because it binds to haemoglobin, reducing oxygen transport in the blood.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.4_alkanes_uv_substitution_hcl",
       "variantId": "chem_0620_11.4_alkanes_uv_substitution_hcl_v1",
       "subject": "0620",
       "subtopic": "11.4",
       "type": "flashcard",
-      "prompt": "State the condition (and its role), equation, and byproduct for methane reacting with chlorine.",
-      "answer": "Condition: UV light (provides activation energy).<br>CH4 + Cl2 -> CH3Cl + HCl (byproduct: HCl).",
+      "prompt": "State the condition needed for methane to react with chlorine by substitution, and its role.",
+      "answer": "Ultraviolet (UV) light, which provides the activation energy to start the photochemical reaction.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1113,13 +1300,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.4_alkanes_uv_substitution_hcl_b",
+      "variantId": "chem_0620_11.4_alkanes_uv_substitution_hcl_b_v1",
+      "subject": "0620",
+      "subtopic": "11.4",
+      "type": "flashcard",
+      "prompt": "Write the equation for monosubstitution of methane with chlorine and name the byproduct.",
+      "answer": "CH₄ + Cl₂ → CH₃Cl + HCl (byproduct: hydrogen chloride, HCl).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.5_cracking_purpose",
       "variantId": "chem_0620_11.5_cracking_purpose_v1",
       "subject": "0620",
       "subtopic": "11.5",
       "type": "flashcard",
-      "prompt": "Define cracking and give two reasons why it is carried out.",
-      "answer": "Breaking long-chain alkanes into shorter alkanes + alkenes (or H2) to meet high fuel demand and produce alkenes for polymers.",
+      "prompt": "Define cracking of alkanes.",
+      "answer": "Breaking long-chain alkanes into shorter-chain alkanes and alkenes (or hydrogen).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1157,6 +1355,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.5_cracking_purpose_b",
+      "variantId": "chem_0620_11.5_cracking_purpose_b_v1",
+      "subject": "0620",
+      "subtopic": "11.5",
+      "type": "flashcard",
+      "prompt": "State two reasons why catalytic cracking of long-chain alkanes is carried out.",
+      "answer": "To meet high demand for shorter-chain fuels (petrol) and to produce alkenes for making polymers.",
       "image": null,
       "imageOn": null
     },
@@ -1214,8 +1423,8 @@
       "subject": "0620",
       "subtopic": "11.5",
       "type": "flashcard",
-      "prompt": "State the exact test and mark-scheme colour change to distinguish an alkene from an alkane.",
-      "answer": "Add aqueous bromine: alkene turns 'orange to colourless' (NEVER write 'clear'!); alkane stays orange.",
+      "prompt": "State the chemical test and exact colour change to distinguish an alkene from an alkane.",
+      "answer": "Add aqueous bromine (bromine water): alkene turns orange to colourless; alkane remains orange.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1227,7 +1436,8 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Always state \"colourless\", never \"clear\", because orange bromine water is already clear."
     },
     {
       "id": "chem_0620_11.5_aqueous_bromine_test_watchout",
@@ -1310,8 +1520,8 @@
       "subject": "0620",
       "subtopic": "11.5",
       "type": "flashcard",
-      "prompt": "State the reagent, exact conditions, and product of hydrogenation of ethene.",
-      "answer": "Reagent: H2; conditions: nickel (Ni) catalyst, ~150–200 °C; product: ethane (C2H6).",
+      "prompt": "State the reagent and product of hydrogenation of ethene (C₂H₄).",
+      "answer": "Reagent: hydrogen gas (H₂); product: ethane (C₂H₆).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1349,6 +1559,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.5_alkene_hydrogenation_conditions_b",
+      "variantId": "chem_0620_11.5_alkene_hydrogenation_conditions_b_v1",
+      "subject": "0620",
+      "subtopic": "11.5",
+      "type": "flashcard",
+      "prompt": "State the catalyst and temperature used for hydrogenation of an alkene.",
+      "answer": "Nickel (Ni) catalyst at ~150–200 °C.",
       "image": null,
       "imageOn": null
     },
@@ -1406,8 +1627,8 @@
       "subject": "0620",
       "subtopic": "11.6",
       "type": "flashcard",
-      "prompt": "State the exact conditions and equation for making ethanol by fermentation of glucose.",
-      "answer": "Yeast, 25–35 °C, anaerobic (absence of oxygen).<br>C6H12O6 -> 2C2H5OH + 2CO2.",
+      "prompt": "State the conditions needed to produce ethanol by fermentation of aqueous glucose.",
+      "answer": "Yeast (enzymes), 25–35 °C, and anaerobic conditions (absence of oxygen).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1449,13 +1670,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.6_fermentation_conditions_b",
+      "variantId": "chem_0620_11.6_fermentation_conditions_b_v1",
+      "subject": "0620",
+      "subtopic": "11.6",
+      "type": "flashcard",
+      "prompt": "Write the balanced symbol equation for fermentation of glucose (C₆H₁₂O₆) to ethanol.",
+      "answer": "C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.6_fermentation_vs_hydration_pros",
       "variantId": "chem_0620_11.6_fermentation_vs_hydration_pros_v1",
       "subject": "0620",
       "subtopic": "11.6",
       "type": "flashcard",
-      "prompt": "State two advantages of fermentation AND two advantages of catalytic hydration of ethene.",
-      "answer": "Fermentation: renewable sugar, low temperature/energy.<br>Hydration: continuous fast process, produces pure ethanol.",
+      "prompt": "State two advantages of producing ethanol by fermentation of glucose.",
+      "answer": "Uses renewable plant/sugar feedstock and operates at low temperature and pressure (lower energy cost).",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1497,6 +1729,17 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.6_fermentation_vs_hydration_pros_b",
+      "variantId": "chem_0620_11.6_fermentation_vs_hydration_pros_b_v1",
+      "subject": "0620",
+      "subtopic": "11.6",
+      "type": "flashcard",
+      "prompt": "State two advantages of producing ethanol by catalytic hydration of ethene.",
+      "answer": "Fast continuous process and produces pure ethanol directly (no distillation needed).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.6_fermentation_vs_hydration_cons",
       "variantId": "chem_0620_11.6_fermentation_vs_hydration_cons_v1",
       "subject": "0620",
@@ -1520,7 +1763,7 @@
     },
     {
       "id": "chem_0620_11.6_hydration_cons_p2",
-      "variantId": "chem_0620_11.6_fermentation_vs_hydration_cons_v1",
+      "variantId": "chem_0620_11.6_hydration_cons_p2_v1",
       "subject": "0620",
       "subtopic": "11.6",
       "type": "flashcard",
@@ -1570,7 +1813,7 @@
     },
     {
       "id": "chem_0620_11.6_hydration_cons_p2",
-      "variantId": "chem_0620_11.6_fermentation_vs_hydration_cons_v2",
+      "variantId": "chem_0620_11.6_hydration_cons_p2_v2",
       "subject": "0620",
       "subtopic": "11.6",
       "type": "multiple-choice",
@@ -1602,8 +1845,8 @@
       "subject": "0620",
       "subtopic": "11.6",
       "type": "flashcard",
-      "prompt": "Write the balanced equation for complete combustion of ethanol and state two uses of ethanol.",
-      "answer": "C2H5OH + 3O2 -> 2CO2 + 3H2O.<br>Uses: solvent and fuel.",
+      "prompt": "Write the balanced symbol equation for complete combustion of ethanol (C₂H₅OH).",
+      "answer": "C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1645,13 +1888,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.6_ethanol_combustion_uses_b",
+      "variantId": "chem_0620_11.6_ethanol_combustion_uses_b_v1",
+      "subject": "0620",
+      "subtopic": "11.6",
+      "type": "flashcard",
+      "prompt": "State two common uses of ethanol.",
+      "answer": "As a solvent and as a fuel.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.7_ethanoic_acid_weak_acid",
       "variantId": "chem_0620_11.7_ethanoic_acid_weak_acid_v1",
       "subject": "0620",
       "subtopic": "11.7",
       "type": "flashcard",
-      "prompt": "Why is ethanoic acid (CH3COOH) a weak acid? Write its dissociation equation.",
-      "answer": "It only partially dissociates in aqueous solution: CH3COOH(aq) &lt;=&gt; CH3COO-(aq) + H+(aq).",
+      "prompt": "Why is ethanoic acid (CH₃COOH) classified as a weak acid?",
+      "answer": "It only partially dissociates into ions in aqueous solution.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1689,6 +1943,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.7_ethanoic_acid_weak_acid_b",
+      "variantId": "chem_0620_11.7_ethanoic_acid_weak_acid_b_v1",
+      "subject": "0620",
+      "subtopic": "11.7",
+      "type": "flashcard",
+      "prompt": "Write the reversible dissociation equation for ethanoic acid (CH₃COOH) in water.",
+      "answer": "CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq)",
       "image": null,
       "imageOn": null
     },
@@ -1746,8 +2011,8 @@
       "subject": "0620",
       "subtopic": "11.7",
       "type": "flashcard",
-      "prompt": "State the reagent, condition, and colour change for oxidising ethanol to ethanoic acid in the lab.",
-      "answer": "Acidified aqueous potassium manganate(VII) (KMnO4), heated under reflux; turns purple to colourless.",
+      "prompt": "State the reagent and condition used to oxidise ethanol to ethanoic acid in the laboratory.",
+      "answer": "Acidified aqueous potassium manganate(VII) (KMnO₄), heated under reflux.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1785,6 +2050,17 @@
       "failures": 1,
       "repsSinceLast": 7,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_11.7_ethanol_oxidation_kmno4_b",
+      "variantId": "chem_0620_11.7_ethanol_oxidation_kmno4_b_v1",
+      "subject": "0620",
+      "subtopic": "11.7",
+      "type": "flashcard",
+      "prompt": "State the colour change when ethanol is oxidised by acidified aqueous KMnO₄.",
+      "answer": "Purple to colourless.",
       "image": null,
       "imageOn": null
     },
@@ -1842,8 +2118,8 @@
       "subject": "0620",
       "subtopic": "11.7",
       "type": "flashcard",
-      "prompt": "State the catalyst, condition, and equation for making ethyl ethanoate.",
-      "answer": "Concentrated H2SO4 catalyst + heat.<br>CH3COOH + C2H5OH &lt;=&gt; CH3COOC2H5 + H2O.",
+      "prompt": "State the catalyst and condition required for esterification (alcohol + carboxylic acid).",
+      "answer": "Concentrated sulfuric acid (H₂SO₄) catalyst and heating.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -1885,13 +2161,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.7_esterification_conditions_equation_b",
+      "variantId": "chem_0620_11.7_esterification_conditions_equation_b_v1",
+      "subject": "0620",
+      "subtopic": "11.7",
+      "type": "flashcard",
+      "prompt": "Write the reversible symbol equation for forming ethyl ethanoate from ethanoic acid and ethanol.",
+      "answer": "CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_addition_polymer_monomer_to_polymer",
       "variantId": "chem_0620_11.8_addition_polymer_monomer_to_polymer_v1",
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
-      "prompt": "Define polymerisation and explain how poly(ethene) forms from ethene monomers.",
-      "answer": "Joining many small monomers into a large polymer; ethene C=C double bonds break to form a long -CH2-CH2- chain.",
+      "prompt": "Define polymerisation.",
+      "answer": "Joining many small molecules (monomers) together to form a very large molecule (polymer).",
       "mastery": 0.38,
       "stability": 0.25,
       "difficulty": 0.45,
@@ -1933,13 +2220,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.8_addition_polymer_monomer_to_polymer_b",
+      "variantId": "chem_0620_11.8_addition_polymer_monomer_to_polymer_b_v1",
+      "subject": "0620",
+      "subtopic": "11.8",
+      "type": "flashcard",
+      "prompt": "Explain how poly(ethene) forms from ethene monomers.",
+      "answer": "Ethene C=C double bonds break open and monomers join end-to-end into a long −CH₂−CH₂− chain.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_addition_repeat_unit_watchout",
       "variantId": "chem_0620_11.8_addition_repeat_unit_watchout_v1",
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
-      "prompt": "State the TWO mandatory mark-scheme rules when drawing an addition polymer repeat unit.",
-      "answer": "1) Include continuation bonds extending outside the brackets.<br>2) NO C=C double bond inside (single C-C only!).",
+      "prompt": "State two essential features when drawing an addition polymer repeat unit.",
+      "answer": "Include continuation bonds extending through brackets, and draw only a single C−C bond (no C=C double bond).",
       "mastery": 0.38,
       "stability": 0.25,
       "difficulty": 0.45,
@@ -1959,7 +2257,7 @@
       "subject": "0620",
       "subtopic": "11.8",
       "type": "multiple-choice",
-      "prompt": "Which error loses marks when drawing the repeat unit of poly(propene)?",
+      "prompt": "Which error makes the drawn repeat unit of poly(propene) incorrect?",
       "options": [
         "Leaving a C=C double bond inside or omitting continuation bonds",
         "Drawing a CH3 branch on one carbon",
@@ -2082,8 +2380,8 @@
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
-      "prompt": "State the polymer type, linkage, and two monomer types used to make nylon.",
-      "answer": "Polyamide; amide linkage (-CONH-); made from a dicarboxylic acid + a diamine.",
+      "prompt": "State the polymer class and linkage present in nylon.",
+      "answer": "Synthetic polyamide, joined by amide linkages (−CONH−).",
       "mastery": 0.38,
       "stability": 0.25,
       "difficulty": 0.45,
@@ -2125,13 +2423,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.8_nylon_polyamide_linkage_b",
+      "variantId": "chem_0620_11.8_nylon_polyamide_linkage_b_v1",
+      "subject": "0620",
+      "subtopic": "11.8",
+      "type": "flashcard",
+      "prompt": "State the two monomer types used to make nylon.",
+      "answer": "A dicarboxylic acid and a diamine.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_pet_polyester_syllabus_watchout",
       "variantId": "chem_0620_11.8_pet_polyester_syllabus_watchout_v1",
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
-      "prompt": "Name the 2026–2028 syllabus synthetic polyester, its linkage, and its monomer types (watch-out!).",
-      "answer": "PET (NOT Terylene/starch/fats!); ester linkage (-COO-); made from a dicarboxylic acid + a diol.",
+      "prompt": "Name the synthetic polyester PET's full polymer class and the linkage joining its monomers.",
+      "answer": "PET is a synthetic polyester joined by ester linkages (−COO−).",
       "mastery": 0.38,
       "stability": 0.25,
       "difficulty": 0.45,
@@ -2151,7 +2460,7 @@
       "subject": "0620",
       "subtopic": "11.8",
       "type": "multiple-choice",
-      "prompt": "Which synthetic polyester is specified in the 2026–2028 IGCSE 0620 syllabus, and what are its monomers?",
+      "prompt": "Which synthetic polyester is made by condensation polymerisation, and what are its monomer types?",
       "options": [
         "Terylene, from amino acids",
         "Nylon, from a dicarboxylic acid and a diol",
@@ -2173,13 +2482,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.8_pet_polyester_syllabus_watchout_b",
+      "variantId": "chem_0620_11.8_pet_polyester_syllabus_watchout_b_v1",
+      "subject": "0620",
+      "subtopic": "11.8",
+      "type": "flashcard",
+      "prompt": "State the two monomer types used to make the synthetic polyester PET.",
+      "answer": "A dicarboxylic acid and a diol.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_proteins_natural_polyamides",
       "variantId": "chem_0620_11.8_proteins_natural_polyamides_v1",
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
-      "prompt": "What type of natural polymer are proteins, what are their monomers, and what linkage joins them?",
-      "answer": "Natural polyamides made from amino acid monomers joined by amide (peptide) linkages (-CONH-).",
+      "prompt": "What class of natural polymer are proteins, and what are their monomers?",
+      "answer": "Natural polyamides made from amino acid monomers.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -2221,13 +2541,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_11.8_proteins_natural_polyamides_b",
+      "variantId": "chem_0620_11.8_proteins_natural_polyamides_b_v1",
+      "subject": "0620",
+      "subtopic": "11.8",
+      "type": "flashcard",
+      "prompt": "Name the linkage joining amino acid monomers together in a protein.",
+      "answer": "Amide (peptide) linkage (−CONH−).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_plastics_environmental_issues",
       "variantId": "chem_0620_11.8_plastics_environmental_issues_v1",
       "subject": "0620",
       "subtopic": "11.8",
       "type": "flashcard",
       "prompt": "State three environmental challenges caused by disposal of plastics.",
-      "answer": "1) Non-biodegradable (fill landfill).<br>2) Accumulate in oceans harming wildlife.<br>3) Produce toxic gases when burned.",
+      "answer": "Non-biodegradable (fill landfill), accumulate in oceans harming wildlife, and release toxic gases if burned.",
       "mastery": 0.52,
       "stability": 0.38,
       "difficulty": 0.45,
@@ -2284,9 +2615,9 @@
       "imageOn": null,
       "variantId": "chem_0620_11.2_trap_ester_structure_to_name_v1",
       "type": "flashcard",
-      "prompt": "How do you name an ester from its structural formula (e.g. HCOOC₂H₅ vs CH₃COOCH₃) without swapping the halves?",
-      "answer": "The chain attached to C=O (R−COO−) comes from the carboxylic acid (-oate); the chain attached to single-bonded −O− (−O−R') comes from the alcohol (-yl).<br>HCOOC₂H₅ = ethyl methanoate; CH₃COOCH₃ = methyl ethanoate.",
-      "why": "The exam & 4 regularly draw esters backwards (e.g. CH₃CH₂OCOCH₃) to catch students who read left-to-right blindly."
+      "prompt": "How do you identify the \"-yl\" and \"-oate\" halves when naming an ester from its structural formula?",
+      "answer": "Chain attached to C=O (R−COO−) gives the carboxylic acid (-oate); chain attached to −O− (−O−R') gives the alcohol (-yl).",
+      "why": "Always check which side is bonded to C=O, even if the ester formula is drawn backwards."
     },
     {
       "id": "chem_0620_11.2_trap_ester_structure_to_name",
@@ -2315,6 +2646,17 @@
       "why": "CH₃CH₂−O− (2 carbons on single-bonded O) = ethyl; −CO−CH₃ (2 carbons including C=O) = ethanoate."
     },
     {
+      "id": "chem_0620_11.2_trap_ester_structure_to_name_b",
+      "variantId": "chem_0620_11.2_trap_ester_structure_to_name_b_v1",
+      "subject": "0620",
+      "subtopic": "11.2",
+      "type": "flashcard",
+      "prompt": "Name the two esters HCOOC₂H₅ and CH₃COOCH₃.",
+      "answer": "HCOOC₂H₅ is ethyl methanoate; CH₃COOCH₃ is methyl ethanoate.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.5_trap_cracking_balance_h2",
       "subject": "0620",
       "subtopic": "11.5",
@@ -2330,9 +2672,9 @@
       "imageOn": null,
       "variantId": "chem_0620_11.5_trap_cracking_balance_h2_v1",
       "type": "flashcard",
-      "prompt": "What two product combinations can cracking a long-chain alkane produce, and how do you check a cracking equation?",
-      "answer": "Either: shorter alkane + alkene(s), OR alkene(s) + hydrogen gas (H₂).<br>Check: total C atoms and total H atoms must balance exactly on both sides.",
-      "why": "Note the distinction between cracking equations that produce H₂ (e.g. C₁₀H₂₂ → C₆H₁₂ + 2C₂H₄ + H₂)."
+      "prompt": "State the two possible product combinations formed when cracking a long-chain alkane.",
+      "answer": "Either a shorter alkane + alkene(s), OR alkene(s) + hydrogen gas (H₂).",
+      "why": "Example with H₂: C₁₀H₂₂ → C₆H₁₂ + 2C₂H₄ + H₂."
     },
     {
       "id": "chem_0620_11.5_trap_cracking_balance_h2",
@@ -2361,6 +2703,17 @@
       "why": "C: 10 − 3 − 2 = 5; H: 22 − 6 − 4 = 12 → C₅H₁₂ (pentane)."
     },
     {
+      "id": "chem_0620_11.5_trap_cracking_balance_h2_b",
+      "variantId": "chem_0620_11.5_trap_cracking_balance_h2_b_v1",
+      "subject": "0620",
+      "subtopic": "11.5",
+      "type": "flashcard",
+      "prompt": "How do you check whether a written cracking equation is correctly balanced?",
+      "answer": "Verify that total carbon atoms and total hydrogen atoms are identical on both sides of the arrow.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.6_trap_fermentation_temp_yeast_limit",
       "subject": "0620",
       "subtopic": "11.6",
@@ -2376,9 +2729,9 @@
       "imageOn": null,
       "variantId": "chem_0620_11.6_trap_fermentation_temp_yeast_limit_v1",
       "type": "flashcard",
-      "prompt": "Why must fermentation of glucose stay around 25–35 °C, and why does fermentation stop before all glucose is converted?",
-      "answer": "Too cold → enzymes too slow; >40 °C → yeast enzymes denature.<br>Stops at ~14–15% ethanol because high ethanol concentration kills the yeast (purify by fractional distillation).",
-      "why": "The exam repeatedly asks why fermentation cannot run at 80 °C to speed it up."
+      "prompt": "Why must fermentation of glucose be kept around 25–35 °C?",
+      "answer": "Too cold makes yeast enzymes too slow; above ~40 °C the enzymes denature and reaction stops.",
+      "why": "Fermentation is enzyme-catalysed, so raising temperature to 80 °C destroys the yeast enzymes."
     },
     {
       "id": "chem_0620_11.6_trap_fermentation_temp_yeast_limit",
@@ -2407,6 +2760,17 @@
       "why": "Yeast contains biological catalysts (enzymes) that denature at high temperatures, halting fermentation."
     },
     {
+      "id": "chem_0620_11.6_trap_fermentation_temp_yeast_limit_b",
+      "variantId": "chem_0620_11.6_trap_fermentation_temp_yeast_limit_b_v1",
+      "subject": "0620",
+      "subtopic": "11.6",
+      "type": "flashcard",
+      "prompt": "Why does fermentation stop before all the glucose is converted into ethanol?",
+      "answer": "Once ethanol concentration reaches ~14–15%, it kills the yeast (pure ethanol is then separated by fractional distillation).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_11.8_pet_chemical_recycling",
       "subject": "0620",
       "subtopic": "11.8",
@@ -2422,9 +2786,9 @@
       "imageOn": null,
       "variantId": "chem_0620_11.8_pet_chemical_recycling_v1",
       "type": "flashcard",
-      "prompt": "State how the synthetic polyester PET can be chemically recycled (2026–2028 syllabus 11.8.11).",
+      "prompt": "How can the synthetic polyester PET be chemically recycled?",
       "answer": "PET can be converted back into its monomers (depolymerised) and re-polymerised into new PET.",
-      "why": "Explicit Supplement requirement (11.8.11) in the 2026–2028 IGCSE 0620 syllabus."
+      "why": "Chemical recycling breaks the ester linkages to regenerate pure starting monomers."
     },
     {
       "id": "chem_0620_11.8_pet_chemical_recycling",
@@ -2442,7 +2806,7 @@
       "imageOn": null,
       "variantId": "chem_0620_11.8_pet_chemical_recycling_v2",
       "type": "multiple-choice",
-      "prompt": "Which statement about the recycling of PET is specified in the 2026–2028 IGCSE 0620 syllabus?",
+      "prompt": "Which statement accurately describes the chemical recycling of PET?",
       "options": [
         "PET is an addition polymer that cannot be broken down",
         "PET biodegrades rapidly in seawater",
@@ -2468,9 +2832,9 @@
       "imageOn": null,
       "variantId": "chem_0620_11.8_trap_condensation_monomers_amino_acid_v1",
       "type": "flashcard",
-      "prompt": "State the two functional groups in an amino acid monomer, and how to deduce monomers from a polyester or polyamide structure.",
-      "answer": "Amino acid: an amine group (−NH₂) and a carboxylic acid group (−COOH) on the same molecule.<br>To find monomers: split each −COO− or −CONH− bond, add −OH to C=O and −H to −O− or −NH−.",
-      "why": "Syllabus 11.8.9 & 11.8.13 heavily test deducing monomers from drawn nylon/PET/protein repeat units."
+      "prompt": "State the two functional groups present in every amino acid monomer.",
+      "answer": "An amine group (−NH₂) and a carboxylic acid group (−COOH) on the same molecule.",
+      "why": "Having both groups lets amino acids link together via amide (−CONH−) bonds to form proteins."
     },
     {
       "id": "chem_0620_11.8_trap_condensation_monomers_amino_acid",
@@ -2497,6 +2861,17 @@
       ],
       "answer": 1,
       "why": "Adding −OH to each −C=O gives a dicarboxylic acid, and adding −H to each −O− gives a diol."
+    },
+    {
+      "id": "chem_0620_11.8_trap_condensation_monomers_amino_acid_b",
+      "variantId": "chem_0620_11.8_trap_condensation_monomers_amino_acid_b_v1",
+      "subject": "0620",
+      "subtopic": "11.8",
+      "type": "flashcard",
+      "prompt": "How do you deduce the starting monomers from a drawn polyester (−COO−) or polyamide (−CONH−) chain?",
+      "answer": "Break each −COO− or −CONH− linkage, then add −OH to each C=O group and −H to each −O− or −NH− group.",
+      "image": null,
+      "imageOn": null
     }
   ]
 }

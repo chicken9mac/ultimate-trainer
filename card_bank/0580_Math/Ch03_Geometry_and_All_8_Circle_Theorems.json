@@ -5,9 +5,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 1 (Angle at Centre): State the EXACT CIE mark-scheme wording.",
-    "answer": "'Angle at the centre is twice the angle at the circumference' (subtended by the same arc).\nBoth 'centre' and 'circumference' must appear for the reason mark.",
-    "why": "Omitting 'centre' or 'circumference' (e.g. writing 'double angle rule') scores zero for the geometric reason mark."
+    "prompt": "State Circle Theorem 1 (Angle at Centre).",
+    "answer": "The angle at the centre is twice the angle at the circumference (subtended by the same arc).",
+    "why": "State both 'centre' and 'circumference' explicitly in geometric proofs."
   },
   {
     "id": "math_0580_4.7_ct1_angle_at_centre",
@@ -31,9 +31,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "In Circle Theorem 1 (arrowhead diagram), how does an OBTUSE angle at the circumference relate to the centre angle?",
-    "answer": "An obtuse angle at the circumference (e.g. 110°) pairs with the REFLEX angle at the centre (2 × 110° = 220°).\nThe interior (non-reflex) centre angle is then 360° − 220° = 140°.",
-    "why": "Always match both angles to the SAME side of the arc: a reflex centre angle pairs with the obtuse circumference angle facing away from it."
+    "prompt": "In Circle Theorem 1 (arrowhead diagram), how does an obtuse angle at the circumference relate to the centre angle?",
+    "answer": "It pairs with the REFLEX angle at the centre (e.g. 110° → 220°). The interior centre angle is then 360° − 220° = 140°.",
+    "why": "Match both angles to the same side of the arc: reflex centre angle pairs with obtuse circumference angle."
   },
   {
     "id": "math_0580_4.7_ct1_angle_at_centre_p2",
@@ -57,9 +57,19 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 2 (Semicircle): State the EXACT CIE mark-scheme wording and what you must verify first.",
-    "answer": "Wording: 'Angle in a semicircle is 90°' (or 'angle subtended by a diameter is 90°').\nVerify that the chord explicitly passes through the centre O — never assume a chord is a diameter by eye.",
-    "why": "It is a special case of Theorem 1 (180° ÷ 2 = 90°), and CIE diagrams are NOT to scale."
+    "prompt": "State Circle Theorem 2 (Angle in a Semicircle).",
+    "answer": "The angle in a semicircle (subtended by a diameter at the circumference) is 90°.",
+    "why": "This is a special case of Angle at Centre: a diameter forms a 180° angle at O, and 180° ÷ 2 = 90°."
+  },
+  {
+    "id": "math_0580_4.7_ct2_angle_in_semicircle_b",
+    "variantId": "math_0580_4.7_ct2_angle_in_semicircle_b_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "Before applying the Angle in a Semicircle theorem, what must you verify about the chord?",
+    "answer": "Verify that the chord explicitly passes through the centre O (is a diameter); never assume it by eye.",
+    "why": "Geometric diagrams are not drawn to scale, so a chord near O is not a diameter unless stated or marked."
   },
   {
     "id": "math_0580_4.7_ct2_angle_in_semicircle",
@@ -83,9 +93,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 3 (Same Segment): State the EXACT CIE mark-scheme wording and the forbidden slang.",
-    "answer": "Wording: 'Angles in the same segment are equal' (or 'angles subtended by the same arc/chord are equal').\nFORBIDDEN: Never write 'bow-tie theorem' or 'butterfly theorem' — CIE awards ZERO marks for slang.",
-    "why": "Both angles must stand on the exact same chord/arc and touch the circumference on the same side."
+    "prompt": "State Circle Theorem 3 (Angles in the Same Segment).",
+    "answer": "Angles in the same segment (subtended by the same arc or chord at the circumference) are equal.",
+    "why": "Always state 'angles in the same segment are equal'—never use informal terms like 'bow-tie' or 'butterfly'."
   },
   {
     "id": "math_0580_4.7_ct3_same_segment",
@@ -109,9 +119,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 4 (Cyclic Quadrilateral): State the EXACT CIE mark-scheme wording for opposite interior angles.",
-    "answer": "'Opposite angles of a cyclic quadrilateral sum to 180°' (or 'are supplementary').\nYou MUST include the word 'cyclic' to earn the reason mark.",
-    "why": "Writing 'opposite angles of a quadrilateral sum to 180°' without the word 'cyclic' loses the reason mark."
+    "prompt": "State Circle Theorem 4 for opposite interior angles of a cyclic quadrilateral.",
+    "answer": "Opposite angles of a cyclic quadrilateral sum to 180° (are supplementary).",
+    "why": "Always specify 'cyclic quadrilateral'—opposite angles of a general quadrilateral do not sum to 180°."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_opposite",
@@ -135,9 +145,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "What condition MUST all four vertices satisfy before you can apply the cyclic quadrilateral opposite-angles theorem?",
-    "answer": "ALL FOUR vertices must lie on the circumference of the circle.\nIf one vertex is at the centre O (like OABC), it is NOT a cyclic quadrilateral — use Angle at Centre instead!",
-    "why": "Treating an arrowhead shape OABC (with vertex O at the centre) as a cyclic quadrilateral is one of the most frequent the exam circle-theorem errors."
+    "prompt": "What condition must all four vertices satisfy to apply the cyclic quadrilateral theorem?",
+    "answer": "All four vertices must lie on the circumference. If one vertex is at centre O (e.g. OABC), it is NOT cyclic.",
+    "why": "For a shape with one vertex at centre O, use Angle at Centre instead of cyclic quadrilateral rules."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_opposite_p2",
@@ -161,9 +171,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "What is the Exterior Angle property of a cyclic quadrilateral, and how does it contrast with opposite interior angles?",
-    "answer": "Exterior angle of a cyclic quadrilateral EQUALS the interior opposite angle.\n(Interior opposite angles sum to 180°; straight line sums to 180° → exterior = interior opposite.)",
-    "why": "Note the distinction between the two and subtract the exterior angle from 180° instead of setting it equal."
+    "prompt": "What is the exterior angle property of a cyclic quadrilateral?",
+    "answer": "The exterior angle of a cyclic quadrilateral equals the interior opposite angle.",
+    "why": "Both the exterior angle and the interior opposite angle are supplementary (sum to 180°) with the adjacent interior angle."
   },
   {
     "id": "math_0580_4.7_ct4_cyclic_quad_exterior",
@@ -187,9 +197,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 5 (Tangent & Radius): State the EXACT CIE mark-scheme wording.",
-    "answer": "Wording: 'Tangent is perpendicular to the radius (at the point of contact)' or 'Angle between tangent and radius is 90°'.\nYou MUST mention BOTH 'tangent' and 'radius' (or 'diameter').",
-    "why": "Writing only 'tangent makes 90°' without naming the radius loses the reasoning mark."
+    "prompt": "State Circle Theorem 5 (Tangent and Radius).",
+    "answer": "A tangent is perpendicular (90°) to the radius at the point of contact.",
+    "why": "Always mention both 'tangent' and 'radius' (or 'diameter') in the geometric reason."
   },
   {
     "id": "math_0580_4.7_ct5_tangent_radius",
@@ -213,9 +223,19 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 6 (Two Tangents): State the EXACT CIE mark-scheme wording and the triangle it creates with chord AB.",
-    "answer": "Wording: 'Tangents from an external point are equal (in length)'.\nBecause TA = TB, triangle TAB is ISOSCELES, so base angles ∠TAB = ∠TBA = (180° − ∠ATB) ÷ 2.",
-    "why": "Spotting TA = TB immediately unlocks the equal base angles of triangle TAB without needing any extra angle information."
+    "prompt": "State Circle Theorem 6 (Tangents from an External Point).",
+    "answer": "Tangents drawn to a circle from the same external point are equal in length (TA = TB).",
+    "why": "Symmetry across the line joining the centre O and external point T guarantees equal tangent lengths."
+  },
+  {
+    "id": "math_0580_4.7_ct6_equal_tangents_b",
+    "variantId": "math_0580_4.7_ct6_equal_tangents_b_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "When two tangents TA and TB meet a circle at A and B, what type of triangle is TAB?",
+    "answer": "Triangle TAB is isosceles (TA = TB), so its base angles are equal: ∠TAB = ∠TBA = (180° − ∠ATB) ÷ 2.",
+    "why": "Equal tangent lengths immediately give equal base angles opposite those sides."
   },
   {
     "id": "math_0580_4.7_ct6_equal_tangents",
@@ -239,9 +259,9 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "When two tangents TA and TB meet a circle (centre O) at A and B, how are angle AOB and angle ATB related in kite OATB?",
-    "answer": "∠AOB + ∠ATB = 180°.\nBecause tangent ⊥ radius gives ∠OAT = 90° and ∠OBT = 90°, the remaining two angles of quadrilateral OATB must sum to 360° − 180° = 180°.",
-    "why": "Combining Tangent ⊥ Radius (two 90° angles) with quadrilateral angle sum (360°) gives ∠AOB + ∠ATB = 180° in one step."
+    "prompt": "When tangents TA and TB meet a circle (centre O) at A and B, how are ∠AOB and ∠ATB related?",
+    "answer": "∠AOB + ∠ATB = 180° (since ∠OAT = ∠OBT = 90°, the remaining two angles in kite OATB sum to 180°).",
+    "why": "The interior angles of quadrilateral OATB sum to 360°, and the two tangent-radius angles use 180°."
   },
   {
     "id": "math_0580_4.7_ct6_equal_tangents_p2",
@@ -265,9 +285,19 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 7 (Alternate Segment): State the EXACT CIE mark-scheme wording and how to avoid picking the wrong angle.",
-    "answer": "Wording: 'Alternate segment theorem' (angle between a tangent and a chord equals the angle subtended by that chord in the alternate segment).\nVisual lock: the matching angle is the vertex OPPOSITE the chord forming the tangent-chord angle (never adjacent to the tangent point!).",
-    "why": "Candidates frequently pick the wrong interior angle of the inscribed triangle; trace from the two ends of the chord to the third vertex."
+    "prompt": "State Circle Theorem 7 (Alternate Segment Theorem).",
+    "answer": "The angle between a tangent and a chord equals the angle subtended by that chord in the alternate segment.",
+    "why": "The matching angle lies on the opposite side of the chord from the tangent-chord angle."
+  },
+  {
+    "id": "math_0580_4.7_ct7_alternate_segment_b",
+    "variantId": "math_0580_4.7_ct7_alternate_segment_b_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "In the Alternate Segment Theorem, how do you locate the matching interior angle in the inscribed triangle?",
+    "answer": "Trace from both ends of the chord forming the tangent-chord angle to the third vertex opposite that chord.",
+    "why": "The matching angle is always opposite the chord, never adjacent to the tangent point."
   },
   {
     "id": "math_0580_4.7_ct7_alternate_segment",
@@ -291,9 +321,19 @@
     "subject": "0580",
     "subtopic": "4.7",
     "type": "flashcard",
-    "prompt": "Circle Theorem 8 (Chord Bisector): State the EXACT CIE mark-scheme wording and its Pythagoras application.",
-    "answer": "Wording: 'Perpendicular from the centre to a chord bisects the chord' (and converse: line from centre to midpoint of chord is ⊥ to chord).\nForms right triangle with hypotenuse = radius r, legs = distance d and HALF-chord (c/2): r² = d² + (c/2)².",
-    "why": "A classic slip is forgetting to halve the chord length before applying Pythagoras (or forgetting to double the half-chord at the end)."
+    "prompt": "State Circle Theorem 8 (Perpendicular from Centre to a Chord).",
+    "answer": "The perpendicular from the centre of a circle to a chord bisects the chord (and vice versa).",
+    "why": "The centre and two chord endpoints form an isosceles triangle whose altitude bisects the base."
+  },
+  {
+    "id": "math_0580_4.7_ct8_perpendicular_bisects_chord_b",
+    "variantId": "math_0580_4.7_ct8_perpendicular_bisects_chord_b_v1",
+    "subject": "0580",
+    "subtopic": "4.7",
+    "type": "flashcard",
+    "prompt": "How do you relate radius r, distance d from centre to chord, and full chord length c using Pythagoras?",
+    "answer": "r² = d² + (c/2)², where hypotenuse = radius r and legs = distance d and HALF the chord length (c/2).",
+    "why": "Always halve the full chord c before applying Pythagoras, and double c/2 when finding full chord length."
   },
   {
     "id": "math_0580_4.7_ct8_perpendicular_bisects_chord",
@@ -318,8 +358,8 @@
     "subtopic": "4.7",
     "type": "flashcard",
     "prompt": "Why do any two radii drawn to the ends of a chord always form an isosceles triangle?",
-    "answer": "Two radii drawn from centre O to the circumference ALWAYS form an ISOSCELES triangle (OA = OB → equal base angles).\nAlways mark all radii with equal-length ticks immediately on the diagram!",
-    "why": "Radii are rarely ticked on exam diagrams, yet equal base angles in triangle OAB frequently unlock the entire question."
+    "answer": "All radii of the same circle are equal (OA = OB), so triangle OAB is isosceles with equal base angles.",
+    "why": "Marking equal radii on a diagram immediately reveals hidden equal base angles."
   },
   {
     "id": "math_0580_4.7_hidden_isosceles_radii",
@@ -343,9 +383,29 @@
     "subject": "0580",
     "subtopic": "4.6",
     "type": "flashcard",
-    "prompt": "What are the 3 EXACT CIE geometric reasons for angles on parallel lines (replacing forbidden Z, F, C slang)?",
-    "answer": "• Alternate angles are equal (NOT 'Z-angles').\n• Corresponding angles are equal (NOT 'F-angles').\n• Co-interior / Allied angles sum to 180° (NOT 'C-angles').",
-    "why": "CIE mark schemes explicitly state 'Do not accept Z, F, or C angles' — zero marks for letter slang."
+    "prompt": "What is the formal geometric reason for equal angles on opposite sides of a transversal between parallel lines?",
+    "answer": "Alternate angles are equal (never write 'Z-angles').",
+    "why": "Formal geometric terminology is required; informal letter names like 'Z-angles' are not accepted."
+  },
+  {
+    "id": "math_0580_4.6_parallel_lines_exact_wording_b",
+    "variantId": "math_0580_4.6_parallel_lines_exact_wording_b_v1",
+    "subject": "0580",
+    "subtopic": "4.6",
+    "type": "flashcard",
+    "prompt": "What is the formal geometric reason for equal angles in matching positions along parallel lines?",
+    "answer": "Corresponding angles are equal (never write 'F-angles').",
+    "why": "Formal geometric terminology is required; informal letter names like 'F-angles' are not accepted."
+  },
+  {
+    "id": "math_0580_4.6_parallel_lines_exact_wording_c",
+    "variantId": "math_0580_4.6_parallel_lines_exact_wording_c_v1",
+    "subject": "0580",
+    "subtopic": "4.6",
+    "type": "flashcard",
+    "prompt": "What is the formal geometric reason for angles on the same side of a transversal between parallel lines?",
+    "answer": "Co-interior (or allied) angles sum to 180° (never write 'C-angles').",
+    "why": "Formal geometric terminology is required; informal letter names like 'C-angles' are not accepted."
   },
   {
     "id": "math_0580_4.6_parallel_lines_exact_wording",
@@ -369,9 +429,9 @@
     "subject": "0580",
     "subtopic": "4.6",
     "type": "flashcard",
-    "prompt": "What is the formula for the SUM of the interior angles of any n-sided polygon?",
-    "answer": "Sum of interior angles = (n − 2) × 180°.\n(An n-sided polygon can always be divided from one vertex into n − 2 triangles.)",
-    "why": "This formula applies to ALL polygons (regular or irregular) and is used to find a missing angle when the other interior angles are given."
+    "prompt": "What is the formula for the sum of the interior angles of any n-sided polygon?",
+    "answer": "Sum of interior angles = (n − 2) × 180°.",
+    "why": "Any n-sided polygon can be divided from one vertex into (n − 2) triangles, each totalling 180°."
   },
   {
     "id": "math_0580_4.6_polygon_interior_sum",
@@ -395,9 +455,9 @@
     "subject": "0580",
     "subtopic": "4.6",
     "type": "flashcard",
-    "prompt": "How do you calculate the size of ONE interior angle of a REGULAR n-sided polygon?",
-    "answer": "Each interior angle = [(n − 2) × 180°] ÷ n — or faster, find the exterior angle 360°/n and subtract from 180°: 180° − 360°/n.",
-    "why": "Using 180° − 360°/n is faster and less error-prone on non-calculator the exam."
+    "prompt": "How do you calculate one interior angle of a regular n-sided polygon?",
+    "answer": "Interior angle = [(n − 2) × 180°] ÷ n, or faster: 180° − (360° ÷ n).",
+    "why": "Subtracting the exterior angle (360°/n) from 180° is quicker and reduces arithmetic errors."
   },
   {
     "id": "math_0580_4.6_polygon_interior_sum_p2",
@@ -447,9 +507,19 @@
     "subject": "0580",
     "subtopic": "4.4",
     "type": "flashcard",
-    "prompt": "For mathematically similar 3D solids, how do length, area, and volume (or mass) scale factors relate?",
-    "answer": "Length ratio = k | Area ratio = k² | Volume (or mass of same material) ratio = k³.\nTRAP: To go from Area → Volume, take √ first to get k, THEN cube k (never cube the area ratio!).",
-    "why": "Routinely multiply volumes by k or k² instead of k³, or jump directly from area to volume."
+    "prompt": "For mathematically similar 3D solids with length scale factor k, what are the area and volume scale factors?",
+    "answer": "Length ratio = k | Area ratio = k² | Volume (or mass of same material) ratio = k³.",
+    "why": "Area scales in 2 dimensions (k²) and volume scales in 3 dimensions (k³)."
+  },
+  {
+    "id": "math_0580_4.4_similar_lengths_areas_volumes_b",
+    "variantId": "math_0580_4.4_similar_lengths_areas_volumes_b_v1",
+    "subject": "0580",
+    "subtopic": "4.4",
+    "type": "flashcard",
+    "prompt": "Given the surface area ratio of two similar 3D solids, how do you find their volume ratio?",
+    "answer": "Take the square root of the area ratio first to get length factor k, then cube k to get volume ratio k³.",
+    "why": "Never cube the area ratio directly—always step through the linear scale factor k first."
   },
   {
     "id": "math_0580_4.4_similar_lengths_areas_volumes",
@@ -473,9 +543,9 @@
     "subject": "0580",
     "subtopic": "4.4",
     "type": "flashcard",
-    "prompt": "In triangle ABC, DE is parallel to BC (with D on AB and E on AC). What is the correct side-length ratio equation to find BC, and why must you avoid using DB alone?",
-    "answer": "Use the FULL side of the big triangle: AD / AB = DE / BC (where AB = AD + DB).\nNEVER write AD / DB = DE / BC — DB is only a part, not a side of triangle ABC!",
-    "why": "Comparing the top segment to the bottom segment instead of the whole side is the #1 nested-similar-triangle mistake."
+    "prompt": "In triangle ABC with DE parallel to BC (D on AB, E on AC), write the side-length ratio to find BC.",
+    "answer": "AD / AB = DE / BC, using the full side AB = AD + DB (never AD / DB = DE / BC).",
+    "why": "Similar triangles ADE and ABC compare full corresponding sides; DB is only a partial segment, not a triangle side."
   },
   {
     "id": "math_0580_4.4_similar_triangles_traps",
@@ -499,9 +569,29 @@
     "subject": "0580",
     "subtopic": "4.4",
     "type": "flashcard",
-    "prompt": "List the 4 valid triangle congruence conditions and the 2 conditions that DO NOT prove congruence.",
-    "answer": "Valid: SSS, SAS (angle MUST be included between the two sides), ASA / AAS, RHS (Right angle, Hypotenuse, Side).\nInvalid: AAA (proves similarity only) and SSA / ASS (ambiguous — two different triangles can fit!).",
-    "why": "Mark schemes penalise quoting SAS when the equal angle is NOT between the two equal sides."
+    "prompt": "List the four valid conditions that prove two triangles are congruent.",
+    "answer": "SSS, SAS (included angle between the two sides), ASA / AAS, and RHS (Right angle, Hypotenuse, Side).",
+    "why": "For SAS, the equal angle must lie directly between the two equal sides."
+  },
+  {
+    "id": "math_0580_4.4_congruence_criteria_b",
+    "variantId": "math_0580_4.4_congruence_criteria_b_v1",
+    "subject": "0580",
+    "subtopic": "4.4",
+    "type": "flashcard",
+    "prompt": "Why does AAA fail to prove two triangles are congruent?",
+    "answer": "AAA proves similarity only—two triangles with equal angles can have different side lengths (scaled copies).",
+    "why": "At least one corresponding side length must be equal to fix the triangle size."
+  },
+  {
+    "id": "math_0580_4.4_congruence_criteria_c",
+    "variantId": "math_0580_4.4_congruence_criteria_c_v1",
+    "subject": "0580",
+    "subtopic": "4.4",
+    "type": "flashcard",
+    "prompt": "Why does SSA (non-included angle) fail to prove two triangles are congruent?",
+    "answer": "SSA is ambiguous: the opposite side can swing to form two different valid triangles.",
+    "why": "The equal angle must be the included angle between the two known sides (SAS), or a right angle with hypotenuse (RHS)."
   },
   {
     "id": "math_0580_4.4_congruence_criteria",
@@ -525,9 +615,9 @@
     "subject": "0580",
     "subtopic": "4.3",
     "type": "flashcard",
-    "prompt": "What are the 3 strict rules for a Cambridge IGCSE three-figure bearing of B FROM A?",
-    "answer": "1. Stand at A (the word AFTER 'from') and draw the North line at A.\n2. Measure CLOCKWISE from North to the line AB.\n3. Always write 3 digits (e.g. 042°, NEVER 42°).",
-    "why": "Measuring from B instead of A, going anticlockwise, or omitting the leading zero are recurring past papers errors."
+    "prompt": "State the three rules for measuring and writing the three-figure bearing of B FROM A.",
+    "answer": "1. Draw North at A (the point after 'from').\n2. Measure CLOCKWISE from North to AB.\n3. Write 3 digits (e.g. 042°).",
+    "why": "Bearings always start from North at the 'from' point, turn clockwise, and include leading zeros under 100°."
   },
   {
     "id": "math_0580_4.3_bearings_rules",
@@ -551,9 +641,9 @@
     "subject": "0580",
     "subtopic": "4.3",
     "type": "flashcard",
-    "prompt": "Given the bearing of B from A is θ, how do you immediately calculate the back-bearing (bearing of A from B)?",
+    "prompt": "Given the bearing of B from A is θ, how do you calculate the back-bearing (A from B)?",
     "answer": "• If θ < 180°: back-bearing = θ + 180°.\n• If θ ≥ 180°: back-bearing = θ − 180°.",
-    "why": "Parallel North lines at A and B make the co-interior angle (180° − θ), so clockwise from North at B is 360° − (180° − θ) = θ + 180°."
+    "why": "Parallel North lines at A and B make the co-interior angle (180° − θ), so clockwise at B is θ ± 180°."
   },
   {
     "id": "math_0580_4.3_back_bearing_rule",
@@ -577,9 +667,9 @@
     "subject": "0580",
     "subtopic": "4.3",
     "type": "flashcard",
-    "prompt": "A map has scale 1: 50 000. How many actual km² does 1 cm² on the map represent?",
-    "answer": "First convert LINEAR scale to km: 1 cm = 50 000 cm = 500 m = 0.5 km.\nThen SQUARE BOTH SIDES for area: 1 cm² = (0.5 km)² = 0.25 km².",
-    "why": "Convert linear units to km BEFORE squaring — dividing cm² by 100 000 instead of 100 000² (10¹⁰) is a massive mark schemes!"
+    "prompt": "A map has scale 1 : 50 000. How many actual km² does 1 cm² on the map represent?",
+    "answer": "Convert linear scale first: 1 cm = 50 000 cm = 0.5 km. Square both sides: 1 cm² = (0.5 km)² = 0.25 km².",
+    "why": "Converting linear units to km before squaring avoids dividing by 100 000 instead of 100 000²."
   },
   {
     "id": "math_0580_4.3_map_scale_area_trap",

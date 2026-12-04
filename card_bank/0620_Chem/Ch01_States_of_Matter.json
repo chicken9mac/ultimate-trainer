@@ -5,8 +5,8 @@
   "chapterTitle": "States of Matter",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 21,
-  "totalVariants": 42,
+  "totalConcepts": 29,
+  "totalVariants": 54,
   "cards": [
     {
       "id": "chem_0620_1.1_solid_sep_arr",
@@ -302,8 +302,8 @@
       "subject": "0620",
       "subtopic": "1.1",
       "type": "flashcard",
-      "prompt": "Name the state changes for: solid → liquid and liquid → solid.",
-      "answer": "Solid → liquid: Melting.<br>Liquid → solid: Freezing (solidification).",
+      "prompt": "Name the change of state from solid to liquid.",
+      "answer": "Melting.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -345,13 +345,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_1.1_melting_freezing_b",
+      "variantId": "chem_0620_1.1_melting_freezing_b_v1",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "Name the change of state from liquid to solid.",
+      "answer": "Freezing (solidification).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_1.1_boiling_condensing",
       "variantId": "chem_0620_1.1_boiling_condensing_v1",
       "subject": "0620",
       "subtopic": "1.1",
       "type": "flashcard",
-      "prompt": "Name the state changes for: liquid → gas (at boiling point) and gas → liquid.",
-      "answer": "Liquid → gas: Boiling.<br>Gas → liquid: Condensing (condensation).",
+      "prompt": "Name the change of state from liquid to gas at the boiling point.",
+      "answer": "Boiling.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -389,6 +400,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_1.1_boiling_condensing_b",
+      "variantId": "chem_0620_1.1_boiling_condensing_b_v1",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "Name the change of state from gas to liquid.",
+      "answer": "Condensing (condensation).",
       "image": null,
       "imageOn": null
     },
@@ -888,9 +910,9 @@
       "imageOn": null,
       "variantId": "chem_0620_1.1_macroscopic_properties_v1",
       "type": "flashcard",
-      "prompt": "State the distinguishing macroscopic properties (shape, volume, compressibility) of solids, liquids, and gases.",
-      "answer": "Solid: fixed shape, fixed volume, incompressible.<br>Liquid: takes container shape, fixed volume, incompressible.<br>Gas: fills container, no fixed volume, easily compressed.",
-      "why": "Core syllabus 1.1.1 directly tests shape, volume, and compressibility differences between the three states."
+      "prompt": "State the shape, volume, and compressibility of a solid.",
+      "answer": "Fixed shape, fixed volume, and incompressible.",
+      "why": "Particles are tightly packed in fixed positions with no space to compress."
     },
     {
       "id": "chem_0620_1.1_macroscopic_properties",
@@ -919,6 +941,30 @@
       "why": "Liquids have a fixed volume and cannot be easily compressed, but flow to take the shape of their container."
     },
     {
+      "id": "chem_0620_1.1_macroscopic_properties_b",
+      "variantId": "chem_0620_1.1_macroscopic_properties_b_v1",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "State the shape, volume, and compressibility of a liquid.",
+      "answer": "Takes the shape of its container, fixed volume, and incompressible.",
+      "why": "Particles touch closely so volume stays fixed, but can slide past each other.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_1.1_macroscopic_properties_c",
+      "variantId": "chem_0620_1.1_macroscopic_properties_c_v1",
+      "subject": "0620",
+      "subtopic": "1.1",
+      "type": "flashcard",
+      "prompt": "State the shape, volume, and compressibility of a gas.",
+      "answer": "Fills its container (no fixed shape or volume) and is easily compressed.",
+      "why": "Large empty spaces between fast-moving particles allow expansion and compression.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_1.1_trap_state_from_mp_bp",
       "subject": "0620",
       "subtopic": "1.1",
@@ -934,9 +980,9 @@
       "imageOn": null,
       "variantId": "chem_0620_1.1_trap_state_from_mp_bp_v1",
       "type": "flashcard",
-      "prompt": "How do you determine the state of a substance at temperature T from its melting point (m.p.) and boiling point (b.p.)?",
-      "answer": "T < m.p. → solid.<br>m.p. < T < b.p. → liquid.<br>T > b.p. → gas. (Careful: −110 °C is colder than −100 °C!)",
-      "why": "The exam & 4 frequently use negative m.p./b.p. values where students reverse the number line."
+      "prompt": "How do you determine a substance's state at temperature T from its m.p. and b.p.?",
+      "answer": "T < m.p.: solid; m.p. < T < b.p.: liquid; T > b.p.: gas.",
+      "why": "Compare T carefully on the number line with negatives (e.g. −110 °C is colder than −100 °C)."
     },
     {
       "id": "chem_0620_1.1_trap_state_from_mp_bp",
@@ -981,8 +1027,8 @@
       "variantId": "chem_0620_1.2_trap_diffusion_heating_ring_v1",
       "type": "flashcard",
       "prompt": "If the NH₃ / HCl diffusion tube experiment is repeated at a HIGHER temperature, what changes about the white NH₄Cl ring?",
-      "answer": "The white ring forms in LESS time (faster), at the SAME position (still closer to the HCl end).",
-      "why": "Higher temperature gives both gases greater kinetic energy, but NH₃ (Mr 17) still diffuses faster than HCl (Mr 36.5) by the same ratio."
+      "answer": "It forms faster (in less time) at the same position (closer to the HCl end).",
+      "why": "Higher temperature speeds up both gases equally by ratio, so NH₃ (Mr 17) still outpaces HCl (Mr 36.5)."
     },
     {
       "id": "chem_0620_1.2_trap_diffusion_heating_ring",

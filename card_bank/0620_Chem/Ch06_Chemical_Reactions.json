@@ -5,8 +5,8 @@
   "chapterTitle": "Chemical Reactions",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 41,
-  "totalVariants": 82,
+  "totalConcepts": 65,
+  "totalVariants": 108,
   "cards": [
     {
       "id": "chem_0620_6.1_phys_vs_chem_sub",
@@ -419,7 +419,7 @@
       "subject": "0620",
       "subtopic": "6.2",
       "type": "multiple-choice",
-      "prompt": "Besides faster movement, what is the key CIE mark-scheme reason higher temperature increases rate?",
+      "prompt": "Besides faster particle movement, what is the main reason higher temperature increases reaction rate?",
       "options": [
         "More particles are packed into each unit volume",
         "The activation energy (Ea) is lowered",
@@ -446,8 +446,8 @@
       "subject": "0620",
       "subtopic": "6.2",
       "type": "flashcard",
-      "prompt": "Define a catalyst and explain how it increases the rate of reaction.",
-      "answer": "Increases reaction rate and is chemically unchanged at the end.<br>Provides an alternative pathway with lower Ea, so more particles have E ≥ Ea.",
+      "prompt": "Define a catalyst.",
+      "answer": "A substance that increases the rate of a chemical reaction and is chemically unchanged at the end.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -489,13 +489,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.2_catalyst_def_action_b",
+      "variantId": "chem_0620_6.2_catalyst_def_action_b_v1",
+      "subject": "0620",
+      "subtopic": "6.2",
+      "type": "flashcard",
+      "prompt": "Explain how a catalyst increases the rate of a chemical reaction.",
+      "answer": "It provides an alternative reaction pathway with a lower activation energy (Ea), so more collisions are successful.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.2_practical_methods",
       "variantId": "chem_0620_6.2_practical_methods_v1",
       "subject": "0620",
       "subtopic": "6.2",
       "type": "flashcard",
-      "prompt": "Why is a cotton wool plug used in the mass-loss rate method, and when is a gas syringe preferred?",
-      "answer": "Cotton wool lets gas escape while stopping acid spray loss.<br>Gas syringe is more accurate for light gases (H₂) or slightly soluble CO₂.",
+      "prompt": "Why is a cotton wool plug placed in the flask neck during a mass-loss rate experiment?",
+      "answer": "It lets gas escape while stopping liquid acid spray from escaping and distorting mass loss.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -537,13 +548,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.2_practical_methods_b",
+      "variantId": "chem_0620_6.2_practical_methods_b_v1",
+      "subject": "0620",
+      "subtopic": "6.2",
+      "type": "flashcard",
+      "prompt": "When is a gas syringe preferred over the mass-loss method for measuring reaction rate?",
+      "answer": "For very light gases like H₂ (tiny mass change) or gases slightly soluble in water like CO₂.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.2_rate_graph_features",
       "variantId": "chem_0620_6.2_rate_graph_features_v1",
       "subject": "0620",
       "subtopic": "6.2",
       "type": "flashcard",
-      "prompt": "On a gas volume vs time graph, what do the gradient and the horizontal plateau represent?",
-      "answer": "Gradient = reaction rate (steepest at start).<br>Plateau = reaction finished (limiting reactant used up; height depends only on it).",
+      "prompt": "What does the gradient of a gas volume vs time graph represent?",
+      "answer": "The rate of reaction (steepest at the start when reactant concentration is highest).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -585,13 +607,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.2_rate_graph_features_b",
+      "variantId": "chem_0620_6.2_rate_graph_features_b_v1",
+      "subject": "0620",
+      "subtopic": "6.2",
+      "type": "flashcard",
+      "prompt": "What does the horizontal plateau on a gas volume vs time graph represent?",
+      "answer": "The reaction has finished because the limiting reactant is used up; plateau height depends only on its amount.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.3_cuso4_reversible",
       "variantId": "chem_0620_6.3_cuso4_reversible_v1",
       "subject": "0620",
       "subtopic": "6.3",
       "type": "flashcard",
       "prompt": "State the reversible colour change of copper(II) sulfate on heating and adding water.",
-      "answer": "Hydrated CuSO₄·5H₂O (blue) ⇌ Anhydrous CuSO₄ (white) + 5H₂O.<br>Heating: blue → white; adding water: white → blue.",
+      "answer": "Hydrated CuSO₄·5H₂O (blue) ⇌ Anhydrous CuSO₄ (white) + 5H₂O (heat: blue → white; add water: white → blue).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -639,7 +672,7 @@
       "subtopic": "6.3",
       "type": "flashcard",
       "prompt": "State the reversible colour change of cobalt(II) chloride on heating and adding water.",
-      "answer": "Hydrated CoCl₂·6H₂O (pink) ⇌ Anhydrous CoCl₂ (blue) + 6H₂O.<br>Heating: pink → blue; adding water: blue → pink.",
+      "answer": "Hydrated CoCl₂·6H₂O (pink) ⇌ Anhydrous CoCl₂ (blue) + 6H₂O (heat: pink → blue; add water: blue → pink).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -926,8 +959,8 @@
       "subject": "0620",
       "subtopic": "6.3",
       "type": "flashcard",
-      "prompt": "State the symbol equation and raw material sources for the Haber process.",
-      "answer": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g).<br>Sources: H₂ from methane (natural gas); N₂ from air.",
+      "prompt": "Write the balanced reversible symbol equation for the Haber process.",
+      "answer": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g)",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -965,6 +998,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_6.3_haber_eq_sources_b",
+      "variantId": "chem_0620_6.3_haber_eq_sources_b_v1",
+      "subject": "0620",
+      "subtopic": "6.3",
+      "type": "flashcard",
+      "prompt": "State the raw material sources of nitrogen and hydrogen for the Haber process.",
+      "answer": "Nitrogen (N₂) from air; hydrogen (H₂) from methane (natural gas).",
       "image": null,
       "imageOn": null
     },
@@ -1022,8 +1066,8 @@
       "subject": "0620",
       "subtopic": "6.3",
       "type": "flashcard",
-      "prompt": "State the symbol equation and sources of SO₂ and O₂ for the Contact process (SO₂ → SO₃).",
-      "answer": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g).<br>Sources: SO₂ from burning sulfur or roasting sulfide ores; O₂ from air.",
+      "prompt": "Write the balanced reversible symbol equation for converting SO₂ to SO₃ in the Contact process.",
+      "answer": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g)",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1061,6 +1105,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_6.3_contact_eq_sources_b",
+      "variantId": "chem_0620_6.3_contact_eq_sources_b_v1",
+      "subject": "0620",
+      "subtopic": "6.3",
+      "type": "flashcard",
+      "prompt": "State the raw material sources of SO₂ and O₂ for the Contact process.",
+      "answer": "SO₂ from burning sulfur or roasting sulfide ores; O₂ from air.",
       "image": null,
       "imageOn": null
     },
@@ -1166,8 +1221,8 @@
       "subject": "0620",
       "subtopic": "6.3",
       "type": "flashcard",
-      "prompt": "Why does the Haber process use 200 atm (not higher), while the Contact process uses only 2 atm?",
-      "answer": "Very high pressure is costly and hazardous. Contact process already achieves ~98–99% yield at 2 atm, so higher pressure isn't cost-effective.",
+      "prompt": "Why does the Haber process use 20 000 kPa (200 atm) rather than an even higher pressure?",
+      "answer": "Higher pressure increases yield and rate, but extreme pressures are too expensive and hazardous.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1205,6 +1260,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_6.3_compromise_press_b",
+      "variantId": "chem_0620_6.3_compromise_press_b_v1",
+      "subject": "0620",
+      "subtopic": "6.3",
+      "type": "flashcard",
+      "prompt": "Why does the Contact process use only 200 kPa (2 atm) instead of high pressure?",
+      "answer": "Conversion to SO₃ is already ~98–99% at 2 atm, so higher pressure is not cost-effective.",
       "image": null,
       "imageOn": null
     },
@@ -1310,8 +1376,8 @@
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "Define oxidation and reduction in terms of oxygen.",
-      "answer": "Oxidation: gain of oxygen.<br>Reduction: loss of oxygen.",
+      "prompt": "Define oxidation in terms of oxygen.",
+      "answer": "Gain of oxygen.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1353,13 +1419,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_redox_oxygen_b",
+      "variantId": "chem_0620_6.4_redox_oxygen_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Define reduction in terms of oxygen.",
+      "answer": "Loss of oxygen.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_redox_electrons",
       "variantId": "chem_0620_6.4_redox_electrons_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "Define oxidation and reduction in terms of electron transfer.",
-      "answer": "Oxidation: loss of electrons (OIL).<br>Reduction: gain of electrons (RIG).",
+      "prompt": "Define oxidation in terms of electron transfer.",
+      "answer": "Loss of electrons.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1401,13 +1478,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_redox_electrons_b",
+      "variantId": "chem_0620_6.4_redox_electrons_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Define reduction in terms of electron transfer.",
+      "answer": "Gain of electrons.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_oxnum_rules_elem_ion",
       "variantId": "chem_0620_6.4_oxnum_rules_elem_ion_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "State the oxidation number rules for (a) an uncombined element and (b) a monatomic ion.",
-      "answer": "(a) Uncombined element = 0 (e.g. O₂, Fe).<br>(b) Monatomic ion = charge on the ion (e.g. Fe³⁺ = +3, Cl⁻ = −1).",
+      "prompt": "What is the oxidation number of any uncombined element (e.g. O₂, Fe)?",
+      "answer": "0.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1449,13 +1537,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_oxnum_rules_elem_ion_b",
+      "variantId": "chem_0620_6.4_oxnum_rules_elem_ion_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "What is the oxidation number of a monatomic ion (e.g. Fe³⁺, Cl⁻)?",
+      "answer": "Equal to the charge on the ion (e.g. Fe³⁺ = +3, Cl⁻ = −1).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_oxnum_rules_sum",
       "variantId": "chem_0620_6.4_oxnum_rules_sum_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "State the oxidation number sum rules for (a) a neutral compound and (b) a polyatomic ion.",
-      "answer": "(a) Sum in a neutral compound = 0.<br>(b) Sum in a polyatomic ion = charge on the ion.",
+      "prompt": "What is the sum of the oxidation numbers of all atoms in a neutral compound?",
+      "answer": "0.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1497,13 +1596,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_oxnum_rules_sum_b",
+      "variantId": "chem_0620_6.4_oxnum_rules_sum_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "What is the sum of the oxidation numbers of all atoms in a polyatomic ion?",
+      "answer": "Equal to the overall charge on the ion.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_oxnum_change",
       "variantId": "chem_0620_6.4_oxnum_change_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "Define oxidation/reduction via oxidation number, and identify what happens to Cl₂ in Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.",
-      "answer": "Oxidation = increase; reduction = decrease in oxidation number.<br>Cl goes 0 → −1 (decrease) → Cl₂ is reduced.",
+      "prompt": "Define oxidation in terms of oxidation number.",
+      "answer": "An increase in oxidation number.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1545,13 +1655,35 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_oxnum_change_c",
+      "variantId": "chem_0620_6.4_oxnum_change_c_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Define reduction in terms of oxidation number.",
+      "answer": "A decrease in oxidation number.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_6.4_oxnum_change_b",
+      "variantId": "chem_0620_6.4_oxnum_change_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Using oxidation numbers, identify what happens to Cl₂ in Cl₂ + 2Br⁻ → 2Cl⁻ + Br₂.",
+      "answer": "Cl changes from 0 to −1 (decrease), so Cl₂ is reduced.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_kmno4_test",
       "variantId": "chem_0620_6.4_kmno4_test_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "State the colour change and role of acidified aqueous KMnO₄ when it reacts with a reducing agent.",
-      "answer": "Colour change: purple to colourless.<br>Role: strong oxidising agent (itself reduced, Mn +7 → +2).",
+      "prompt": "State the colour change of acidified aqueous KMnO₄ when it reacts with a reducing agent.",
+      "answer": "Purple to colourless.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1593,13 +1725,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_kmno4_test_b",
+      "variantId": "chem_0620_6.4_kmno4_test_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "What redox role does acidified aqueous KMnO₄ play when it turns purple to colourless?",
+      "answer": "Strong oxidising agent — it oxidises the test substance and is itself reduced (Mn: +7 → +2).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_ki_test",
       "variantId": "chem_0620_6.4_ki_test_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "State the colour change and explanation when aqueous KI reacts with an oxidising agent.",
-      "answer": "Colour change: colourless to brown.<br>KI acts as a reducing agent; I⁻ is oxidised to brown I₂ (2I⁻ → I₂ + 2e⁻).",
+      "prompt": "State the colour change when aqueous potassium iodide (KI) reacts with an oxidising agent.",
+      "answer": "Colourless to brown (iodine, I₂, forms).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1641,13 +1784,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_ki_test_b",
+      "variantId": "chem_0620_6.4_ki_test_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Explain the redox change when aqueous KI turns colourless to brown with an oxidising agent.",
+      "answer": "KI acts as a reducing agent: colourless I⁻ ions are oxidised to brown I₂ (2I⁻ → I₂ + 2e⁻).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_agents_def",
       "variantId": "chem_0620_6.4_agents_def_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "Define an oxidising agent and a reducing agent.",
-      "answer": "Oxidising agent: oxidises another substance and is itself reduced.<br>Reducing agent: reduces another substance and is itself oxidised.",
+      "prompt": "Define an oxidising agent.",
+      "answer": "A substance that oxidises another substance and is itself reduced.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1689,13 +1843,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_agents_def_b",
+      "variantId": "chem_0620_6.4_agents_def_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Define a reducing agent.",
+      "answer": "A substance that reduces another substance and is itself oxidised.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_agents_fe2o3_co",
       "variantId": "chem_0620_6.4_agents_fe2o3_co_v1",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "Identify the oxidising agent and reducing agent in: Fe₂O₃ + 3CO → 2Fe + 3CO₂.",
-      "answer": "Oxidising agent: Fe₂O₃ (reduced to Fe).<br>Reducing agent: CO (oxidised to CO₂).",
+      "prompt": "Identify the oxidising agent in Fe₂O₃ + 3CO → 2Fe + 3CO₂ and explain why.",
+      "answer": "Fe₂O₃, because it oxidises CO to CO₂ and is itself reduced to Fe.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1737,6 +1902,17 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_6.4_agents_fe2o3_co_b",
+      "variantId": "chem_0620_6.4_agents_fe2o3_co_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "Identify the reducing agent in Fe₂O₃ + 3CO → 2Fe + 3CO₂ and explain why.",
+      "answer": "CO, because it reduces Fe₂O₃ to Fe and is itself oxidised to CO₂.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.2_trap_rate_graph_excess_limiting",
       "subject": "0620",
       "subtopic": "6.2",
@@ -1752,8 +1928,8 @@
       "imageOn": null,
       "variantId": "chem_0620_6.2_trap_rate_graph_excess_limiting_v1",
       "type": "flashcard",
-      "prompt": "Excess CaCO₃ reacts with 50 cm³ of 1.0 mol/dm³ HCl (Curve X). How does the CO₂ vs time curve change if you use 50 cm³ of 2.0 mol/dm³ HCl?",
-      "answer": "Steeper initial gradient (faster rate) AND DOUBLE the final plateau volume (2× moles of limiting HCl).",
+      "prompt": "Excess CaCO₃ reacts with 50 cm³ of 1.0 mol/dm³ HCl. How does the CO₂ curve change using 50 cm³ of 2.0 mol/dm³ HCl?",
+      "answer": "Steeper initial gradient (faster rate) and double the final plateau volume (2× moles of limiting HCl).",
       "why": ""
     },
     {
@@ -1798,8 +1974,8 @@
       "imageOn": null,
       "variantId": "chem_0620_6.2_trap_disappearing_cross_v1",
       "type": "flashcard",
-      "prompt": "In the Na₂S₂O₃ + HCl disappearing-cross experiment, what causes the cloudiness, how is rate calculated, and what must be kept constant?",
-      "answer": "Yellow solid sulfur (S) precipitate obscures the cross.<br>Rate ∝ 1/time (shorter time = faster rate).<br>Keep total volume & same conical flask (depth) constant.",
+      "prompt": "In the Na₂S₂O₃ + HCl disappearing-cross experiment, what causes the solution to turn cloudy?",
+      "answer": "A yellow precipitate of solid sulfur (S) forms and obscures the cross.",
       "why": "Using a wider flask reduces liquid depth, letting you see the cross longer and ruining fair-test timing."
     },
     {
@@ -1829,6 +2005,29 @@
       "why": "A shallower liquid layer means light passes through less precipitate, so it takes longer for the cross to disappear."
     },
     {
+      "id": "chem_0620_6.2_trap_disappearing_cross_b",
+      "variantId": "chem_0620_6.2_trap_disappearing_cross_b_v1",
+      "subject": "0620",
+      "subtopic": "6.2",
+      "type": "flashcard",
+      "prompt": "In the disappearing-cross rate experiment, how is reaction rate related to time taken?",
+      "answer": "Rate ∝ 1 / time (a shorter time means a faster rate of reaction).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_6.2_trap_disappearing_cross_c",
+      "variantId": "chem_0620_6.2_trap_disappearing_cross_c_v1",
+      "subject": "0620",
+      "subtopic": "6.2",
+      "type": "flashcard",
+      "prompt": "In the disappearing-cross experiment, why must the same conical flask and total volume be used?",
+      "answer": "To keep liquid depth constant so the same amount of sulfur obscures the cross each trial.",
+      "why": "A wider flask reduces depth, letting the cross stay visible longer and skewing timing.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield",
       "subject": "0620",
       "subtopic": "6.3",
@@ -1844,9 +2043,9 @@
       "imageOn": null,
       "variantId": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield_v1",
       "type": "flashcard",
-      "prompt": "In the Haber process, how is ammonia separated from the equilibrium mixture, and what happens to unreacted N₂ and H₂?",
-      "answer": "The mixture is cooled so NH₃ condenses to a liquid and is removed; unreacted N₂ and H₂ gases are recycled back over the Fe catalyst.",
-      "why": "Recycling unreacted gases raises overall conversion and prevents raw-material waste (frequent the exam mark point)."
+      "prompt": "How is ammonia separated from the equilibrium gas mixture in the Haber process?",
+      "answer": "The mixture is cooled so ammonia condenses into a liquid and is drained off.",
+      "why": "Cooling condenses NH₃ (higher boiling point) while N₂ and H₂ stay gaseous and return to the converter."
     },
     {
       "id": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield",
@@ -1875,6 +2074,17 @@
       "why": "Ammonia has a much higher boiling point than N₂ and H₂, so cooling liquefies NH₃ while unreacted gases are recycled."
     },
     {
+      "id": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield_b",
+      "variantId": "chem_0620_6.3_trap_haber_recycling_rate_vs_yield_b_v1",
+      "subject": "0620",
+      "subtopic": "6.3",
+      "type": "flashcard",
+      "prompt": "What happens to unreacted N₂ and H₂ gases in the Haber process, and why?",
+      "answer": "They are recycled back over the iron catalyst to increase overall conversion and prevent waste.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_trap_non_redox_reactions",
       "subject": "0620",
       "subtopic": "6.4",
@@ -1890,9 +2100,9 @@
       "imageOn": null,
       "variantId": "chem_0620_6.4_trap_non_redox_reactions_v1",
       "type": "flashcard",
-      "prompt": "Name three common reaction types that are NOT redox reactions, and state how to prove a reaction is NOT redox.",
-      "answer": "Neutralisation (acid + base/carbonate), precipitation, and thermal decomposition of carbonates (CaCO₃ → CaO + CO₂).<br>Proof: no element changes oxidation number.",
-      "why": "The exam nearly every year asks 'Which equation does NOT represent a redox reaction?'"
+      "prompt": "Name three common reaction types that are NOT redox reactions.",
+      "answer": "Neutralisation (acid + base/carbonate), precipitation, and thermal decomposition of carbonates.",
+      "why": "None of these reactions involve a change in oxidation number."
     },
     {
       "id": "chem_0620_6.4_trap_non_redox_reactions",
@@ -1921,6 +2131,17 @@
       "why": "In CaCO₃ → CaO + CO₂, oxidation states stay Ca (+2), C (+4), and O (−2) throughout — no electron transfer occurs."
     },
     {
+      "id": "chem_0620_6.4_trap_non_redox_reactions_b",
+      "variantId": "chem_0620_6.4_trap_non_redox_reactions_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "How can you prove from an equation that a reaction is NOT a redox reaction?",
+      "answer": "Show that no element changes its oxidation number from reactants to products.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_trap_catalytic_converter_redox",
       "subject": "0620",
       "subtopic": "6.4",
@@ -1936,9 +2157,9 @@
       "imageOn": null,
       "variantId": "chem_0620_6.4_trap_catalytic_converter_redox_v1",
       "type": "flashcard",
-      "prompt": "Write the balanced redox equation for removing CO and NO in a car catalytic converter, and identify which gas is oxidised and which is reduced.",
-      "answer": "2CO + 2NO → 2CO₂ + N₂.<br>CO is oxidised (C: +2 → +4); NO is reduced (N: +2 → 0).",
-      "why": "Cross-topic 6.4/10.3 favourite & 4 testing redox + air-pollutant removal."
+      "prompt": "Write the balanced symbol equation for removing CO and NO in a car catalytic converter.",
+      "answer": "2CO + 2NO → 2CO₂ + N₂",
+      "why": "Converts toxic carbon monoxide and nitrogen monoxide into carbon dioxide and nitrogen."
     },
     {
       "id": "chem_0620_6.4_trap_catalytic_converter_redox",
@@ -1967,12 +2188,23 @@
       "why": "NO loses oxygen (N goes +2 → 0, reduced) while CO gains oxygen (C goes +2 → +4, oxidised)."
     },
     {
+      "id": "chem_0620_6.4_trap_catalytic_converter_redox_b",
+      "variantId": "chem_0620_6.4_trap_catalytic_converter_redox_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "In 2CO + 2NO → 2CO₂ + N₂, which gas is oxidised and which is reduced?",
+      "answer": "CO is oxidised (C: +2 → +4) and NO is reduced (N: +2 → 0).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_6.4_oxnum_h_and_o",
       "subject": "0620",
       "subtopic": "6.4",
       "type": "flashcard",
-      "prompt": "What are the standard oxidation numbers of hydrogen and oxygen in most compounds?",
-      "answer": "Hydrogen is +1 (except in metal hydrides where it is −1); oxygen is −2 (except in peroxides where it is −1).",
+      "prompt": "What is the standard oxidation number of hydrogen in most compounds, and its exception?",
+      "answer": "+1 in most compounds, except −1 in metal hydrides (e.g. NaH).",
       "why": "2(+1) + S + 4(−2) = 0 → S = +6."
     },
     {
@@ -1989,6 +2221,17 @@
       ],
       "answer": 0,
       "why": "2(+1) + S + 4(−2) = 0 → S = +6."
+    },
+    {
+      "id": "chem_0620_6.4_oxnum_h_and_o_b",
+      "variantId": "chem_0620_6.4_oxnum_h_and_o_b_v1",
+      "subject": "0620",
+      "subtopic": "6.4",
+      "type": "flashcard",
+      "prompt": "What is the standard oxidation number of oxygen in most compounds, and its exception?",
+      "answer": "−2 in most compounds, except −1 in peroxides (e.g. H₂O₂).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_6.4_displacement_redox",

@@ -5,8 +5,8 @@
   "chapterTitle": "Metals",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 38,
-  "totalVariants": 76,
+  "totalConcepts": 54,
+  "totalVariants": 92,
   "cards": [
     {
       "id": "chem_0620_9.1_metals_nonmetals_conductivity",
@@ -158,8 +158,8 @@
       "subject": "0620",
       "subtopic": "9.1",
       "type": "flashcard",
-      "prompt": "State the general products of metals reacting with: (a) oxygen, (b) dilute acid.",
-      "answer": "(a) Metal + oxygen -> metal oxide.<br>(b) Metal + dilute acid -> salt + hydrogen.",
+      "prompt": "State the general product when a metal reacts with oxygen.",
+      "answer": "Metal oxide.",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -197,6 +197,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.1_metals_general_chemical_reactions_b",
+      "variantId": "chem_0620_9.1_metals_general_chemical_reactions_b_v1",
+      "subject": "0620",
+      "subtopic": "9.1",
+      "type": "flashcard",
+      "prompt": "State the general products when a reactive metal reacts with a dilute acid.",
+      "answer": "Salt + hydrogen gas (H₂).",
       "image": null,
       "imageOn": null
     },
@@ -494,8 +505,8 @@
       "subject": "0620",
       "subtopic": "9.3",
       "type": "flashcard",
-      "prompt": "State the composition of stainless steel and why it is used for cutlery.",
-      "answer": "Iron mixed with chromium, nickel, and carbon; used for cutlery because it is hard and resistant to rusting.",
+      "prompt": "State the composition of stainless steel.",
+      "answer": "Iron alloyed with chromium, nickel, and carbon.",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -533,6 +544,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.3_stainless_steel_composition_uses_b",
+      "variantId": "chem_0620_9.3_stainless_steel_composition_uses_b_v1",
+      "subject": "0620",
+      "subtopic": "9.3",
+      "type": "flashcard",
+      "prompt": "Why is stainless steel used to make cutlery and surgical instruments?",
+      "answer": "It is hard, strong, and resistant to rusting (corrosion).",
       "image": null,
       "imageOn": null
     },
@@ -638,8 +660,8 @@
       "subject": "0620",
       "subtopic": "9.4",
       "type": "flashcard",
-      "prompt": "Which metals react with cold water, and what are the general products?",
-      "answer": "K, Na, Ca react with cold water to form metal hydroxide + hydrogen gas (H2).",
+      "prompt": "Which common reactivity-series metals react vigorously with cold water?",
+      "answer": "Potassium (K), sodium (Na), and calcium (Ca).",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -681,13 +703,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_9.4_metals_cold_water_b",
+      "variantId": "chem_0620_9.4_metals_cold_water_b_v1",
+      "subject": "0620",
+      "subtopic": "9.4",
+      "type": "flashcard",
+      "prompt": "State the general products when a reactive metal (K, Na, or Ca) reacts with cold water.",
+      "answer": "Metal hydroxide + hydrogen gas (H₂).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.4_magnesium_with_steam",
       "variantId": "chem_0620_9.4_magnesium_with_steam_v1",
       "subject": "0620",
       "subtopic": "9.4",
       "type": "flashcard",
-      "prompt": "Write the word and symbol equation for magnesium reacting with steam.",
-      "answer": "Magnesium + steam -> magnesium oxide + hydrogen.<br>Mg(s) + H2O(g) -> MgO(s) + H2(g).",
+      "prompt": "Write the balanced symbol equation for magnesium reacting with steam.",
+      "answer": "Mg(s) + H₂O(g) → MgO(s) + H₂(g)",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -699,7 +732,8 @@
       "repsSinceLast": 9,
       "lastRating": 4,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Word equation: magnesium + steam → magnesium oxide + hydrogen."
     },
     {
       "id": "chem_0620_9.4_magnesium_with_steam",
@@ -878,8 +912,8 @@
       "subject": "0620",
       "subtopic": "9.5",
       "type": "flashcard",
-      "prompt": "State the two conditions required for iron to rust and the chemical name of rust.",
-      "answer": "Conditions: oxygen and water.<br>Rust: hydrated iron(III) oxide.",
+      "prompt": "State the two conditions required for iron to rust.",
+      "answer": "Oxygen (O₂) and water (H₂O).",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -921,13 +955,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_9.5_rusting_conditions_product_b",
+      "variantId": "chem_0620_9.5_rusting_conditions_product_b_v1",
+      "subject": "0620",
+      "subtopic": "9.5",
+      "type": "flashcard",
+      "prompt": "State the chemical name of rust.",
+      "answer": "Hydrated iron(III) oxide.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.5_rusting_barrier_methods",
       "variantId": "chem_0620_9.5_rusting_barrier_methods_v1",
       "subject": "0620",
       "subtopic": "9.5",
       "type": "flashcard",
-      "prompt": "Give three barrier methods of rust prevention and explain how they work.",
-      "answer": "Painting, greasing/oiling, or coating with plastic; they prevent oxygen and water from reaching the iron.",
+      "prompt": "Give three barrier methods used to prevent iron from rusting.",
+      "answer": "Painting, greasing or oiling, and coating with plastic.",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -969,13 +1014,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_9.5_rusting_barrier_methods_b",
+      "variantId": "chem_0620_9.5_rusting_barrier_methods_b_v1",
+      "subject": "0620",
+      "subtopic": "9.5",
+      "type": "flashcard",
+      "prompt": "How do barrier methods (painting, oiling, plastic coating) prevent iron from rusting?",
+      "answer": "They physically block oxygen and water from reaching the iron surface.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.5_galvanising_dual_protection",
       "variantId": "chem_0620_9.5_galvanising_dual_protection_v1",
       "subject": "0620",
       "subtopic": "9.5",
       "type": "flashcard",
-      "prompt": "What is galvanising, and why does it still protect steel if scratched?",
-      "answer": "Coating iron/steel with zinc: acts as a barrier AND provides sacrificial protection when scratched.",
+      "prompt": "What is galvanising?",
+      "answer": "Coating iron or steel with a layer of zinc to prevent rusting.",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1013,6 +1069,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.5_galvanising_dual_protection_b",
+      "variantId": "chem_0620_9.5_galvanising_dual_protection_b_v1",
+      "subject": "0620",
+      "subtopic": "9.5",
+      "type": "flashcard",
+      "prompt": "Why does galvanised steel still resist rusting even if the zinc layer is scratched?",
+      "answer": "Zinc is more reactive than iron, so it corrodes sacrificially (loses electrons) instead of iron.",
       "image": null,
       "imageOn": null
     },
@@ -1070,8 +1137,8 @@
       "subject": "0620",
       "subtopic": "9.6",
       "type": "flashcard",
-      "prompt": "How does a metal's position relative to carbon determine its extraction method?",
-      "answer": "Above carbon (K–Al): electrolysis of molten ore.<br>Below carbon (Zn–Cu): reduction with carbon/CO.<br>Unreactive (Ag, Au): native.",
+      "prompt": "How are metals MORE reactive than carbon (K, Na, Ca, Mg, Al) extracted from their ores?",
+      "answer": "By electrolysis of their molten ionic compounds (ores).",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1109,6 +1176,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.6_extraction_method_vs_reactivity_b",
+      "variantId": "chem_0620_9.6_extraction_method_vs_reactivity_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "How are metals LESS reactive than carbon (e.g. Zn, Fe, Cu) extracted from their oxide ores?",
+      "answer": "By reduction with carbon or carbon monoxide (unreactive Ag and Au occur native).",
       "image": null,
       "imageOn": null
     },
@@ -1166,8 +1244,8 @@
       "subject": "0620",
       "subtopic": "9.6",
       "type": "flashcard",
-      "prompt": "Write the equation for coke burning in hot air in the blast furnace and state its purpose.",
-      "answer": "C + O2 -> CO2 (exothermic reaction that provides heat to raise furnace temperature).",
+      "prompt": "Write the symbol equation for coke burning in hot air inside the blast furnace.",
+      "answer": "C(s) + O₂(g) → CO₂(g)",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1205,6 +1283,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.6_blast_furnace_coke_combustion_b",
+      "variantId": "chem_0620_9.6_blast_furnace_coke_combustion_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "What is the purpose of burning coke (C + O₂ → CO₂) in the blast furnace?",
+      "answer": "It is strongly exothermic and provides heat to maintain the high furnace temperature (and CO₂ to form CO).",
       "image": null,
       "imageOn": null
     },
@@ -1358,8 +1447,8 @@
       "subject": "0620",
       "subtopic": "9.6",
       "type": "flashcard",
-      "prompt": "Write the equation for slag formation in the blast furnace and state why it is needed.",
-      "answer": "CaO + SiO2 -> CaSiO3 (calcium silicate slag); removes acidic sandy (SiO2) impurities.",
+      "prompt": "Write the symbol equation for slag formation in the blast furnace.",
+      "answer": "CaO(s) + SiO₂(s) → CaSiO₃(l)",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1401,13 +1490,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_9.6_blast_furnace_slag_formation_b",
+      "variantId": "chem_0620_9.6_blast_furnace_slag_formation_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "Why is limestone added to the blast furnace to form slag (CaSiO₃)?",
+      "answer": "CaO from limestone neutralises and removes acidic sandy impurities (silicon(IV) oxide, SiO₂).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.6_bauxite_purification_alumina",
       "variantId": "chem_0620_9.6_bauxite_purification_alumina_v1",
       "subject": "0620",
       "subtopic": "9.6",
       "type": "flashcard",
-      "prompt": "Name the main ore of aluminium and the purified oxide electrolysed.",
-      "answer": "Ore: bauxite.<br>Purified oxide: aluminium oxide (alumina, Al2O3).",
+      "prompt": "Name the main ore of aluminium.",
+      "answer": "Bauxite.",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1445,6 +1545,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.6_bauxite_purification_alumina_b",
+      "variantId": "chem_0620_9.6_bauxite_purification_alumina_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "What purified compound obtained from bauxite is electrolysed to extract aluminium?",
+      "answer": "Aluminium oxide (alumina, Al₂O₃).",
       "image": null,
       "imageOn": null
     },
@@ -1502,8 +1613,8 @@
       "subject": "0620",
       "subtopic": "9.6",
       "type": "flashcard",
-      "prompt": "Write the cathode and anode ionic half-equations for electrolysis of molten Al2O3.",
-      "answer": "Cathode (-): Al3+ + 3e- -> Al.<br>Anode (+): 2O2- -> O2 + 4e-.",
+      "prompt": "Write the cathode ionic half-equation for electrolysis of molten aluminium oxide (Al₂O₃).",
+      "answer": "Al³⁺ + 3e⁻ → Al (reduction).",
       "mastery": 0.2,
       "stability": 0.16,
       "difficulty": 0.55,
@@ -1541,6 +1652,17 @@
       "failures": 2,
       "repsSinceLast": 9,
       "lastRating": 4,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.6_aluminium_cathode_anode_equations_b",
+      "variantId": "chem_0620_9.6_aluminium_cathode_anode_equations_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "Write the anode ionic half-equation for electrolysis of molten aluminium oxide (Al₂O₃).",
+      "answer": "2O²⁻ → O₂ + 4e⁻ (oxidation).",
       "image": null,
       "imageOn": null
     },
@@ -1608,8 +1730,8 @@
       "imageOn": null,
       "variantId": "chem_0620_9.4_trap_mg_cold_water_vs_steam_v1",
       "type": "flashcard",
-      "prompt": "Contrast the solid product and vigour when magnesium reacts with COLD water versus STEAM.",
-      "answer": "Cold water: very slow reaction (few bubbles) → Mg(OH)₂ + H₂.<br>Steam: vigorous with bright white flame → white solid MgO (oxide, NOT hydroxide!) + H₂.",
+      "prompt": "Describe how magnesium reacts with cold water and state the products.",
+      "answer": "Reacts very slowly (few bubbles) to form magnesium hydroxide, Mg(OH)₂, and hydrogen gas (H₂).",
       "why": "Repeatedly write Mg(OH)₂ instead of MgO for the magnesium + steam reaction."
     },
     {
@@ -1639,6 +1761,18 @@
       "why": "Cold water with K/Na/Ca forms metal hydroxides, while hot steam with Mg/Zn/Fe forms metal oxides."
     },
     {
+      "id": "chem_0620_9.4_trap_mg_cold_water_vs_steam_b",
+      "variantId": "chem_0620_9.4_trap_mg_cold_water_vs_steam_b_v1",
+      "subject": "0620",
+      "subtopic": "9.4",
+      "type": "flashcard",
+      "prompt": "Describe how magnesium reacts with steam and state the solid product formed.",
+      "answer": "Burns vigorously with a bright white flame to form white solid magnesium oxide (MgO) and H₂ gas.",
+      "why": "Steam produces the oxide MgO, whereas cold water produces the hydroxide Mg(OH)₂.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.5_trap_rusting_three_tubes",
       "subject": "0620",
       "subtopic": "9.5",
@@ -1654,9 +1788,9 @@
       "imageOn": null,
       "variantId": "chem_0620_9.5_trap_rusting_three_tubes_v1",
       "type": "flashcard",
-      "prompt": "In the 3-tube rusting experiment, what are the roles of (a) boiled water + oil layer, and (b) anhydrous CaCl₂?",
-      "answer": "(a) Boiling removes dissolved O₂; oil stops air re-dissolving (no rust → O₂ needed).<br>(b) Anhydrous CaCl₂ absorbs water vapour (no rust → H₂O needed).<br>(Salt speeds up rusting!)",
-      "why": "The exam, 4, and 6 all test why water is boiled AND covered with oil, and what anhydrous CaCl₂ does."
+      "prompt": "In the rusting experiment, why is one tube filled with boiled water topped with a layer of oil?",
+      "answer": "Boiling removes dissolved O₂ and oil prevents air re-dissolving; no rust proves oxygen is needed.",
+      "why": "Removing dissolved O₂ and blocking air prevents rusting even when water is present."
     },
     {
       "id": "chem_0620_9.5_trap_rusting_three_tubes",
@@ -1685,6 +1819,28 @@
       "why": "Without dissolved oxygen, iron cannot rust even though liquid water is present."
     },
     {
+      "id": "chem_0620_9.5_trap_rusting_three_tubes_b",
+      "variantId": "chem_0620_9.5_trap_rusting_three_tubes_b_v1",
+      "subject": "0620",
+      "subtopic": "9.5",
+      "type": "flashcard",
+      "prompt": "In the rusting experiment, what is the role of anhydrous calcium chloride (CaCl₂)?",
+      "answer": "It absorbs water vapour to keep the air dry; no rust proves water is needed for rusting.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_9.5_trap_rusting_three_tubes_c",
+      "variantId": "chem_0620_9.5_trap_rusting_three_tubes_c_v1",
+      "subject": "0620",
+      "subtopic": "9.5",
+      "type": "flashcard",
+      "prompt": "How does the presence of dissolved salt (NaCl) affect the rate of rusting of iron?",
+      "answer": "Salt speeds up rusting by increasing the electrical conductivity of the water layer.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial",
       "subject": "0620",
       "subtopic": "9.5",
@@ -1700,9 +1856,9 @@
       "imageOn": null,
       "variantId": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial_v1",
       "type": "flashcard",
-      "prompt": "What happens if an iron sheet coated with a LESS reactive metal (e.g. copper or tin) is scratched in moist air, compared with zinc?",
-      "answer": "Iron rusts FASTER when scratched, because iron is more reactive than Cu/Sn and loses electrons preferentially.<br>Only a MORE reactive metal (Zn/Mg) protects sacrificially.",
-      "why": ""
+      "prompt": "What happens if iron coated with a LESS reactive metal (e.g. copper or tin) is scratched in moist air?",
+      "answer": "Iron rusts faster because iron is more reactive than Cu/Sn and loses electrons preferentially.",
+      "why": "Only a more reactive coating like zinc or magnesium provides sacrificial protection."
     },
     {
       "id": "chem_0620_9.5_trap_copper_vs_zinc_sacrificial",
@@ -1746,9 +1902,9 @@
       "imageOn": null,
       "variantId": "chem_0620_9.6_trap_blast_furnace_slag_layer_v1",
       "type": "flashcard",
-      "prompt": "At the bottom of the blast furnace, why does molten slag form a layer ABOVE molten iron, and what useful benefit does this give?",
-      "answer": "Molten slag (CaSiO₃) is LESS dense than molten iron so it floats on top, allowing separate tapping and preventing hot iron from re-oxidising in air.",
-      "why": "Frequent the exam diagram question asking students to label the upper (slag) and lower (iron) molten layers."
+      "prompt": "Why does molten slag form a layer ABOVE molten iron at the bottom of the blast furnace?",
+      "answer": "Molten slag (CaSiO₃) is less dense than molten iron, so it floats on top.",
+      "why": "Separate layers allow slag and molten iron to be tapped off independently."
     },
     {
       "id": "chem_0620_9.6_trap_blast_furnace_slag_layer",
@@ -1777,6 +1933,17 @@
       "why": "Denser molten iron collects at the very bottom beneath the less dense molten calcium silicate slag."
     },
     {
+      "id": "chem_0620_9.6_trap_blast_furnace_slag_layer_b",
+      "variantId": "chem_0620_9.6_trap_blast_furnace_slag_layer_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "What useful chemical protection does the floating slag layer give molten iron in the blast furnace?",
+      "answer": "It covers the hot molten iron and prevents it from being re-oxidised by incoming air.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_9.6_trap_aluminium_not_aqueous",
       "subject": "0620",
       "subtopic": "9.6",
@@ -1792,9 +1959,9 @@
       "imageOn": null,
       "variantId": "chem_0620_9.6_trap_aluminium_not_aqueous_v1",
       "type": "flashcard",
-      "prompt": "Give two reasons why aluminium cannot be extracted by electrolysing an aqueous solution of aluminium oxide or an aluminium salt.",
-      "answer": "1. Al₂O₃ is insoluble in water.<br>2. In aqueous solution, H⁺ ions are discharged instead of Al³⁺ (Al is more reactive than H), producing H₂ gas instead of Al.",
-      "why": "Links Topic 4.1 aqueous electrolysis with Topic 9.6 extraction — a favourite Extended mark schemes."
+      "prompt": "Why can aluminium not be extracted by electrolysing aqueous Al₂O₃?",
+      "answer": "Aluminium oxide (Al₂O₃) is insoluble in water.",
+      "why": "Molten cryolite is used as the solvent instead."
     },
     {
       "id": "chem_0620_9.6_trap_aluminium_not_aqueous",
@@ -1821,6 +1988,17 @@
       ],
       "answer": 3,
       "why": "Because aluminium is more reactive than hydrogen, H⁺ from water is preferentially reduced to H₂ gas."
+    },
+    {
+      "id": "chem_0620_9.6_trap_aluminium_not_aqueous_b",
+      "variantId": "chem_0620_9.6_trap_aluminium_not_aqueous_b_v1",
+      "subject": "0620",
+      "subtopic": "9.6",
+      "type": "flashcard",
+      "prompt": "Why does electrolysing an aqueous aluminium salt fail to produce aluminium metal at the cathode?",
+      "answer": "Aluminium is more reactive than hydrogen, so H⁺ ions are discharged to give H₂ gas instead of Al.",
+      "image": null,
+      "imageOn": null
     }
   ]
 }

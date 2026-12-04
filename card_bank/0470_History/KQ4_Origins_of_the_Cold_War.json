@@ -36,7 +36,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why did Stalin think the Allies refused to help him fight the Nazis (by delaying the Second Front) from 1943?",
-    "answer": "He believed Britain and the USA deliberately delayed opening a Second Front in Western Europe until June 1944 (D-Day) to weaken the Communists and bleed the USSR dry for when the war was over",
+    "answer": "He believed Britain and the USA deliberately delayed opening a Western Second Front until D-Day (June 1944) to bleed the USSR weak.",
     "why": ""
   },
   {
@@ -55,8 +55,8 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "Who were the Big Three at the February 1945 Yalta meeting, and which countries were they in charge of?",
-    "answer": "Winston Churchill (Britain), Franklin D. Roosevelt (USA), and Joseph Stalin (USSR)",
+    "prompt": "Who were the Big Three at the Yalta Conference (Feb 1945)?",
+    "answer": "Winston Churchill (Britain), Franklin D. Roosevelt (USA), and Joseph Stalin (USSR).",
     "why": ""
   },
   {
@@ -96,7 +96,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What did the Big Three disagree over at Yalta?",
-    "answer": "How much influence pro-Soviet governments should have in the liberated states (especially Poland, where Stalin wanted the Communist Lublin Poles in power while Churchill and Roosevelt backed the democratic London Poles, and where Stalin insisted on moving Poland's borders westwards to the Oder-Neisse line)",
+    "answer": "Poland's borders and government: Stalin backed Communist Lublin Poles and westward borders (Oder–Neisse); Churchill and FDR backed democratic London Poles.",
     "why": ""
   },
   {
@@ -146,7 +146,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What did the USA do in July–August 1945 that raised tensions between the USA and the USSR?",
-    "answer": "Successfully tested (16 July 1945) and dropped the atomic bomb on Japan (Hiroshima on 6 August and Nagasaki on 9 August 1945) after developing it in secret without sharing the technology with its Soviet ally",
+    "answer": "Tested (16 July 1945) and dropped atomic bombs on Hiroshima (6 Aug) and Nagasaki (9 Aug) in secrecy without sharing the technology with the USSR.",
     "why": ""
   },
   {
@@ -155,8 +155,16 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What did the Big Three disagree over at Potsdam?",
-    "answer": "1) Whether Germany should pay heavy reparations to crippled Germany (Stalin wanted maximum reparations to rebuild the USSR, whereas Truman refused to repeat the mistake of the Treaty of Versailles); and 2) Free and independent elections in Eastern Europe, where the Red Army was already installing pro-Communist regimes",
+    "prompt": "Why did the Big Three clash over German reparations at Potsdam (July 1945)?",
+    "answer": "Stalin demanded heavy reparations to rebuild the USSR, while Truman refused to cripple Germany's economy again.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_q014_14_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "Why did the Big Three clash over Eastern Europe at Potsdam (July 1945)?",
+    "answer": "Truman demanded free elections, while Stalin was already installing pro-Communist regimes backed by the Red Army.",
     "why": ""
   },
   {
@@ -176,7 +184,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did the Soviet Union create a 'buffer-zone' against the West after the Second World War?",
-    "answer": "By imposing Communist governments on surrounding Eastern European countries (Poland, Hungary, Romania, Bulgaria, Albania, and later Czechoslovakia and East Germany) through rigged elections, secret police intimidation, and 'salami tactics'",
+    "answer": "Installed Communist regimes across Eastern Europe via Red Army presence, rigged elections, secret police intimidation, and 'salami tactics'.",
     "why": ""
   },
   {
@@ -216,7 +224,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What did the Truman Doctrine effectively state?",
-    "answer": "That the USA would provide political, military, and economic assistance to help any free country oppose subjugation by armed minorities or a Communist take-over (the policy of Containment)",
+    "answer": "The USA would give political, military, and economic aid to free nations resisting Communist takeover (the policy of Containment).",
     "why": ""
   },
   {
@@ -226,7 +234,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did the Truman Doctrine affect Greece?",
-    "answer": "Truman sent $400 million in money and military equipment (to Greece and Turkey) to support anti-Communist forces after Britain announced in February 1947 that it could no longer afford to fund the royalist government, enabling the royalists to defeat the Communists by 1949",
+    "answer": "After bankrupt Britain withdrew (Feb 1947), Truman sent $400m in aid and weapons to Greece and Turkey; Greek royalists defeated Communists by 1949.",
     "why": ""
   },
   {
@@ -236,7 +244,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How much money did Marshall Aid make available to European countries?",
-    "answer": "$17 billion (approved by Congress after the February 1948 Communist coup in Czechoslovakia, with roughly $13–17 billion distributed over four years to 16 Western European nations)",
+    "answer": "$17 billion requested (~$13–17 billion distributed over 4 years to 16 Western European nations after the 1948 Czech coup).",
     "why": ""
   },
   {
@@ -246,7 +254,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why was Marshall Aid introduced?",
-    "answer": "To stop the people of war-torn Europe turning to Communism out of poverty and desperation. It aimed to rebuild European economies, restore jobs, allow people to make money again, create markets for US exports, and make citizens feel good about capitalist democracy",
+    "answer": "Rebuild war-torn European economies so poverty wouldn't push voters to Communism, while creating markets for US exports.",
     "why": ""
   },
   {
@@ -256,7 +264,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What did Stalin think about Marshall Aid?",
-    "answer": "He viewed it as 'dollar imperialism' that sought to make European countries economically and politically dependent on America and undermine Soviet control in Eastern Europe; he forbade Eastern European states like Poland and Czechoslovakia from accepting it",
+    "answer": "Denounced it as 'dollar imperialism' meant to dominate Europe economically, and forbade Eastern Bloc states from accepting it.",
     "why": ""
   },
   {
@@ -286,7 +294,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What happened to Germany following the Second World War?",
-    "answer": "It was divided into four occupation zones controlled by France, Britain, the USA, and the USSR (and Berlin, deep inside the Soviet zone, was similarly divided into four sectors)",
+    "answer": "Divided into four occupation zones (USA, Britain, France, USSR), with Berlin inside the Soviet zone split into four sectors.",
     "why": ""
   },
   {
@@ -296,7 +304,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why were Western economic improvements in Berlin and western Germany (Bizonia/Trizonia and the new Deutschmark) a problem for Stalin?",
-    "answer": "The population of the Soviet zone could see a prosperous 'window into the West' inside Berlin where the non-Communist zone was far more pleasant and affluent than the impoverished Communist zone, threatening a mass brain drain and undermining Soviet prestige",
+    "answer": "Prosperous West Berlin acted as a 'window into the West', embarrassing Communism and triggering a mass exodus of skilled East Germans.",
     "why": ""
   },
   {
@@ -306,7 +314,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did Stalin try to force the Western Allies out of Berlin in June 1948?",
-    "answer": "He launched the Berlin Blockade (24 June 1948), closing all rail, canal, and road access linking the Western zones of Germany to West Berlin and cutting off electricity supplies from the Soviet sector",
+    "answer": "Launched the Berlin Blockade (24 June 1948), cutting all road, rail, canal, and electricity links into West Berlin.",
     "why": ""
   },
   {
@@ -316,7 +324,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did the Western Allies respond to the Berlin Blockade?",
-    "answer": "They organized the Berlin Airlift (Operation Vittles / Operation Plainfare), flying vital supplies of coal, food, and medicine along three air corridors into West Berlin around the clock for 11 months",
+    "answer": "Mounted the Berlin Airlift, flying food, coal, and medicine into West Berlin round the clock along three air corridors for 11 months.",
     "why": ""
   },
   {
@@ -326,7 +334,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why couldn't Stalin shoot down the Allied planes during the Berlin Airlift?",
-    "answer": "Shooting down unarmed supply aircraft in the agreed air corridors would have been an unmistakable act of war, and in 1948 the USA still held a monopoly on the atomic bomb (and deployed B-29 bombers to Britain)",
+    "answer": "Attacking unarmed planes in agreed air corridors would be an act of war while the USA still held a monopoly on the atomic bomb.",
     "why": ""
   },
   {
@@ -355,8 +363,16 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What two organisations did Stalin set up in 1947 and 1949 in response to the Truman Doctrine and Marshall Plan?",
-    "answer": "1) Cominform (Communist Information Bureau, October 1947) to coordinate Communist parties across Europe and enforce ideological orthodoxy; and 2) Comecon (Council for Mutual Economic Assistance, January 1949) to coordinate the economies and trade of the Eastern Bloc states",
+    "prompt": "What was Cominform (October 1947)?",
+    "answer": "The Communist Information Bureau, created by Stalin to coordinate European Communist parties and enforce ideological loyalty.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_q034_34_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "What was Comecon (January 1949)?",
+    "answer": "The Council for Mutual Economic Assistance, Stalin's economic counter to Marshall Aid tying Eastern Bloc trade to the USSR.",
     "why": ""
   },
   {
@@ -365,8 +381,16 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What two separate German states were formally created in 1949 after the Berlin Blockade ended?",
-    "answer": "1) The Federal Republic of Germany (FRG / West Germany), established in May 1949 from the US, British, and French zones with its capital at Bonn; and 2) The German Democratic Republic (GDR / East Germany), established in October 1949 from the Soviet zone with its capital in East Berlin",
+    "prompt": "What was the Federal Republic of Germany (FRG), created in May 1949?",
+    "answer": "West Germany, formed from the US, British, and French occupation zones with its capital at Bonn.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_q035_35_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "What was the German Democratic Republic (GDR), created in October 1949?",
+    "answer": "East Germany, formed from the Soviet occupation zone with its capital in East Berlin.",
     "why": ""
   },
   {
@@ -416,7 +440,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What was the Percentages Agreement (October 1944)?",
-    "answer": "An informal Moscow deal between Churchill and Stalin dividing post-war influence in the Balkans (e.g., 90% Soviet in Romania, 90% British in Greece), showing pragmatic sphere-of-influence politics.",
+    "answer": "Churchill and Stalin's informal Moscow deal dividing Balkan influence (e.g. 90% Soviet in Romania, 90% British in Greece).",
     "why": ""
   },
   {
@@ -445,8 +469,16 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "How did Communists take full control of Hungary (1947) and Czechoslovakia (1948)?",
-    "answer": "In Hungary, Rakosi arrested Smallholders Party leaders and won rigged 1947 elections. In Czechoslovakia (Feb 1948), Communists used armed militia to force a takeover after Foreign Minister Jan Masaryk died.",
+    "prompt": "How did Communists take full power in Hungary (1947)?",
+    "answer": "Rákosi arrested Smallholders Party leaders ('salami tactics') and won rigged 1947 elections.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_q039_39_p2_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "How did Communists take full power in Czechoslovakia (Feb 1948)?",
+    "answer": "Armed Communist militias forced a coup and non-Communist Foreign Minister Jan Masaryk died mysteriously.",
     "why": ""
   },
   {
@@ -456,7 +488,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why was Yugoslavia under Marshal Josip Broz Tito an exception to Soviet control in Eastern Europe in 1948?",
-    "answer": "Unlike Poland, Hungary, Romania, and Bulgaria, Yugoslavia had liberated itself from Nazi occupation through Tito's Communist Partisans without relying on the Red Army. When Tito refused to take orders from Moscow, Stalin expelled Yugoslavia from Cominform in June 1948, and Tito subsequently accepted US economic aid while remaining an independent Communist state",
+    "answer": "Tito's Partisans liberated Yugoslavia without the Red Army; when Tito defied Moscow, Stalin expelled him from Cominform (1948) and Tito stayed independent.",
     "why": ""
   },
   {
@@ -466,7 +498,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What were the key figures of the Berlin Airlift (June 1948 – May 1949)?",
-    "answer": "Lasted 11 months (324 days), ~277,000 flights delivering ~2.3 million tonnes of food, coal, and medicine to ~2 million West Berliners, with planes landing every 1–3 minutes at peak.",
+    "answer": "Lasted 11 months (~277,000 flights delivering ~2.3 million tonnes of supplies to 2 million West Berliners, landing every 1–3 minutes).",
     "why": ""
   },
   {
@@ -486,7 +518,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What does the Revisionist school argue about Cold War blame?",
-    "answer": "Blames US economic imperialism (\"dollar imperialism\"), Truman’s hard-line atomic diplomacy, and Marshall Aid for threatening a war-devastated USSR seeking a defensive buffer zone.",
+    "answer": "Blames US economic imperialism, Truman's atomic diplomacy, and Marshall Aid for threatening a war-torn USSR seeking a defensive buffer.",
     "why": ""
   },
   {
@@ -506,7 +538,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why did the USA and USSR become allies during the Second World War despite their ideological hatred?",
-    "answer": "They formed a 'Grand Alliance' (or 'marriage of convenience') solely because they shared a common mortal enemy—Nazi Germany under Adolf Hitler—after Hitler invaded the USSR in June 1941 (Operation Barbarossa) and declared war on the USA in December 1941. Once Nazi Germany surrendered in May 1945, the glue holding the alliance together dissolved",
+    "answer": "A 'marriage of convenience' against a shared mortal enemy — Nazi Germany (1941–45); once Hitler fell in May 1945, the glue dissolved.",
     "why": ""
   },
   {
@@ -515,8 +547,8 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "How did Stalin react when Truman casually informed him at Potsdam (July 1945) that the USA possessed a 'new weapon of unusual destructive force'?",
-    "answer": "Stalin showed no surprise on the surface because Soviet atomic spy rings (such as Klaus Fuchs inside the Manhattan Project) had already kept him informed, and that same evening Stalin ordered Soviet secret police chief Lavrentiy Beria and physicist Igor Kurchatov to accelerate the Soviet atomic bomb project at all costs",
+    "prompt": "How did Stalin react when Truman hinted at the atomic bomb at Potsdam (July 1945)?",
+    "answer": "He stayed calm (Soviet spies like Klaus Fuchs already knew) and immediately ordered Beria and Kurchatov to speed up the Soviet bomb.",
     "why": ""
   },
   {
@@ -526,7 +558,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did Stalin react to Winston Churchill's March 1946 'Iron Curtain' speech at Fulton, Missouri?",
-    "answer": "In an interview in *Pravda*, Stalin denounced Churchill as a 'warmonger' and compared Churchill's English-speaking racial theories to Adolf Hitler, arguing that the USSR's security buffer in Eastern Europe was a completely legitimate defence after losing 27 million citizens to German invasions through Poland",
+    "answer": "Denounced Churchill in Pravda as a 'warmonger' like Hitler, insisting Eastern Europe was a vital defence after 27 million Soviet WWII deaths.",
     "why": ""
   },
   {
@@ -535,8 +567,16 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "How did Communists take power in Bulgaria and Romania (1945–47)?",
-    "answer": "In Bulgaria, a Communist-dominated coalition won rigged 1945 elections and executed opposition leader Nikola Petkov (1947). In Romania, King Michael was forced to appoint a Communist PM (1945) and abdicate (1947).",
+    "prompt": "How did Communists take power in Bulgaria (1945–47)?",
+    "answer": "A Communist-led coalition won rigged 1945 elections and executed opposition leader Nikola Petkov (1947).",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_q093_46_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "How did Communists take power in Romania (1945–47)?",
+    "answer": "King Michael was forced to appoint a Communist PM in 1945 and forced to abdicate in 1947.",
     "why": ""
   },
   {
@@ -546,7 +586,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did Communists take power in Poland (1945–47)?",
-    "answer": "Stalin ignored the London Poles, arrested 16 non-Communist leaders, and rigged the January 1947 elections so the Communist-led bloc won 80% while Peasant Party leader Mikolajczyk fled.",
+    "answer": "Stalin ignored the London Poles, arrested 16 opposition leaders, and rigged the Jan 1947 elections (80% Communist bloc).",
     "why": ""
   },
   {
@@ -566,7 +606,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "How did the Truman Doctrine (1947) and Marshall Plan (1947) differ in method?",
-    "answer": "The Truman Doctrine gave $400m in military/political aid specifically to Greece and Turkey, whereas the Marshall Plan gave ~$13–17bn in economic recovery aid across 16 Western European nations.",
+    "answer": "Truman Doctrine gave $400m in military/political aid to Greece and Turkey; Marshall Plan gave ~$13–17bn in economic aid to 16 nations.",
     "why": ""
   },
   {
@@ -576,7 +616,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What were Bizonia (1947), Trizonia (1948), and the Deutschmark (June 1948)?",
-    "answer": "Britain and the USA merged their German zones into Bizonia (Jan 1947), France joined to form Trizonia (1948), and the West introduced a new currency—the Deutschmark—without Soviet consent.",
+    "answer": "US and Britain merged zones into Bizonia (1947), France joined as Trizonia (1948), and they launched the Deutschmark without Soviet consent.",
     "why": ""
   },
   {
@@ -595,8 +635,8 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What was the Warsaw Pact, and when and why was it formed?",
-    "answer": "The <b>Warsaw Pact</b> was a Soviet-led military alliance of the USSR and seven Eastern European satellite states (Poland, East Germany, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania) formed in <b>May 1955</b> in direct response to <b>West Germany (FRG) being admitted into NATO</b> and allowed to rearm, completing the division of Europe into two rival armed camps",
+    "prompt": "What was the Warsaw Pact (May 1955), and why was it formed?",
+    "answer": "A Soviet-led military alliance of the USSR and 7 Eastern Bloc states, formed directly in response to West Germany joining NATO.",
     "why": ""
   },
   {
@@ -605,9 +645,9 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What was agreed at the Tehran Conference (Nov–Dec 1943), and how did it shape post-war Eastern Europe?",
-    "answer": "At the first Big Three meeting (Roosevelt, Churchill, Stalin), the West agreed to open a Second Front in France (D-Day) rather than the Balkans as Churchill wanted, agreed to shift Poland's borders westwards, and effectively left the Red Army to liberate Eastern Europe.",
-    "why": "Frequently referenced in KQ4 origins questions explaining how Soviet dominance in Eastern Europe began before Yalta."
+    "prompt": "What was agreed at the Tehran Conference (Nov–Dec 1943)?",
+    "answer": "Agreed to open the Second Front in France (not the Balkans), shift Poland's borders west, and leave the Red Army to liberate Eastern Europe.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_tehran_conference_1943",
@@ -631,9 +671,9 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "Despite rising tensions, what four concrete points WERE agreed at the Potsdam Conference (July–August 1945)?",
-    "answer": "(1) Confirmed four occupation zones for Germany and Berlin; (2) demilitarisation, denazification, democratisation, and war-crimes trials (Nuremberg); (3) each power took reparations from its own zone (plus USSR got 25% of Western industrial equipment in exchange for food); (4) confirmed Poland's Oder-Neisse western border and ethnic German transfers.",
-    "why": "Candidates memorise Potsdam *disagreements* and freeze when asked 'What was agreed at Potsdam?'"
+    "prompt": "What concrete agreements WERE reached at Potsdam (July–Aug 1945)?",
+    "answer": "1) 4 zones for Germany/Berlin; 2) demilitarisation, denazification & war trials; 3) zone-based reparations; 4) Poland's Oder–Neisse border.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_potsdam_actual_agreements",
@@ -658,8 +698,8 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why did Stalin insist on creating a pro-Soviet 'buffer zone' across Eastern Europe after 1945?",
-    "answer": "Russia had been invaded from the west three times in 130 years (1812, 1914, 1941), losing ~27 million people and 1,700 towns in WWII alone. Stalin viewed loyal Communist satellite states—especially Poland—as vital defence against a revived Germany or hostile capitalist West.",
-    "why": "Essential 6-mark/10-mark counter-argument showing Soviet expansion had defensive security roots, not pure aggression."
+    "answer": "Invaded from the west three times (1812, 1914, 1941) with ~27 million WWII dead, Stalin saw loyal Eastern Bloc states as essential defence.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_stalin_buffer_zone_motives",
@@ -683,9 +723,9 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What is meant by Truman's 'atomic diplomacy' in 1945, and how did it fuel the Cold War?",
-    "answer": "Revisionist historians argue Truman dropped atomic bombs on Hiroshima and Nagasaki partly to end the Pacific war before the USSR could claim influence in Japan and to intimidate Stalin over Eastern Europe. Rather than cowing Stalin, US secrecy hardened his distrust and triggered a frantic Soviet nuclear programme.",
-    "why": "Classic 10-mark evidence blaming the USA for escalating Cold War distrust in 1945."
+    "prompt": "What is meant by Truman's 'atomic diplomacy' in 1945?",
+    "answer": "The argument that Truman dropped atomic bombs partly to intimidate Stalin over Eastern Europe — which instead hardened Soviet distrust.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_atomic_diplomacy_debate",
@@ -710,7 +750,7 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "Why was Turkey included alongside Greece in the March 1947 Truman Doctrine ($400 million aid package)?",
-    "answer": "Stalin was pressuring Turkey for joint Soviet control of the strategic Dardanelles Straits (linking the Black Sea to the Mediterranean) and eastern Turkish territory. When bankrupt Britain announced in Feb 1947 it could no longer defend Greece or Turkey, Truman stepped in to block Soviet access to the Mediterranean.",
+    "answer": "Stalin was pressuring Turkey for control of the strategic Dardanelles Straits (Black Sea to Mediterranean), and Britain could no longer fund defence.",
     "why": ""
   },
   {
@@ -736,8 +776,8 @@
     "subtopic": "KQ4",
     "type": "flashcard",
     "prompt": "What is the exact difference between Cominform (1947) and Comecon (1949)?",
-    "answer": "Cominform (Communist Information Bureau, Oct 1947) enforced POLITICAL and ideological loyalty across European Communist parties (even in France and Italy) and expelled Tito's Yugoslavia in 1948. Comecon (Council for Mutual Economic Assistance, Jan 1949) was Stalin's ECONOMIC counter to Marshall Aid, coordinating Eastern Bloc trade to benefit the USSR.",
-    "why": "Frequent exam mix-up: Cominform = political/ideological control; Comecon = economic trade coordination."
+    "answer": "Cominform (1947) enforced political/ideological unity across Communist parties; Comecon (1949) coordinated Eastern Bloc trade and economies.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_cominform_vs_comecon_trap",
@@ -761,9 +801,17 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What was NATO's Article 5 (April 1949), and how did the Berlin Airlift transform Western-German relations?",
-    "answer": "Article 5 declared an armed attack on any NATO member an attack on all, permanently ending US peacetime isolationism and committing US troops to Europe. The Berlin Airlift transformed West Berliners from defeated WWII enemies into symbols of Western freedom, cementing Germany's split into FRG and GDR.",
-    "why": "Links the 1948–49 Berlin Crisis to the permanent military division of Europe."
+    "prompt": "What did NATO's Article 5 (April 1949) pledge?",
+    "answer": "An armed attack on any NATO member counts as an attack on all — ending US peacetime isolationism.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_nato_article5_airlift_impact_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "How did the Berlin Airlift (1948–49) change Western attitudes toward West Germans?",
+    "answer": "It transformed West Berliners from defeated WWII enemies into symbols of Western freedom, cementing Germany's split.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_nato_article5_airlift_impact",
@@ -787,9 +835,17 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "How did Communists take control of the Soviet zone of Germany (1946–49) and Albania (1945)?",
-    "answer": "In the Soviet zone of Germany, Moscow forced the Social Democrats (SPD) and Communists (KPD) to merge into the Communist-dominated SED in 1946 under Walter Ulbricht, creating the GDR in Oct 1949. In Albania, Enver Hoxha's partisans liberated the country themselves (like Tito) yet stayed rigidly loyal to Stalin.",
-    "why": "Completes the Eastern Bloc map alongside Poland, Hungary, Romania, Bulgaria, Czechoslovakia, and Yugoslavia."
+    "prompt": "How did Communists take control of the Soviet zone of Germany (1946–49)?",
+    "answer": "Moscow forced the SPD and KPD to merge into the Communist-led SED (1946) under Walter Ulbricht, creating the GDR in Oct 1949.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq4_east_germany_sed_albania_b",
+    "subtopic": "KQ4",
+    "type": "flashcard",
+    "prompt": "How did Albania become Communist in 1945?",
+    "answer": "Enver Hoxha's partisans liberated Albania themselves (like Tito) yet stayed strictly loyal to Stalin.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_east_germany_sed_albania",
@@ -813,9 +869,9 @@
     "subject": "0470",
     "subtopic": "KQ4",
     "type": "flashcard",
-    "prompt": "What was the Baruch Plan (June 1946), and why did the USSR reject it?",
-    "answer": "A US proposal at the UN for international inspection and control of all atomic materials, under which the USA would dismantle its nuclear bombs ONLY after inspections were in place—and without a UN Security Council veto. Stalin rejected it as a plot to freeze the US nuclear monopoly while spying on the USSR.",
-    "why": "High-level KQ4 example showing mutual suspicion sabotaged nuclear control right after WWII."
+    "prompt": "What was the Baruch Plan (1946), and why did Stalin reject it?",
+    "answer": "A US UN proposal for atomic inspections before the USA dismantled its bombs (with no veto); Stalin saw it as freezing the US nuclear monopoly.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq4_baruch_plan_1946",

@@ -16,13 +16,18 @@
     [2800, 'Distinction'], [4800, 'A* Contender'], [7500, 'Master'], [12000, 'Grandmaster']
   ];
 
-  // Clean raster textbook/exam diagrams only (shown post-answer so they reinforce visually without ever spoiling or crowding questions!)
+  // Strictly curated textbook/exam diagrams only (shown answer-side-only on cards where the visual genuinely teaches!)
   const MEDIA_META = {
     flower:         { src: 'assets/flower.jpg',         cap: 'Insect-Pollinated Flower' },
     placenta:       { src: 'assets/placenta.jpg',       cap: 'Placental Exchange' },
     meiosis:        { src: 'assets/meiosis.jpg',        cap: 'Meiosis: 2n → 4 Haploid Gametes' },
+    leaf_section:   { src: 'assets/leaf_section.png',   cap: 'Dicot Leaf Cross-Section' },
     distillation:   { src: 'assets/distillation.jpg',   cap: 'Fractional Distillation of Petroleum' },
     chromatography: { src: 'assets/chromatography.jpg', cap: 'Paper Chromatography & Rf' },
+    energy_profile: { src: 'assets/energy_profile.png', cap: 'Reaction Pathway: Ea, ΔH & Catalyst' },
+    wave_graph:     { src: 'assets/wave_graph.png',     cap: 'Displacement–Distance Wave Graph' },
+    refraction:     { src: 'assets/refraction.png',     cap: "Refraction & Snell's Law" },
+    lens_ray:       { src: 'assets/lens_ray.png',       cap: 'Converging Lens Ray Diagram (Real Image)' },
     motor:          { src: 'assets/motor.jpg',          cap: 'DC Motor & Split-Ring Commutator' },
     fleming:        { src: 'assets/fleming.jpg',        cap: "Fleming's Left-Hand Rule" },
     transformer:    { src: 'assets/transformer.jpg',    cap: 'Step-Up Transformer' },

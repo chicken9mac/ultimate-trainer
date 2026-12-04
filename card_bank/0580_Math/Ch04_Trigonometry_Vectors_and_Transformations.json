@@ -5,9 +5,29 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "State ALL 6 exact trigonometric values for 30° and 60° and how to derive them fast.",
-    "answer": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3 (= √3/3).\nsin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.\nDerive by halving a side-2 equilateral triangle into sides 1, √3, and hypotenuse 2.",
-    "why": "The exam bans calculators — sketching the 1–√3–2 triangle in 5 seconds prevents swapping sin 30° and cos 30°."
+    "prompt": "State the three exact trigonometric values for 30°.",
+    "answer": "sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3 (= √3/3).",
+    "why": "Derived from the 30°–60°–90° right triangle with sides 1, √3, and hypotenuse 2."
+  },
+  {
+    "id": "math_0580_6.3_exact_trig_30_60_b",
+    "variantId": "math_0580_6.3_exact_trig_30_60_b_v1",
+    "subject": "0580",
+    "subtopic": "6.3",
+    "type": "flashcard",
+    "prompt": "State the three exact trigonometric values for 60°.",
+    "answer": "sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3.",
+    "why": "Since 30° and 60° are complementary, sin 60° = cos 30° and cos 60° = sin 30°."
+  },
+  {
+    "id": "math_0580_6.3_exact_trig_30_60_c",
+    "variantId": "math_0580_6.3_exact_trig_30_60_c_v1",
+    "subject": "0580",
+    "subtopic": "6.3",
+    "type": "flashcard",
+    "prompt": "How do you quickly derive the exact trigonometric values for 30° and 60° without a calculator?",
+    "answer": "Halve an equilateral triangle of side 2 to form a 30°–60°–90° right triangle with sides 1, √3, and hypotenuse 2.",
+    "why": "By Pythagoras, height = √(2² − 1²) = √3, letting you read off sin, cos, and tan directly."
   },
   {
     "id": "math_0580_6.3_exact_trig_30_60",
@@ -31,9 +51,9 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "State all 3 exact trigonometric values for 45° and the triangle used to derive them.",
-    "answer": "From a right-angled isosceles triangle with legs 1, 1 and hypotenuse √2:\nsin 45° = 1/√2 (= √2/2), cos 45° = 1/√2 (= √2/2), tan 45° = 1.",
-    "why": "Since the two acute angles are equal, sin 45° and cos 45° are identical, and sin²45° = (√2/2)² = 1/2."
+    "prompt": "State the three exact trigonometric values for 45°.",
+    "answer": "sin 45° = 1/√2 (= √2/2), cos 45° = 1/√2 (= √2/2), tan 45° = 1.",
+    "why": "Derived from a right-angled isosceles triangle with legs 1, 1 and hypotenuse √2."
   },
   {
     "id": "math_0580_6.3_exact_trig_45_0_90",
@@ -57,9 +77,19 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "State ALL exact trigonometric values for the boundary angles 0° and 90°.",
-    "answer": "0°: sin 0° = 0, cos 0° = 1, tan 0° = 0.\n90°: sin 90° = 1, cos 90° = 0, tan 90° = undefined (asymptote).",
-    "why": "Visualise the start and peak of the sine and cosine curves: sin starts at 0 and peaks at 1 (90°); cos starts at 1 and drops to 0 (90°)."
+    "prompt": "State the exact values of sin 0°, cos 0°, and tan 0°.",
+    "answer": "sin 0° = 0, cos 0° = 1, tan 0° = 0.",
+    "why": "At 0°, the sine curve starts at 0 and the cosine curve starts at 1; tan 0° = 0/1 = 0."
+  },
+  {
+    "id": "math_0580_6.3_exact_trig_45_0_90_p2_b",
+    "variantId": "math_0580_6.3_exact_trig_45_0_90_p2_b_v1",
+    "subject": "0580",
+    "subtopic": "6.3",
+    "type": "flashcard",
+    "prompt": "State the exact values of sin 90°, cos 90°, and tan 90°.",
+    "answer": "sin 90° = 1, cos 90° = 0, tan 90° = undefined (vertical asymptote).",
+    "why": "At 90°, sin peaks at 1 and cos drops to 0, so tan 90° = 1/0 is undefined."
   },
   {
     "id": "math_0580_6.3_exact_trig_45_0_90_p2",
@@ -83,9 +113,19 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "How do you find ALL solutions of sin x = k for 0° ≤ x ≤ 360° from the acute reference angle α = sin⁻¹|k|?",
-    "answer": "• If k > 0 (Quadrants 1 & 2): x = α and x = 180° − α.\n• If k < 0 (Quadrants 3 & 4): x = 180° + α and x = 360° − α.",
-    "why": "A calculator returns a negative angle for sin⁻¹(negative), which is outside 0°–360°; always use the acute reference angle α with Quadrants 3 & 4."
+    "prompt": "How do you find both solutions of sin x = k (k > 0) for 0° ≤ x ≤ 360° from α = sin⁻¹(k)?",
+    "answer": "x = α and x = 180° − α (Quadrants 1 and 2, where sine is positive).",
+    "why": "The sine curve is symmetric about x = 90° on [0°, 180°]."
+  },
+  {
+    "id": "math_0580_6.3_trig_equations_0_to_360_b",
+    "variantId": "math_0580_6.3_trig_equations_0_to_360_b_v1",
+    "subject": "0580",
+    "subtopic": "6.3",
+    "type": "flashcard",
+    "prompt": "How do you find both solutions of sin x = k (k < 0) for 0° ≤ x ≤ 360° from acute α = sin⁻¹|k|?",
+    "answer": "x = 180° + α and x = 360° − α (Quadrants 3 and 4, where sine is negative).",
+    "why": "Using the positive reference angle α avoids negative calculator outputs outside 0°–360°."
   },
   {
     "id": "math_0580_6.3_trig_equations_0_to_360",
@@ -109,9 +149,9 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "How do you find ALL solutions of cos x = k for 0° ≤ x ≤ 360° from the principal angle θ = cos⁻¹(k)?",
-    "answer": "Because y = cos x is symmetric about x = 180°:\nThe two solutions are x = θ and x = 360° − θ (works for both positive and negative k!).",
-    "why": "Unlike sine, cos⁻¹(k) already gives a valid angle θ in 0°–180° even when k is negative, so 360° − θ directly gives the second solution."
+    "prompt": "How do you find both solutions of cos x = k for 0° ≤ x ≤ 360° from θ = cos⁻¹(k)?",
+    "answer": "x = θ and x = 360° − θ (works directly for both positive and negative k).",
+    "why": "y = cos x is symmetric about x = 180°, and cos⁻¹(k) always outputs θ in [0°, 180°]."
   },
   {
     "id": "math_0580_6.3_trig_equations_0_to_360_p2",
@@ -135,9 +175,9 @@
     "subject": "0580",
     "subtopic": "6.3",
     "type": "flashcard",
-    "prompt": "How do you find ALL solutions of tan x = k for 0° ≤ x ≤ 360°?",
-    "answer": "The tangent graph repeats every 180°.\nFind the principal angle θ = tan⁻¹(k), then add (or subtract) multiples of 180° until all values lie in 0° ≤ x ≤ 360°.",
-    "why": "If k < 0, tan⁻¹(k) gives a negative angle (e.g. −45°); adding 180° twice gives 135° and 315°."
+    "prompt": "How do you find all solutions of tan x = k for 0° ≤ x ≤ 360°?",
+    "answer": "Find θ = tan⁻¹(k), then add or subtract multiples of 180° until all values lie in 0° ≤ x ≤ 360°.",
+    "why": "The tangent function has a period of 180° (e.g. if θ = −45°, add 180° twice → 135° and 315°)."
   },
   {
     "id": "math_0580_6.3_trig_equations_0_to_360_p3",
@@ -161,9 +201,19 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "State the Sine Rule formula and how to orient it for the cleanest algebraic rearrangement.",
-    "answer": "• To find a SIDE: a / sin A = b / sin B (put unknown side on TOP).\n• To find an ANGLE: sin A / a = sin B / b (put unknown angle on TOP).",
-    "why": "Putting the unknown in the numerator turns the rearrangement into a single multiplication, avoiding inversion errors."
+    "prompt": "State the Sine Rule arranged for finding an unknown side length.",
+    "answer": "a / sin A = b / sin B = c / sin C (put the unknown side in the numerator).",
+    "why": "Placing the unknown side on top lets you isolate it in one multiplication step."
+  },
+  {
+    "id": "math_0580_6.5_sine_rule_setup_b",
+    "variantId": "math_0580_6.5_sine_rule_setup_b_v1",
+    "subject": "0580",
+    "subtopic": "6.5",
+    "type": "flashcard",
+    "prompt": "State the Sine Rule arranged for finding an unknown angle.",
+    "answer": "sin A / a = sin B / b = sin C / c (put the unknown angle in the numerator).",
+    "why": "Placing sin A on top lets you isolate sin A in one multiplication step before applying sin⁻¹."
   },
   {
     "id": "math_0580_6.5_sine_rule_setup",
@@ -187,9 +237,19 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "How do you decide immediately whether to use the Sine Rule or the Cosine Rule in a non-right-angled triangle?",
-    "answer": "• Use SINE RULE whenever you know a complete OPPOSITE side–angle pair (e.g. side a and angle A).\n• Use COSINE RULE when you have NO opposite pair: either SAS (two sides + included angle) or SSS (all three sides).",
-    "why": "Checking first for a known opposite side–angle pair immediately eliminates wasted time setting up the wrong formula."
+    "prompt": "When should you use the Sine Rule in a non-right-angled triangle?",
+    "answer": "Whenever you know a complete OPPOSITE side–angle pair (e.g. side a and opposite angle A).",
+    "why": "One complete opposite pair fixes the ratio a / sin A needed to find another side or angle."
+  },
+  {
+    "id": "math_0580_6.5_sine_rule_setup_p2_b",
+    "variantId": "math_0580_6.5_sine_rule_setup_p2_b_v1",
+    "subject": "0580",
+    "subtopic": "6.5",
+    "type": "flashcard",
+    "prompt": "When should you use the Cosine Rule in a non-right-angled triangle?",
+    "answer": "When you have NO known opposite side–angle pair: either SAS (two sides + included angle) or SSS (all three sides).",
+    "why": "Without an opposite pair, the Sine Rule has two unknowns in every fraction, so use Cosine Rule."
   },
   {
     "id": "math_0580_6.5_sine_rule_setup_p2",
@@ -213,9 +273,9 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "In the Sine Rule, how do you handle the ambiguous case when the required angle is OBTUSE?",
-    "answer": "sin⁻¹ only outputs an ACUTE angle θ. Because sin(180° − θ) = sin θ, if the question specifies the angle is OBTUSE (or asks for both possible angles), take 180° − θ (valid provided 180° − θ + given angle < 180°).",
-    "why": "Leaving the acute calculator output when the question explicitly says 'obtuse angle ABC' loses the final accuracy mark."
+    "prompt": "In the Sine Rule, how do you find an OBTUSE angle when sin⁻¹ gives acute angle θ?",
+    "answer": "Take 180° − θ (since sin(180° − θ) = sin θ), valid provided (180° − θ) + given angle < 180°.",
+    "why": "Inverse sine only outputs acute angles in [0°, 90°], so subtract from 180° when the angle is obtuse."
   },
   {
     "id": "math_0580_6.5_sine_rule_ambiguous_case",
@@ -239,9 +299,9 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "State the Cosine Rule for finding a missing side and the order of operations required.",
-    "answer": "a² = b² + c² − 2bc cos A (then take √ to find a). Multiply 2bc cos A completely before subtracting from b² + c².",
-    "why": "Evaluating (b² + c² − 2bc) × cos A is a classic order of operations error; also note that if A is obtuse, cos A is negative so −2bc cos A becomes a PLUS."
+    "prompt": "State the Cosine Rule for finding a missing side a.",
+    "answer": "a² = b² + c² − 2bc cos A (multiply 2bc cos A completely before subtracting from b² + c², then take √).",
+    "why": "If A is obtuse, cos A is negative, so −2bc cos A adds a positive term to b² + c²."
   },
   {
     "id": "math_0580_6.5_cosine_rule_side_and_angle",
@@ -265,9 +325,19 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "State the rearranged Cosine Rule for finding an ANGLE A given all three sides (SSS), and explain what a negative cos A value means.",
-    "answer": "cos A = (b² + c² − a²) / (2bc), where side a is OPPOSITE angle A.\nIf the numerator is negative (cos A < 0), angle A is OBTUSE (> 90°).",
-    "why": "Always put the square of the side OPPOSITE the desired angle as the subtracted term (−a²) and use brackets around the whole numerator and denominator on your calculator."
+    "prompt": "State the rearranged Cosine Rule for finding angle A given all three sides (SSS).",
+    "answer": "cos A = (b² + c² − a²) / (2bc), where side a is opposite angle A.",
+    "why": "Always subtract the square of the side opposite the required angle, and bracket the numerator and denominator."
+  },
+  {
+    "id": "math_0580_6.5_cosine_rule_side_and_angle_p2_b",
+    "variantId": "math_0580_6.5_cosine_rule_side_and_angle_p2_b_v1",
+    "subject": "0580",
+    "subtopic": "6.5",
+    "type": "flashcard",
+    "prompt": "In the Cosine Rule cos A = (b² + c² − a²) / (2bc), what does a negative value of cos A mean?",
+    "answer": "Angle A is OBTUSE (between 90° and 180°).",
+    "why": "Cosine is negative for obtuse angles; cos⁻¹(negative) automatically returns the obtuse angle."
   },
   {
     "id": "math_0580_6.5_cosine_rule_side_and_angle_p2",
@@ -291,9 +361,9 @@
     "subject": "0580",
     "subtopic": "6.5",
     "type": "flashcard",
-    "prompt": "State the trigonometric formula for the area of a triangle, and specify which angle C must be used.",
-    "answer": "Area of triangle = ½ab sin C.\nAngle C MUST be the INCLUDED angle sandwiched directly between sides a and b.",
-    "why": "Mark schemes frequently give two non-included angles so you must first calculate the included angle via 180° minus the other two."
+    "prompt": "State the trigonometric formula for the area of a triangle with sides a, b and included angle C.",
+    "answer": "Area = ½ab sin C (angle C must be the included angle sandwiched between sides a and b).",
+    "why": "If two other angles are given, find the included angle first using 180° minus the other two."
   },
   {
     "id": "math_0580_6.5_triangle_area_half_ab_sinc",
@@ -319,7 +389,7 @@
     "type": "flashcard",
     "prompt": "State the trigonometric formula for the area of a PARALLELOGRAM with adjacent sides a and b and included angle C.",
     "answer": "Area of parallelogram = ab sin C (NO ½ factor, because a parallelogram is made of two congruent triangles of area ½ab sin C).",
-    "why": "Adding a stray ½ when asked for a parallelogram (or rhombus) halves the correct area."
+    "why": "A parallelogram consists of two congruent triangles of area ½ab sin C, so its area is ab sin C."
   },
   {
     "id": "math_0580_6.5_triangle_area_half_ab_sinc_p2",
@@ -343,9 +413,9 @@
     "subject": "0580",
     "subtopic": "6.6",
     "type": "flashcard",
-    "prompt": "In 3D trigonometry, how do you identify the angle between a sloping line (e.g. cuboid space diagonal AG) and the base plane ABCD?",
-    "answer": "Drop a perpendicular from the top endpoint G straight down to the plane (at C).\nThe required angle is ∠GAC inside right-angled triangle ACG (with the 90° angle at C, NOT at A or G!).",
-    "why": "Drawing the 2D right-angled triangle separately with the 90° corner marked stops students using the wrong base edge (AB instead of diagonal AC)."
+    "prompt": "In a cuboid, how do you identify the angle between space diagonal AG and base plane ABCD?",
+    "answer": "Drop a perpendicular from G to the base (at C). The angle is ∠GAC in right-angled triangle ACG (90° at C).",
+    "why": "Sketching the 2D right triangle ACG separately ensures you use base diagonal AC, not edge AB."
   },
   {
     "id": "math_0580_6.6_3d_trig_right_angle_id",
@@ -369,9 +439,9 @@
     "subject": "0580",
     "subtopic": "6.6",
     "type": "flashcard",
-    "prompt": "How do you find the SHORTEST distance from a vertex C to the opposite side AB of a scalene triangle ABC?",
-    "answer": "Drop a perpendicular height h from C to AB (meeting AB at 90°).\nEither use right-triangle trig (h = b sin A) OR equate areas: ½ × AB × h = Area(ABC) → h = (2 × Area) ÷ AB.",
-    "why": "The perpendicular foot is NOT the midpoint of AB unless the triangle is isosceles — assuming midpoint is a classic mark schemes!"
+    "prompt": "How do you find the shortest distance from vertex C to opposite side AB in scalene triangle ABC?",
+    "answer": "Drop perpendicular height h to AB: use h = b sin A, or equate areas: h = (2 × Area of ABC) ÷ AB.",
+    "why": "The perpendicular foot is not the midpoint of AB unless the triangle is isosceles."
   },
   {
     "id": "math_0580_6.6_3d_shortest_distance_trap",
@@ -447,9 +517,9 @@
     "subject": "0580",
     "subtopic": "7.3",
     "type": "flashcard",
-    "prompt": "Point P lies on AB such that AP: PB = 2: 3. Express OP in terms of OA = a and OB = b, paying close attention to the total number of ratio parts.",
-    "answer": "Total parts = 2 + 3 = 5, so AP = (2/5)AB (NOT (2/3)AB!).\nOP = OA + AP = a + (2/5)(b − a) = (3/5)a + (2/5)b.",
-    "why": "Using 2/3 instead of 2/(2+3) = 2/5 is the #1 vector-ratio mistake."
+    "prompt": "Point P lies on AB with AP : PB = 2 : 3. Express OP in terms of OA = a and OB = b.",
+    "answer": "Total parts = 2 + 3 = 5, so AP = (2/5)AB.\nOP = a + (2/5)(b − a) = (3/5)a + (2/5)b.",
+    "why": "Always divide by the total ratio parts (2 + 3 = 5), not by the second number 3."
   },
   {
     "id": "math_0580_7.3_vector_ratio_points",
@@ -473,9 +543,19 @@
     "subject": "0580",
     "subtopic": "7.3",
     "type": "flashcard",
-    "prompt": "What two statements are REQUIRED on a CIE mark scheme to prove points A, B, C are collinear using vectors?",
-    "answer": "1. Show one vector is a scalar multiple of the other (e.g. AC = k·AB) → proves they are PARALLEL.\n2. Explicitly state they share a COMMON POINT (e.g. 'point A is common' or 'point B is common') → therefore A, B, C lie on a straight line.",
-    "why": "Scalar multiple alone only proves parallel lines; omitting 'common point' forfeits the final conclusion mark!"
+    "prompt": "How do you prove two vectors AB and CD are parallel using vectors?",
+    "answer": "Show one vector is a scalar multiple of the other (e.g. CD = k·AB for some non-zero constant k).",
+    "why": "Multiplying a vector by a scalar changes its magnitude (or reverses it) without changing its direction."
+  },
+  {
+    "id": "math_0580_7.3_vector_parallel_vs_collinear_b",
+    "variantId": "math_0580_7.3_vector_parallel_vs_collinear_b_v1",
+    "subject": "0580",
+    "subtopic": "7.3",
+    "type": "flashcard",
+    "prompt": "Once you show AC = k·AB (parallel), what second statement proves points A, B, and C are collinear?",
+    "answer": "State explicitly that the two vectors share a COMMON POINT (point A or B), so A, B, C lie on one straight line.",
+    "why": "Being parallel alone allows separate parallel lines; sharing a common point forces them onto the same line."
   },
   {
     "id": "math_0580_7.3_vector_parallel_vs_collinear",
@@ -499,9 +579,9 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "A question says 'Describe fully the SINGLE transformation that maps A onto B.' What happens if you describe two steps (e.g. reflect then translate)?",
-    "answer": "You score ZERO marks — even if your two steps land on B!\nYou must identify ONE of the 4 keywords: Translation, Reflection, Rotation, or Enlargement.",
-    "why": "Writing a combination of transformations invalidates the entire mark allocation."
+    "prompt": "When asked to describe the SINGLE transformation mapping A onto B, why can you not combine two steps?",
+    "answer": "Only ONE transformation is valid: identify it as a single Translation, Reflection, Rotation, or Enlargement.",
+    "why": "Combining two transformations (e.g. reflect then translate) does not answer a single-transformation question."
   },
   {
     "id": "math_0580_7.1_transform_single_word_trap",
@@ -525,9 +605,9 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "State the EXACT mark-scheme wording to fully describe a Translation (2 marks).",
-    "answer": "'Translation by column vector (x over y)' — top number = horizontal shift (+ right, − left), bottom number = vertical shift (+ up, − down).\nNEVER write coordinates (x, y) with a comma or informal words like 'move/shift'.",
-    "why": "CIE penalises using 'move/shift' instead of 'Translation' or writing a coordinate pair instead of a column vector."
+    "prompt": "How do you fully describe a Translation?",
+    "answer": "State 'Translation by column vector (x over y)': top = horizontal (+ right, − left), bottom = vertical (+ up, − down).",
+    "why": "Always write the keyword 'Translation' and a column vector, never a coordinate pair (x, y)."
   },
   {
     "id": "math_0580_7.1_transform_translation",
@@ -551,9 +631,29 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "State the EXACT mark-scheme wording to fully describe a Reflection (2 marks), distinguishing horizontal from vertical mirror lines.",
-    "answer": "'Reflection in the line [exact equation]' (e.g. x = 2, y = −1, y = x, y = −x).\nTRAP: Vertical lines are x = k; horizontal lines are y = k (never swap them!).",
-    "why": "Saying 'mirror line at 2' or confusing x = 2 (vertical) with y = 2 (horizontal) loses the second mark."
+    "prompt": "How do you fully describe a Reflection?",
+    "answer": "State 'Reflection in the line [equation]' (e.g. x = 2, y = −1, y = x, or y = −x).",
+    "why": "Always give the exact equation of the mirror line, not just a single number."
+  },
+  {
+    "id": "math_0580_7.1_transform_reflection_b",
+    "variantId": "math_0580_7.1_transform_reflection_b_v1",
+    "subject": "0580",
+    "subtopic": "7.1",
+    "type": "flashcard",
+    "prompt": "What is the general equation of a vertical mirror line on a coordinate grid?",
+    "answer": "x = k (every point on a vertical line has the same x-coordinate).",
+    "why": "Vertical lines run parallel to the y-axis at a fixed x-value."
+  },
+  {
+    "id": "math_0580_7.1_transform_reflection_c",
+    "variantId": "math_0580_7.1_transform_reflection_c_v1",
+    "subject": "0580",
+    "subtopic": "7.1",
+    "type": "flashcard",
+    "prompt": "What is the general equation of a horizontal mirror line on a coordinate grid?",
+    "answer": "y = k (every point on a horizontal line has the same y-coordinate).",
+    "why": "Horizontal lines run parallel to the x-axis at a fixed y-value."
   },
   {
     "id": "math_0580_7.1_transform_reflection",
@@ -577,9 +677,9 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "State ALL 4 details required for full marks (3 marks) when describing a Rotation.",
-    "answer": "1. Keyword: 'Rotation'\n2. Angle (e.g. 90°)\n3. Direction ('clockwise' or 'anticlockwise' — only optional for 180°)\n4. Centre of rotation as coordinates (a, b).",
-    "why": "Omitting the direction for a 90° turn or omitting the centre of rotation is the #1 transformation mark-loser."
+    "prompt": "State all four details needed to fully describe a Rotation.",
+    "answer": "1. 'Rotation'\n2. Angle (e.g. 90°)\n3. Direction (clockwise/anticlockwise; optional for 180°)\n4. Centre (a, b).",
+    "why": "A 90° rotation is ambiguous without direction, and any rotation needs its exact centre coordinates."
   },
   {
     "id": "math_0580_7.1_transform_rotation",
@@ -603,9 +703,19 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "State ALL 3 details required to fully describe an Enlargement, and how to locate its centre accurately.",
-    "answer": "1. Keyword: 'Enlargement'\n2. Scale factor k (= image length ÷ object length)\n3. Centre of enlargement (a, b).\nLocate the centre by drawing straight rays through pairs of corresponding vertices until they intersect.",
-    "why": "All corresponding-vertex ray lines always meet at the unique centre of enlargement."
+    "prompt": "State all three details needed to fully describe an Enlargement.",
+    "answer": "1. Keyword 'Enlargement'\n2. Scale factor k (= image length ÷ object length)\n3. Centre of enlargement (a, b).",
+    "why": "All three pieces—keyword, scale factor, and centre coordinates—uniquely define an enlargement."
+  },
+  {
+    "id": "math_0580_7.1_transform_enlargement_b",
+    "variantId": "math_0580_7.1_transform_enlargement_b_v1",
+    "subject": "0580",
+    "subtopic": "7.1",
+    "type": "flashcard",
+    "prompt": "How do you locate the centre of enlargement on a grid given an object and its image?",
+    "answer": "Draw straight rays connecting pairs of corresponding vertices on the object and image; they intersect at the centre.",
+    "why": "Every vertex, its image, and the centre of enlargement are collinear."
   },
   {
     "id": "math_0580_7.1_transform_enlargement",
@@ -629,9 +739,9 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "How does an enlargement with a NEGATIVE scale factor (k < 0) transform a shape relative to the centre of enlargement?",
-    "answer": "The image appears on the OPPOSITE side of the centre of enlargement, INVERTED (rotated 180°), at |k| times the displacement vector from the centre:\nCentre-to-image vector = k × (centre-to-object vector).",
-    "why": "To map a vertex accurately, measure vector (vertex − centre), multiply by negative k, and add back to the centre."
+    "prompt": "How does an enlargement with a negative scale factor (k < 0) map an object?",
+    "answer": "The image appears on the OPPOSITE side of the centre, rotated 180°, with centre-to-image vector = k × (centre-to-object).",
+    "why": "Multiply the displacement vector from centre to vertex by negative k, then add back to the centre."
   },
   {
     "id": "math_0580_7.1_transform_negative_fractional_sf",
@@ -655,9 +765,9 @@
     "subject": "0580",
     "subtopic": "7.1",
     "type": "flashcard",
-    "prompt": "When a shape gets SMALLER under a scale factor 0 < k < 1 (e.g. k = 1/2), what exact transformation keyword MUST you write on a CIE mark scheme?",
-    "answer": "You MUST STILL write 'Enlargement' (e.g. 'Enlargement, scale factor 1/2, centre (a, b)').\nNEVER write 'reduction', 'shrink', or 'contraction' — CIE awards ZERO marks for those words!",
-    "why": "In IGCSE mathematics, 'Enlargement' covers ALL scale factors (k > 1, 0 < k < 1, and k < 0)."
+    "prompt": "When a shape gets smaller with scale factor 0 < k < 1 (e.g. k = 1/2), what transformation keyword is used?",
+    "answer": "Still write 'Enlargement' (e.g. 'Enlargement, scale factor 1/2, centre (a, b)')—never 'reduction' or 'shrink'.",
+    "why": "In geometry, 'Enlargement' covers every scale factor: k > 1, 0 < k < 1, and k < 0."
   },
   {
     "id": "math_0580_7.1_transform_negative_fractional_sf_p2",
@@ -681,9 +791,9 @@
     "subject": "0580",
     "subtopic": "3.6",
     "type": "flashcard",
-    "prompt": "What are the 3 exact steps to find the equation of the perpendicular bisector of segment AB?",
-    "answer": "1. Find midpoint M = ((x₁+x₂)/2, (y₁+y₂)/2).\n2. Find gradient m_AB = (y₂−y₁)/(x₂−x₁), then perpendicular gradient m_⊥ = −1 / m_AB (negative reciprocal).\n3. Substitute M and m_⊥ into y = mx + c.",
-    "why": "Using endpoint A instead of midpoint M, or flipping without negating the gradient, are classic past papers slips."
+    "prompt": "State the 3 steps to find the equation of the perpendicular bisector of segment AB.",
+    "answer": "1. Midpoint M = ((x₁+x₂)/2, (y₁+y₂)/2).\n2. Gradient m_⊥ = −1 / m_AB (negative reciprocal).\n3. Substitute M and m_⊥ into y = mx + c.",
+    "why": "A perpendicular bisector passes through the midpoint M at 90° to AB (m₁ × m₂ = −1)."
   },
   {
     "id": "math_0580_3.6_perpendicular_bisector_gradient",

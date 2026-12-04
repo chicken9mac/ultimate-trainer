@@ -5,8 +5,8 @@
   "chapterTitle": "Algorithm Design and Problem Solving",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 40,
-  "totalVariants": 80,
+  "totalConcepts": 45,
+  "totalVariants": 85,
   "cards": [
     {
       "id": "cs_0478_7.1_pdlc_four_stages",
@@ -398,7 +398,7 @@
       "subject": "0478",
       "subtopic": "7.3",
       "type": "flashcard",
-      "prompt": "What does this algorithm do? Count ← 0; INPUT X; WHILE X <> -1 DO IF X > 0 THEN Count ← Count + 1 ENDIF; INPUT X ENDWHILE; OUTPUT Count",
+      "prompt": "Count ← 0; INPUT X; WHILE X <> -1 DO IF X > 0 THEN Count ← Count + 1 ENDIF; INPUT X ENDWHILE; OUTPUT Count. Purpose?",
       "answer": "Counts and outputs how many positive numbers are entered before the sentinel value -1.",
       "urgency": 5,
       "examUrgency": 5,
@@ -446,8 +446,8 @@
       "subject": "0478",
       "subtopic": "7.4",
       "type": "flashcard",
-      "prompt": "Describe how a linear search works and when it stops.",
-      "answer": "Checks each item sequentially from start to end; stops when the target is found or the end of the list is reached.",
+      "prompt": "How does a linear search algorithm work?",
+      "answer": "Checks each item sequentially from start to end, stopping when the target is found or the end of the list is reached.",
       "urgency": 5,
       "examUrgency": 5,
       "difficulty": 0.38,
@@ -590,8 +590,8 @@
       "subject": "0478",
       "subtopic": "7.4",
       "type": "flashcard",
-      "prompt": "Why does an efficient bubble sort use a boolean Swap flag and decrement Top after each pass?",
-      "answer": "Swap stops sorting early once a pass makes no swaps; decrementing Top skips already-sorted items at the end.",
+      "prompt": "Why does an efficient bubble sort use a boolean Swap flag?",
+      "answer": "Stops sorting early once a full pass makes zero swaps, meaning the array is already in order.",
       "urgency": 5,
       "examUrgency": 5,
       "difficulty": 0.38,
@@ -601,6 +601,27 @@
       "lastRating": 2,
       "repsSinceLast": 10,
       "mastery": 0.68,
+      "examTime": "2026-12-02T08:00:00+03:00",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "cs_0478_7.4_bubble_sort_swap_flag_b",
+      "variantId": "cs_0478_7.4_bubble_sort_swap_flag_b_v1",
+      "subject": "0478",
+      "subtopic": "7.4",
+      "type": "flashcard",
+      "prompt": "Why does an efficient bubble sort decrement Top after each pass?",
+      "answer": "Each pass places the next largest value in its final spot at the end, avoiding redundant comparisons.",
+      "urgency": 5,
+      "examUrgency": 5,
+      "difficulty": 0.38,
+      "stability": 0.2,
+      "success": 0,
+      "failures": 0,
+      "lastRating": 2,
+      "repsSinceLast": 10,
+      "mastery": 0.2,
       "examTime": "2026-12-02T08:00:00+03:00",
       "image": null,
       "imageOn": null
@@ -734,8 +755,8 @@
       "subject": "0478",
       "subtopic": "7.4",
       "type": "flashcard",
-      "prompt": "How do you calculate Average after a loop, and what edge case must be checked?",
-      "answer": "Average ← Total / Count; check IF Count > 0 first to prevent division by zero.",
+      "prompt": "What edge case must be checked before calculating Average ← Total / Count?",
+      "answer": "Check IF Count > 0 first to prevent a division-by-zero runtime error.",
       "urgency": 5,
       "examUrgency": 5,
       "difficulty": 0.38,
@@ -745,6 +766,27 @@
       "lastRating": 2,
       "repsSinceLast": 10,
       "mastery": 0.68,
+      "examTime": "2026-12-02T08:00:00+03:00",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "cs_0478_7.4_average_calculation_b",
+      "variantId": "cs_0478_7.4_average_calculation_b_v1",
+      "subject": "0478",
+      "subtopic": "7.4",
+      "type": "flashcard",
+      "prompt": "How do you calculate Average after totalling and counting in a loop?",
+      "answer": "Divide the running total by the item count: Average ← Total / Count.",
+      "urgency": 5,
+      "examUrgency": 5,
+      "difficulty": 0.38,
+      "stability": 0.2,
+      "success": 0,
+      "failures": 0,
+      "lastRating": 2,
+      "repsSinceLast": 10,
+      "mastery": 0.2,
       "examTime": "2026-12-02T08:00:00+03:00",
       "image": null,
       "imageOn": null
@@ -1560,9 +1602,29 @@
       "imageOn": null,
       "variantId": "cs_0478_7.1_abstraction_vs_decomposition_v1",
       "type": "flashcard",
-      "prompt": "Define Abstraction and Decomposition in the Analysis stage of the PDLC.",
-      "answer": "Abstraction: keeping only essential details needed to solve the problem and ignoring irrelevant detail. Decomposition: breaking a complex problem into smaller, manageable sub-problems/modules.",
-      "why": "The exam regularly asks for exact definitions distinguishing abstraction from decomposition."
+      "prompt": "Define Abstraction in the Analysis stage of the PDLC.",
+      "answer": "Keeping only the essential details needed to solve a problem and ignoring irrelevant detail.",
+      "why": "Focuses the model on what actually affects the solution."
+    },
+    {
+      "id": "cs_0478_7.1_abstraction_vs_decomposition_b",
+      "subject": "0478",
+      "subtopic": "7.1",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.45,
+      "urgency": 3,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "cs_0478_7.1_abstraction_vs_decomposition_b_v1",
+      "type": "flashcard",
+      "prompt": "Define Decomposition in the Analysis stage of the PDLC.",
+      "answer": "Breaking a complex problem into smaller, manageable sub-problems or modules.",
+      "why": "Makes large programs easier to design, code, test, and maintain."
     },
     {
       "id": "cs_0478_7.1_abstraction_vs_decomposition",
@@ -1580,7 +1642,7 @@
       "imageOn": null,
       "variantId": "cs_0478_7.1_abstraction_vs_decomposition_v2",
       "type": "multiple-choice",
-      "prompt": "A flight simulator models lift, drag, and wind speed while ignoring passenger meal preferences. Which computational thinking technique is this?",
+      "prompt": "A flight simulator models lift, drag, and wind speed while ignoring passenger meals. Which computational technique is this?",
       "options": [
         "Verification",
         "Decomposition",
@@ -1606,9 +1668,9 @@
       "imageOn": null,
       "variantId": "cs_0478_7.2_trap_flowchart_rules_v1",
       "type": "flashcard",
-      "prompt": "State three essential rules examiners check when marking a flowchart.",
-      "answer": "1. Every flow line has an arrowhead showing direction. 2. Every Decision diamond has two clearly labelled exits (Yes/No or True/False). 3. Every path reaches a Stop terminator (no dangling boxes).",
-      "why": "Unlabelled diamond branches and missing arrowheads are among the easiest lost marks."
+      "prompt": "State three essential rules for drawing a valid flowchart.",
+      "answer": "1) Every flow line has an arrowhead. 2) Every Decision diamond has two labelled exits (Yes/No). 3) Every path ends at a Stop terminator.",
+      "why": "Clear arrowheads and labelled branches prevent ambiguity in control flow."
     },
     {
       "id": "cs_0478_7.2_trap_flowchart_rules",
@@ -1652,9 +1714,29 @@
       "imageOn": null,
       "variantId": "cs_0478_7.4_trap_bubble_sort_temp_swap_v1",
       "type": "flashcard",
-      "prompt": "State two classic bugs when coding a bubble sort of A[1:N] in CIE pseudocode.",
-      "answer": "1. Swapping without a Temp variable overwrites A[I] (must do Temp ← A[I]; A[I] ← A[I+1]; A[I+1] ← Temp). 2. Looping I up to N instead of Top - 1 accesses A[N+1] (out of bounds).",
-      "why": "Missing Temp and off-by-one upper bounds are the two top key points in bubble sort."
+      "prompt": "In bubble sort on A[1:N], why must the inner loop stop at Top - 1 rather than Top?",
+      "answer": "Comparing A[I] with A[I+1] when I = Top would access A[Top+1], causing an out-of-bounds array error.",
+      "why": "The final valid adjacent pair in the unsorted slice is A[Top-1] and A[Top]."
+    },
+    {
+      "id": "cs_0478_7.4_trap_bubble_sort_temp_swap_b",
+      "subject": "0478",
+      "subtopic": "7.4",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "cs_0478_7.4_trap_bubble_sort_temp_swap_b_v1",
+      "type": "flashcard",
+      "prompt": "Why is a Temp variable needed when swapping A[I] and A[I+1] in bubble sort?",
+      "answer": "Without Temp, A[I] ← A[I+1] overwrites A[I]. Correct swap: Temp ← A[I]; A[I] ← A[I+1]; A[I+1] ← Temp.",
+      "why": "Temp holds the original value safely until it is copied into the second slot."
     },
     {
       "id": "cs_0478_7.4_trap_bubble_sort_temp_swap",
@@ -1699,8 +1781,8 @@
       "variantId": "cs_0478_7.5_trap_validation_not_accuracy_v1",
       "type": "flashcard",
       "prompt": "Explain why validation checks CANNOT guarantee that entered data is accurate.",
-      "answer": "Validation only checks that data is reasonable/follows rules (e.g., age 1–120). A mistyped value like 52 instead of 25 is still reasonable, so it passes validation despite being wrong.",
-      "why": "Mark schemes explicitly penalise answers saying 'validation checks data is correct/accurate'."
+      "answer": "Validation only checks data is reasonable/follows rules (e.g. age 1–120). A typo like 52 instead of 25 is reasonable, so it passes.",
+      "why": "Validation verifies reasonableness against rules, never factual correctness."
     },
     {
       "id": "cs_0478_7.5_trap_validation_not_accuracy",
@@ -1744,9 +1826,29 @@
       "imageOn": null,
       "variantId": "cs_0478_7.5_trap_double_entry_vs_visual_v1",
       "type": "flashcard",
-      "prompt": "Compare the strengths and weaknesses of double entry vs visual check verification.",
-      "answer": "Double entry: computer compares two inputs automatically (reliable, but slower and fails if the same typo is made twice). Visual check: human compares screen to source (no retyping, but humans easily overlook errors).",
-      "why": "The exam asks why a verification check can still miss an error or which method suits a given scenario."
+      "prompt": "State one strength and one weakness of double-entry verification.",
+      "answer": "Strength: computer compares two inputs automatically. Weakness: slower and fails if the same typo is entered twice.",
+      "why": "Widely used for password creation and critical data entry."
+    },
+    {
+      "id": "cs_0478_7.5_trap_double_entry_vs_visual_b",
+      "subject": "0478",
+      "subtopic": "7.5",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "cs_0478_7.5_trap_double_entry_vs_visual_b_v1",
+      "type": "flashcard",
+      "prompt": "State one strength and one weakness of visual-check verification.",
+      "answer": "Strength: quick with no retyping required. Weakness: relies on human concentration, so errors are easily missed.",
+      "why": "People tend to read what they expect rather than what is actually on screen."
     },
     {
       "id": "cs_0478_7.5_trap_double_entry_vs_visual",
@@ -1790,9 +1892,9 @@
       "imageOn": null,
       "variantId": "cs_0478_7.6_trap_extreme_vs_boundary_v1",
       "type": "flashcard",
-      "prompt": "What is the exact exam distinction between Extreme test data and Boundary test data for valid range 0–100?",
-      "answer": "Extreme: the smallest and largest valid values (0 and 100, both accepted). Boundary: a pair at ONE limit containing one accepted extreme value and one adjacent rejected value (e.g., -1 & 0, or 100 & 101).",
-      "why": "Giving a single value (like 101 alone) for Boundary test data loses marks—CIE requires the accepted/rejected pair."
+      "prompt": "Distinguish Extreme test data from Boundary test data for valid range 0–100.",
+      "answer": "Extreme: smallest & largest valid values (0 and 100, both accepted). Boundary: a pair at one limit—one valid, one adjacent invalid (e.g. 100 & 101).",
+      "why": "Boundary data always tests an accepted/rejected pair straddling a limit."
     },
     {
       "id": "cs_0478_7.6_trap_extreme_vs_boundary",
@@ -1836,9 +1938,9 @@
       "imageOn": null,
       "variantId": "cs_0478_7.7_trap_trace_table_rules_v1",
       "type": "flashcard",
-      "prompt": "State three strict rules for completing a CIE trace table accurately.",
-      "answer": "1. Record initial values on the first row. 2. Move to a new row whenever a variable is updated on a new iteration (do not overwrite old cells). 3. Record every OUTPUT verbatim in the Output column in exact order.",
-      "why": "Losing easy marks by omitting the Output column or overwriting cells."
+      "prompt": "State three essential rules for completing a CIE trace table accurately.",
+      "answer": "1) Put initial values on row 1. 2) Start a new row on each loop update (never overwrite). 3) Copy every OUTPUT verbatim in exact order.",
+      "why": "Separate rows per iteration and an exact Output column prevent tracing errors."
     },
     {
       "id": "cs_0478_7.7_trap_trace_table_rules",
@@ -1882,9 +1984,9 @@
       "imageOn": null,
       "variantId": "cs_0478_7.8_trap_validation_and_or_bug_v1",
       "type": "flashcard",
-      "prompt": "Compare the boolean logic for a range 1–100 validation loop using WHILE vs REPEAT...UNTIL.",
+      "prompt": "Compare the boolean logic for a 1–100 validation loop using WHILE vs REPEAT...UNTIL.",
       "answer": "WHILE loops while INVALID → use OR: WHILE X < 1 OR X > 100 DO. REPEAT stops when VALID → use AND: UNTIL X >= 1 AND X <= 100.",
-      "why": "Writing WHILE X < 1 AND X > 100 (impossible!) or UNTIL X >= 1 OR X <= 100 (always true!) is the #1 the exam logic bug."
+      "why": "WHILE X < 1 AND X > 100 is impossible; UNTIL X >= 1 OR X <= 100 is always true."
     },
     {
       "id": "cs_0478_7.8_trap_validation_and_or_bug",

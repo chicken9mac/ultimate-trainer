@@ -6,8 +6,8 @@
     "subtopic": "1.1",
     "type": "flashcard",
     "prompt": "Given A = 2³ × 3² × 5 and B = 2² × 3⁴ × 7, how do you find HCF(A, B) from prime factors?",
-    "answer": "HCF = product of COMMON primes only, each with its LOWEST power = 2² × 3² = 36.",
-    "why": "Mark schemes note candidates routinely use highest powers or include non-common primes when finding the HCF."
+    "answer": "Multiply only the COMMON primes, each raised to its LOWEST power: 2² × 3² = 36.",
+    "why": "A common factor must divide both numbers, so it can only use shared primes up to their smaller power."
   },
   {
     "id": "math_0580_1.1_hcf_lcm_prime_factors",
@@ -59,7 +59,7 @@
     "type": "flashcard",
     "prompt": "How are two positive integers a and b related to their HCF and LCM?",
     "answer": "a × b = HCF(a, b) × LCM(a, b).\nSo if you know a, HCF, and LCM, then b = (HCF × LCM) ÷ a.",
-    "why": "This identity holds for any two positive integers (but NOT for three numbers) and frequently appears."
+    "why": "Holds for any two positive integers (not three) because shared primes are counted once in HCF and once in LCM."
   },
   {
     "id": "math_0580_1.1_hcf_lcm_product_rule",
@@ -109,9 +109,9 @@
     "subject": "0580",
     "subtopic": "1.1",
     "type": "flashcard",
-    "prompt": "Given 180 = 2² × 3² × 5, how do you find the smallest positive integer k so that 180k is a cube number?",
-    "answer": "A cube number must have EVERY prime power a MULTIPLE OF 3.\nTo lift 2² → 2³, 3² → 3³, and 5¹ → 5³, multiply by 2 × 3 × 5² = 150 (k = 150).",
-    "why": "Candidates often make powers even by habit instead of lifting each prime exponent up to the next multiple of 3."
+    "prompt": "Given 180 = 2² × 3² × 5, find the smallest positive integer k so that 180k is a cube number.",
+    "answer": "Every prime power must be a multiple of 3. Lift 2²→2³, 3²→3³, 5¹→5³: k = 2 × 3 × 5² = 150.",
+    "why": "A cube number equals n³, so each prime exponent in its factorisation must be divisible by 3."
   },
   {
     "id": "math_0580_1.1_hcf_lcm_product_rule_p3",
@@ -163,7 +163,7 @@
     "type": "flashcard",
     "prompt": "What is the safest 3-step non-calculator order to evaluate (16/81)^(−3/4)?",
     "answer": "1. Negative index → flip the fraction: (81/16)^(3/4).\n2. Denominator 4 → take the 4th root FIRST: (3/2)³.\n3. Numerator 3 → cube: 27/8.",
-    "why": "Taking the root before the power keeps numbers small without a calculator; a negative power NEVER makes the answer negative."
+    "why": "Taking the root before the power keeps numbers small without a calculator; a negative power flips rather than negating."
   },
   {
     "id": "math_0580_1.7_negative_fractional_indices",
@@ -213,9 +213,9 @@
     "subject": "0580",
     "subtopic": "1.8",
     "type": "flashcard",
-    "prompt": "How do you add or subtract numbers in standard form like (4 × 10⁵) + (3 × 10⁴) without a calculator?",
-    "answer": "Match the powers of 10 first: (4 × 10⁵) + (0.3 × 10⁵) = 4.3 × 10⁵.\nAlways verify 1 ≤ A < 10 in the final form A × 10^n.",
-    "why": "Mark schemes report candidates wrongly adding both mantissas and powers (e.g. 7 × 10⁹)."
+    "prompt": "How do you add numbers in standard form like (4 × 10⁵) + (3 × 10⁴) without a calculator?",
+    "answer": "Match the powers of 10 first: (4 × 10⁵) + (0.3 × 10⁵) = 4.3 × 10⁵ (ensure 1 ≤ A < 10).",
+    "why": "Only terms with the same power of 10 can be added directly; never add the powers of 10."
   },
   {
     "id": "math_0580_1.8_standard_form_normalization",
@@ -239,9 +239,9 @@
     "subject": "0580",
     "subtopic": "1.8",
     "type": "flashcard",
-    "prompt": "How do you calculate (2 × 10³) ÷ (5 × 10⁻²) in standard form, ensuring both the exponent and final mantissa are accurate?",
-    "answer": "Divide mantissas: 2 ÷ 5 = 0.4. Subtract powers: 3 − (−2) = 5 → 0.4 × 10⁵.\nNormalise (×10 to mantissa, −1 to power): 4 × 10⁴.",
-    "why": "Two classic the exam errors: doing 3 − 2 = 1 instead of 3 − (−2) = 5, and adjusting 0.4 × 10⁵ to 4 × 10⁶ instead of 4 × 10⁴."
+    "prompt": "Calculate (2 × 10³) ÷ (5 × 10⁻²) in standard form.",
+    "answer": "Divide mantissas: 2 ÷ 5 = 0.4. Subtract powers: 3 − (−2) = 5 → 0.4 × 10⁵ = 4 × 10⁴.",
+    "why": "Multiplying 0.4 by 10 to reach 4 requires reducing the power of 10 by 1 (from 10⁵ to 10⁴)."
   },
   {
     "id": "math_0580_1.8_standard_form_division_trap",
@@ -266,8 +266,8 @@
     "subtopic": "1.10",
     "type": "flashcard",
     "prompt": "A length x is 6.4 cm correct to 1 d.p. Write the exact error interval for x.",
-    "answer": "Half of 0.1 is 0.05 → 6.35 ≤ x < 6.45.\nAlways use ≤ on the lower bound and strict < on the upper bound.",
-    "why": "6.45 itself rounds up to 6.5, so writing ≤ 6.45 loses the mark; NEVER write 6.449."
+    "answer": "Half of 0.1 is 0.05 → 6.35 ≤ x < 6.45 (use ≤ on the lower bound and strict < on the upper bound).",
+    "why": "6.45 itself rounds up to 6.5, so the upper bound is strictly < 6.45 (never write 6.449)."
   },
   {
     "id": "math_0580_1.10_bounds_half_unit_rule",
@@ -291,9 +291,19 @@
     "subject": "0580",
     "subtopic": "1.10",
     "type": "flashcard",
-    "prompt": "For a quotient Q = A / B (with A, B > 0), how do you calculate the Upper Bound and Lower Bound of Q?",
-    "answer": "Upper Bound of A/B = UB(A) ÷ LB(B).\nLower Bound of A/B = LB(A) ÷ UB(B).",
-    "why": "Dividing by a smaller number makes the result larger — blindly doing UB ÷ UB or LB ÷ LB is the #1 bounds error."
+    "prompt": "For a quotient Q = A / B (with A, B > 0), how do you find the Upper Bound of Q?",
+    "answer": "Upper Bound of A/B = UB(A) ÷ LB(B).",
+    "why": "To maximise a fraction, divide the largest possible numerator by the smallest possible denominator."
+  },
+  {
+    "id": "math_0580_1.10_bounds_division_trap_b",
+    "variantId": "math_0580_1.10_bounds_division_trap_b_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "type": "flashcard",
+    "prompt": "For a quotient Q = A / B (with A, B > 0), how do you find the Lower Bound of Q?",
+    "answer": "Lower Bound of A/B = LB(A) ÷ UB(B).",
+    "why": "To minimise a fraction, divide the smallest possible numerator by the largest possible denominator."
   },
   {
     "id": "math_0580_1.10_bounds_division_trap",
@@ -317,9 +327,19 @@
     "subject": "0580",
     "subtopic": "1.10",
     "type": "flashcard",
-    "prompt": "For a difference D = A − B, how do you calculate the Upper Bound and Lower Bound of D?",
-    "answer": "Upper Bound of (A − B) = UB(A) − LB(B).\nLower Bound of (A − B) = LB(A) − UB(B).",
-    "why": "To minimise A − B you must subtract the LARGEST possible B from the SMALLEST possible A."
+    "prompt": "For a difference D = A − B, how do you find the Upper Bound of D?",
+    "answer": "Upper Bound of (A − B) = UB(A) − LB(B).",
+    "why": "To maximise A − B, subtract the smallest possible value of B from the largest possible value of A."
+  },
+  {
+    "id": "math_0580_1.10_bounds_subtraction_trap_b",
+    "variantId": "math_0580_1.10_bounds_subtraction_trap_b_v1",
+    "subject": "0580",
+    "subtopic": "1.10",
+    "type": "flashcard",
+    "prompt": "For a difference D = A − B, how do you find the Lower Bound of D?",
+    "answer": "Lower Bound of (A − B) = LB(A) − UB(B).",
+    "why": "To minimise A − B, subtract the largest possible value of B from the smallest possible value of A."
   },
   {
     "id": "math_0580_1.10_bounds_subtraction_trap",
@@ -343,9 +363,9 @@
     "subject": "0580",
     "subtopic": "1.10",
     "type": "flashcard",
-    "prompt": "If a question asks for the value of P 'to a suitable degree of accuracy' after giving rounded inputs. What must you show?",
-    "answer": "1. Calculate BOTH UB(P) and LB(P) to at least 4–5 s.f.\n2. Round both to the highest accuracy where they AGREE.\n3. State that both bounds round to this same value.",
-    "why": "Writing a single mid-value calculation without proving UB and LB agree scores zero for the accuracy justification."
+    "prompt": "How do you find a calculated value P 'to a suitable degree of accuracy' from rounded inputs?",
+    "answer": "1. Compute both UB(P) and LB(P) to 4–5 s.f.\n2. Round both to the highest accuracy where they agree and state it.",
+    "why": "Both bounds must round to the exact same figure to justify that level of accuracy."
   },
   {
     "id": "math_0580_1.10_bounds_suitable_accuracy",
@@ -395,9 +415,9 @@
     "subject": "0580",
     "subtopic": "1.13",
     "type": "flashcard",
-    "prompt": "When a compound interest question asks for the compound INTEREST earned (not the final value), how do you calculate it?",
-    "answer": "First calculate the final amount A = P(1 + r/100)^n, then subtract the original principal:\nCompound Interest earned = A − P.",
-    "why": "Leaving the total amount A as your final answer when the question asks specifically for 'interest earned' is one of the most frequent the exam mark losses."
+    "prompt": "How do you calculate the compound INTEREST earned (not the final amount) on principal P?",
+    "answer": "Find final amount A = P(1 + r/100)^n, then subtract the principal: Compound Interest = A − P.",
+    "why": "A = P(1 + r/100)^n gives the total balance (principal plus interest), so subtract P for interest alone."
   },
   {
     "id": "math_0580_1.13_compound_interest_vs_total",
@@ -421,9 +441,19 @@
     "subject": "0580",
     "subtopic": "1.13",
     "type": "flashcard",
-    "prompt": "What formula gives the final value A of an amount P after n years of compound growth or depreciation at r% per year?",
-    "answer": "Compound growth: A = P(1 + r/100)^n.\nCompound depreciation: A = P(1 − r/100)^n.",
-    "why": "Always convert the percentage change into a decimal multiplier first (e.g. 15% depreciation → 0.85) and raise only the multiplier to the power n."
+    "prompt": "What formula gives the final value A of amount P after n years of compound growth at r% per year?",
+    "answer": "A = P(1 + r/100)^n.",
+    "why": "Convert the percentage increase into a multiplier (1 + r/100) and raise only the multiplier to power n."
+  },
+  {
+    "id": "math_0580_1.13_compound_interest_vs_total_p2_b",
+    "variantId": "math_0580_1.13_compound_interest_vs_total_p2_b_v1",
+    "subject": "0580",
+    "subtopic": "1.13",
+    "type": "flashcard",
+    "prompt": "What formula gives the final value A of amount P after n years of compound depreciation at r% per year?",
+    "answer": "A = P(1 − r/100)^n.",
+    "why": "Convert the percentage decrease into a multiplier (e.g. 15% depreciation → 0.85) raised to power n."
   },
   {
     "id": "math_0580_1.13_compound_interest_vs_total_p2",
@@ -474,8 +504,8 @@
     "subtopic": "1.18",
     "type": "flashcard",
     "prompt": "How do you simplify √75 − √12 without a calculator?",
-    "answer": "Factor out the largest square from each: √(25×3) − √(4×3) = 5√3 − 2√3 = 3√3.\nOnly LIKE surds can be added or subtracted.",
-    "why": "√a − √b ≠ √(a − b): writing √75 − √12 = √63 is the classic surd blunder."
+    "answer": "Factor out the largest square from each: √(25×3) − √(4×3) = 5√3 − 2√3 = 3√3.",
+    "why": "Only like surds (same radicand) can be combined; √a − √b ≠ √(a − b)."
   },
   {
     "id": "math_0580_1.18_surds_simplification_addition",
@@ -500,8 +530,8 @@
     "subtopic": "1.18",
     "type": "flashcard",
     "prompt": "Expand and simplify (2 + √3)² without a calculator.",
-    "answer": "(2 + √3)(2 + √3) = 4 + 2√3 + 2√3 + 3 = 7 + 4√3.\nNever omit the middle cross-term (2ab) when squaring a bracket!",
-    "why": "The most common the exam surds error is writing (2 + √3)² = 4 + 3 = 7 and forgetting the 4√3 middle term."
+    "answer": "(2 + √3)(2 + √3) = 4 + 2√3 + 2√3 + 3 = 7 + 4√3.",
+    "why": "Remember the middle cross-term 2ab: (a + b)² = a² + 2ab + b², not a² + b²."
   },
   {
     "id": "math_0580_1.18_surds_expanding_brackets",
@@ -526,8 +556,8 @@
     "subtopic": "1.18",
     "type": "flashcard",
     "prompt": "Expand and simplify the conjugate pair (5 + √2)(5 − √2) without a calculator.",
-    "answer": "By the difference of two squares, (a + √b)(a − √b) = a² − b:\n(5 + √2)(5 − √2) = 5² − (√2)² = 25 − 2 = 23 (an exact integer).",
-    "why": "The cross-terms +5√2 and −5√2 cancel completely, leaving a rational number—this exact identity underpins rationalising binomial denominators."
+    "answer": "By difference of two squares, (a + √b)(a − √b) = a² − b: 5² − (√2)² = 25 − 2 = 23.",
+    "why": "The cross-terms +5√2 and −5√2 cancel completely, leaving a rational integer."
   },
   {
     "id": "math_0580_1.18_surds_expanding_brackets_p2",
@@ -578,8 +608,8 @@
     "subtopic": "1.18",
     "type": "flashcard",
     "prompt": "How do you rationalise a binomial surd denominator like 6 / (3 − √7)?",
-    "answer": "Multiply top & bottom by the conjugate (3 + √7):\nNumerator: 6(3 + √7). Denominator: 3² − (√7)² = 9 − 7 = 2.\nSimplify: 6(3 + √7)/2 = 3(3 + √7) = 9 + 3√7.",
-    "why": "Multiplying by the conjugate triggers difference of two squares so the surd cancels completely; remember to divide BOTH numerator terms by 2."
+    "answer": "Multiply top & bottom by conjugate (3 + √7): 6(3 + √7) / (9 − 7) = 6(3 + √7)/2 = 9 + 3√7.",
+    "why": "The conjugate forms a difference of two squares (a² − b) so the denominator becomes rational."
   },
   {
     "id": "math_0580_1.18_surds_rationalise_conjugate",

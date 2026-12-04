@@ -5,8 +5,8 @@
   "chapterTitle": "Stoichiometry",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 30,
-  "totalVariants": 60,
+  "totalConcepts": 42,
+  "totalVariants": 75,
   "cards": [
     {
       "id": "chem_0620_3.1_molecular_formula_def",
@@ -158,8 +158,8 @@
       "subject": "0620",
       "subtopic": "3.1",
       "type": "flashcard",
-      "prompt": "Deduce the formulae of iron(III) hydroxide (Fe³⁺, OH⁻) and ammonium carbonate (NH₄⁺, CO₃²⁻).",
-      "answer": "Iron(III) hydroxide: Fe(OH)₃.<br>Ammonium carbonate: (NH₄)₂CO₃.",
+      "prompt": "Deduce the formula of iron(III) hydroxide from Fe³⁺ and OH⁻.",
+      "answer": "Fe(OH)₃ (one +3 ion balances three −1 ions).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -197,6 +197,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.1_ionic_formula_polyatomic_b",
+      "variantId": "chem_0620_3.1_ionic_formula_polyatomic_b_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Deduce the formula of ammonium carbonate from NH₄⁺ and CO₃²⁻.",
+      "answer": "(NH₄)₂CO₃ (two +1 ions balance one −2 ion).",
       "image": null,
       "imageOn": null
     },
@@ -302,8 +313,8 @@
       "subject": "0620",
       "subtopic": "3.1",
       "type": "flashcard",
-      "prompt": "Write the ionic equation for HCl(aq) + NaOH(aq) neutralisation and name the spectator ions.",
-      "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l).<br>Spectator ions: Na⁺(aq) and Cl⁻(aq).",
+      "prompt": "Write the ionic equation for the neutralisation of HCl(aq) with NaOH(aq).",
+      "answer": "H⁺(aq) + OH⁻(aq) → H₂O(l).",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -341,6 +352,18 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.1_ionic_eq_neutralisation_b",
+      "variantId": "chem_0620_3.1_ionic_eq_neutralisation_b_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "Name the spectator ions in HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l).",
+      "answer": "Na⁺(aq) and Cl⁻(aq).",
+      "why": "Spectator ions remain aqueous and unchanged on both sides of the equation.",
       "image": null,
       "imageOn": null
     },
@@ -782,8 +805,8 @@
       "subject": "0620",
       "subtopic": "3.3",
       "type": "flashcard",
-      "prompt": "State the two IGCSE units of concentration and how to convert cm³ to dm³.",
-      "answer": "Units: mol/dm³ and g/dm³.<br>Divide cm³ by 1000 to convert to dm³.",
+      "prompt": "State the two units used for solution concentration.",
+      "answer": "mol/dm³ and g/dm³.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -821,6 +844,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.3_conc_units_cm3_b",
+      "variantId": "chem_0620_3.3_conc_units_cm3_b_v1",
+      "subject": "0620",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "How do you convert a volume from cm³ to dm³?",
+      "answer": "Divide the volume in cm³ by 1000.",
       "image": null,
       "imageOn": null
     },
@@ -1118,8 +1152,8 @@
       "subject": "0620",
       "subtopic": "3.3",
       "type": "flashcard",
-      "prompt": "State the percentage yield formula and calculate it if actual yield is 6.4 g and theoretical is 8.0 g.",
-      "answer": "% yield = (actual / theoretical) × 100.<br>(6.4 / 8.0) × 100 = 80%.",
+      "prompt": "State the formula for percentage yield.",
+      "answer": "% yield = (actual yield / theoretical yield) × 100.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1157,6 +1191,17 @@
       "failures": 0,
       "repsSinceLast": 8,
       "lastRating": 2,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.3_pct_yield_b",
+      "variantId": "chem_0620_3.3_pct_yield_b_v1",
+      "subject": "0620",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Calculate percentage yield when actual yield is 6.4 g and theoretical yield is 8.0 g.",
+      "answer": "(6.4 / 8.0) × 100 = 80%.",
       "image": null,
       "imageOn": null
     },
@@ -1214,8 +1259,8 @@
       "subject": "0620",
       "subtopic": "3.3",
       "type": "flashcard",
-      "prompt": "State the percentage purity formula and calculate it for 5.0 g impure limestone containing 4.2 g pure CaCO₃.",
-      "answer": "% purity = (pure mass / impure sample mass) × 100.<br>(4.2 / 5.0) × 100 = 84%.",
+      "prompt": "State the formula for percentage purity.",
+      "answer": "% purity = (mass of pure substance / mass of impure sample) × 100.",
       "mastery": 0.7,
       "stability": 0.45,
       "difficulty": 0.35,
@@ -1257,6 +1302,17 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_3.3_pct_purity_b",
+      "variantId": "chem_0620_3.3_pct_purity_b_v1",
+      "subject": "0620",
+      "subtopic": "3.3",
+      "type": "flashcard",
+      "prompt": "Calculate percentage purity if 5.0 g of impure limestone contains 4.2 g of pure CaCO₃.",
+      "answer": "(4.2 / 5.0) × 100 = 84%.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_3.1_trap_ionic_eq_precip_disp",
       "subject": "0620",
       "subtopic": "3.1",
@@ -1274,7 +1330,7 @@
       "type": "flashcard",
       "prompt": "Write the ionic equation for AgNO₃(aq) + NaCl(aq) → AgCl(s) + NaNO₃(aq).",
       "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s) (Na⁺ and NO₃⁻ are spectator ions).",
-      "why": "Students lose the exam marks by splitting precipitates or solid metals into ions."
+      "why": "Only soluble aqueous ionic compounds split into ions; precipitates and solids stay intact."
     },
     {
       "id": "chem_0620_3.1_trap_ionic_eq_precip_disp",
@@ -1320,7 +1376,7 @@
       "type": "flashcard",
       "prompt": "Heating 2.46 g of MgSO₄·xH₂O to constant mass leaves 1.20 g of anhydrous MgSO₄ (Mr = 120). Find x. (Mr of H₂O = 18)",
       "answer": "Mass H₂O = 2.46 − 1.20 = 1.26 g.<br>n(MgSO₄) = 1.20/120 = 0.010 mol; n(H₂O) = 1.26/18 = 0.070 mol.<br>x = 0.070 / 0.010 = 7.",
-      "why": "Finding x in hydrated salts is a recurring 3–4 mark the exam & the exam calculation."
+      "why": "Subtract anhydrous mass from hydrated mass to get water mass, then find the mole ratio."
     },
     {
       "id": "chem_0620_3.3_trap_water_crystallisation_x",
@@ -1366,7 +1422,7 @@
       "type": "flashcard",
       "prompt": "In 2CO(g) + O₂(g) → 2CO₂(g), 40 cm³ of CO reacts with 30 cm³ of O₂ at r.t.p. What is the TOTAL volume of gas remaining?",
       "answer": "40 cm³ CO uses 20 cm³ O₂ to make 40 cm³ CO₂.<br>Unreacted excess O₂ = 30 − 20 = 10 cm³.<br>Total gas = 40 + 10 = 50 cm³.",
-      "why": "The exam loves asking for TOTAL remaining gas volume so students who forget the excess unreacted gas pick 40 cm³."
+      "why": "Total gas remaining equals product gas formed plus any unreacted excess reactant gas."
     },
     {
       "id": "chem_0620_3.3_trap_gas_volume_ratio_excess",
@@ -1412,7 +1468,7 @@
       "type": "flashcard",
       "prompt": "How many total ATOMS are in 1.0 mol of CH₄ molecules?",
       "answer": "5 × 6.02 × 10²³ = 3.01 × 10²⁴ atoms (each CH₄ molecule has 1 C + 4 H = 5 atoms).",
-      "why": "Mark schemes students who answer 6.02 × 10²³ without multiplying by atoms per molecule or ions per formula unit."
+      "why": "Multiply moles of molecules by the Avogadro constant and by the atoms per molecule."
     },
     {
       "id": "chem_0620_3.3_trap_atoms_vs_molecules_avogadro",
@@ -1445,8 +1501,8 @@
       "subject": "0620",
       "subtopic": "3.1",
       "type": "flashcard",
-      "prompt": "State the formulae and charges of the nitrate, hydroxide, carbonate, sulfate, and ammonium ions.",
-      "answer": "NO₃⁻, OH⁻, CO₃²⁻, SO₄²⁻, and NH₄⁺.",
+      "prompt": "State the formula and charge of a nitrate ion.",
+      "answer": "NO₃⁻",
       "why": ""
     },
     {
@@ -1463,6 +1519,50 @@
       ],
       "answer": 0,
       "why": ""
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges_b",
+      "variantId": "chem_0620_3.1_common_ion_charges_b_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "State the formula and charge of a hydroxide ion.",
+      "answer": "OH⁻",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges_c",
+      "variantId": "chem_0620_3.1_common_ion_charges_c_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "State the formula and charge of a carbonate ion.",
+      "answer": "CO₃²⁻",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges_d",
+      "variantId": "chem_0620_3.1_common_ion_charges_d_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "State the formula and charge of a sulfate ion.",
+      "answer": "SO₄²⁻",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_3.1_common_ion_charges_e",
+      "variantId": "chem_0620_3.1_common_ion_charges_e_v1",
+      "subject": "0620",
+      "subtopic": "3.1",
+      "type": "flashcard",
+      "prompt": "State the formula and charge of an ammonium ion.",
+      "answer": "NH₄⁺",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_3.1_ionic_eq_displacement_p2",

@@ -447,7 +447,7 @@
       "subtopic": "3.2",
       "type": "flashcard",
       "prompt": "Define osmosis in terms of water potential.",
-      "answer": "Net movement of water molecules from higher water potential (dilute solution) to lower water potential (concentrated solution) through a partially permeable membrane.",
+      "answer": "Net movement of water molecules from a region of higher water potential to lower water potential through a partially permeable membrane.",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -459,7 +459,8 @@
       "repsSinceLast": 7,
       "lastRating": 2,
       "image": null,
-      "imageOn": null
+      "imageOn": null,
+      "why": "Dilute solutions have higher water potential; concentrated solutions have lower water potential."
     },
     {
       "id": "bio_0610_3.2_osmosis_def",
@@ -734,7 +735,7 @@
       "subject": "0610",
       "subtopic": "3.2",
       "type": "flashcard",
-      "prompt": "What happens to an animal cell (e.g. red blood cell) placed in pure water, and why?",
+      "prompt": "What happens to an animal cell (e.g. red blood cell) placed in pure water?",
       "answer": "Water enters by osmosis (higher to lower water potential); having no cell wall, the cell swells and bursts (lysis).",
       "mastery": 0.55,
       "stability": 0.42,
@@ -1128,9 +1129,9 @@
       "imageOn": null,
       "variantId": "bio_0610_3.2_trap_osmosis_water_potential_wording_v1",
       "type": "flashcard",
-      "prompt": "Why does 'water moves from high to low concentration' lose marks in 0610 osmosis answers?",
-      "answer": "It is ambiguous (concentrated sugar has LOWER water potential). Write: net movement of water from HIGHER to LOWER water potential across a partially permeable membrane.",
-      "why": "2021–2025 mark schemes repeatedly penalise 'concentration' without specifying water potential."
+      "prompt": "Why is 'water moves from high to low concentration' imprecise for osmosis?",
+      "answer": "It is ambiguous (concentrated sugar has lower water potential). Specify: higher to lower WATER POTENTIAL across a partially permeable membrane.",
+      "why": "Pure water has the highest water potential; adding dissolved solutes lowers water potential."
     },
     {
       "id": "bio_0610_3.2_trap_osmosis_water_potential_wording",
@@ -1174,9 +1175,9 @@
       "imageOn": null,
       "variantId": "bio_0610_3.2_trap_plasmolysis_cell_wall_permeable_v1",
       "type": "flashcard",
-      "prompt": "In a plasmolysed cell in salt solution, what fills the gap between cell wall and membrane, and why?",
+      "prompt": "In a plasmolysed plant cell in salt solution, what fills the gap between cell wall and membrane?",
       "answer": "The external salt solution fills the gap, because the cellulose cell wall is FULLY permeable to both water and solutes.",
-      "why": "Classic past papers trick question: students falsely assume the gap contains air or pure water."
+      "why": "Only the cell membrane is partially permeable; the outer cell wall lets salt solution pass freely."
     },
     {
       "id": "bio_0610_3.2_trap_plasmolysis_cell_wall_permeable",
@@ -1220,9 +1221,9 @@
       "imageOn": null,
       "variantId": "bio_0610_3.2_trap_paper6_percentage_change_blotting_v1",
       "type": "flashcard",
-      "prompt": "State the formula for percentage change in mass In a osmosis practical.",
+      "prompt": "State the formula for percentage change in mass in an osmosis practical.",
       "answer": "Percentage change = ((final mass − initial mass) / initial mass) × 100. Always keep the + or − sign.",
-      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "why": "Always divide by the INITIAL mass, and keep the negative sign to indicate mass loss."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting",
@@ -1267,8 +1268,8 @@
       "variantId": "bio_0610_3.2_trap_paper6_percentage_change_blotting_p2_v1",
       "type": "flashcard",
       "prompt": "Why is percentage change in mass calculated instead of raw mass change in osmosis experiments?",
-      "answer": "To allow a fair comparison because the potato cylinders start with slightly different initial masses.",
-      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "answer": "To allow a fair comparison because potato cylinders start with slightly different initial masses.",
+      "why": "Dividing by initial mass normalises changes across samples of different starting weights."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting_p2",
@@ -1314,7 +1315,7 @@
       "type": "flashcard",
       "prompt": "Why are potato cylinders blotted dry with a paper towel before weighing?",
       "answer": "To remove excess surface liquid so only the mass of the potato tissue (not clinging solution) is measured.",
-      "why": "Mark schemes flag dividing by final mass, dropping minus signs, and vague explanations of blotting as common lost marks."
+      "why": "Surface water clinging to the tissue would artificially inflate the measured mass."
     },
     {
       "id": "bio_0610_3.2_trap_paper6_percentage_change_blotting_p3",
@@ -1358,9 +1359,9 @@
       "imageOn": null,
       "variantId": "bio_0610_3.3_active_transport_villi_respiration_v1",
       "type": "flashcard",
-      "prompt": "Besides root hair cells, where in humans is active transport used to absorb glucose (Syllabus 3.3)?",
+      "prompt": "Besides root hair cells, where in humans is active transport used to absorb glucose?",
       "answer": "Epithelial cells of small intestine villi (absorbing glucose into blood) and kidney tubules (reabsorbing glucose).",
-      "why": "past papers frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
+      "why": "Active transport moves glucose against a concentration gradient using energy from respiration."
     },
     {
       "id": "bio_0610_3.3_active_transport_villi_respiration",
@@ -1404,9 +1405,9 @@
       "imageOn": null,
       "variantId": "bio_0610_3.3_active_transport_villi_respiration_p2_v1",
       "type": "flashcard",
-      "prompt": "How does a lack of oxygen or a respiratory inhibitor (e.g. cyanide) affect active transport vs osmosis?",
+      "prompt": "How does lack of oxygen or a respiratory inhibitor (e.g. cyanide) affect active transport compared with osmosis?",
       "answer": "It stops aerobic respiration, halting active transport (no energy available), while passive osmosis and diffusion continue.",
-      "why": "past papers frequently tests villus/kidney glucose uptake and the effect of respiratory poisons on active transport vs passive diffusion."
+      "why": "Active transport depends on respiration energy, whereas osmosis and diffusion are passive."
     },
     {
       "id": "bio_0610_3.3_active_transport_villi_respiration_p2",

@@ -5,8 +5,8 @@
   "chapterTitle": "Electricity and Magnetism",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 70,
-  "totalVariants": 140,
+  "totalConcepts": 125,
+  "totalVariants": 196,
   "cards": [
     {
       "id": "phys_0625_4.1_law_of_poles",
@@ -26,8 +26,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_law_of_poles_v1",
       "type": "flashcard",
-      "prompt": "State the law of magnetic poles and the only sure test for a permanent magnet.",
-      "answer": "Like poles repel (N-N, S-S); unlike poles attract (N-S).<br>Repulsion is the only sure test for a magnet (unmagnetised iron is also attracted)."
+      "prompt": "State the law of magnetic poles.",
+      "answer": "Like poles repel (N–N, S–S) and unlike poles attract (N–S)."
     },
     {
       "id": "phys_0625_4.1_law_of_poles",
@@ -57,6 +57,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.1_law_of_poles_b",
+      "variantId": "phys_0625_4.1_law_of_poles_b_v1",
+      "subject": "0625",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What is the only sure test that a metal bar is a permanent magnet, and why?",
+      "answer": "Repulsion by a known magnet, because an unmagnetised magnetic material (like iron) is also attracted.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.1_induced_magnetism",
       "subject": "0625",
       "subtopic": "4.1",
@@ -75,7 +86,7 @@
       "variantId": "phys_0625_4.1_induced_magnetism_v1",
       "type": "flashcard",
       "prompt": "Explain induced magnetism in an unmagnetised magnetic material.",
-      "answer": "When placed in a magnetic field, a magnetic material becomes temporarily magnetised with an opposite pole induced at the end nearest the magnet, causing attraction."
+      "answer": "In a magnetic field, a magnetic material becomes temporarily magnetised with an opposite pole induced at the nearer end, causing attraction."
     },
     {
       "id": "phys_0625_4.1_induced_magnetism",
@@ -122,8 +133,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_magnetic_materials_v1",
       "type": "flashcard",
-      "prompt": "Distinguish magnetic from non-magnetic materials with examples.",
-      "answer": "Magnetic (attracted by magnets): iron, steel, nickel, cobalt.<br>Non-magnetic (not attracted): copper, aluminium, plastic, wood, brass."
+      "prompt": "Give four examples of magnetic materials.",
+      "answer": "Iron, steel, nickel, and cobalt."
     },
     {
       "id": "phys_0625_4.1_magnetic_materials",
@@ -153,6 +164,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.1_magnetic_materials_b",
+      "variantId": "phys_0625_4.1_magnetic_materials_b_v1",
+      "subject": "0625",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Give four examples of non-magnetic materials.",
+      "answer": "Copper, aluminium, brass, plastic, and wood (not attracted by magnets).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.1_soft_iron_vs_steel",
       "subject": "0625",
       "subtopic": "4.1",
@@ -170,8 +192,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_soft_iron_vs_steel_v1",
       "type": "flashcard",
-      "prompt": "Compare soft iron and steel in magnetic properties and give one use for each.",
-      "answer": "Soft iron: easy to magnetise and demagnetise (temporary) — electromagnet & transformer cores.<br>Steel: hard to magnetise, keeps magnetism (permanent) — bar magnets, compasses."
+      "prompt": "Describe the magnetic properties of soft iron and give two uses.",
+      "answer": "Easy to magnetise and demagnetise (temporary magnet); used in electromagnet cores and transformer cores."
     },
     {
       "id": "phys_0625_4.1_soft_iron_vs_steel",
@@ -201,6 +223,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.1_soft_iron_vs_steel_b",
+      "variantId": "phys_0625_4.1_soft_iron_vs_steel_b_v1",
+      "subject": "0625",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Describe the magnetic properties of steel and give two uses.",
+      "answer": "Hard to magnetise and retains magnetism (permanent magnet); used for bar magnets and compass needles.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.1_magnetic_field_def",
       "subject": "0625",
       "subtopic": "4.1",
@@ -218,8 +251,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_magnetic_field_def_v1",
       "type": "flashcard",
-      "prompt": "Define a magnetic field and state how its direction at a point is defined.",
-      "answer": "A region in which a magnetic pole experiences a force.<br>Direction: direction of force on the N pole of a magnet placed there (lines run N to S outside a magnet)."
+      "prompt": "Define a magnetic field.",
+      "answer": "A region of space in which a magnetic pole experiences a force."
     },
     {
       "id": "phys_0625_4.1_magnetic_field_def",
@@ -247,6 +280,17 @@
         "In concentric circles around the centre"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_4.1_magnetic_field_def_b",
+      "variantId": "phys_0625_4.1_magnetic_field_def_b_v1",
+      "subject": "0625",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "How is the direction of a magnetic field at a point defined?",
+      "answer": "The direction of the force on the North (N) pole of a magnet placed at that point (lines point N to S outside a magnet).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.1_field_line_spacing",
@@ -314,8 +358,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.1_plotting_fields_v1",
       "type": "flashcard",
-      "prompt": "Compare plotting a bar magnet's field with a plotting compass vs iron filings.",
-      "answer": "Plotting compass: mark dots at needle tip repeatedly and join to show both pattern AND direction (N to S).<br>Iron filings: fast pattern, but does NOT show direction."
+      "prompt": "How do you plot a bar magnet's magnetic field using a plotting compass, and what does it show?",
+      "answer": "Repeatedly mark dots at the needle tip, move compass to each dot, and join them; shows both field pattern and direction (N to S)."
     },
     {
       "id": "phys_0625_4.1_plotting_fields",
@@ -345,6 +389,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.1_plotting_fields_b",
+      "variantId": "phys_0625_4.1_plotting_fields_b_v1",
+      "subject": "0625",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What is the limitation of using iron filings instead of a plotting compass to map a magnetic field?",
+      "answer": "Iron filings show the field line pattern quickly, but they do NOT show the direction of the field.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_charge_unit_law",
       "subject": "0625",
       "subtopic": "4.2",
@@ -362,8 +417,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_charge_unit_law_v1",
       "type": "flashcard",
-      "prompt": "State the SI unit of electric charge and the law of electrostatic charges.",
-      "answer": "SI unit: coulomb (C).<br>Like charges repel (+/+, -/-); unlike charges attract (+/-)."
+      "prompt": "State the SI unit of electric charge.",
+      "answer": "The coulomb (C)."
     },
     {
       "id": "phys_0625_4.2_charge_unit_law",
@@ -393,6 +448,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.2_charge_unit_law_b",
+      "variantId": "phys_0625_4.2_charge_unit_law_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "State the law of electrostatic charges.",
+      "answer": "Like charges repel (+/+, −/−) and unlike charges attract (+/−).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_charging_friction",
       "subject": "0625",
       "subtopic": "4.2",
@@ -411,7 +477,7 @@
       "variantId": "phys_0625_4.2_charging_friction_v1",
       "type": "flashcard",
       "prompt": "Explain how rubbing two insulating solids charges them electrostatically.",
-      "answer": "Friction transfers ONLY negatively charged electrons from one object to the other.<br>Object gaining electrons becomes negative; object losing electrons becomes positive."
+      "answer": "Friction transfers ONLY electrons: the object gaining electrons becomes negatively charged, and the one losing electrons becomes positive."
     },
     {
       "id": "phys_0625_4.2_charging_friction",
@@ -458,8 +524,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_conductors_insulators_v1",
       "type": "flashcard",
-      "prompt": "Explain the difference between electrical conductors and insulators using electrons.",
-      "answer": "Conductors (e.g. metals) have free/delocalised electrons that can move through the structure.<br>Insulators (e.g. plastic, glass) have electrons tightly bound to atoms."
+      "prompt": "Explain why metals are good electrical conductors in terms of electrons.",
+      "answer": "Metals contain free (delocalised) electrons that can move through the structure to carry charge."
     },
     {
       "id": "phys_0625_4.2_conductors_insulators",
@@ -489,6 +555,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.2_conductors_insulators_b",
+      "variantId": "phys_0625_4.2_conductors_insulators_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "Explain why plastics and glass are electrical insulators in terms of electrons.",
+      "answer": "Their electrons are tightly bound to atoms and are not free to move through the material.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_electric_field_def",
       "subject": "0625",
       "subtopic": "4.2",
@@ -506,8 +583,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_electric_field_def_v1",
       "type": "flashcard",
-      "prompt": "Define an electric field and state how its direction at a point is defined.",
-      "answer": "A region in which an electric charge experiences a force.<br>Direction: direction of the force on a positive charge placed at that point."
+      "prompt": "Define an electric field.",
+      "answer": "A region of space in which an electric charge experiences a force."
     },
     {
       "id": "phys_0625_4.2_electric_field_def",
@@ -537,6 +614,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.2_electric_field_def_b",
+      "variantId": "phys_0625_4.2_electric_field_def_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "How is the direction of an electric field at a point defined?",
+      "answer": "The direction of the force on a positive charge placed at that point.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_electric_field_patterns",
       "subject": "0625",
       "subtopic": "4.2",
@@ -554,8 +642,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_electric_field_patterns_v1",
       "type": "flashcard",
-      "prompt": "Describe the electric field pattern (a) around a charged sphere and (b) between parallel plates.",
-      "answer": "Charged sphere: radial lines (outward from +, inward to -).<br>Parallel oppositely charged plates: uniform parallel equally spaced lines from + plate to - plate."
+      "prompt": "Describe the electric field line pattern around an isolated charged conducting sphere.",
+      "answer": "Radial straight lines perpendicular to the surface: pointing outward from a positive sphere, inward to a negative sphere."
     },
     {
       "id": "phys_0625_4.2_electric_field_patterns",
@@ -585,6 +673,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.2_electric_field_patterns_b",
+      "variantId": "phys_0625_4.2_electric_field_patterns_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "Describe the electric field line pattern between two parallel oppositely charged plates.",
+      "answer": "Uniform, straight, parallel, equally spaced lines pointing from the positive (+) plate to the negative (−) plate.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_current_equation",
       "subject": "0625",
       "subtopic": "4.2",
@@ -602,8 +701,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_current_equation_v1",
       "type": "flashcard",
-      "prompt": "Define electric current and state its equation, SI unit, and measuring instrument.",
-      "answer": "Charge passing a point per unit time: I = Q / t.<br>SI unit: ampere (A = C/s); measured with an ammeter connected in series."
+      "prompt": "Define electric current and state its equation.",
+      "answer": "The rate of flow of electric charge (charge passing a point per unit time): I = Q / t."
     },
     {
       "id": "phys_0625_4.2_current_equation",
@@ -633,6 +732,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.2_current_equation_b",
+      "variantId": "phys_0625_4.2_current_equation_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "State the SI unit of electric current and how an ammeter is connected to measure it.",
+      "answer": "SI unit: ampere (A = C/s); measured with an ammeter connected in series.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_conventional_dc_ac",
       "subject": "0625",
       "subtopic": "4.2",
@@ -650,8 +760,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_conventional_dc_ac_v1",
       "type": "flashcard",
-      "prompt": "Compare conventional current with electron flow, and d.c. with a.c.",
-      "answer": "Conventional current flows + to -; electrons flow - to +.<br>d.c. flows in one direction only; a.c. continually reverses direction."
+      "prompt": "Compare the direction of conventional current with the direction of electron flow.",
+      "answer": "Conventional current flows from positive (+) to negative (−); electrons flow from negative (−) to positive (+)."
     },
     {
       "id": "phys_0625_4.2_conventional_dc_ac",
@@ -681,6 +791,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.2_conventional_dc_ac_b",
+      "variantId": "phys_0625_4.2_conventional_dc_ac_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "Distinguish between direct current (d.c.) and alternating current (a.c.).",
+      "answer": "d.c. flows in one direction only; a.c. continually reverses direction.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_emf_definition",
       "subject": "0625",
       "subtopic": "4.2",
@@ -698,8 +819,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_emf_definition_v1",
       "type": "flashcard",
-      "prompt": "Define electromotive force (e.m.f.) in exact CIE wording and state its equation and unit.",
-      "answer": "Electrical work done by a source in moving a unit charge around a complete circuit.<br>E = W / Q; SI unit: volt (V = J/C)."
+      "prompt": "Define electromotive force (e.m.f.).",
+      "answer": "The electrical work done by a source in moving a unit charge around a complete circuit."
     },
     {
       "id": "phys_0625_4.2_emf_definition",
@@ -729,6 +850,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.2_emf_definition_b",
+      "variantId": "phys_0625_4.2_emf_definition_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "State the equation and SI unit for electromotive force (e.m.f.).",
+      "answer": "E = W / Q; SI unit: volt (V = J/C).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_pd_definition",
       "subject": "0625",
       "subtopic": "4.2",
@@ -746,8 +878,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_pd_definition_v1",
       "type": "flashcard",
-      "prompt": "Define potential difference (p.d.) in exact CIE wording, state its equation, and how to measure it.",
-      "answer": "Work done by a unit charge passing through a component.<br>V = W / Q (unit: V = J/C); measured with a voltmeter connected in parallel."
+      "prompt": "Define potential difference (p.d.).",
+      "answer": "The work done by a unit charge passing through a component."
     },
     {
       "id": "phys_0625_4.2_pd_definition",
@@ -775,6 +907,17 @@
         "In series with the resistor; 6 J per coulomb"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_4.2_pd_definition_b",
+      "variantId": "phys_0625_4.2_pd_definition_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "State the equation for potential difference (p.d.), its SI unit, and how a voltmeter is connected.",
+      "answer": "V = W / Q (SI unit: volt, V = J/C); measured with a voltmeter connected in parallel across the component.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.2_resistance_eq",
@@ -842,8 +985,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_wire_resistance_factors_v1",
       "type": "flashcard",
-      "prompt": "How does a metallic wire's resistance depend on its length and cross-sectional area?",
-      "answer": "Directly proportional to length (R proportional to L).<br>Inversely proportional to cross-sectional area (R proportional to 1 / A)."
+      "prompt": "How does the resistance of a uniform metallic wire depend on its length (L)?",
+      "answer": "Resistance is directly proportional to length (R ∝ L): doubling length doubles resistance."
     },
     {
       "id": "phys_0625_4.2_wire_resistance_factors",
@@ -871,6 +1014,17 @@
         "32 ohms"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_4.2_wire_resistance_factors_b",
+      "variantId": "phys_0625_4.2_wire_resistance_factors_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "How does the resistance of a uniform metallic wire depend on its cross-sectional area (A)?",
+      "answer": "Resistance is inversely proportional to cross-sectional area (R ∝ 1 / A): doubling area halves resistance.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.2_iv_graph_ohmic",
@@ -938,8 +1092,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_iv_graph_lamp_diode_v1",
       "type": "flashcard",
-      "prompt": "Describe the I-V graphs of (a) a filament lamp and (b) a diode.",
-      "answer": "Filament lamp: S-curve that flattens at high V because higher temperature increases resistance.<br>Diode: zero current in reverse; conducts sharply above ~0.6 V forward."
+      "prompt": "Describe and explain the shape of the I–V graph for a filament lamp.",
+      "answer": "An S-shaped curve flattening at higher V, because higher current heats the filament and increases its resistance."
     },
     {
       "id": "phys_0625_4.2_iv_graph_lamp_diode",
@@ -969,6 +1123,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.2_iv_graph_lamp_diode_b",
+      "variantId": "phys_0625_4.2_iv_graph_lamp_diode_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "Describe the shape of the I–V graph for a semiconductor diode.",
+      "answer": "Zero current in reverse bias; conducts sharply with very low resistance above ~0.6 V in forward bias.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_power_energy_eq",
       "subject": "0625",
       "subtopic": "4.2",
@@ -986,8 +1151,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_power_energy_eq_v1",
       "type": "flashcard",
-      "prompt": "State the equations for electrical power and electrical energy.",
-      "answer": "Power: P = I * V (in W).<br>Energy: E = I * V * t (in J, with t in seconds)."
+      "prompt": "State the basic equation for electrical power (P) and its SI unit.",
+      "answer": "P = I × V (SI unit: watt, W = J/s)."
     },
     {
       "id": "phys_0625_4.2_power_energy_eq",
@@ -1017,6 +1182,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.2_power_energy_eq_b",
+      "variantId": "phys_0625_4.2_power_energy_eq_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "State the equation for electrical energy transferred (E) and its SI units.",
+      "answer": "E = I × V × t (E in J, I in A, V in V, t in seconds).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_kwh_cost",
       "subject": "0625",
       "subtopic": "4.2",
@@ -1034,8 +1210,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_kwh_cost_v1",
       "type": "flashcard",
-      "prompt": "Define the kilowatt-hour (kW h) and state how to calculate electricity cost.",
-      "answer": "Energy transferred by a 1 kW appliance in 1 hour (1 kW h = 3.6 MJ).<br>Cost = power (kW) x time (h) x cost per kW h."
+      "prompt": "Define one kilowatt-hour (kW h) and state its value in joules.",
+      "answer": "The energy transferred by a 1 kW appliance operating for 1 hour (1 kW h = 3.6 × 10⁶ J = 3.6 MJ)."
     },
     {
       "id": "phys_0625_4.2_kwh_cost",
@@ -1065,6 +1241,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.2_kwh_cost_b",
+      "variantId": "phys_0625_4.2_kwh_cost_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "How do you calculate the cost of using an electrical appliance in kilowatt-hours?",
+      "answer": "Cost = power (kW) × time (hours) × cost per kW h.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.3_ntc_ldr",
       "subject": "0625",
       "subtopic": "4.3",
@@ -1082,8 +1269,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_ntc_ldr_v1",
       "type": "flashcard",
-      "prompt": "How do the resistances of an NTC thermistor and an LDR respond to temperature and light?",
-      "answer": "NTC thermistor: resistance decreases as temperature increases.<br>LDR: resistance decreases as light intensity increases."
+      "prompt": "How does the resistance of an NTC thermistor change as temperature increases?",
+      "answer": "Resistance decreases as temperature increases."
     },
     {
       "id": "phys_0625_4.3_ntc_ldr",
@@ -1113,6 +1300,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.3_ntc_ldr_b",
+      "variantId": "phys_0625_4.3_ntc_ldr_b_v1",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "How does the resistance of a light-dependent resistor (LDR) change as light intensity increases?",
+      "answer": "Resistance decreases as light intensity increases.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.3_diode_relay",
       "subject": "0625",
       "subtopic": "4.3",
@@ -1130,8 +1328,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_diode_relay_v1",
       "type": "flashcard",
-      "prompt": "State the function of a diode/LED and an electromagnetic relay.",
-      "answer": "Diode/LED: allows current in one direction only (used as rectifier; LED emits light).<br>Relay: uses a small control current in a coil to switch a separate high-current circuit."
+      "prompt": "State the function of a diode (and LED) in a circuit.",
+      "answer": "Allows current to flow in one direction only (used as a rectifier; an LED also emits light when conducting)."
     },
     {
       "id": "phys_0625_4.3_diode_relay",
@@ -1161,6 +1359,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_4.3_diode_relay_b",
+      "variantId": "phys_0625_4.3_diode_relay_b_v1",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "State the function of an electromagnetic relay.",
+      "answer": "Uses a small control current in a coil to magnetically switch a separate high-current or high-voltage circuit.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.3_series_rules",
       "subject": "0625",
       "subtopic": "4.3",
@@ -1178,30 +1387,41 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_series_rules_v1",
       "type": "flashcard",
-      "prompt": "State how current and potential difference behave in a series circuit.",
-      "answer": "Current is the same at every point; total p.d. across components equals the sum of individual p.d.s (V = V₁ + V₂).",
+      "prompt": "How does electric current behave at different points in a series circuit?",
+      "answer": "Current is the same at every point in a series circuit.",
       "why": ""
     },
     {
-      "id": "phys_0625_4.3_series_calc_p2",
+      "id": "phys_0625_4.3_series_rules_b",
+      "variantId": "phys_0625_4.3_series_rules_b_v1",
       "subject": "0625",
       "subtopic": "4.3",
-      "mastery": 0.74,
-      "stability": 0.58,
-      "difficulty": 0.3,
-      "urgency": 3,
-      "examUrgency": 4,
-      "examTime": "2026-12-30T08:00:00+03:00",
-      "success": 3,
-      "failures": 0,
-      "repsSinceLast": 6,
-      "lastRating": 2,
-      "image": null,
-      "imageOn": null,
-      "variantId": "phys_0625_4.3_series_rules_v1",
       "type": "flashcard",
-      "prompt": "How do you calculate combined resistance in series, and what is the current when 4 Ω and 6 Ω are across 20 V?",
-      "answer": "R_total = R₁ + R₂ = 4 + 6 = 10 Ω; then I = V / R = 20 / 10 = 2 A.",
+      "prompt": "How does potential difference behave across components in a series circuit?",
+      "answer": "The total p.d. of the supply equals the sum of the p.d.s across each component (V = V₁ + V₂).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_4.3_series_calc_p2",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "mastery": 0.74,
+      "stability": 0.58,
+      "difficulty": 0.3,
+      "urgency": 3,
+      "examUrgency": 4,
+      "examTime": "2026-12-30T08:00:00+03:00",
+      "success": 3,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "phys_0625_4.3_series_calc_p2_v1",
+      "type": "flashcard",
+      "prompt": "State the equation for combined resistance of resistors connected in series.",
+      "answer": "R_total = R₁ + R₂ + ... (simply add individual resistances).",
       "why": ""
     },
     {
@@ -1220,7 +1440,7 @@
       "lastRating": 2,
       "image": null,
       "imageOn": null,
-      "variantId": "phys_0625_4.3_series_rules_v2",
+      "variantId": "phys_0625_4.3_series_calc_p2_v2",
       "type": "multiple-choice",
       "prompt": "A 4 ohm and 6 ohm resistor are in series with a 20 V supply. What is the current?",
       "options": [
@@ -1230,6 +1450,17 @@
         "8.3 A"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_4.3_series_calc_p2_b",
+      "variantId": "phys_0625_4.3_series_calc_p2_b_v1",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "Calculate the current when a 4 Ω resistor and a 6 Ω resistor are connected in series across a 20 V supply.",
+      "answer": "R_total = 4 + 6 = 10 Ω; I = V / R = 20 / 10 = 2 A.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.3_series_rules",
@@ -1277,8 +1508,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_parallel_current_pd_v1",
       "type": "flashcard",
-      "prompt": "State the rules for current at a junction and p.d. across branches in a parallel circuit.",
-      "answer": "Sum of currents entering a junction equals sum leaving (I_total = I1 + I2).<br>Potential difference is the same across every parallel branch."
+      "prompt": "State the rule for electric current at a junction in a parallel circuit.",
+      "answer": "The sum of currents entering a junction equals the sum of currents leaving it (I_total = I₁ + I₂)."
     },
     {
       "id": "phys_0625_4.3_parallel_current_pd",
@@ -1306,6 +1537,17 @@
         "1.3 A total; 6 V across each lamp"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_4.3_parallel_current_pd_b",
+      "variantId": "phys_0625_4.3_parallel_current_pd_b_v1",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "How does potential difference behave across branches of a parallel circuit?",
+      "answer": "The potential difference is the same across every parallel branch (equal to the supply p.d.).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.3_parallel_resistance",
@@ -1374,7 +1616,7 @@
       "variantId": "phys_0625_4.3_parallel_lamps_advantages_v1",
       "type": "flashcard",
       "prompt": "State three advantages of connecting household lamps in parallel rather than series.",
-      "answer": "1. Each lamp gets full mains p.d. (full brightness).<br>2. Each can be switched independently.<br>3. If one lamp fails, the others stay lit."
+      "answer": "Each lamp gets full mains p.d. (full brightness), each can be switched independently, and if one fails the others stay lit."
     },
     {
       "id": "phys_0625_4.3_parallel_lamps_advantages",
@@ -1469,8 +1711,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.4_mains_hazards_v1",
       "type": "flashcard",
-      "prompt": "List the four CIE 0625 mains electrical hazards and their dangers.",
-      "answer": "Damaged insulation (electric shock), overheated cables (fire), damp conditions (lowers resistance -> shock), overloaded sockets (excess current -> fire)."
+      "prompt": "State two mains electrical hazards that directly increase the risk of electric shock.",
+      "answer": "Damaged insulation (exposes live wire) and damp conditions (water lowers resistance, allowing larger current through the body)."
     },
     {
       "id": "phys_0625_4.4_mains_hazards",
@@ -1500,6 +1742,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.4_mains_hazards_b",
+      "variantId": "phys_0625_4.4_mains_hazards_b_v1",
+      "subject": "0625",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "State two mains electrical hazards that directly cause electrical fires.",
+      "answer": "Overheated cables and overloaded sockets/multi-way adapters (both draw excessive current, causing I²R heating).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.4_mains_three_wires",
       "subject": "0625",
       "subtopic": "4.4",
@@ -1517,8 +1770,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.4_mains_three_wires_v1",
       "type": "flashcard",
-      "prompt": "State the roles of the live, neutral, and earth wires in a mains circuit.",
-      "answer": "Live: alternating high potential (~230 V).<br>Neutral: completes the circuit at ~0 V.<br>Earth: safety wire connecting metal casing to ground (0 V)."
+      "prompt": "State the role of the live wire in a mains electrical circuit.",
+      "answer": "Carries the alternating high potential (around 230 V) from the mains supply to the appliance."
     },
     {
       "id": "phys_0625_4.4_mains_three_wires",
@@ -1546,6 +1799,28 @@
         "Fuse wire"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_4.4_mains_three_wires_b",
+      "variantId": "phys_0625_4.4_mains_three_wires_b_v1",
+      "subject": "0625",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "State the role of the neutral wire in a mains electrical circuit.",
+      "answer": "Completes the electrical circuit back to the supply at approximately 0 V.",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_4.4_mains_three_wires_c",
+      "variantId": "phys_0625_4.4_mains_three_wires_c_v1",
+      "subject": "0625",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "State the role of the earth wire in a mains electrical circuit.",
+      "answer": "Safety wire connecting the metal casing of an appliance directly to ground (0 V).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.4_switch_fuse_live",
@@ -1613,8 +1888,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.4_fuses_trip_switches_v1",
       "type": "flashcard",
-      "prompt": "How do fuses and trip switches protect circuits, and how do you choose a fuse rating?",
-      "answer": "Excess current melts the fuse wire (or opens the trip switch), breaking the circuit to prevent overheating/fire.<br>Choose rating just above normal operating current."
+      "prompt": "How do a fuse and a trip switch protect an electrical circuit from excess current?",
+      "answer": "Excess current melts the thin fuse wire (or trips the breaker switch), breaking the circuit to prevent overheating and fire."
     },
     {
       "id": "phys_0625_4.4_fuses_trip_switches",
@@ -1644,6 +1919,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.4_fuses_trip_switches_b",
+      "variantId": "phys_0625_4.4_fuses_trip_switches_b_v1",
+      "subject": "0625",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "How should you choose the correct fuse rating for an appliance?",
+      "answer": "Choose the next standard rating just above the appliance's normal operating current.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.4_earthing_double_insulation",
       "subject": "0625",
       "subtopic": "4.4",
@@ -1661,8 +1947,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.4_earthing_double_insulation_v1",
       "type": "flashcard",
-      "prompt": "Explain how earthing and double insulation protect users from electric shock.",
-      "answer": "Earthing: if live touches metal case, huge current flows to earth and blows the fuse.<br>Double insulation: non-conducting plastic outer case needs no earth wire."
+      "prompt": "How does earthing protect users of an appliance with a metal casing?",
+      "answer": "If the live wire touches the metal casing, a large fault current flows safely to earth and blows the fuse, cutting off the supply."
     },
     {
       "id": "phys_0625_4.4_earthing_double_insulation",
@@ -1690,6 +1976,17 @@
         "It is double insulated, so the user cannot touch live metal parts"
       ],
       "answer": 3
+    },
+    {
+      "id": "phys_0625_4.4_earthing_double_insulation_b",
+      "variantId": "phys_0625_4.4_earthing_double_insulation_b_v1",
+      "subject": "0625",
+      "subtopic": "4.4",
+      "type": "flashcard",
+      "prompt": "How does double insulation protect users, and why does it need no earth wire?",
+      "answer": "All live parts are enclosed in a non-conducting plastic outer casing, so no exposed metal can become live.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.5_em_induction_condition",
@@ -1759,7 +2056,7 @@
       "variantId": "phys_0625_4.5_em_induction_factors_v1",
       "type": "flashcard",
       "prompt": "List three ways to increase the magnitude of an induced e.m.f.",
-      "answer": "1. Move the magnet or conductor faster.<br>2. Use a stronger magnet.<br>3. Increase the number of turns on the coil."
+      "answer": "Move the magnet or conductor faster, use a stronger magnetic field, or increase the number of turns on the coil."
     },
     {
       "id": "phys_0625_4.5_em_induction_factors",
@@ -1806,7 +2103,7 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_lenzs_law_statement_v1",
       "type": "flashcard",
-      "prompt": "State Lenz's Law in exact CIE 0625 wording.",
+      "prompt": "State Lenz's Law.",
       "answer": "The direction of an induced e.m.f. opposes the change causing it."
     },
     {
@@ -1827,7 +2124,7 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_lenzs_law_statement_v2",
       "type": "multiple-choice",
-      "prompt": "Which statement is the exact CIE principle of Lenz's Law?",
+      "prompt": "Which statement accurately expresses Lenz's Law?",
       "options": [
         "The direction of an induced e.m.f. opposes the change causing it",
         "Induced current always flows clockwise",
@@ -1854,8 +2151,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_lenzs_law_magnet_coil_v1",
       "type": "flashcard",
-      "prompt": "Using Lenz's Law, what pole is induced at the near end of a coil when a magnet's N pole is (a) pushed in, (b) pulled out?",
-      "answer": "Pushed in: N pole induced to repel and oppose entry.<br>Pulled out: S pole induced to attract and oppose removal."
+      "prompt": "Using Lenz's Law, what magnetic pole is induced at the near end of a coil when a magnet's N pole is pushed in?",
+      "answer": "A North (N) pole is induced to repel the approaching N pole and oppose its motion."
     },
     {
       "id": "phys_0625_4.5_lenzs_law_magnet_coil",
@@ -1885,6 +2182,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.5_lenzs_law_magnet_coil_b",
+      "variantId": "phys_0625_4.5_lenzs_law_magnet_coil_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "Using Lenz's Law, what magnetic pole is induced at the near end of a coil when a magnet's N pole is pulled out?",
+      "answer": "A South (S) pole is induced to attract the retreating N pole and oppose its removal.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_flemings_rhr",
       "subject": "0625",
       "subtopic": "4.5",
@@ -1902,8 +2210,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_flemings_rhr_v1",
       "type": "flashcard",
-      "prompt": "When is Fleming's Right-Hand Rule used, and what do the thumb, first finger, and second finger represent?",
-      "answer": "Used for generators (induced current).<br>Thumb = Force (motion); First finger = magnetic Field (N to S); Second finger = conventional Current (+ to -)."
+      "prompt": "When is Fleming's Right-Hand Rule used?",
+      "answer": "For generators — to find the direction of an induced conventional current when a conductor moves across a magnetic field."
     },
     {
       "id": "phys_0625_4.5_flemings_rhr",
@@ -1933,6 +2241,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.5_flemings_rhr_b",
+      "variantId": "phys_0625_4.5_flemings_rhr_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "In Fleming's Right-Hand Rule, what do the thumb, first finger, and second finger represent?",
+      "answer": "Thumb = motion (force); first finger = magnetic field (N to S); second finger = induced conventional current (+ to −).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_ac_generator_structure",
       "subject": "0625",
       "subtopic": "4.5",
@@ -1950,8 +2269,8 @@
       "imageOn": "answer",
       "variantId": "phys_0625_4.5_ac_generator_structure_v1",
       "type": "flashcard",
-      "prompt": "What are the roles of the slip rings and carbon brushes in a simple a.c. generator?",
-      "answer": "Slip rings rotate with the coil and keep each end attached to the same brush.<br>Carbon brushes make continuous sliding contact with the external circuit without twisting wires."
+      "prompt": "What is the role of the slip rings in a simple a.c. generator?",
+      "answer": "Slip rings rotate with the coil and keep each coil end permanently connected to its own carbon brush without twisting wires."
     },
     {
       "id": "phys_0625_4.5_ac_generator_structure",
@@ -1982,6 +2301,17 @@
       "why": "Each coil end stays connected to its own slip ring and brush, so the output current reverses every half-turn (a.c.)."
     },
     {
+      "id": "phys_0625_4.5_ac_generator_structure_b",
+      "variantId": "phys_0625_4.5_ac_generator_structure_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "What is the role of the carbon brushes in a simple a.c. generator?",
+      "answer": "They maintain continuous sliding electrical contact between the rotating slip rings and the stationary external circuit.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_ac_generator_graph",
       "subject": "0625",
       "subtopic": "4.5",
@@ -1999,8 +2329,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_ac_generator_graph_v1",
       "type": "flashcard",
-      "prompt": "In an a.c. generator, at which coil positions is induced e.m.f. maximum and zero?",
-      "answer": "Horizontal (parallel to field): sides cut field lines fastest -> maximum e.m.f. (peaks/troughs).<br>Vertical (perpendicular to field): sides move parallel to field -> zero e.m.f."
+      "prompt": "In a simple a.c. generator, at which coil position is the induced e.m.f. MAXIMUM, and why?",
+      "answer": "When the coil is horizontal (parallel to the magnetic field), because the sides cut magnetic field lines at the fastest rate."
     },
     {
       "id": "phys_0625_4.5_ac_generator_graph",
@@ -2030,6 +2360,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.5_ac_generator_graph_b",
+      "variantId": "phys_0625_4.5_ac_generator_graph_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "In a simple a.c. generator, at which coil position is the induced e.m.f. ZERO, and why?",
+      "answer": "When the coil is vertical (perpendicular to the field), because the sides move parallel to the field lines and cut none.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_field_straight_wire",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2047,8 +2388,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_field_straight_wire_v1",
       "type": "flashcard",
-      "prompt": "Describe the magnetic field around a straight current-carrying wire and how to find its direction.",
-      "answer": "Concentric circles around the wire, closer together (stronger) near the wire.<br>Right-hand grip rule: thumb = conventional current; curled fingers = field direction."
+      "prompt": "Describe the shape and strength of the magnetic field around a straight current-carrying wire.",
+      "answer": "Concentric circles centred on the wire, spaced closer together (stronger field) near the wire."
     },
     {
       "id": "phys_0625_4.5_field_straight_wire",
@@ -2078,6 +2419,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.5_field_straight_wire_b",
+      "variantId": "phys_0625_4.5_field_straight_wire_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How does the right-hand grip rule give the magnetic field direction around a straight current-carrying wire?",
+      "answer": "Point right thumb along conventional current (+ to −); curled fingers show the circular magnetic field direction.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_field_solenoid",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2095,8 +2447,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_field_solenoid_v1",
       "type": "flashcard",
-      "prompt": "Describe the magnetic field of a solenoid and three ways to strengthen it.",
-      "answer": "Uniform parallel field inside; bar-magnet pattern outside.<br>Strengthen by: higher current, more turns per unit length, or adding a soft-iron core."
+      "prompt": "Describe the magnetic field pattern inside and outside a current-carrying solenoid.",
+      "answer": "Uniform, strong, parallel field lines inside; a bar-magnet field pattern outside."
     },
     {
       "id": "phys_0625_4.5_field_solenoid",
@@ -2126,6 +2478,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_4.5_field_solenoid_b",
+      "variantId": "phys_0625_4.5_field_solenoid_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "State three ways to increase the magnetic field strength of a solenoid (electromagnet).",
+      "answer": "Increase the current, increase the number of turns per unit length, or insert a soft-iron core.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_motor_effect_factors",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2143,8 +2506,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_motor_effect_factors_v1",
       "type": "flashcard",
-      "prompt": "When does a current-carrying wire experience a magnetic force, and what reverses its direction?",
-      "answer": "When current crosses magnetic field lines (zero if parallel).<br>Reversing EITHER current OR magnetic field reverses the force (reversing both keeps it same)."
+      "prompt": "When does a current-carrying wire in a magnetic field experience a force?",
+      "answer": "Whenever the current crosses magnetic field lines (maximum at 90°; zero when parallel to the field)."
     },
     {
       "id": "phys_0625_4.5_motor_effect_factors",
@@ -2174,6 +2537,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.5_motor_effect_factors_b",
+      "variantId": "phys_0625_4.5_motor_effect_factors_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How can you reverse the direction of the magnetic force on a current-carrying wire?",
+      "answer": "Reverse EITHER the current direction OR the magnetic field direction (reversing both leaves the force unchanged).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_flemings_lhr",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2191,8 +2565,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_flemings_lhr_v1",
       "type": "flashcard",
-      "prompt": "When is Fleming's Left-Hand Rule used, and what do the thumb, first finger, and second finger represent?",
-      "answer": "Used for motors (force on current in a field).<br>Thumb = Force (motion); First finger = magnetic Field (N to S); Second finger = conventional Current (+ to -)."
+      "prompt": "When is Fleming's Left-Hand Rule used?",
+      "answer": "For motors (motor effect) — to find the direction of the magnetic force on a current-carrying conductor in a magnetic field."
     },
     {
       "id": "phys_0625_4.5_flemings_lhr",
@@ -2222,6 +2596,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.5_flemings_lhr_b",
+      "variantId": "phys_0625_4.5_flemings_lhr_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "In Fleming's Left-Hand Rule, what do the thumb, first finger, and second finger represent?",
+      "answer": "Thumb = force (motion); first finger = magnetic field (N to S); second finger = conventional current (+ to −).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_charged_particle_beam",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2239,8 +2624,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_charged_particle_beam_v1",
       "type": "flashcard",
-      "prompt": "How do you apply Fleming's Left-Hand Rule to a beam of electrons vs positive particles?",
-      "answer": "Positive particles: Second finger = direction of beam.<br>Electrons (negative): Second finger = OPPOSITE direction to electron beam (conventional current)."
+      "prompt": "How do you align Fleming's Left-Hand Rule for a moving beam of POSITIVE charged particles?",
+      "answer": "Point the second finger in the same direction as the beam (positive motion = conventional current)."
     },
     {
       "id": "phys_0625_4.5_charged_particle_beam",
@@ -2270,6 +2655,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_4.5_charged_particle_beam_b",
+      "variantId": "phys_0625_4.5_charged_particle_beam_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How do you align Fleming's Left-Hand Rule for a moving beam of NEGATIVE electrons (or β⁻ particles)?",
+      "answer": "Point the second finger in the OPPOSITE direction to the electron beam (matching conventional current).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_dc_motor_turning",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2288,7 +2684,7 @@
       "variantId": "phys_0625_4.5_dc_motor_turning_v1",
       "type": "flashcard",
       "prompt": "Why does a current-carrying rectangular coil in a magnetic field rotate?",
-      "answer": "Current flows in opposite directions on the two opposite sides of the coil, so Fleming's Left-Hand Rule gives one upward force and one downward force, creating a turning moment."
+      "answer": "Opposite sides carry current in opposite directions, so Fleming's Left-Hand Rule gives one upward and one downward force, creating a turning moment."
     },
     {
       "id": "phys_0625_4.5_dc_motor_turning",
@@ -2335,8 +2731,8 @@
       "imageOn": "answer",
       "variantId": "phys_0625_4.5_dc_motor_commutator_v1",
       "type": "flashcard",
-      "prompt": "Explain the function of the split-ring commutator and carbon brushes in a d.c. motor.",
-      "answer": "Split-ring commutator reverses current in the coil every half-turn (at vertical) so the turning force stays in the same direction.<br>Brushes maintain sliding electrical contact."
+      "prompt": "Explain the function of the split-ring commutator in a d.c. motor.",
+      "answer": "It reverses the current direction in the coil every half-turn (at vertical) so the turning force keeps acting in the same direction."
     },
     {
       "id": "phys_0625_4.5_dc_motor_commutator",
@@ -2367,6 +2763,17 @@
       "why": "Without the split-ring commutator reversing current each half-turn, the forces flip direction past vertical and the coil oscillates."
     },
     {
+      "id": "phys_0625_4.5_dc_motor_commutator_b",
+      "variantId": "phys_0625_4.5_dc_motor_commutator_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "What is the role of the carbon brushes in a simple d.c. motor?",
+      "answer": "They maintain continuous sliding electrical contact between the power supply and the rotating split-ring commutator.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_dc_motor_increase_turning",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2385,7 +2792,7 @@
       "variantId": "phys_0625_4.5_dc_motor_increase_turning_v1",
       "type": "flashcard",
       "prompt": "State three ways to increase the turning effect on a d.c. motor coil.",
-      "answer": "1. Increase the current in the coil.<br>2. Use a stronger magnetic field.<br>3. Increase the number of turns on the coil."
+      "answer": "Increase the current in the coil, use a stronger magnetic field, or increase the number of turns on the coil."
     },
     {
       "id": "phys_0625_4.5_dc_motor_increase_turning",
@@ -2480,8 +2887,8 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_transformer_operation_v1",
       "type": "flashcard",
-      "prompt": "Explain step-by-step how a transformer works and why it needs a.c.",
-      "answer": "a.c. in primary creates a continuously changing magnetic field in the soft-iron core.<br>This changing field links the secondary coil and induces an alternating e.m.f. (d.c. gives steady field -> no induction)."
+      "prompt": "Explain step-by-step how a transformer induces an output e.m.f. in the secondary coil.",
+      "answer": "Primary a.c. creates a continuously changing magnetic field in the soft-iron core, linking the secondary coil and inducing an alternating e.m.f."
     },
     {
       "id": "phys_0625_4.5_transformer_operation",
@@ -2511,6 +2918,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_4.5_transformer_operation_b",
+      "variantId": "phys_0625_4.5_transformer_operation_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "Why does a transformer work with alternating current (a.c.) but NOT with steady direct current (d.c.)?",
+      "answer": "Steady d.c. creates a constant (unchanging) magnetic field in the core, so no e.m.f. is induced in the secondary coil.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.5_transformer_turns_eq",
       "subject": "0625",
       "subtopic": "4.5",
@@ -2528,8 +2946,8 @@
       "imageOn": "answer",
       "variantId": "phys_0625_4.5_transformer_turns_eq_v1",
       "type": "flashcard",
-      "prompt": "Distinguish step-up vs step-down transformers and state the turns-ratio equation.",
-      "answer": "Vp / Vs = Np / Ns.<br>Step-up: Ns > Np (increases voltage). Step-down: Ns < Np (decreases voltage)."
+      "prompt": "State the transformer turns-ratio equation.",
+      "answer": "Vp / Vs = Np / Ns"
     },
     {
       "id": "phys_0625_4.5_transformer_turns_eq",
@@ -2557,6 +2975,17 @@
         "240 V"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_4.5_transformer_turns_eq_b",
+      "variantId": "phys_0625_4.5_transformer_turns_eq_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How do the numbers of turns Np and Ns distinguish a step-up from a step-down transformer?",
+      "answer": "Step-up: Ns > Np (increases voltage). Step-down: Ns < Np (decreases voltage).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.5_transformer_power_eq",
@@ -2625,7 +3054,7 @@
       "variantId": "phys_0625_4.5_high_voltage_transmission_v1",
       "type": "flashcard",
       "prompt": "Explain why electricity is transmitted across power lines at very high voltage.",
-      "answer": "For the same power (P = IV), high voltage means very low current.<br>Since cable heating loss is P_loss = I^2 * R, lower current drastically cuts energy wasted as heat."
+      "answer": "For a given power (P = IV), high voltage means very low current, drastically reducing cable heating losses (P_loss = I²R)."
     },
     {
       "id": "phys_0625_4.5_high_voltage_transmission",
@@ -2724,9 +3153,9 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_trap_charging_induction_v1",
       "type": "flashcard",
-      "prompt": "Describe the exact steps to charge an insulated metal sphere positively by induction using a negatively charged rod.",
-      "answer": "1. Bring negative rod near (do not touch) -> electrons repelled to far side.<br>2. Earth the sphere while rod stays near -> electrons flow to earth.<br>3. Remove EARTH FIRST, then remove rod -> sphere stays positively charged.",
-      "why": "Removing the rod BEFORE disconnecting earth allows electrons to flow straight back, leaving the sphere neutral."
+      "prompt": "Describe the first two steps to charge an insulated metal sphere positively by induction using a negative rod.",
+      "answer": "Bring the negative rod near (no contact) so electrons repel to the far side, then earth the sphere while the rod stays near so electrons flow to earth.",
+      "why": "Keeping the rod nearby holds the positive charge on the near side while repelled electrons escape to earth."
     },
     {
       "id": "phys_0625_4.2_trap_charging_induction",
@@ -2755,6 +3184,17 @@
       "why": "Disconnecting earth first traps the extra electrons drawn from earth onto the sphere before the inducing rod is removed."
     },
     {
+      "id": "phys_0625_4.2_trap_charging_induction_b",
+      "variantId": "phys_0625_4.2_trap_charging_induction_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "When charging a metal sphere by induction, why must you remove the earth connection BEFORE removing the charged rod?",
+      "answer": "Removing the rod first lets electrons flow straight back from earth, leaving the sphere neutral again.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_trap_neutral_attraction",
       "subject": "0625",
       "subtopic": "4.2",
@@ -2771,7 +3211,7 @@
       "variantId": "phys_0625_4.2_trap_neutral_attraction_v1",
       "type": "flashcard",
       "prompt": "Why does a charged plastic rod attract uncharged (neutral) paper scraps?",
-      "answer": "It induces opposite charge on the nearer side of the paper and like charge on the far side; the nearer opposite charge gives a stronger attraction than repulsion.",
+      "answer": "It induces opposite charge on the nearer side and like charge on the far side; nearer opposite charge gives stronger attraction than repulsion.",
       "why": "Electrostatic force decreases with distance, so net force is attractive."
     },
     {
@@ -2825,8 +3265,8 @@
       "variantId": "phys_0625_4.2_trap_wire_diameter_squared_v1",
       "type": "flashcard",
       "prompt": "How does doubling the DIAMETER (or radius) of a uniform metallic wire affect its resistance?",
-      "answer": "Cross-sectional area A = pi*r^2 increases by a factor of 4 (2^2).<br>Since R is inversely proportional to A, resistance becomes ONE QUARTER (1/4), not one half.",
-      "why": "Halving resistance instead of quartering it when diameter doubles is a classic past papers detail."
+      "answer": "Area A = πr² increases by 4 (2²); since R ∝ 1/A, resistance becomes one quarter (1/4), not one half.",
+      "why": "Cross-sectional area scales with the square of diameter or radius."
     },
     {
       "id": "phys_0625_4.2_trap_wire_diameter_squared",
@@ -2870,9 +3310,9 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_trap_iv_graph_resistance_v1",
       "type": "flashcard",
-      "prompt": "How do you find resistance from a curved filament-lamp I-V graph, and what changes if V and I axes are swapped?",
-      "answer": "Always calculate R = V / I using the point's coordinates (NEVER 1 / tangent gradient on a curved graph).<br>On an I-V graph (I vertical), steeper = LOWER R; on a V-I graph (V vertical), steeper = HIGHER R.",
-      "why": "Taking tangent gradients on curved I-V graphs or misreading swapped V-I axes."
+      "prompt": "How do you calculate resistance at a point on a curved filament-lamp I–V graph?",
+      "answer": "Use R = V / I directly from the point's coordinates — NEVER take 1 / tangent gradient on a curved graph.",
+      "why": "Resistance is the ratio V/I at that operating point, not the local slope."
     },
     {
       "id": "phys_0625_4.2_trap_iv_graph_resistance",
@@ -2901,6 +3341,17 @@
       "why": "For any component (ohmic or non-ohmic), resistance at a specific voltage is strictly the ratio R = V / I = 6.0 / 1.5 = 4.0 ohms."
     },
     {
+      "id": "phys_0625_4.2_trap_iv_graph_resistance_b",
+      "variantId": "phys_0625_4.2_trap_iv_graph_resistance_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "How does steepness relate to resistance on an I–V graph (I vertical) versus a V–I graph (V vertical)?",
+      "answer": "On an I–V graph, steeper means LOWER resistance; on a V–I graph, steeper means HIGHER resistance.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.2_trap_power_forms_kwh_joules",
       "subject": "0625",
       "subtopic": "4.2",
@@ -2916,9 +3367,9 @@
       "imageOn": null,
       "variantId": "phys_0625_4.2_trap_power_forms_kwh_joules_v1",
       "type": "flashcard",
-      "prompt": "State the three electrical power equations, and distinguish kW (power) from kW h (energy).",
-      "answer": "P = I*V = I^2*R = V^2 / R.<br>kW is a unit of POWER (1000 J/s); kW h is a unit of ENERGY (1 kW h = 1000 W x 3600 s = 3.6 x 10^6 J). Always use seconds in E = IVt.",
-      "why": "Candidates confuse kW h with power or forget to convert minutes/hours to seconds when calculating energy in joules."
+      "prompt": "State all three equations for electrical power (P) in terms of I, V, and R.",
+      "answer": "P = I × V, P = I² × R, and P = V² / R.",
+      "why": "Derived by substituting V = IR or I = V/R into P = IV."
     },
     {
       "id": "phys_0625_4.2_trap_power_forms_kwh_joules",
@@ -2947,6 +3398,17 @@
       "why": "1 kW h is an energy unit equal to 1000 W x 3600 s = 3.6 MJ, so 2.0 kW h = 7.2 x 10^6 J."
     },
     {
+      "id": "phys_0625_4.2_trap_power_forms_kwh_joules_b",
+      "variantId": "phys_0625_4.2_trap_power_forms_kwh_joules_b_v1",
+      "subject": "0625",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "What is the physical difference between kW and kW h?",
+      "answer": "kW is a unit of power (1000 J/s), whereas kW h is a unit of energy (3.6 × 10⁶ J).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_4.3_trap_potential_divider_sensor",
       "subject": "0625",
       "subtopic": "4.3",
@@ -2962,9 +3424,9 @@
       "imageOn": null,
       "variantId": "phys_0625_4.3_trap_potential_divider_sensor_v1",
       "type": "flashcard",
-      "prompt": "In a potential divider with an LDR (or NTC thermistor) in series with a fixed resistor, how do V_sensor and V_fixed change when R_sensor rises?",
-      "answer": "When R_sensor increases (darker for LDR; colder for NTC), V_sensor INCREASES (larger share of supply p.d.) while V_fixed DECREASES (and total current drops).<br>Always check WHICH component V_out is across!",
-      "why": "past papers questions deliberately place V_out across the fixed resistor instead of the sensor to catch memorised answers."
+      "prompt": "In a potential divider with a sensor (LDR/NTC) and fixed resistor, how do V_sensor and V_fixed change as R_sensor rises?",
+      "answer": "As R_sensor rises (darker LDR; colder NTC), V_sensor increases (larger share of supply p.d.) while V_fixed decreases.",
+      "why": "Series components share the supply p.d. in direct proportion to their resistances."
     },
     {
       "id": "phys_0625_4.3_trap_potential_divider_sensor",
@@ -2991,6 +3453,17 @@
       ],
       "answer": 3,
       "why": "In the dark, R_LDR rises so V_LDR rises; since V_LDR + V_R = 6.0 V, the voltage across fixed resistor R decreases."
+    },
+    {
+      "id": "phys_0625_4.3_trap_potential_divider_sensor_b",
+      "variantId": "phys_0625_4.3_trap_potential_divider_sensor_b_v1",
+      "subject": "0625",
+      "subtopic": "4.3",
+      "type": "flashcard",
+      "prompt": "In a potential divider sensor circuit, why must you check whether V_out is across the sensor or the fixed resistor?",
+      "answer": "Their voltages change in opposite directions as R_sensor changes, because V_sensor + V_fixed = V_supply.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.3_trap_parallel_branch_meters",
@@ -3224,9 +3697,9 @@
       "imageOn": null,
       "variantId": "phys_0625_4.5_trap_ac_generator_double_speed_v1",
       "type": "flashcard",
-      "prompt": "What TWO changes occur on the e.m.f.-time graph of an a.c. generator when its coil rotates at TWICE the speed?",
-      "answer": "1. Peak e.m.f. (amplitude) DOUBLES (field lines are cut at twice the rate).<br>2. Frequency DOUBLES (period halves — twice as many complete cycles in the same time).",
-      "why": "One of the highest-yield 2020-2025 mark schemes: candidates frequently mention amplitude doubling but forget frequency also doubles."
+      "prompt": "How does rotating an a.c. generator coil at TWICE the speed affect the peak induced e.m.f. (amplitude)?",
+      "answer": "Peak e.m.f. doubles, because the coil cuts magnetic field lines at twice the rate.",
+      "why": "Induced e.m.f. is directly proportional to the rate of cutting magnetic field lines."
     },
     {
       "id": "phys_0625_4.5_trap_ac_generator_double_speed",
@@ -3253,6 +3726,17 @@
       ],
       "answer": 2,
       "why": "Doubling rotational speed doubles both the rate of cutting field lines (peak e.m.f. = 8.0 V) and the cycle rate (frequency = 50 Hz)."
+    },
+    {
+      "id": "phys_0625_4.5_trap_ac_generator_double_speed_b",
+      "variantId": "phys_0625_4.5_trap_ac_generator_double_speed_b_v1",
+      "subject": "0625",
+      "subtopic": "4.5",
+      "type": "flashcard",
+      "prompt": "How does rotating an a.c. generator coil at TWICE the speed affect the frequency and period of the output e.m.f.?",
+      "answer": "Frequency doubles and period halves (twice as many complete cycles occur in the same time).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_4.5_trap_motor_vs_generator",
@@ -3333,7 +3817,7 @@
       "subtopic": "4.5",
       "type": "flashcard",
       "prompt": "How does a moving-coil loudspeaker produce sound from an a.c. signal?",
-      "answer": "Alternating current in a coil inside a permanent magnet's field experiences an alternating force (Left-Hand Rule), vibrating the cone to create sound waves.",
+      "answer": "Alternating current in a coil inside a permanent magnetic field feels an alternating force (Left-Hand Rule), vibrating the cone to make sound.",
       "why": "The frequency of the a.c. sets the pitch; its amplitude sets the loudness."
     },
     {

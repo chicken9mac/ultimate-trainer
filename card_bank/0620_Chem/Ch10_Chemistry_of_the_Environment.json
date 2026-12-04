@@ -5,9 +5,9 @@
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
-    "prompt": "Describe the two chemical tests for the presence of water, including the exact reagent names and colour changes.",
-    "answer": "1) Anhydrous copper(II) sulfate turns from white to blue.\n2) Anhydrous cobalt(II) chloride turns from blue to pink.",
-    "why": "CIE mark schemes penalise omitting 'anhydrous' or calling white solid anhydrous CuSO₄ 'colourless'."
+    "prompt": "State the chemical test for water using anhydrous copper(II) sulfate and the colour change.",
+    "answer": "Anhydrous copper(II) sulfate turns from white to blue.",
+    "why": "Anhydrous CuSO₄ is a white solid (not colourless) that hydrates to blue CuSO₄·5H₂O."
   },
   {
     "id": "chem_0620_10.1_chemical_tests_water",
@@ -26,14 +26,24 @@
     "why": "Anhydrous CuSO₄ is a white solid (not colourless) that hydrates to blue CuSO₄·5H₂O; anhydrous CoCl₂ turns blue to pink."
   },
   {
+    "id": "chem_0620_10.1_chemical_tests_water_b",
+    "variantId": "chem_0620_10.1_chemical_tests_water_b_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "State the chemical test for water using anhydrous cobalt(II) chloride and the colour change.",
+    "answer": "Anhydrous cobalt(II) chloride turns from blue to pink.",
+    "why": "Blue anhydrous CoCl₂ hydrates to pink CoCl₂·6H₂O in the presence of water."
+  },
+  {
     "id": "chem_0620_10.1_test_purity_water",
     "variantId": "chem_0620_10.1_test_purity_water_v1",
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
-    "prompt": "How do you test for the purity of a sample of water, and why is anhydrous copper(II) sulfate insufficient?",
-    "answer": "Measure its melting point (pure water melts sharply at 0 °C) or boiling point (pure water boils sharply at 100 °C at 1 atm).\nAnhydrous copper(II) sulfate only proves water is present, not that it is pure (impure aqueous solutions also turn it blue).",
-    "why": "Classic 0620 mark schemes: chemical tests detect presence, whereas sharp melting/boiling points prove purity."
+    "prompt": "How do you test for the purity of a sample of water?",
+    "answer": "Measure its melting point (pure water melts sharply at 0 °C) or boiling point (boils sharply at 100 °C at 1 atm).",
+    "why": "Dissolved impurities lower the melting point, raise the boiling point, and cause melting/boiling over a range."
   },
   {
     "id": "chem_0620_10.1_test_purity_water",
@@ -52,14 +62,24 @@
     "why": "Turning anhydrous CoCl₂ pink confirms water is present, while boiling above 100 °C over a range proves dissolved impurities."
   },
   {
+    "id": "chem_0620_10.1_test_purity_water_b",
+    "variantId": "chem_0620_10.1_test_purity_water_b_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "Why is anhydrous copper(II) sulfate NOT sufficient to prove that a sample of water is pure?",
+    "answer": "It only proves water is present; impure aqueous solutions also turn anhydrous CuSO₄ from white to blue.",
+    "why": "Chemical tests detect presence, whereas sharp melting/boiling points prove purity."
+  },
+  {
     "id": "chem_0620_10.1_distilled_vs_tap_water",
     "variantId": "chem_0620_10.1_distilled_vs_tap_water_v1",
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
     "prompt": "Why is distilled water used in practical chemistry rather than tap water?",
-    "answer": "Distilled water contains fewer chemical impurities than tap water.\nDissolved ions in tap water (e.g. Ca²⁺, Mg²⁺, Cl⁻) can interfere with chemical reactions and cause false-positive analytical tests.",
-    "why": "CIE 10.1 specifically requires stating that distilled water contains fewer chemical impurities."
+    "answer": "Distilled water contains fewer chemical impurities than tap water.",
+    "why": "Dissolved ions in tap water (e.g. Ca²⁺, Mg²⁺, Cl⁻) can interfere with reactions and cause false test results."
   },
   {
     "id": "chem_0620_10.1_distilled_vs_tap_water",
@@ -83,9 +103,9 @@
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
-    "prompt": "State two types of substances in water from natural sources that are beneficial, and explain why each is beneficial.",
-    "answer": "1) Dissolved oxygen — essential for aquatic life (respiration of fish/aquatic organisms).\n2) Some metal compounds — provide essential minerals for life (e.g. calcium for bones/teeth).",
-    "why": "Directly tests CIE 10.1 objective distinguishing beneficial vs harmful substances in natural water."
+    "prompt": "Why is dissolved oxygen in natural water beneficial?",
+    "answer": "It is essential for aquatic life (used in respiration by fish and other aquatic organisms).",
+    "why": "Aquatic organisms extract dissolved O₂ from water to carry out aerobic respiration."
   },
   {
     "id": "chem_0620_10.1_natural_water_beneficial",
@@ -104,14 +124,23 @@
     "why": "Dissolved oxygen supports aquatic respiration and certain metal compounds supply essential dietary minerals."
   },
   {
+    "id": "chem_0620_10.1_natural_water_beneficial_b",
+    "variantId": "chem_0620_10.1_natural_water_beneficial_b_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "Why are some dissolved metal compounds in natural water beneficial?",
+    "answer": "They provide essential mineral ions needed for life (e.g. calcium for bones and teeth)."
+  },
+  {
     "id": "chem_0620_10.1_natural_water_harmful",
     "variantId": "chem_0620_10.1_natural_water_harmful_v1",
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
-    "prompt": "State four harmful substances found in water from natural sources and their adverse effects.",
-    "answer": "1) Some metal compounds — toxic.\n2) Plastics — harm aquatic life.\n3) Sewage — contains harmful microbes that cause disease.\n4) Nitrates and phosphates — cause deoxygenation of water (eutrophication) and damage aquatic life.",
-    "why": "Covers all four CIE 10.1 harmful water contaminants required for 2026–2028."
+    "prompt": "Why can some metal compounds found in natural water be harmful?",
+    "answer": "Some metal compounds (such as heavy-metal ions) are toxic to humans and aquatic organisms.",
+    "why": "While some metal compounds supply useful minerals, others are poisonous even at low levels."
   },
   {
     "id": "chem_0620_10.1_natural_water_harmful",
@@ -130,14 +159,41 @@
     "why": "Excess nitrates and phosphates from fertilisers/detergents cause algal blooms, leading to bacterial respiration and deoxygenation."
   },
   {
+    "id": "chem_0620_10.1_natural_water_harmful_b",
+    "variantId": "chem_0620_10.1_natural_water_harmful_b_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "What is the harmful effect of plastics in natural water sources?",
+    "answer": "Plastics harm and kill aquatic life (e.g. through ingestion or entanglement)."
+  },
+  {
+    "id": "chem_0620_10.1_natural_water_harmful_c",
+    "variantId": "chem_0620_10.1_natural_water_harmful_c_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "Why is untreated sewage in natural water harmful?",
+    "answer": "Sewage contains harmful microbes (pathogens) that cause waterborne diseases."
+  },
+  {
+    "id": "chem_0620_10.1_natural_water_harmful_d",
+    "variantId": "chem_0620_10.1_natural_water_harmful_d_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "What is the harmful effect of nitrates and phosphates entering natural water?",
+    "answer": "They cause rapid algae growth and deoxygenation of water (eutrophication), damaging aquatic life."
+  },
+  {
     "id": "chem_0620_10.1_domestic_water_treatment",
     "variantId": "chem_0620_10.1_domestic_water_treatment_v1",
     "subject": "0620",
     "subtopic": "10.1",
     "type": "flashcard",
-    "prompt": "Describe the three stages in the treatment of the domestic water supply (CIE 2026–2028).",
-    "answer": "1) Sedimentation and filtration — removes insoluble solid particles.\n2) Use of carbon (activated charcoal) — removes unpleasant tastes and odours.\n3) Chlorination — kills harmful microbes.",
-    "why": "Note the distinction between the activated carbon stage (removes tastes and odours), explicitly listed in 2026–2028 10.1."
+    "prompt": "What is the purpose of sedimentation and filtration in domestic water treatment?",
+    "answer": "To remove insoluble solid particles (such as mud, sand, and debris) from the water.",
+    "why": "Heavy solids settle during sedimentation, and finer suspended particles are trapped by filter beds."
   },
   {
     "id": "chem_0620_10.1_domestic_water_treatment",
@@ -156,14 +212,32 @@
     "why": "Sedimentation/filtration removes solids, carbon removes tastes and odours, and chlorination kills microbes."
   },
   {
+    "id": "chem_0620_10.1_domestic_water_treatment_b",
+    "variantId": "chem_0620_10.1_domestic_water_treatment_b_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "What is the purpose of carbon (activated charcoal) in domestic water treatment?",
+    "answer": "To remove unpleasant tastes and odours from the water."
+  },
+  {
+    "id": "chem_0620_10.1_domestic_water_treatment_c",
+    "variantId": "chem_0620_10.1_domestic_water_treatment_c_v1",
+    "subject": "0620",
+    "subtopic": "10.1",
+    "type": "flashcard",
+    "prompt": "What is the purpose of chlorination in domestic water treatment?",
+    "answer": "To kill harmful microbes (microorganisms/bacteria) so the water is safe to drink."
+  },
+  {
     "id": "chem_0620_10.2_npk_elements",
     "variantId": "chem_0620_10.2_npk_elements_v1",
     "subject": "0620",
     "subtopic": "10.2",
     "type": "flashcard",
-    "prompt": "What are NPK fertilisers and which compounds are commonly used to supply nitrogen in fertilisers?",
-    "answer": "NPK fertilisers provide the three essential elements Nitrogen (N), Phosphorus (P), and Potassium (K) for improved plant growth and crop yield.\nAmmonium salts (e.g. NH₄NO₃, (NH₄)₂SO₄) and nitrates (e.g. KNO₃) are used as soluble nitrogenous fertilisers.",
-    "why": "Exact CIE 10.2 requirement linking ammonium salts/nitrates and N, P, K elements."
+    "prompt": "Which three essential elements do NPK fertilisers provide, and why?",
+    "answer": "Nitrogen (N), phosphorus (P), and potassium (K), to improve plant growth and crop yield.",
+    "why": "These three macronutrients replenish mineral ions depleted from soil by intensive farming."
   },
   {
     "id": "chem_0620_10.2_npk_elements",
@@ -182,14 +256,24 @@
     "why": "Ammonium phosphate supplies N and P, while potassium nitrate supplies K and N—covering all three NPK elements."
   },
   {
+    "id": "chem_0620_10.2_npk_elements_b",
+    "variantId": "chem_0620_10.2_npk_elements_b_v1",
+    "subject": "0620",
+    "subtopic": "10.2",
+    "type": "flashcard",
+    "prompt": "Which types of soluble compounds are commonly used in fertilisers to supply nitrogen?",
+    "answer": "Ammonium salts (e.g. NH₄NO₃, (NH₄)₂SO₄) and nitrates (e.g. KNO₃).",
+    "why": "Plants absorb nitrogen through their roots as soluble mineral ions."
+  },
+  {
     "id": "chem_0620_10.2_ammonium_salts_lime_trap",
     "variantId": "chem_0620_10.2_ammonium_salts_lime_trap_v1",
     "subject": "0620",
     "subtopic": "10.2",
     "type": "flashcard",
-    "prompt": "Why should a farmer NOT add calcium hydroxide (slaked lime) to soil at the same time as an ammonium fertiliser?",
-    "answer": "Calcium hydroxide is a base that reacts with ammonium salts to displace ammonia gas (NH₃), which escapes into the air.\nThis reduces the nitrogen content left in the soil for crops.",
-    "why": "2 fertilisers."
+    "prompt": "Why should calcium hydroxide (slaked lime) NOT be added to soil together with an ammonium fertiliser?",
+    "answer": "Calcium hydroxide is a base that reacts with ammonium salts to release ammonia gas (NH₃), losing soil nitrogen.",
+    "why": "Ammonium salt + alkali → salt + water + NH₃(g), which escapes into the air."
   },
   {
     "id": "chem_0620_10.2_ammonium_salts_lime_trap",
@@ -214,8 +298,8 @@
     "subtopic": "10.3",
     "type": "flashcard",
     "prompt": "State the percentage composition by volume of clean, dry air.",
-    "answer": "Approximately 78% nitrogen (N₂), 21% oxygen (O₂), and the remainder (~1%) as a mixture of noble gases (mainly ~0.9% argon) and ~0.04% carbon dioxide (CO₂).",
-    "why": "Students often quote 0.4% instead of 0.04% for CO₂ or include water vapour (excluded in 'dry' air)."
+    "answer": "About 78% nitrogen (N₂), 21% oxygen (O₂), and ~1% noble gases (mainly argon) plus ~0.04% CO₂.",
+    "why": "Dry air excludes water vapour, and carbon dioxide is 0.04% (not 0.4%)."
   },
   {
     "id": "chem_0620_10.3_clean_dry_air_composition",
@@ -239,9 +323,9 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State the main pollutant source and adverse environmental effect of carbon dioxide (CO₂).",
-    "answer": "Source: Complete combustion of carbon-containing fuels (fossil fuels).\nAdverse effect: Higher levels increase global warming, leading to climate change.",
-    "why": "Matches exact CIE 10.3 table of pollutant sources and adverse effects."
+    "prompt": "State the main pollutant source of atmospheric carbon dioxide (CO₂).",
+    "answer": "Complete combustion of carbon-containing fossil fuels.",
+    "why": "Burning coal, oil, and natural gas in plentiful oxygen converts carbon into CO₂."
   },
   {
     "id": "chem_0620_10.3_co2_sources_effects",
@@ -260,14 +344,23 @@
     "why": "Complete combustion of fossil fuels releases large quantities of CO₂, driving enhanced global warming."
   },
   {
+    "id": "chem_0620_10.3_co2_sources_effects_b",
+    "variantId": "chem_0620_10.3_co2_sources_effects_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State the adverse environmental effect of increased atmospheric carbon dioxide (CO₂).",
+    "answer": "Increased global warming, leading to climate change."
+  },
+  {
     "id": "chem_0620_10.3_co_and_particulates_incomplete_combustion",
     "variantId": "chem_0620_10.3_co_and_particulates_incomplete_combustion_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Compare the sources and adverse effects of carbon monoxide (CO) and carbon particulates (soot).",
-    "answer": "Both come from incomplete combustion of carbon-containing fuels.\nCO is a toxic gas (binds to haemoglobin, reducing oxygen transport in blood); carbon particulates cause increased risk of respiratory problems and cancer.",
-    "why": "CIE mark schemes penalise confusing CO's toxicity with particulates' respiratory/cancer risks."
+    "prompt": "What process produces both carbon monoxide (CO) and carbon particulates (soot)?",
+    "answer": "Incomplete combustion of carbon-containing fuels (in a limited supply of oxygen).",
+    "why": "Insufficient oxygen prevents full oxidation of carbon to CO₂."
   },
   {
     "id": "chem_0620_10.3_co_and_particulates_incomplete_combustion",
@@ -286,14 +379,32 @@
     "why": "Incomplete combustion forms CO (toxic gas) and solid carbon particulates (respiratory disease and cancer)."
   },
   {
+    "id": "chem_0620_10.3_co_and_particulates_incomplete_combustion_b",
+    "variantId": "chem_0620_10.3_co_and_particulates_incomplete_combustion_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State the adverse health effect of carbon monoxide (CO).",
+    "answer": "CO is a toxic gas that binds to haemoglobin, reducing oxygen transport in the blood."
+  },
+  {
+    "id": "chem_0620_10.3_co_and_particulates_incomplete_combustion_c",
+    "variantId": "chem_0620_10.3_co_and_particulates_incomplete_combustion_c_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State the adverse health effects of carbon particulates (soot).",
+    "answer": "Increased risk of respiratory problems and cancer."
+  },
+  {
     "id": "chem_0620_10.3_methane_sources_effects",
     "variantId": "chem_0620_10.3_methane_sources_effects_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State two main sources of atmospheric methane (CH₄) and its adverse effect.",
-    "answer": "Sources: Decomposition of vegetation (e.g. swamps/landfills) and waste gases from digestion in animals (livestock/cattle).\nAdverse effect: Higher levels increase global warming, leading to climate change.",
-    "why": "Exact two CIE 10.3 syllabus sources for methane."
+    "prompt": "State two main sources of atmospheric methane (CH₄).",
+    "answer": "Decomposition of vegetation (e.g. swamps/landfills) and waste gases from digestion in animals (livestock).",
+    "why": "Anaerobic bacteria produce methane during plant decay and ruminant digestion."
   },
   {
     "id": "chem_0620_10.3_methane_sources_effects",
@@ -301,7 +412,7 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "multiple-choice",
-    "prompt": "Which pair of sources accounts for major methane (CH₄) emissions listed in the CIE 0620 syllabus?",
+    "prompt": "Which pair of sources accounts for major atmospheric methane (CH₄) emissions?",
     "options": [
       "Car engines and power station chimneys",
       "Volcanic eruptions and photosynthesis",
@@ -312,14 +423,23 @@
     "why": "Methane is released by anaerobic decay of plant matter and by ruminant livestock digestion."
   },
   {
+    "id": "chem_0620_10.3_methane_sources_effects_b",
+    "variantId": "chem_0620_10.3_methane_sources_effects_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State the adverse environmental effect of increased atmospheric methane (CH₄).",
+    "answer": "Increased global warming, leading to climate change."
+  },
+  {
     "id": "chem_0620_10.3_oxides_of_nitrogen_source_effects",
     "variantId": "chem_0620_10.3_oxides_of_nitrogen_source_effects_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "How are oxides of nitrogen (NOₓ) formed in car engines, and what are their adverse effects?",
-    "answer": "Source: Very high temperatures inside car engines cause nitrogen (N₂) and oxygen (O₂) from the air to react together.\nAdverse effects: Acid rain, photochemical smog, and respiratory problems.",
-    "why": "NOₓ comes from atmospheric N₂ + O₂ reacting at high temperature, NOT from nitrogen impurities in petrol."
+    "prompt": "How are oxides of nitrogen (NOₓ) formed inside car engines?",
+    "answer": "Very high engine temperatures cause atmospheric nitrogen (N₂) and oxygen (O₂) to react together.",
+    "why": "NOₓ comes from N₂ and O₂ in the air reacting at high temperature, not from fuel impurities."
   },
   {
     "id": "chem_0620_10.3_oxides_of_nitrogen_source_effects",
@@ -338,14 +458,23 @@
     "why": "High engine temperatures supply the activation energy for atmospheric N₂ and O₂ to combine into NO and NO₂."
   },
   {
+    "id": "chem_0620_10.3_oxides_of_nitrogen_source_effects_b",
+    "variantId": "chem_0620_10.3_oxides_of_nitrogen_source_effects_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State three adverse effects of oxides of nitrogen (NOₓ) air pollution.",
+    "answer": "Acid rain, photochemical smog, and respiratory problems."
+  },
+  {
     "id": "chem_0620_10.3_sulfur_dioxide_source_effects",
     "variantId": "chem_0620_10.3_sulfur_dioxide_source_effects_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State the source and adverse effect of sulfur dioxide (SO₂) air pollution.",
-    "answer": "Source: Combustion of fossil fuels (such as coal and petroleum) that contain sulfur compounds as impurities.\nAdverse effect: Causes acid rain (damages buildings/statues, trees, and aquatic life).",
-    "why": "Exact CIE 10.3 requirement for SO₂ source and environmental impact."
+    "prompt": "State the main pollutant source of atmospheric sulfur dioxide (SO₂).",
+    "answer": "Combustion of fossil fuels (such as coal and petroleum) that contain sulfur compounds.",
+    "why": "Sulfur impurities in fossil fuels oxidise to SO₂ when burned."
   },
   {
     "id": "chem_0620_10.3_sulfur_dioxide_source_effects",
@@ -364,14 +493,23 @@
     "why": "Unlike NOₓ (from air), SO₂ comes directly from sulfur-containing impurities in fossil fuels."
   },
   {
+    "id": "chem_0620_10.3_sulfur_dioxide_source_effects_b",
+    "variantId": "chem_0620_10.3_sulfur_dioxide_source_effects_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State the adverse environmental effect of sulfur dioxide (SO₂).",
+    "answer": "Causes acid rain, which damages buildings, trees, and aquatic life."
+  },
+  {
     "id": "chem_0620_10.3_greenhouse_effect_mechanism",
     "variantId": "chem_0620_10.3_greenhouse_effect_mechanism_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Explain how greenhouse gases (CO₂ and CH₄) cause global warming (Supplement mechanism).",
-    "answer": "1) Short-wavelength thermal radiation from the Sun passes through the atmosphere and warms Earth's surface.\n2) Earth emits thermal (infrared) energy back towards space.\n3) Greenhouse gases absorb, reflect, and re-emit this thermal energy back towards Earth, reducing thermal energy lost to space.",
-    "why": "CIE 2026–2028 mark schemes reject vague 'traps Sun's heat'; specify absorption/re-emission of thermal energy emitted by Earth."
+    "prompt": "In the greenhouse effect, what type of radiation warms Earth, and what does Earth emit back?",
+    "answer": "Short-wavelength thermal radiation from the Sun warms Earth, which then emits thermal energy back towards space.",
+    "why": "Earth absorbs incoming solar energy and re-radiates lower-energy infrared thermal radiation."
   },
   {
     "id": "chem_0620_10.3_greenhouse_effect_mechanism",
@@ -390,14 +528,24 @@
     "why": "Greenhouse gases let incoming solar radiation pass through but absorb and re-emit outgoing thermal radiation from Earth."
   },
   {
+    "id": "chem_0620_10.3_greenhouse_effect_mechanism_b",
+    "variantId": "chem_0620_10.3_greenhouse_effect_mechanism_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "How do greenhouse gases (CO₂ and CH₄) cause global warming after Earth emits thermal energy?",
+    "answer": "They absorb, reflect, and re-emit thermal energy back towards Earth, reducing thermal energy lost to space.",
+    "why": "More greenhouse gas retains more Earth-emitted infrared energy in the lower atmosphere."
+  },
+  {
     "id": "chem_0620_10.3_reducing_climate_change",
     "variantId": "chem_0620_10.3_reducing_climate_change_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State four strategies to reduce the effects of climate change listed in the CIE 0620 syllabus.",
-    "answer": "1) Planting trees (increases CO₂ removal by photosynthesis).\n2) Reduction in livestock farming (lowers CH₄ emissions).\n3) Decreasing use of fossil fuels.\n4) Increasing use of hydrogen and renewable energy (e.g. wind, solar).",
-    "why": "Covers all four exact CIE 10.3 mitigation strategies for climate change."
+    "prompt": "State two strategies to reduce atmospheric carbon dioxide levels to mitigate climate change.",
+    "answer": "Planting trees (increases CO₂ uptake by photosynthesis) and decreasing the use of fossil fuels.",
+    "why": "Removing CO₂ from air and cutting fossil fuel combustion both lower greenhouse gas levels."
   },
   {
     "id": "chem_0620_10.3_reducing_climate_change",
@@ -416,14 +564,23 @@
     "why": "Trees and renewables lower CO₂, while reducing livestock farming cuts CH₄; catalytic converters/FGD target acid rain, not CO₂/CH₄."
   },
   {
+    "id": "chem_0620_10.3_reducing_climate_change_b",
+    "variantId": "chem_0620_10.3_reducing_climate_change_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "State two strategies (besides planting trees and cutting fossil fuels) to reduce climate change.",
+    "answer": "Reducing livestock farming (lowers CH₄ emissions) and increasing use of hydrogen and renewable energy."
+  },
+  {
     "id": "chem_0620_10.3_flue_gas_desulfurisation",
     "variantId": "chem_0620_10.3_flue_gas_desulfurisation_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Explain how flue gas desulfurisation reduces acid rain from power stations, including the chemical used and reaction type.",
-    "answer": "Waste acidic sulfur dioxide (SO₂) gas in chimneys is reacted with basic calcium oxide (CaO) or calcium carbonate (CaCO₃) in a neutralisation reaction to form harmless solid calcium sulfite/sulfate.\nUsing low-sulfur fuels also reduces SO₂ emissions.",
-    "why": "Note the distinction between that SO₂ is an acidic oxide neutralised by basic CaO or CaCO₃."
+    "prompt": "How does flue gas desulfurisation remove sulfur dioxide (SO₂) from power-station waste gases?",
+    "answer": "Acidic SO₂ gas is neutralised by basic calcium oxide (CaO) or calcium carbonate (CaCO₃) to form solid calcium sulfite/sulfate.",
+    "why": "Neutralising acidic SO₂ prevents it from escaping into the air to form acid rain."
   },
   {
     "id": "chem_0620_10.3_flue_gas_desulfurisation",
@@ -442,14 +599,23 @@
     "why": "Flue gas desulfurisation relies on acid–base neutralisation between acidic SO₂ and basic CaO (or CaCO₃)."
   },
   {
+    "id": "chem_0620_10.3_flue_gas_desulfurisation_b",
+    "variantId": "chem_0620_10.3_flue_gas_desulfurisation_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "Besides flue gas desulfurisation, how else can sulfur dioxide emissions from fuels be reduced?",
+    "answer": "By using low-sulfur fuels (removing sulfur compounds from fuels before combustion)."
+  },
+  {
     "id": "chem_0620_10.3_catalytic_converter_role_equation",
     "variantId": "chem_0620_10.3_catalytic_converter_role_equation_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "State the role of a catalytic converter in a car exhaust and write the balanced symbol equation for removing CO and NO.",
-    "answer": "A catalytic converter uses a transition-metal catalyst (e.g. platinum/rhodium) to convert toxic CO and NOₓ into harmless N₂ and CO₂.\nEquation: 2CO + 2NO → 2CO₂ + N₂",
-    "why": "Exact Supplement symbol equation tested repeatedly; note that CO₂ is still produced!"
+    "prompt": "State the role of a catalytic converter in a car exhaust.",
+    "answer": "Uses a transition-metal catalyst (e.g. platinum/rhodium) to convert toxic CO and NOₓ into N₂ and CO₂.",
+    "why": "Reduces toxic exhaust gases, though CO₂ is still released."
   },
   {
     "id": "chem_0620_10.3_catalytic_converter_role_equation",
@@ -468,14 +634,23 @@
     "why": "2CO + 2NO → 2CO₂ + N₂ balances 2 C, 4 O, and 2 N atoms on both sides."
   },
   {
+    "id": "chem_0620_10.3_catalytic_converter_role_equation_b",
+    "variantId": "chem_0620_10.3_catalytic_converter_role_equation_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "Write the balanced symbol equation for removing CO and NO in a catalytic converter.",
+    "answer": "2CO + 2NO → 2CO₂ + N₂"
+  },
+  {
     "id": "chem_0620_10.3_catalytic_converter_redox",
     "variantId": "chem_0620_10.3_catalytic_converter_redox_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "In the catalytic converter reaction 2CO + 2NO → 2CO₂ + N₂, identify which substance is oxidised and which is reduced.",
-    "answer": "CO is oxidised to CO₂ (gains oxygen; C oxidation state increases from +2 to +4).\nNO is reduced to N₂ (loses oxygen; N oxidation state decreases from +2 to 0).",
-    "why": "Common the exam cross-link combining Ch6 redox with Ch10 catalytic converters."
+    "prompt": "In 2CO + 2NO → 2CO₂ + N₂, identify which gas is oxidised and which is reduced.",
+    "answer": "CO is oxidised to CO₂ (C: +2 → +4); NO is reduced to N₂ (N: +2 → 0).",
+    "why": "CO gains oxygen (oxidised) while NO loses oxygen (reduced)."
   },
   {
     "id": "chem_0620_10.3_catalytic_converter_redox",
@@ -499,9 +674,9 @@
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Define photosynthesis and write its word equation.",
-    "answer": "Photosynthesis is the reaction between carbon dioxide and water to produce glucose and oxygen in the presence of chlorophyll and using energy from light.\nWord equation: carbon dioxide + water → glucose + oxygen",
-    "why": "CIE 10.3 explicitly tests both the definition (must include chlorophyll and light energy) and word equation."
+    "prompt": "Define photosynthesis.",
+    "answer": "The reaction between carbon dioxide and water to produce glucose and oxygen in the presence of chlorophyll using light energy.",
+    "why": "Both chlorophyll and light energy are essential conditions for the reaction."
   },
   {
     "id": "chem_0620_10.3_photosynthesis_definition_word",
@@ -520,14 +695,23 @@
     "why": "Photosynthesis uses light energy and chlorophyll to convert CO₂ and H₂O into glucose and O₂."
   },
   {
+    "id": "chem_0620_10.3_photosynthesis_definition_word_b",
+    "variantId": "chem_0620_10.3_photosynthesis_definition_word_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "Write the word equation for photosynthesis.",
+    "answer": "carbon dioxide + water → glucose + oxygen"
+  },
+  {
     "id": "chem_0620_10.3_photosynthesis_symbol_equation",
     "variantId": "chem_0620_10.3_photosynthesis_symbol_equation_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Write the balanced symbol equation for photosynthesis and state whether it is endothermic or exothermic.",
-    "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂\nIt is an endothermic reaction (absorbs light energy from the surroundings).",
-    "why": "Note the distinction between the '6' in front of O₂ or write C₆H₁₂O₆ wrongly; remember 6-6-1-6."
+    "prompt": "Write the balanced symbol equation for photosynthesis.",
+    "answer": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂",
+    "why": "Six molecules of CO₂ and six of H₂O react to form one glucose molecule and six O₂ molecules."
   },
   {
     "id": "chem_0620_10.3_photosynthesis_symbol_equation",
@@ -546,14 +730,23 @@
     "why": "6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ balances 6 C, 12 H, and 18 O atoms on both sides."
   },
   {
+    "id": "chem_0620_10.3_photosynthesis_symbol_equation_b",
+    "variantId": "chem_0620_10.3_photosynthesis_symbol_equation_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "Is photosynthesis an endothermic or exothermic reaction, and why?",
+    "answer": "Endothermic, because it absorbs light energy from the surroundings."
+  },
+  {
     "id": "chem_0620_10.3_acid_rain_vs_greenhouse_gases",
     "variantId": "chem_0620_10.3_acid_rain_vs_greenhouse_gases_v1",
     "subject": "0620",
     "subtopic": "10.3",
     "type": "flashcard",
-    "prompt": "Distinguish between the gases responsible for acid rain and the primary greenhouse gases in CIE 0620.",
-    "answer": "Acid rain gases: sulfur dioxide (SO₂) and oxides of nitrogen (NOₓ).\nPrimary greenhouse gases: carbon dioxide (CO₂) and methane (CH₄).",
-    "why": "Constantly mixing up SO₂/NOₓ (acid rain) with CO₂/CH₄ (greenhouse effect)."
+    "prompt": "Name the two main air-pollutant gases responsible for acid rain.",
+    "answer": "Sulfur dioxide (SO₂) and oxides of nitrogen (NOₓ).",
+    "why": "Both are acidic non-metal oxides that dissolve in rainwater to form acidic solutions."
   },
   {
     "id": "chem_0620_10.3_acid_rain_vs_greenhouse_gases",
@@ -570,5 +763,14 @@
     ],
     "answer": 1,
     "why": "SO₂ and NOₓ dissolve in rainwater to form acid rain; CO₂ and CH₄ absorb outgoing thermal radiation causing global warming."
+  },
+  {
+    "id": "chem_0620_10.3_acid_rain_vs_greenhouse_gases_b",
+    "variantId": "chem_0620_10.3_acid_rain_vs_greenhouse_gases_b_v1",
+    "subject": "0620",
+    "subtopic": "10.3",
+    "type": "flashcard",
+    "prompt": "Name the two primary greenhouse gases linked to human-driven climate change.",
+    "answer": "Carbon dioxide (CO₂) and methane (CH₄)."
   }
 ]

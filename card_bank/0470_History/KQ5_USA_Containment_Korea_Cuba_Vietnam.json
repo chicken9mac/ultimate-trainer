@@ -16,7 +16,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did two rival Korean states form in 1948?",
-    "answer": "Cold War rivalry blocked UN-wide elections, creating two separate states: anti-Communist South Korea under Syngman Rhee (Seoul) and Communist North Korea under Kim Il-sung (Pyongyang).",
+    "answer": "Cold War rivalry blocked UN-wide elections, creating South Korea (Syngman Rhee, Seoul) and Communist North Korea (Kim Il-sung, Pyongyang).",
     "why": ""
   },
   {
@@ -26,7 +26,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did Kim Il-sung invade South Korea on 25 June 1950?",
-    "answer": "He wanted to reunify Korea under Communism, held superior Soviet-supplied tanks/artillery, and believed the USA would not defend South Korea after Acheson’s \"defensive perimeter\" speech.",
+    "answer": "Wanted to unite Korea under Communism with superior Soviet tanks, and thought the USA wouldn't defend South Korea after Acheson's speech.",
     "why": ""
   },
   {
@@ -76,7 +76,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What happened in Phases 1–2 of the Korean War (June–Oct 1950)?",
-    "answer": "North Korea pushed ROK/US forces into the Pusan Perimeter (June–Aug). In Sept 1950, MacArthur’s amphibious landing at Inchon cut North Korean supply lines and drove them back across the 38th Parallel toward the Yalu River.",
+    "answer": "North Korea pushed forces to the Pusan Perimeter (June–Aug); MacArthur's Inchon landing (Sept) drove them back north toward the Yalu River.",
     "why": ""
   },
   {
@@ -86,7 +86,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What happened in Phases 3–4 of the Korean War (Nov 1950 – July 1953)?",
-    "answer": "~200,000–300,000 Chinese \"People’s Volunteers\" intervened (Nov 1950) and recaptured Seoul (Jan 1951). UN forces pushed back to the 38th Parallel by mid-1951, leading to two years of bloody stalemate until the July 1953 armistice.",
+    "answer": "~250,000 Chinese troops intervened (Nov 1950) and retook Seoul; UN forces pushed back to the 38th Parallel, leading to stalemate until July 1953.",
     "why": ""
   },
   {
@@ -96,7 +96,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did President Truman sack General Douglas MacArthur in April 1951?",
-    "answer": "MacArthur publicly defied Truman's return to limited 'Containment', demanding permission to bomb Chinese bases across the Yalu River and even use atomic bombs against China. Truman feared dragging the USSR into a nuclear Third World War—calling total war with China 'the wrong war, at the wrong place, at the wrong time, and with the wrong enemy'—and relieved MacArthur of his command for insubordination",
+    "answer": "MacArthur publicly defied Truman's limited Containment, demanding to bomb China (even with nuclear weapons), risking WWIII with the USSR.",
     "why": ""
   },
   {
@@ -116,7 +116,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How successful was US containment in the Korean War?",
-    "answer": "Success: South Korea stayed non-Communist and UN authority was upheld. Limits: North Korea remained Communist, rollback failed, China emerged stronger, and ~2.5–3 million people died.",
+    "answer": "Success: South Korea stayed non-Communist and UN acted. Limits: North stayed Communist, rollback failed, ~2.5–3 million died.",
     "why": ""
   },
   {
@@ -125,8 +125,16 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "Why was Cuba strategically and economically important to the USA before 1959, and who ruled Cuba before Castro?",
-    "answer": "Cuba lay just 90 miles (145 km) off the coast of Florida (within the USA's traditional Monroe Doctrine sphere of influence), hosted the US naval base at Guantanamo Bay, and had an economy dominated by US corporations owning most of Cuba's sugar plantations, railways, oil refineries, and casinos under corrupt, US-backed military dictator General Fulgencio Batista",
+    "prompt": "Why was Cuba strategically and economically important to the USA before 1959?",
+    "answer": "Only 90 miles from Florida, hosted Guantanamo Bay naval base, and US firms owned most Cuban sugar, oil, railways, and casinos.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_q050_8_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "Who ruled Cuba before Fidel Castro's 1959 revolution?",
+    "answer": "General Fulgencio Batista, a corrupt, US-backed military dictator.",
     "why": ""
   },
   {
@@ -136,7 +144,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did US–Cuban relations break down between 1959 and January 1961?",
-    "answer": "Castro nationalised ~$1 billion of US-owned sugar mills, banks, and oil refineries and signed a Feb 1960 trade deal selling sugar to the USSR for oil and machinery. Eisenhower cut the US sugar quota, imposed a trade embargo, and broke diplomatic ties (Jan 1961).",
+    "answer": "Castro nationalised ~$1bn of US property and traded sugar for Soviet oil (1960); Eisenhower cut sugar quotas, imposed an embargo, and broke ties (Jan 1961).",
     "why": ""
   },
   {
@@ -146,7 +154,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What happened during the Bay of Pigs invasion (April 1961)?",
-    "answer": "About 1,400 CIA-trained Cuban exiles (Brigade 2506) landed at the Bay of Pigs to overthrow Castro, but were crushed within 3 days by ~20,000 Cuban troops with Soviet tanks and jets.",
+    "answer": "~1,400 CIA-trained Cuban exiles (Brigade 2506) landed to topple Castro, but were crushed in 3 days by ~20,000 Cuban troops.",
     "why": ""
   },
   {
@@ -186,7 +194,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What five options did Kennedy and ExComm consider during the Cuban Missile Crisis (Oct 1962)?",
-    "answer": "1) Do nothing; 2) Surgical airstrikes on missile sites; 3) Full land invasion of Cuba; 4) Diplomatic pressure at the UN; 5) A naval blockade (\"quarantine\")—which Kennedy chose on 22 October.",
+    "answer": "1) Do nothing; 2) airstrikes on sites; 3) full invasion; 4) UN diplomacy; 5) naval 'quarantine' (chosen by JFK on 22 Oct).",
     "why": ""
   },
   {
@@ -196,7 +204,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What happened on 24–26 October 1962 during the Cuban Missile Crisis?",
-    "answer": "On 24 Oct, Soviet ships turned back at the 500-mile US naval quarantine line. On 26 Oct, Khrushchev sent a personal letter offering to remove the missiles if the USA promised never to invade Cuba.",
+    "answer": "24 Oct: Soviet ships turned back at the 500-mile US quarantine line. 26 Oct: Khrushchev offered to remove missiles if the USA pledged not to invade Cuba.",
     "why": ""
   },
   {
@@ -205,8 +213,16 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What happened on \"Black Saturday\" (27 Oct) and how was the Cuban Missile Crisis resolved (28 Oct 1962)?",
-    "answer": "On 27 Oct, a tougher Soviet letter demanded removal of US Jupiter missiles from Turkey and a US U-2 plane was shot down. Kennedy publicly accepted the 26 Oct letter while secretly promising via Robert Kennedy to remove the Turkey missiles within 6 months; Khrushchev agreed on 28 Oct.",
+    "prompt": "What happened on 'Black Saturday' (27 Oct 1962) during the Cuban Missile Crisis?",
+    "answer": "A tougher Soviet letter demanded removal of US Jupiter missiles in Turkey, and a US U-2 spy plane was shot down over Cuba.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_q055_13_p2_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "How did Kennedy and Khrushchev resolve the Cuban Missile Crisis on 27–28 Oct 1962?",
+    "answer": "JFK publicly accepted the 26 Oct non-invasion offer while secretly promising to remove US missiles from Turkey; Khrushchev agreed on 28 Oct.",
     "why": ""
   },
   {
@@ -226,7 +242,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What were the political consequences of the Cuban Missile Crisis for Kennedy, Khrushchev, and Cuba?",
-    "answer": "Kennedy’s reputation soared; Khrushchev looked humiliated (since the Turkey deal was secret) and was ousted in 1964; Cuba stayed Communist and Soviet nuclear build-up accelerated.",
+    "answer": "JFK's standing soared; Khrushchev looked humiliated (Turkey deal stayed secret) and fell in 1964; Cuba stayed Communist.",
     "why": ""
   },
   {
@@ -246,7 +262,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What did the Geneva Accords (July 1954) decide for Vietnam?",
-    "answer": "Temporarily divided Vietnam at the 17th Parallel (Communist North under Ho Chi Minh, non-Communist South under Bao Dai/Diem), with national reunification elections promised for 1956 (later blocked by Diem and the USA).",
+    "answer": "Temporarily split Vietnam at the 17th Parallel (North: Ho Chi Minh; South: Diem), promising 1956 elections (later blocked by Diem and the USA).",
     "why": ""
   },
   {
@@ -256,7 +272,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why was Ngo Dinh Diem’s regime in South Vietnam so unpopular?",
-    "answer": "He was a corrupt Catholic ruler who persecuted the Buddhist majority (sparking monk self-immolations in 1963), rigged elections, cancelled the 1956 vote, and forced peasants into Strategic Hamlets.",
+    "answer": "Corrupt Catholic ruler who persecuted the Buddhist majority (1963 protests), rigged elections, cancelled the 1956 vote, and forced Strategic Hamlets.",
     "why": ""
   },
   {
@@ -276,7 +292,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did Eisenhower and Kennedy increase US involvement in Vietnam (1954–63)?",
-    "answer": "Eisenhower funded South Vietnam and sent ~900 advisers (Domino Theory); Kennedy raised military advisers to ~16,000, sent helicopters, and backed the Strategic Hamlet Programme.",
+    "answer": "Eisenhower sent funding and ~900 advisers (Domino Theory); Kennedy expanded advisers to ~16,000 and backed Strategic Hamlets.",
     "why": ""
   },
   {
@@ -286,7 +302,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did the Gulf of Tonkin Resolution (August 1964) transform US involvement in Vietnam?",
-    "answer": "After alleged North Vietnamese attacks on USS Maddox, Congress gave President Johnson a \"blank cheque\" to take all necessary measures—leading to Operation Rolling Thunder and >500,000 US troops by 1968.",
+    "answer": "After alleged attacks on USS Maddox, Congress gave LBJ a 'blank cheque' for war — leading to Rolling Thunder and >500,000 US troops by 1968.",
     "why": ""
   },
   {
@@ -296,7 +312,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What were the main Viet Cong guerrilla tactics in Vietnam?",
-    "answer": "Ambushes and booby traps (punji stakes), \"hanging onto the belts\" of US troops to neutralise air power, hiding among civilians, extensive tunnel networks (Cu Chi), and resupply via the Ho Chi Minh Trail.",
+    "answer": "Ambushes, booby traps, 'hanging onto the belts' of US troops, blending into villages, Cu Chi tunnels, and the Ho Chi Minh Trail.",
     "why": ""
   },
   {
@@ -306,7 +322,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What were the main US military tactics in Vietnam?",
-    "answer": "Massive bombing (Operation Rolling Thunder), chemical defoliants/incendiaries (Agent Orange and Napalm), helicopter \"Search and Destroy\" raids judged by body counts, and Strategic Hamlets.",
+    "answer": "Heavy bombing (Rolling Thunder), Agent Orange and Napalm, helicopter 'Search and Destroy' raids, and Strategic Hamlets.",
     "why": ""
   },
   {
@@ -315,8 +331,16 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What happened during the Tet Offensive (January 1968), and why was it a turning point?",
-    "answer": "~84,000 Viet Cong/NVA fighters launched a surprise attack on >100 South Vietnamese cities including the US Embassy in Saigon. Though a military defeat for the Viet Cong, TV footage shattered US public belief that victory was near.",
+    "prompt": "What happened during the Tet Offensive (January 1968)?",
+    "answer": "~84,000 Viet Cong/NVA fighters launched a surprise attack on >100 South Vietnamese cities, including the US Embassy in Saigon.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_q061_19_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "Why was the Tet Offensive (1968) a major political turning point for the USA?",
+    "answer": "Although a military defeat for the Viet Cong, shocking US TV footage shattered public belief that victory was near.",
     "why": ""
   },
   {
@@ -326,7 +350,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What was the My Lai Massacre (March 1968) and its impact?",
-    "answer": "US troops (Charlie Company, Lt. William Calley) killed 347–504 unarmed Vietnamese civilians. When exposed in Nov 1969, it sparked global outrage and undermined the US moral claim to be defending freedom.",
+    "answer": "US soldiers (Lt. Calley) killed 347–504 unarmed villagers; exposed in Nov 1969, it destroyed the USA's moral justification for the war.",
     "why": ""
   },
   {
@@ -336,7 +360,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did domestic opposition to the Vietnam War grow inside the USA?",
-    "answer": "Uncensored TV coverage (\"living-room war\"), mounting US casualties (>58,000 dead), the unfair draft (disproportionately affecting working-class and Black youth), $150bn+ cost, My Lai, and the 1970 Kent State shootings.",
+    "answer": "Graphic TV coverage, >58,000 US dead, an unfair draft, $150bn+ cost, My Lai, and the 1970 Kent State shootings.",
     "why": ""
   },
   {
@@ -346,7 +370,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did President Nixon end US involvement in Vietnam (1969–75)?",
-    "answer": "Nixon pursued Vietnamisation (withdrawing US troops while bombing Cambodia/Laos), signed the Paris Peace Accords (Jan 1973) removing US combat forces, and Saigon fell to North Vietnam in April 1975.",
+    "answer": "Used Vietnamisation (troop drawdown plus bombing Cambodia/Laos) and signed the Jan 1973 Paris Peace Accords; Saigon fell in April 1975.",
     "why": ""
   },
   {
@@ -356,7 +380,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did US war aims in Korea shift between June 1950 and spring 1951?",
-    "answer": "Started as containment (June 1950: restore the 38th Parallel), expanded to \"rollback\" after Inchon (Oct 1950: unite Korea by crossing the 38th Parallel), then reverted to containment after China intervened (Nov 1950–51).",
+    "answer": "Containment (June 1950: restore 38th Parallel) → Rollback (Oct 1950: cross north after Inchon) → back to Containment after China entered (Nov 1950).",
     "why": ""
   },
   {
@@ -366,7 +390,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What role did the USSR play during the fighting of the Korean War (1950–1953)?",
-    "answer": "While Stalin carefully avoided committing Soviet ground troops openly so as not to trigger a direct nuclear war with the USA, the USSR supplied North Korea and China with T-34 tanks, heavy artillery, funding, and over 1,000 modern <b>MiG-15 fighter jets</b>, many flown secretly by Soviet pilots painted in North Korean/Chinese markings wearing Chinese uniforms and ordered to speak Korean/Chinese over the radio in 'MiG Alley'",
+    "answer": "Avoided open ground troops to prevent nuclear war, but supplied North Korea/China with T-34 tanks, weapons, and ~1,000 MiG-15 jets (some flown secretly by Soviet pilots).",
     "why": ""
   },
   {
@@ -375,8 +399,8 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What was SEATO (1954), and how was it connected to US containment in Asia after the Korean War and Geneva Accords?",
-    "answer": "The <b>Southeast Asia Treaty Organization (SEATO)</b> was created by the USA in September 1954 (comprising the USA, Britain, France, Australia, New Zealand, Pakistan, the Philippines, and Thailand) as an Asian version of NATO designed to contain the spread of Communism in Southeast Asia and protect South Vietnam, Laos, and Cambodia",
+    "prompt": "What was SEATO (September 1954)?",
+    "answer": "The Southeast Asia Treaty Organization — a US-led Asian counterpart to NATO created to contain Communism in Southeast Asia.",
     "why": ""
   },
   {
@@ -386,7 +410,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What was Operation Mongoose (November 1961)?",
-    "answer": "<b>Operation Mongoose</b> was a covert CIA programme of economic sabotage, psychological warfare, and assassination attempts against Fidel Castro (famously including exploding cigars and poisoned wetsuits) authorised by the Kennedy administration in November 1961 after the humiliation of the Bay of Pigs, alongside large US military exercises in the Caribbean that convinced Castro and Khrushchev a full US invasion of Cuba was imminent",
+    "answer": "A covert CIA campaign (Nov 1961) of sabotage and assassination plots against Castro, convincing Cuba and the USSR a US invasion was imminent.",
     "why": ""
   },
   {
@@ -396,7 +420,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What arguments say Kennedy handled the Cuban Missile Crisis better?",
-    "answer": "He resisted hawkish calls for invasion, used a calibrated blockade to avoid nuclear war, forced the public removal of missiles from Cuba, and kept the Turkey concession secret.",
+    "answer": "Resisted invasion calls, used a calibrated quarantine to avoid war, got missiles publicly removed, and kept the Turkey deal secret.",
     "why": ""
   },
   {
@@ -426,7 +450,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did Vietnamisation ultimately fail?",
-    "answer": "ARVN suffered from corruption, desertion, and weak morale; without US airpower and funding (cut by Congress after 1973), South Vietnam collapsed to North Vietnam’s 1975 offensive.",
+    "answer": "ARVN suffered corruption and weak morale; after Congress cut US funding and air support post-1973, South Vietnam fell in 1975.",
     "why": ""
   },
   {
@@ -436,8 +460,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why do critics argue the Korean War (1950–53) was really a US war fought under a UN flag?",
-    "answer": "Although 16 nations contributed forces, the USA supplied roughly 90% of non-Korean troops, 86% of naval power, and 93% of air power, funded the operation, and US General MacArthur reported to Washington rather than the UN—exploiting the temporary Soviet Security Council boycott.",
-    "why": "Classic 0470 the exam(c) evaluation question: 'How far was the Korean War a success for the UN rather than the USA?'"
+    "answer": "The USA supplied ~90% of non-Korean troops, 86% of ships, and 93% of air power, and MacArthur answered to Washington while the USSR boycotted the UN.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_korea_un_or_us_war_trap",
@@ -462,8 +486,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did Communist China send hundreds of thousands of 'People's Volunteers' into Korea in October 1950?",
-    "answer": "MacArthur ignored Chinese Premier Zhou Enlai's warnings and pushed US troops right up to the Yalu River border, threatening Manchuria's industry and power plants. Mao feared a US invasion to restore Nationalist Chiang Kai-shek (especially after the US 7th Fleet entered the Taiwan Strait) and wanted to save a Communist buffer state.",
-    "why": "Frequent 6-mark question: explaining *why* China intervened rather than merely narrating the retreat."
+    "answer": "MacArthur pushed to the Yalu River threatening Manchuria, and Mao feared a US push into China (plus wanted a Communist buffer state).",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_korea_why_china_intervened",
@@ -488,7 +512,7 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What were the key terms of the Panmunjom Armistice (27 July 1953)?",
-    "answer": "A ceasefire along roughly the 38th Parallel with a 4 km-wide Demilitarised Zone (DMZ) and prisoner-of-war exchange—it was a truce, NOT a formal peace treaty, so Korea stayed divided.",
+    "answer": "Ceasefire near the 38th Parallel with a 4 km Demilitarised Zone (DMZ) and POW swap — a truce, NOT a peace treaty, leaving Korea divided.",
     "why": ""
   },
   {
@@ -514,8 +538,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did ordinary Cubans support Fidel Castro in 1959–61 rather than rising up to help the Bay of Pigs invaders?",
-    "answer": "Castro's 1959 Agrarian Reform broke up huge US-owned sugar estates to redistribute land to poor peasants, while his regime expanded free healthcare, education, and mass literacy campaigns and ended Batista's corrupt police brutality.",
-    "why": "Explains the CIA's fatal miscalculation at the Bay of Pigs—a key 6-mark point in Cuba mark schemes."
+    "answer": "Castro's 1959 land reform broke up US estates for peasants, expanded free healthcare and literacy, and ended Batista's police brutality.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_cuba_castro_domestic_popularity",
@@ -540,8 +564,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did the failed Bay of Pigs invasion (April 1961) directly lead to the 1962 Cuban Missile Crisis?",
-    "answer": "(1) It humiliated JFK, convincing Khrushchev at the June 1961 Vienna Summit that Kennedy was weak and could be bullied; (2) it pushed Castro to declare himself a Marxist-Leninist (Dec 1961) and beg Moscow for weapons to deter a second US invasion; (3) it damaged US prestige across Latin America.",
-    "why": "6-mark staple: linking Bay of Pigs (1961) directly to Khrushchev's gamble in 1962."
+    "answer": "Convinced Khrushchev at Vienna (1961) that JFK was weak, and pushed Castro to seek Soviet missiles to deter a second US invasion.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_cuba_bay_of_pigs_consequences",
@@ -566,8 +590,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "Why did President Kennedy deliberately describe his October 1962 naval cordon around Cuba as a 'quarantine' rather than a 'blockade'?",
-    "answer": "Under international law, a 'blockade' is an act of war that could have forced Khrushchev to retaliate militarily. Calling it a 'defensive quarantine' (backed by the Organization of American States) stopped offensive weapons legally short of war and gave Moscow room to negotiate.",
-    "why": "Classic 4-mark/6-mark legal nuance showing why Kennedy's ExComm choice was hailed as masterly brinkmanship."
+    "answer": "Under international law a 'blockade' is an act of war; calling it a 'quarantine' stopped offensive weapons legally short of war.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_cuba_quarantine_vs_blockade_trap",
@@ -592,8 +616,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "What paradox characterised the long-term impact of the Cuban Missile Crisis on the nuclear arms race?",
-    "answer": "Diplomatically it sparked early détente—the Moscow-Washington Hotline (1963), Partial Test Ban Treaty (1963), and Nuclear Non-Proliferation Treaty (1968). Yet militarily, Soviet humiliation over lacking long-range missiles drove Brezhnev into a massive ICBM build-up to reach nuclear parity with the USA by the 1970s.",
-    "why": "Top-band 10-mark nuance: Cuba did NOT simply end the arms race—it accelerated Soviet ICBM production alongside treaties."
+    "answer": "Sparked early détente (1963 Hotline, Test Ban Treaty), yet Soviet humiliation drove Brezhnev into a massive ICBM build-up for parity.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_cuba_detente_vs_arms_race_paradox",
@@ -617,9 +641,9 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What was the Strategic Hamlet programme (1962) in South Vietnam, and why did it backfire?",
-    "answer": "Backed by JFK and Diem, it forcibly moved ~8 million peasants into fortified, barbed-wire villages to isolate them from Viet Cong influence. It backfired because peasants resented leaving ancestral lands/graves, corrupt officials stole aid money, and Viet Cong guerrillas easily infiltrated the hamlets anyway.",
-    "why": "Frequently tested as a standalone 4-mark or 6-mark question on early US failures to win 'hearts and minds'."
+    "prompt": "What was the Strategic Hamlet programme (1962), and why did it backfire?",
+    "answer": "Moved peasants into fenced villages to block the Viet Cong, but forced relocation off ancestral land angered villagers and VC still infiltrated.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_strategic_hamlets",
@@ -643,9 +667,17 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What was Operation Rolling Thunder (1965–68), and why did it fail to force North Vietnam to surrender?",
-    "answer": "A massive, sustained US bombing campaign targeting North Vietnamese bases, factories, and supply routes that dropped more bombs than in all of WWII. It failed because North Vietnam was mostly rural with few industrial targets, supplies still flowed down the camouflaged Ho Chi Minh Trail, and civilian deaths hardened North Vietnamese resolve.",
-    "why": "Classic 4-mark/6-mark Vietnam question: US air superiority cost $900m for ~$300m of damage without breaking Hanoi."
+    "prompt": "What was Operation Rolling Thunder (1965–68)?",
+    "answer": "A massive US bombing campaign on North Vietnamese bases and routes that dropped more bombs than in all of WWII.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_vietnam_rolling_thunder_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "Why did Operation Rolling Thunder (1965–68) fail to force North Vietnam to surrender?",
+    "answer": "North Vietnam had few industrial targets, supplies kept flowing down the Ho Chi Minh Trail, and civilian deaths hardened resolve.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_rolling_thunder",
@@ -669,9 +701,17 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "How did US chemical warfare (Agent Orange & Napalm) and 'Search and Destroy' raids undermine US containment in Vietnam?",
-    "answer": "Agent Orange (82m litres of toxic herbicide) poisoned farmland and caused cancer/birth defects, while Napalm burned villages and civilians (e.g., Kim Phuc, 1972). General Westmoreland's helicopter 'Search and Destroy' raids judged success by 'body count', leading to village burnings ('Zippo raids') that alienated peasants and horrified TV audiences at home.",
-    "why": "Separates US tactics into a crisp atomic card explaining why brute firepower lost the battle for 'hearts and minds'."
+    "prompt": "How did Agent Orange and Napalm backfire for the USA in Vietnam?",
+    "answer": "Agent Orange poisoned farmland/health and Napalm burned villages and civilians, alienating peasants and horrifying US TV audiences.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_vietnam_chemical_search_destroy_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "Why did US 'Search and Destroy' raids lose the battle for 'hearts and minds'?",
+    "answer": "Judging success by 'body count' led to village burnings and civilian deaths, driving survivors to support the Viet Cong.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_chemical_search_destroy",
@@ -695,9 +735,17 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "How did the Ho Chi Minh Trail and the Cu Chi tunnel network enable the Viet Cong to outlast the US military?",
-    "answer": "The 1,000-mile Ho Chi Minh Trail wound through neutral Laos and Cambodia under thick jungle canopy, repaired rapidly by ~40,000 workers to carry ~60 tonnes of Soviet/Chinese weapons daily. Underground complexes like the 250 km Cu Chi tunnels sheltered fighters, hospitals, and stores safely beneath US B-52 bombing.",
-    "why": "Atomic 4-mark card giving precise figures for Viet Cong logistics and guerrilla survival."
+    "prompt": "What was the role of the Ho Chi Minh Trail in the Vietnam War?",
+    "answer": "A 1,000-mile camouflaged supply network through Laos and Cambodia carrying ~60 tonnes of Soviet/Chinese weapons daily to the Viet Cong.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq5_vietnam_tunnels_ho_chi_minh_trail_b",
+    "subtopic": "KQ5",
+    "type": "flashcard",
+    "prompt": "How did the Cu Chi tunnel network help the Viet Cong survive US firepower?",
+    "answer": "Over 250 km of underground tunnels sheltered fighters, hospitals, and supplies safely beneath US B-52 bombing.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_tunnels_ho_chi_minh_trail",
@@ -721,9 +769,9 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "Why was the Tet Offensive (January 1968) simultaneously a military defeat for the Viet Cong and a decisive political victory for North Vietnam?",
-    "answer": "Militarily, ~84,000 VC/NVA fighters struck 100+ southern cities (including Hue and the US Embassy compound in Saigon) but were pushed back with ~40,000+ communist casualties. Politically, live US TV images shattered government claims that victory was near—CBS anchor Walter Cronkite called it a stalemate, and LBJ quit the 1968 presidential race.",
-    "why": "The #1 most tested Vietnam turning point (b)/(c) !"
+    "prompt": "Why was the Tet Offensive (Jan 1968) both a military defeat and a political victory for North Vietnam?",
+    "answer": "Militarily ~40,000 communist fighters were lost; politically, US TV coverage broke public trust, Cronkite called a stalemate, and LBJ quit.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_tet_offensive_paradox",
@@ -747,9 +795,9 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What happened at the My Lai Massacre (16 March 1968), and why did its exposure in November 1969 rock the USA?",
-    "answer": "US Charlie Company soldiers led by Lt. William Calley massacred 347–504 unarmed villagers (women, children, elderly men) at My Lai until helicopter pilot Hugh Thompson intervened. Covered up for over a year until journalist Seymour Hersh exposed it with photos in Nov 1969, it destroyed the war's moral justification (yet only Calley was convicted, serving 3 years house arrest).",
-    "why": "Dedicated atomic card for a staple 4-mark/6-mark question on why US public opinion turned fiercely against the war."
+    "prompt": "Why did exposure of the My Lai Massacre (Nov 1969) rock the USA?",
+    "answer": "Photos revealed US troops had killed 347–504 unarmed villagers (March 1968), destroying the war's moral claim to defend freedom.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq5_vietnam_my_lai_massacre",
@@ -774,8 +822,8 @@
     "subtopic": "KQ5",
     "type": "flashcard",
     "prompt": "How did Nixon's 1970 invasion of Cambodia trigger the Kent State shootings and reshape US Congressional limits on war?",
-    "answer": "After secret bombing (Operation Menu, 1969), Nixon sent US troops into neutral Cambodia in April 1970 to destroy VC bases. Outraged campus protests exploded nationwide; on 4 May 1970, Ohio National Guardsmen shot dead 4 students at Kent State University, prompting Congress to repeal the Gulf of Tonkin Resolution and pass the 1973 War Powers Act.",
-    "why": "Connects Nixon's widening of the war directly to Kent State (4-mark staple) and Congressional restraint."
+    "answer": "Nixon's April 1970 Cambodia invasion sparked campus protests; National Guard killed 4 students at Kent State (4 May), pushing Congress to curb war powers.",
+    "why": "Congress repealed the Gulf of Tonkin Resolution and passed the 1973 War Powers Act."
   },
   {
     "id": "hist_0470_kq5_vietnam_cambodia_kent_state_war_powers",
@@ -799,9 +847,9 @@
     "subject": "0470",
     "subtopic": "KQ5",
     "type": "flashcard",
-    "prompt": "What was the fatal flaw in the January 1973 Paris Peace Accords, and what happened in Indochina in 1975?",
-    "answer": "Negotiated by Henry Kissinger and Le Duc Tho after Nixon's Dec 1972 Christmas Bombings (Linebacker II), the Accords withdrew US troops and freed US POWs—but left 150,000 North Vietnamese troops inside South Vietnam. When Congress cut aid, Saigon fell on 30 April 1975, and Laos and Cambodia (Khmer Rouge) also fell to Communism.",
-    "why": "Essential 10-mark conclusion on containment: Vietnam was a clear failure where the Domino Theory came true across Indochina."
+    "prompt": "What was the fatal flaw of the 1973 Paris Peace Accords?",
+    "answer": "They withdrew US combat troops while leaving ~150,000 North Vietnamese soldiers inside South Vietnam — leading to Saigon's fall in April 1975.",
+    "why": "Laos and Cambodia also fell to Communism in 1975."
   },
   {
     "id": "hist_0470_kq5_vietnam_paris_accords_saigon_dominoes",

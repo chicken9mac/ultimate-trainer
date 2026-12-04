@@ -8,8 +8,8 @@
   "schemaVersion": "2.0",
   "calibratedAt": "2026-11-30T22:30:33+03:00",
   "examTime": "2026-12-28T08:00:00+03:00",
-  "totalConcepts": 42,
-  "totalVariants": 84,
+  "totalConcepts": 44,
+  "totalVariants": 86,
   "cards": [
     {
       "id": "bio_0610_9.1_circulatory_def",
@@ -17,7 +17,7 @@
       "subject": "0610",
       "subtopic": "9.1",
       "type": "flashcard",
-      "prompt": "Define a circulatory system in CIE 0610 wording.",
+      "prompt": "Define a circulatory system.",
       "answer": "A system of blood vessels with a pump and valves to ensure one-way flow of blood.",
       "mastery": 0.55,
       "stability": 0.42,
@@ -162,7 +162,7 @@
       "subtopic": "9.1",
       "type": "flashcard",
       "prompt": "State the main advantages of a double circulatory system.",
-      "answer": "Blood is repumped after the lungs, keeping high pressure and fast O2/glucose delivery to body tissues, while pressure stays lower in delicate lung capillaries.",
+      "answer": "Repumping blood after the lungs maintains high pressure for fast O₂/glucose delivery to body tissues, while keeping lung pressure gentle.",
       "mastery": 0.55,
       "stability": 0.42,
       "difficulty": 0.38,
@@ -545,8 +545,8 @@
       "subject": "0610",
       "subtopic": "9.2",
       "type": "flashcard",
-      "prompt": "Outline the contraction of atria/ventricles and valve action during one heartbeat.",
-      "answer": "Atria contract -> AV valves open -> blood enters ventricles; ventricles contract -> AV valves shut, semilunar open -> blood enters arteries; ventricles relax -> semilunar shut.",
+      "prompt": "What happens to the heart valves when the atria contract during a heartbeat?",
+      "answer": "Atria contract, forcing atrioventricular (AV) valves open so blood flows into the ventricles (semilunar valves stay shut).",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -558,7 +558,30 @@
       "repsSinceLast": 8,
       "lastRating": 3,
       "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_the_human_heart_(cropped).svg",
-      "imageOn": "answer"
+      "imageOn": "answer",
+      "why": "Atrial contraction tops up the ventricles with blood before ventricular systole."
+    },
+    {
+      "id": "bio_0610_9.2_cardiac_cycle_b",
+      "variantId": "bio_0610_9.2_cardiac_cycle_b_v1",
+      "subject": "0610",
+      "subtopic": "9.2",
+      "type": "flashcard",
+      "prompt": "What happens to the heart valves when the ventricles contract and then relax?",
+      "answer": "Ventricles contract → AV valves shut (preventing backflow) and semilunar valves open → blood enters arteries; on relaxation semilunar valves shut.",
+      "mastery": 0.38,
+      "stability": 0.28,
+      "difficulty": 0.52,
+      "urgency": 4,
+      "examUrgency": 3,
+      "examTime": "2026-12-28T08:00:00+03:00",
+      "success": 1,
+      "failures": 1,
+      "repsSinceLast": 8,
+      "lastRating": 3,
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diagram_of_the_human_heart_(cropped).svg",
+      "imageOn": "answer",
+      "why": "The 'lub-dub' heart sounds are caused by AV valves closing, then semilunar valves closing."
     },
     {
       "id": "bio_0610_9.2_cardiac_cycle",
@@ -785,7 +808,7 @@
       "subject": "0610",
       "subtopic": "9.2",
       "type": "flashcard",
-      "prompt": "List the main risk factors for coronary heart disease in the 0610 syllabus.",
+      "prompt": "List the main risk factors for coronary heart disease (CHD).",
       "answer": "Diet (high saturated fat), lack of exercise, stress, smoking, genetic predisposition, age, and sex.",
       "mastery": 0.38,
       "stability": 0.28,
@@ -1457,7 +1480,7 @@
       "subject": "0610",
       "subtopic": "9.4",
       "type": "flashcard",
-      "prompt": "How do you identify a phagocyte and what is its function?",
+      "prompt": "Describe the structure and function of a phagocyte.",
       "answer": "White blood cell with a lobed nucleus; engulfs and digests pathogens by phagocytosis.",
       "mastery": 0.38,
       "stability": 0.28,
@@ -1505,7 +1528,7 @@
       "subject": "0610",
       "subtopic": "9.4",
       "type": "flashcard",
-      "prompt": "How do you identify a lymphocyte and what is its function?",
+      "prompt": "Describe the structure and function of a lymphocyte.",
       "answer": "White blood cell with a large, round nucleus filling most of the cell; produces specific antibodies against pathogens.",
       "mastery": 0.38,
       "stability": 0.28,
@@ -1697,8 +1720,8 @@
       "subject": "0610",
       "subtopic": "9.4",
       "type": "flashcard",
-      "prompt": "Describe the process of blood clotting in CIE 0610 wording.",
-      "answer": "Platelets trigger the conversion of soluble fibrinogen into insoluble fibrin threads, forming a mesh that traps red blood cells to form a clot.",
+      "prompt": "Describe the process of blood clotting.",
+      "answer": "Platelets trigger conversion of soluble fibrinogen into insoluble fibrin threads, forming a mesh that holds red blood cells as a clot.",
       "mastery": 0.38,
       "stability": 0.28,
       "difficulty": 0.52,
@@ -1755,9 +1778,29 @@
       "imageOn": null,
       "variantId": "bio_0610_9.2_trap_coronary_arteries_supply_heart_v1",
       "type": "flashcard",
-      "prompt": "How does heart muscle receive its own oxygen and glucose, and why is blockage fatal?",
-      "answer": "From CORONARY ARTERIES (not blood inside heart chambers). Blockage cuts off O2/glucose, stopping aerobic respiration so cardiac muscle cells die.",
-      "why": "past papers frequently tricks students into thinking heart muscle absorbs oxygen directly from blood in the left ventricle."
+      "prompt": "How does cardiac muscle in the heart wall receive its own oxygen and glucose?",
+      "answer": "Through the CORONARY ARTERIES branching off the aorta — not directly from blood inside the heart chambers.",
+      "why": "Heart walls are too thick for oxygen to diffuse from blood inside the chambers."
+    },
+    {
+      "id": "bio_0610_9.2_trap_coronary_arteries_supply_heart_b",
+      "subject": "0610",
+      "subtopic": "9.2",
+      "mastery": 0.2,
+      "stability": 0.2,
+      "difficulty": 0.55,
+      "urgency": 4,
+      "success": 0,
+      "failures": 0,
+      "repsSinceLast": 6,
+      "lastRating": 2,
+      "image": null,
+      "imageOn": null,
+      "variantId": "bio_0610_9.2_trap_coronary_arteries_supply_heart_b_v1",
+      "type": "flashcard",
+      "prompt": "Why can blockage of a coronary artery cause a fatal heart attack?",
+      "answer": "Blockage cuts off O₂ and glucose to cardiac muscle, stopping aerobic respiration so heart muscle cells die and cannot contract.",
+      "why": "Fatty deposits (atheroma) narrow coronary arteries, increasing blood clot risk."
     },
     {
       "id": "bio_0610_9.2_trap_coronary_arteries_supply_heart",
@@ -1801,9 +1844,9 @@
       "imageOn": null,
       "variantId": "bio_0610_9.2_trap_heart_diagram_left_right_pulmonary_v1",
       "type": "flashcard",
-      "prompt": "In a standard front-view diagram of the heart, which side of the page shows the left chambers, and why?",
-      "answer": "On a front-view heart diagram, the anatomical LEFT side is drawn on the RIGHT of the page (spot it by the thicker left ventricle wall!).",
-      "why": "Candidates routinely swap left/right heart chambers on diagrams and wrongly assume all arteries carry oxygenated blood."
+      "prompt": "On a standard front-view diagram of the heart, which side of the page shows the anatomical left chambers?",
+      "answer": "The anatomical LEFT side is drawn on the RIGHT of the page (identified by the much thicker muscular left ventricle wall).",
+      "why": "Heart diagrams are drawn as if looking at a person facing you."
     },
     {
       "id": "bio_0610_9.2_trap_heart_diagram_left_right_pulmonary",
@@ -1847,9 +1890,9 @@
       "imageOn": null,
       "variantId": "bio_0610_9.2_trap_heart_diagram_left_right_pulmonary_p2_v1",
       "type": "flashcard",
-      "prompt": "Why are the pulmonary artery and pulmonary vein exceptions to the usual artery/vein oxygenation pattern?",
-      "answer": "Arteries carry blood AWAY from the heart and veins TOWARDS it — so the pulmonary artery carries DEOXYGENATED blood (to lungs) and the pulmonary vein carries OXYGENATED blood (from lungs).",
-      "why": "Candidates routinely swap left/right heart chambers on diagrams and wrongly assume all arteries carry oxygenated blood."
+      "prompt": "Why do the pulmonary artery and pulmonary vein break the usual artery/vein oxygenation pattern?",
+      "answer": "Arteries carry blood AWAY from the heart and veins TOWARDS it: pulmonary artery takes DEOXYGENATED blood to lungs; pulmonary vein returns OXYGENATED blood.",
+      "why": "Blood vessels are defined by flow direction relative to the heart, not by oxygen content."
     },
     {
       "id": "bio_0610_9.2_trap_heart_diagram_left_right_pulmonary_p2",
@@ -1894,8 +1937,8 @@
       "variantId": "bio_0610_9.2_trap_ecg_heart_rate_calculation_v1",
       "type": "flashcard",
       "prompt": "How do you calculate heart rate (beats per minute) from an ECG trace?",
-      "answer": "Measure the time interval (T, in seconds) between two consecutive identical peaks (one heartbeat), then calculate: Heart rate = 60 / T. Shorter peak-to-peak distance = faster heart rate.",
-      "why": "ECG heart-rate calculations appear frequently; students often divide T by 60 by mistake."
+      "answer": "Measure time T (seconds) between two consecutive identical peaks, then calculate: Heart rate = 60 ÷ T.",
+      "why": "Shorter peak-to-peak distance means smaller T and therefore a faster heart rate."
     },
     {
       "id": "bio_0610_9.2_trap_ecg_heart_rate_calculation",
@@ -1939,9 +1982,9 @@
       "imageOn": null,
       "variantId": "bio_0610_9.3_trap_valves_location_hepatic_portal_v1",
       "type": "flashcard",
-      "prompt": "What is special about blood in the hepatic portal vein shortly after a carbohydrate-rich meal?",
-      "answer": "It carries deoxygenated blood with the HIGHEST concentration of absorbed glucose and amino acids directly from the small intestine to the liver.",
-      "why": "2023–2025 mark schemes note candidates wrongly place valves in arteries/capillaries and confuse hepatic vein with hepatic portal vein."
+      "prompt": "What is special about blood in the hepatic portal vein shortly after a meal?",
+      "answer": "It carries deoxygenated blood with the highest concentration of absorbed glucose and amino acids from small intestine to liver.",
+      "why": "The hepatic portal vein enters the liver; the hepatic vein carries blood out of the liver to the vena cava."
     },
     {
       "id": "bio_0610_9.3_trap_valves_location_hepatic_portal",
@@ -1985,9 +2028,9 @@
       "imageOn": null,
       "variantId": "bio_0610_9.3_trap_valves_location_hepatic_portal_p2_v1",
       "type": "flashcard",
-      "prompt": "Which blood vessels contain valves to prevent backflow, and which do NOT?",
-      "answer": "ONLY veins (and the heart) contain valves; arteries (except semilunar valves at their heart exits) and capillaries do NOT have valves along their length.",
-      "why": "2023–2025 mark schemes note candidates wrongly place valves in arteries/capillaries and confuse hepatic vein with hepatic portal vein."
+      "prompt": "Which blood vessels contain valves along their length to prevent backflow?",
+      "answer": "ONLY veins (and the heart) contain valves; arteries (apart from semilunar valves leaving the heart) and capillaries do NOT.",
+      "why": "Veins carry blood at low pressure, so valves prevent backward flow."
     },
     {
       "id": "bio_0610_9.3_trap_valves_location_hepatic_portal_p2",

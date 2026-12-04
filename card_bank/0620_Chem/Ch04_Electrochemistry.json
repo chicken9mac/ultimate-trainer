@@ -5,8 +5,8 @@
   "chapterTitle": "Electrochemistry",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 30,
-  "totalVariants": 60,
+  "totalConcepts": 50,
+  "totalVariants": 82,
   "cards": [
     {
       "id": "chem_0620_4.1_electrolysis_def",
@@ -62,8 +62,8 @@
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "Identify the anode, cathode, and electrolyte in an electrolytic cell.",
-      "answer": "Anode: positive electrode.<br>Cathode: negative electrode.<br>Electrolyte: molten or aqueous ionic compound being electrolysed.",
+      "prompt": "What is the charge on the anode in an electrolytic cell?",
+      "answer": "Positive (+).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -101,6 +101,28 @@
       "failures": 1,
       "repsSinceLast": 8,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_anode_cathode_elec_b",
+      "variantId": "chem_0620_4.1_anode_cathode_elec_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What is the charge on the cathode in an electrolytic cell?",
+      "answer": "Negative (−).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_anode_cathode_elec_c",
+      "variantId": "chem_0620_4.1_anode_cathode_elec_c_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Define an electrolyte.",
+      "answer": "A molten or aqueous ionic compound that conducts electricity and is decomposed during electrolysis.",
       "image": null,
       "imageOn": null
     },
@@ -206,8 +228,8 @@
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State where oxidation and reduction occur during electrolysis in terms of electron transfer.",
-      "answer": "Anode (+): anions lose electrons (oxidation).<br>Cathode (−): cations gain electrons (reduction).",
+      "prompt": "Which redox process occurs at the anode (+) during electrolysis?",
+      "answer": "Oxidation: anions lose electrons at the anode.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -249,13 +271,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_electrode_redox_b",
+      "variantId": "chem_0620_4.1_electrode_redox_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Which redox process occurs at the cathode (−) during electrolysis?",
+      "answer": "Reduction: cations gain electrons at the cathode.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_molten_pbbr2_cathode",
       "variantId": "chem_0620_4.1_molten_pbbr2_cathode_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the product, observation, and half-equation at the cathode for molten lead(II) bromide (PbBr₂).",
-      "answer": "Product: silvery-grey liquid lead (Pb).<br>Half-equation: Pb²⁺ + 2e⁻ → Pb.",
+      "prompt": "What product and observation occur at the cathode for molten lead(II) bromide (PbBr₂)?",
+      "answer": "Silvery-grey liquid lead (Pb) forms at the cathode.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -297,13 +330,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_molten_pbbr2_cathode_b",
+      "variantId": "chem_0620_4.1_molten_pbbr2_cathode_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Write the cathode half-equation for electrolysis of molten lead(II) bromide (PbBr₂).",
+      "answer": "Pb²⁺ + 2e⁻ → Pb.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_molten_pbbr2_anode",
       "variantId": "chem_0620_4.1_molten_pbbr2_anode_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the product, observation, and half-equation at the anode for molten lead(II) bromide (PbBr₂).",
-      "answer": "Product: red-brown bromine vapour (Br₂).<br>Half-equation: 2Br⁻ → Br₂ + 2e⁻.",
+      "prompt": "What product and observation occur at the anode for molten lead(II) bromide (PbBr₂)?",
+      "answer": "Red-brown bromine vapour (Br₂) is given off at the anode.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -345,13 +389,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_molten_pbbr2_anode_b",
+      "variantId": "chem_0620_4.1_molten_pbbr2_anode_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Write the anode half-equation for electrolysis of molten lead(II) bromide (PbBr₂).",
+      "answer": "2Br⁻ → Br₂ + 2e⁻.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_molten_binary_rule",
       "variantId": "chem_0620_4.1_molten_binary_rule_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the rule for predicting products of a molten binary ionic compound and apply it to molten Al₂O₃.",
-      "answer": "Metal forms at the cathode (−); non-metal at the anode (+).<br>Molten Al₂O₃: Al at cathode, O₂ at anode.",
+      "prompt": "State the rule for predicting electrode products of a molten binary ionic compound.",
+      "answer": "The metal forms at the cathode (−) and the non-metal forms at the anode (+).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -389,6 +444,17 @@
       "failures": 1,
       "repsSinceLast": 8,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_molten_binary_rule_b",
+      "variantId": "chem_0620_4.1_molten_binary_rule_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "State the cathode and anode products when molten aluminium oxide (Al₂O₃) is electrolysed.",
+      "answer": "Cathode (−): aluminium (Al); Anode (+): oxygen (O₂).",
       "image": null,
       "imageOn": null
     },
@@ -638,8 +704,8 @@
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the products and gas volume ratio for electrolysis of dilute H₂SO₄ using inert electrodes.",
-      "answer": "Cathode: hydrogen (H₂). Anode: oxygen (O₂).<br>Volume of H₂ is twice the volume of O₂ (2:1 ratio).",
+      "prompt": "State the electrode products for electrolysis of dilute H₂SO₄ using inert electrodes.",
+      "answer": "Cathode (−): hydrogen gas (H₂); Anode (+): oxygen gas (O₂).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -677,6 +743,18 @@
       "failures": 1,
       "repsSinceLast": 8,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_dilute_h2so4_prods_b",
+      "variantId": "chem_0620_4.1_dilute_h2so4_prods_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What is the volume ratio of hydrogen to oxygen collected during electrolysis of dilute H₂SO₄?",
+      "answer": "2 : 1 (volume of H₂ is twice the volume of O₂).",
+      "why": "Water has 2 H atoms per O atom, matching 4H⁺ + 4e⁻ → 2H₂ and 4OH⁻ → O₂ + 2H₂O + 4e⁻.",
       "image": null,
       "imageOn": null
     },
@@ -734,8 +812,8 @@
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "How does concentration affect the anode product for aqueous halide solutions (e.g. NaCl(aq))?",
-      "answer": "Concentrated halide: halide ion discharged → halogen (Cl₂/Br₂/I₂).<br>Dilute halide: OH⁻ discharged → oxygen (O₂).",
+      "prompt": "What forms at the anode when a concentrated aqueous halide solution (e.g. NaCl) is electrolysed?",
+      "answer": "The halogen gas (Cl₂, Br₂, or I₂), as concentrated halide ions are discharged.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -777,13 +855,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_halide_conc_rule_b",
+      "variantId": "chem_0620_4.1_halide_conc_rule_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What forms at the anode when a dilute aqueous halide solution (e.g. dilute NaCl) is electrolysed?",
+      "answer": "Oxygen gas (O₂), because OH⁻ ions from water are discharged instead of halide ions.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_cuso4_inert_prods",
       "variantId": "chem_0620_4.1_cuso4_inert_prods_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the electrode products and observations for aqueous CuSO₄ with inert graphite electrodes.",
-      "answer": "Cathode (−): pink-brown copper deposit (Cu²⁺ + 2e⁻ → Cu).<br>Anode (+): colourless oxygen bubbles (O₂).",
+      "prompt": "State the cathode product and half-equation for CuSO₄(aq) with inert graphite electrodes.",
+      "answer": "Pink-brown copper deposit: Cu²⁺(aq) + 2e⁻ → Cu(s).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -825,13 +914,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_cuso4_inert_prods_b",
+      "variantId": "chem_0620_4.1_cuso4_inert_prods_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "State the anode product and observation for CuSO₄(aq) with inert graphite electrodes.",
+      "answer": "Colourless bubbles of oxygen gas (O₂) from discharge of OH⁻ ions.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_cuso4_inert_soln",
       "variantId": "chem_0620_4.1_cuso4_inert_soln_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "What happens to the colour and pH of CuSO₄(aq) during electrolysis with inert electrodes?",
-      "answer": "Blue colour fades as Cu²⁺ ions are removed; pH decreases (becomes acidic as H₂SO₄ forms).",
+      "prompt": "What happens to the colour of CuSO₄(aq) during electrolysis with inert electrodes, and why?",
+      "answer": "The blue colour fades because blue Cu²⁺ ions are removed from solution.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -873,13 +973,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_cuso4_inert_soln_b",
+      "variantId": "chem_0620_4.1_cuso4_inert_soln_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What happens to the pH of CuSO₄(aq) during electrolysis with inert electrodes, and why?",
+      "answer": "pH decreases (becomes more acidic) because H⁺ and SO₄²⁻ remain, forming H₂SO₄.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_cuso4_cu_eqs",
       "variantId": "chem_0620_4.1_cuso4_cu_eqs_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "Write the cathode and anode half-equations for CuSO₄(aq) electrolysed with copper electrodes.",
-      "answer": "Cathode (−): Cu²⁺(aq) + 2e⁻ → Cu(s).<br>Anode (+): Cu(s) → Cu²⁺(aq) + 2e⁻.",
+      "prompt": "Write the cathode half-equation for CuSO₄(aq) electrolysed with copper electrodes.",
+      "answer": "Cu²⁺(aq) + 2e⁻ → Cu(s) (copper deposits on the cathode).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -921,13 +1032,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_cuso4_cu_eqs_b",
+      "variantId": "chem_0620_4.1_cuso4_cu_eqs_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Write the anode half-equation for CuSO₄(aq) electrolysed with copper electrodes.",
+      "answer": "Cu(s) → Cu²⁺(aq) + 2e⁻ (copper anode dissolves).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_cuso4_cu_obs",
       "variantId": "chem_0620_4.1_cuso4_cu_obs_v1",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the mass and colour observations for CuSO₄(aq) electrolysed with copper electrodes.",
-      "answer": "Cathode gains mass; anode loses mass.<br>Blue colour stays constant as Cu²⁺ enters and leaves at equal rates.",
+      "prompt": "How do the masses of the copper electrodes change during electrolysis of CuSO₄(aq)?",
+      "answer": "The cathode gains mass (copper deposits) and the anode loses mass (copper dissolves).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -965,6 +1087,17 @@
       "failures": 1,
       "repsSinceLast": 8,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_cuso4_cu_obs_b",
+      "variantId": "chem_0620_4.1_cuso4_cu_obs_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What happens to the blue colour of CuSO₄(aq) during electrolysis with copper electrodes, and why?",
+      "answer": "It stays constant, because Cu²⁺ ions enter at the anode at the same rate they are discharged at the cathode.",
       "image": null,
       "imageOn": null
     },
@@ -1022,8 +1155,8 @@
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "State the cathode, anode, and electrolyte needed to electroplate a steel spoon with silver.",
-      "answer": "Cathode (−): steel spoon.<br>Anode (+): pure silver.<br>Electrolyte: aqueous silver salt, e.g. AgNO₃(aq).",
+      "prompt": "Which electrode is the object to be electroplated (e.g. a steel spoon)?",
+      "answer": "The cathode (negative electrode).",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1065,13 +1198,35 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_4.1_electroplating_setup_b",
+      "variantId": "chem_0620_4.1_electroplating_setup_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What material is used as the anode when electroplating a steel spoon with silver?",
+      "answer": "Pure silver (the plating metal).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.1_electroplating_setup_c",
+      "variantId": "chem_0620_4.1_electroplating_setup_c_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What electrolyte is used when electroplating a steel spoon with silver?",
+      "answer": "An aqueous solution containing silver ions, e.g. silver nitrate, AgNO₃(aq).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.2_fuel_cell_basics",
       "variantId": "chem_0620_4.2_fuel_cell_basics_v1",
       "subject": "0620",
       "subtopic": "4.2",
       "type": "flashcard",
-      "prompt": "What does a hydrogen–oxygen fuel cell use and produce, and what is its overall equation?",
-      "answer": "Uses H₂ and O₂ to produce electricity, with water as the only chemical product.<br>2H₂(g) + O₂(g) → 2H₂O(l)",
+      "prompt": "What reactants does a hydrogen–oxygen fuel cell use, and what is its only chemical product?",
+      "answer": "Uses hydrogen (H₂) and oxygen (O₂) to produce electricity, with water (H₂O) as the only chemical product.",
       "mastery": 0.4,
       "stability": 0.3,
       "difficulty": 0.48,
@@ -1109,6 +1264,17 @@
       "failures": 1,
       "repsSinceLast": 8,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_4.2_fuel_cell_basics_b",
+      "variantId": "chem_0620_4.2_fuel_cell_basics_b_v1",
+      "subject": "0620",
+      "subtopic": "4.2",
+      "type": "flashcard",
+      "prompt": "Write the balanced overall symbol equation for a hydrogen–oxygen fuel cell.",
+      "answer": "2H₂(g) + O₂(g) → 2H₂O(l)",
       "image": null,
       "imageOn": null
     },
@@ -1320,9 +1486,9 @@
       "imageOn": null,
       "variantId": "chem_0620_4.1_trap_aqueous_cathode_rule_v1",
       "type": "flashcard",
-      "prompt": "State the rule for predicting whether a metal or hydrogen gas forms at the cathode during electrolysis of an aqueous salt.",
-      "answer": "If the metal is MORE reactive than hydrogen (e.g. K, Na, Ca, Mg, Al, Zn, Fe), H₂ forms.<br>If LESS reactive than hydrogen (Cu, Ag, Au), the metal deposits.",
-      "why": "Writing 'sodium forms at the cathode' in aqueous NaCl as the #1 electrolysis misconception."
+      "prompt": "In aqueous electrolysis, what forms at the cathode if the metal is more reactive than hydrogen?",
+      "answer": "Hydrogen gas (H₂) forms instead of the metal (e.g. for K, Na, Ca, Mg, Al, Zn, Fe salts).",
+      "why": "H⁺ ions from water are discharged more easily than cations of very reactive metals."
     },
     {
       "id": "chem_0620_4.1_trap_aqueous_cathode_rule",
@@ -1351,6 +1517,18 @@
       "why": "Silver is below hydrogen in the reactivity series, so Ag⁺ is discharged instead of H⁺."
     },
     {
+      "id": "chem_0620_4.1_trap_aqueous_cathode_rule_b",
+      "variantId": "chem_0620_4.1_trap_aqueous_cathode_rule_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "In aqueous electrolysis, what forms at the cathode if the metal is less reactive than hydrogen?",
+      "answer": "The metal itself deposits on the cathode (e.g. Cu, Ag, Au).",
+      "why": "Ions of less reactive metals gain electrons more readily than H⁺ ions.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_trap_dilute_h2so4_concentration",
       "subject": "0620",
       "subtopic": "4.1",
@@ -1368,7 +1546,7 @@
       "type": "flashcard",
       "prompt": "During electrolysis of dilute H₂SO₄ with inert electrodes, what happens to the concentration of the sulfuric acid and why?",
       "answer": "It becomes MORE concentrated, because only H⁺ and OH⁻ (water) are discharged; SO₄²⁻ ions are never discharged.",
-      "why": "The exam repeatedly tests that electrolysing dilute H₂SO₄ removes water and concentrates the remaining acid."
+      "why": "Discharging H⁺ and OH⁻ removes water while SO₄²⁻ remains, leaving more concentrated acid."
     },
     {
       "id": "chem_0620_4.1_trap_dilute_h2so4_concentration",
@@ -1412,9 +1590,9 @@
       "imageOn": null,
       "variantId": "chem_0620_4.1_trap_molten_pbbr2_practical_v1",
       "type": "flashcard",
-      "prompt": "In the electrolysis of lead(II) bromide (PbBr₂), why must the solid be heated until molten, and why is it done in a fume cupboard?",
-      "answer": "Must be molten so Pb²⁺ and Br⁻ ions are free to move and conduct.<br>Fume cupboard prevents inhaling toxic bromine (Br₂) vapour.",
-      "why": "Classic the exam & the exam two-part question linking ionic conductivity with laboratory safety."
+      "prompt": "Why must solid lead(II) bromide (PbBr₂) be heated until molten before electrolysis?",
+      "answer": "So that Pb²⁺ and Br⁻ ions are free to move and conduct electric current.",
+      "why": "In solid PbBr₂, ions are fixed in the lattice and cannot carry charge."
     },
     {
       "id": "chem_0620_4.1_trap_molten_pbbr2_practical",
@@ -1443,12 +1621,23 @@
       "why": "In solid PbBr₂ ions are locked in the lattice; melting frees Pb²⁺ and Br⁻ ions to migrate to electrodes."
     },
     {
+      "id": "chem_0620_4.1_trap_molten_pbbr2_practical_b",
+      "variantId": "chem_0620_4.1_trap_molten_pbbr2_practical_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "Why must electrolysis of molten lead(II) bromide (PbBr₂) be carried out in a fume cupboard?",
+      "answer": "To prevent inhaling toxic bromine (Br₂) vapour produced at the anode.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_4.1_charge_carriers",
       "subject": "0620",
       "subtopic": "4.1",
       "type": "flashcard",
-      "prompt": "What carries electric charge in (a) the external wires and (b) the electrolyte during electrolysis?",
-      "answer": "(a) Delocalised electrons move in the external circuit from anode to cathode; (b) mobile ions move in the electrolyte (cations to cathode, anions to anode).",
+      "prompt": "What carries electric charge in the external wires during electrolysis?",
+      "answer": "Delocalised electrons moving through the wires from the anode to the cathode.",
       "why": ""
     },
     {
@@ -1465,6 +1654,17 @@
       ],
       "answer": 0,
       "why": ""
+    },
+    {
+      "id": "chem_0620_4.1_charge_carriers_b",
+      "variantId": "chem_0620_4.1_charge_carriers_b_v1",
+      "subject": "0620",
+      "subtopic": "4.1",
+      "type": "flashcard",
+      "prompt": "What carries electric charge through the electrolyte during electrolysis?",
+      "answer": "Mobile ions: cations (+) move to the cathode and anions (−) move to the anode.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_4.1_inert_electrodes",

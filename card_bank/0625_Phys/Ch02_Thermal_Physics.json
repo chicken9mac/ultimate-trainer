@@ -5,8 +5,8 @@
   "chapterTitle": "Thermal Physics",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 53,
-  "totalVariants": 106,
+  "totalConcepts": 67,
+  "totalVariants": 120,
   "cards": [
     {
       "id": "phys_0625_2.1_solid_particles",
@@ -170,8 +170,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_changes_of_state_names_v1",
       "type": "flashcard",
-      "prompt": "Name the four CIE 0625 changes of state between solids, liquids, and gases.",
-      "answer": "Solid to liquid: melting.<br>Liquid to solid: solidification (freezing).<br>Liquid to gas: boiling/evaporation; gas to liquid: condensation."
+      "prompt": "Name the change of state from solid to liquid.",
+      "answer": "Melting."
     },
     {
       "id": "phys_0625_2.1_changes_of_state_names",
@@ -191,7 +191,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_changes_of_state_names_v2",
       "type": "multiple-choice",
-      "prompt": "What is the CIE 0625 term for a change of state from liquid to solid?",
+      "prompt": "What is the term for a change of state from liquid to solid?",
       "options": [
         "Solidification",
         "Condensation",
@@ -199,6 +199,39 @@
         "Evaporation"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_2.1_changes_of_state_names_b",
+      "variantId": "phys_0625_2.1_changes_of_state_names_b_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "Name the change of state from liquid to solid.",
+      "answer": "Solidification (freezing).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_2.1_changes_of_state_names_c",
+      "variantId": "phys_0625_2.1_changes_of_state_names_c_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "Name the change of state from liquid to gas.",
+      "answer": "Boiling (at the boiling point) or evaporation (at the surface below the boiling point).",
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "phys_0625_2.1_changes_of_state_names_d",
+      "variantId": "phys_0625_2.1_changes_of_state_names_d_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "Name the change of state from gas to liquid.",
+      "answer": "Condensation.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_2.1_condensation_solidification",
@@ -410,8 +443,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_brownian_motion_v1",
       "type": "flashcard",
-      "prompt": "Describe Brownian motion and explain it using CIE particle terminology.",
-      "answer": "Random, erratic motion of microscopic particles (e.g. smoke/pollen) in a fluid.<br>Caused by fast-moving, invisible fluid atoms/molecules colliding unevenly with them."
+      "prompt": "Describe Brownian motion.",
+      "answer": "The random, erratic, jerky motion of microscopic particles (such as smoke or pollen) suspended in a fluid."
     },
     {
       "id": "phys_0625_2.1_brownian_motion",
@@ -439,6 +472,17 @@
         "Smoke particles attract and repel each other magnetically"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_2.1_brownian_motion_b",
+      "variantId": "phys_0625_2.1_brownian_motion_b_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "Explain the cause of Brownian motion in terms of particles.",
+      "answer": "Fast-moving, invisible atoms or molecules of the fluid collide randomly and unevenly with the larger microscopic particles.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_2.1_boyles_law",
@@ -507,7 +551,7 @@
       "variantId": "phys_0625_2.1_boyles_law_particles_v1",
       "type": "flashcard",
       "prompt": "Explain in terms of particles why halving a gas's volume at constant temperature doubles its pressure.",
-      "answer": "At constant temperature, average particle speed stays unchanged.<br>In half the volume, particles hit the walls twice as frequently, doubling force per unit area."
+      "answer": "At constant temperature, average particle speed stays constant. In half the volume, particles hit walls twice as often, doubling pressure."
     },
     {
       "id": "phys_0625_2.1_boyles_law_particles",
@@ -555,7 +599,7 @@
       "variantId": "phys_0625_2.1_pressure_temperature_const_v_v1",
       "type": "flashcard",
       "prompt": "Explain why heating a fixed volume of gas increases its pressure.",
-      "answer": "Higher temperature increases average kinetic energy and speed of particles.<br>They hit the walls more frequently and harder (greater momentum change), increasing pressure."
+      "answer": "Higher temperature increases average particle kinetic energy and speed, so particles hit walls harder and more frequently, raising pressure."
     },
     {
       "id": "phys_0625_2.1_pressure_temperature_const_v",
@@ -602,8 +646,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_thermal_expansion_order_v1",
       "type": "flashcard",
-      "prompt": "Compare the thermal expansion of solids, liquids, and gases at constant pressure and explain why.",
-      "answer": "Gases expand much more than liquids, which expand slightly more than solids.<br>Higher temperature increases particle vibration/speed, pushing particles further apart against weaker forces."
+      "prompt": "Compare the amount of thermal expansion of solids, liquids, and gases at constant pressure.",
+      "answer": "Gases expand much more than liquids, which expand slightly more than solids for the same temperature rise."
     },
     {
       "id": "phys_0625_2.2_thermal_expansion_order",
@@ -633,6 +677,17 @@
       "answer": 0
     },
     {
+      "id": "phys_0625_2.2_thermal_expansion_order_b",
+      "variantId": "phys_0625_2.2_thermal_expansion_order_b_v1",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "Explain in terms of particles and forces why gases expand much more than solids when heated.",
+      "answer": "Heating increases particle speed/vibration; gases have negligible intermolecular forces, whereas solids have strong forces holding particles close.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.2_thermal_expansion_uses",
       "subject": "0625",
       "subtopic": "2.2",
@@ -650,8 +705,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_thermal_expansion_uses_v1",
       "type": "flashcard",
-      "prompt": "Give two everyday consequences or applications of thermal expansion.",
-      "answer": "Consequences: expansion gaps in bridges/railway tracks, sagging overhead cables.<br>Applications: liquid-in-glass thermometers, bimetallic strips in thermostats."
+      "prompt": "Give two everyday problems (consequences) caused by thermal expansion.",
+      "answer": "Bridges and railway tracks can buckle (needing expansion gaps), and overhead cables sag in hot weather."
     },
     {
       "id": "phys_0625_2.2_thermal_expansion_uses",
@@ -679,6 +734,17 @@
         "To reduce friction between train wheels and rails"
       ],
       "answer": 1
+    },
+    {
+      "id": "phys_0625_2.2_thermal_expansion_uses_b",
+      "variantId": "phys_0625_2.2_thermal_expansion_uses_b_v1",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "Give two useful everyday applications of thermal expansion.",
+      "answer": "Liquid-in-glass thermometers (expanding mercury/alcohol) and bimetallic strips in thermostats.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_2.2_internal_energy_temp",
@@ -746,8 +812,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_shc_definition_v1",
       "type": "flashcard",
-      "prompt": "Define specific heat capacity and state its equation and SI unit.",
-      "answer": "Energy required per unit mass per unit temperature increase.<br>c = delta E / (m * delta theta); SI unit: J/(kg degrees C) or J/(kg K)."
+      "prompt": "Define specific heat capacity.",
+      "answer": "The energy required per unit mass per unit temperature increase of a substance."
     },
     {
       "id": "phys_0625_2.2_shc_definition",
@@ -777,6 +843,17 @@
       "answer": 1
     },
     {
+      "id": "phys_0625_2.2_shc_definition_b",
+      "variantId": "phys_0625_2.2_shc_definition_b_v1",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "State the equation and SI unit for specific heat capacity c.",
+      "answer": "c = ΔE / (m × Δθ); SI unit: J/(kg °C) or J/(kg K).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.2_shc_experiment_method",
       "subject": "0625",
       "subtopic": "2.2",
@@ -795,7 +872,7 @@
       "variantId": "phys_0625_2.2_shc_experiment_method_v1",
       "type": "flashcard",
       "prompt": "Outline how to measure the specific heat capacity of a metal block experimentally.",
-      "answer": "Measure mass m, insulate block, insert electric heater and thermometer.<br>Measure V, I, time t, and temperature rise delta theta; calculate c = (V * I * t) / (m * delta theta)."
+      "answer": "Measure mass m, insulate block, insert heater and thermometer. Measure V, I, time t, and Δθ; calculate c = (V × I × t) / (m × Δθ)."
     },
     {
       "id": "phys_0625_2.2_shc_experiment_method",
@@ -891,7 +968,7 @@
       "variantId": "phys_0625_2.2_shc_reduce_error_v1",
       "type": "flashcard",
       "prompt": "State two practical precautions to improve accuracy in a metal-block specific heat capacity experiment.",
-      "answer": "1. Lag/insulate the metal block to reduce heat loss to the room.<br>2. Add a drop of oil in the thermometer/heater holes for good thermal contact."
+      "answer": "Insulate/lag the metal block to reduce heat loss, and add a drop of oil in the heater/thermometer holes for good thermal contact."
     },
     {
       "id": "phys_0625_2.2_shc_reduce_error",
@@ -1130,8 +1207,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_boiling_vs_evaporation_v1",
       "type": "flashcard",
-      "prompt": "State three key differences between boiling and evaporation.",
-      "answer": "Boiling: occurs at one fixed boiling point, throughout the liquid (bubbles form), fast.<br>Evaporation: occurs at any temperature below boiling point, at surface only, slower."
+      "prompt": "How do boiling and evaporation differ in the temperature at which they happen?",
+      "answer": "Boiling occurs only at one fixed boiling point; evaporation occurs at any temperature below the boiling point."
     },
     {
       "id": "phys_0625_2.2_boiling_vs_evaporation",
@@ -1161,6 +1238,17 @@
       "answer": 3
     },
     {
+      "id": "phys_0625_2.2_boiling_vs_evaporation_b",
+      "variantId": "phys_0625_2.2_boiling_vs_evaporation_b_v1",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "How do boiling and evaporation differ in where they occur in a liquid?",
+      "answer": "Boiling occurs rapidly throughout the whole liquid (forming bubbles); evaporation occurs slowly at the surface only.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.2_evaporation_factors",
       "subject": "0625",
       "subtopic": "2.2",
@@ -1179,7 +1267,7 @@
       "variantId": "phys_0625_2.2_evaporation_factors_v1",
       "type": "flashcard",
       "prompt": "State three factors that increase the rate of evaporation of a liquid.",
-      "answer": "1. Higher temperature (more particles have enough energy).<br>2. Larger surface area.<br>3. Air movement (draught/wind) across the surface."
+      "answer": "Higher temperature (more energetic particles), larger surface area, and air movement (wind/draught) across the surface."
     },
     {
       "id": "phys_0625_2.2_evaporation_factors",
@@ -1371,7 +1459,7 @@
       "variantId": "phys_0625_2.3_conduction_experiment_v1",
       "type": "flashcard",
       "prompt": "Describe a simple experiment to compare thermal conductivity of different metal rods.",
-      "answer": "Attach identical pins with wax to equal-length rods of different metals, heat one end equally, and time how fast each pin drops.<br>Fastest drop = best conductor."
+      "answer": "Wax identical pins to equal-length rods of different metals, heat one end equally, and time pin drops; fastest drop = best conductor."
     },
     {
       "id": "phys_0625_2.3_conduction_experiment",
@@ -1467,7 +1555,7 @@
       "variantId": "phys_0625_2.3_convection_experiment_v1",
       "type": "flashcard",
       "prompt": "Describe an experiment to demonstrate convection in water.",
-      "answer": "Place a potassium manganate(VII) crystal at the bottom of a beaker of water and heat gently beneath it.<br>A purple plume rises, spreads across the top, and sinks at the sides."
+      "answer": "Put a KMnO₄ crystal at the bottom of a water beaker and heat gently beneath it; a purple plume rises, spreads across the top, and sinks at the sides."
     },
     {
       "id": "phys_0625_2.3_convection_experiment",
@@ -1514,8 +1602,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_radiation_basics_v1",
       "type": "flashcard",
-      "prompt": "What type of wave is thermal radiation, which objects emit it, and does it need a medium?",
-      "answer": "Infrared electromagnetic radiation.<br>Emitted by all objects above 0 K; requires no medium (travels through a vacuum)."
+      "prompt": "What type of wave is thermal radiation, and does it require a medium?",
+      "answer": "Infrared electromagnetic radiation; it requires no medium and can travel through a vacuum."
     },
     {
       "id": "phys_0625_2.3_radiation_basics",
@@ -1545,6 +1633,17 @@
       "answer": 2
     },
     {
+      "id": "phys_0625_2.3_radiation_basics_b",
+      "variantId": "phys_0625_2.3_radiation_basics_b_v1",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "type": "flashcard",
+      "prompt": "Which objects emit thermal (infrared) radiation?",
+      "answer": "All objects at any temperature above absolute zero (0 K).",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.3_surface_colour_texture",
       "subject": "0625",
       "subtopic": "2.3",
@@ -1562,8 +1661,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_surface_colour_texture_v1",
       "type": "flashcard",
-      "prompt": "Compare dull black surfaces and shiny white/silver surfaces as emitters, absorbers, and reflectors of IR.",
-      "answer": "Dull black: best emitter and absorber, worst reflector.<br>Shiny white/silver: worst emitter and absorber, best reflector."
+      "prompt": "How effective is a dull black surface as an emitter, absorber, and reflector of infrared radiation?",
+      "answer": "Best emitter, best absorber, and worst reflector of infrared radiation."
     },
     {
       "id": "phys_0625_2.3_surface_colour_texture",
@@ -1591,6 +1690,17 @@
         "Glossy white"
       ],
       "answer": 2
+    },
+    {
+      "id": "phys_0625_2.3_surface_colour_texture_b",
+      "variantId": "phys_0625_2.3_surface_colour_texture_b_v1",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "type": "flashcard",
+      "prompt": "How effective is a shiny white or silver surface as an emitter, absorber, and reflector of infrared radiation?",
+      "answer": "Worst emitter, worst absorber, and best reflector of infrared radiation.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_2.3_radiation_temp_area",
@@ -1659,7 +1769,7 @@
       "variantId": "phys_0625_2.3_leslies_cube_exp_v1",
       "type": "flashcard",
       "prompt": "How do you compare radiation emission from different surfaces using a Leslie's cube?",
-      "answer": "Fill the cube with hot water so all faces are at the same temperature.<br>Place an infrared detector at equal distance from each face; dull black gives the highest reading."
+      "answer": "Fill cube with hot water (equal face temperatures); place IR detector at equal distance from each face — dull black gives the highest reading."
     },
     {
       "id": "phys_0625_2.3_leslies_cube_exp",
@@ -1707,7 +1817,7 @@
       "variantId": "phys_0625_2.3_thermal_balance_v1",
       "type": "flashcard",
       "prompt": "When does an object stay at constant temperature, heat up, or cool down by radiation?",
-      "answer": "Constant temp: rate of absorption = rate of emission.<br>Heats up if absorption > emission; cools down if emission > absorption."
+      "answer": "Constant temp: absorption rate = emission rate. Warms up if absorption > emission; cools if emission > absorption."
     },
     {
       "id": "phys_0625_2.3_thermal_balance",
@@ -1755,7 +1865,7 @@
       "variantId": "phys_0625_2.3_earth_temperature_balance_v1",
       "type": "flashcard",
       "prompt": "How do atmospheric greenhouse gases increase the Earth's average temperature?",
-      "answer": "Greenhouse gases absorb outgoing infrared radiation and re-radiate it back towards Earth, so incoming energy exceeds outgoing until a higher balance temp is reached."
+      "answer": "Greenhouse gases absorb outgoing IR and re-emit it towards Earth, so Earth warms until outgoing radiation balances incoming solar radiation."
     },
     {
       "id": "phys_0625_2.3_earth_temperature_balance",
@@ -1898,8 +2008,8 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_vacuum_flask_vacuum_v1",
       "type": "flashcard",
-      "prompt": "In a vacuum flask, what heat-transfer methods are reduced by the vacuum gap and the plastic stopper?",
-      "answer": "Vacuum between double walls stops conduction and convection (no particles).<br>Plastic stopper reduces conduction, convection, and evaporation."
+      "prompt": "In a vacuum flask, which heat-transfer methods are stopped by the vacuum gap between the walls?",
+      "answer": "Conduction and convection, because both require particles of a medium."
     },
     {
       "id": "phys_0625_2.3_vacuum_flask_vacuum",
@@ -1927,6 +2037,17 @@
         "Conduction and radiation"
       ],
       "answer": 0
+    },
+    {
+      "id": "phys_0625_2.3_vacuum_flask_vacuum_b",
+      "variantId": "phys_0625_2.3_vacuum_flask_vacuum_b_v1",
+      "subject": "0625",
+      "subtopic": "2.3",
+      "type": "flashcard",
+      "prompt": "In a vacuum flask, which heat-transfer methods are reduced by the insulated plastic stopper?",
+      "answer": "Conduction (plastic is an insulator), convection, and evaporation.",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "phys_0625_2.3_everyday_fire_heater",
@@ -2040,9 +2161,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_trap_movable_piston_v1",
       "type": "flashcard",
-      "prompt": "A gas trapped by a frictionless movable piston is heated slowly. What happens to its volume and final pressure?",
-      "answer": "Particles move faster and hit harder, pushing the piston outwards so volume INCREASES.<br>The piston stops when internal gas pressure equals external atmospheric pressure again, so final pressure stays CONSTANT.",
-      "why": "2022-2024 mark schemes highlight that candidates wrongly assume heating always raises pressure even when a piston can move."
+      "prompt": "A gas trapped by a frictionless movable piston is heated slowly. What happens to its volume, and why?",
+      "answer": "Particles move faster and hit the piston harder, pushing it outwards so the gas volume increases.",
+      "why": "Because the piston is free to move, the gas expands rather than staying at fixed volume."
     },
     {
       "id": "phys_0625_2.1_trap_movable_piston",
@@ -2071,6 +2192,17 @@
       "why": "The movable piston expands until internal pressure balances external atmospheric pressure, keeping final pressure constant."
     },
     {
+      "id": "phys_0625_2.1_trap_movable_piston_b",
+      "variantId": "phys_0625_2.1_trap_movable_piston_b_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "When gas behind a frictionless movable piston is heated slowly, what happens to its final pressure, and why?",
+      "answer": "Final pressure stays constant: expansion stops once internal gas pressure again equals external atmospheric pressure.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.1_trap_kelvin_proportionality",
       "subject": "0625",
       "subtopic": "2.1",
@@ -2086,9 +2218,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_trap_kelvin_proportionality_v1",
       "type": "flashcard",
-      "prompt": "Does doubling a gas's Celsius temperature (e.g. 20 C to 40 C) double its particle kinetic energy or pressure at constant volume?",
-      "answer": "NO — average particle kinetic energy and gas pressure (at constant V) are directly proportional to KELVIN temperature (T = theta + 273), not Celsius.<br>20 C (293 K) to 40 C (313 K) is only a ~7% increase.",
-      "why": "Using Celsius instead of Kelvin in gas pressure/temperature ratios is a classic past papers detail."
+      "prompt": "Does doubling Celsius temperature (20 °C to 40 °C) double average particle kinetic energy or pressure at constant volume?",
+      "answer": "No — kinetic energy and gas pressure (at constant V) are directly proportional to Kelvin temperature (T = θ + 273), not Celsius.",
+      "why": "20 °C (293 K) to 40 °C (313 K) is only a ~7% increase in Kelvin temperature."
     },
     {
       "id": "phys_0625_2.1_trap_kelvin_proportionality",
@@ -2132,9 +2264,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.1_trap_brownian_evidence_v1",
       "type": "flashcard",
-      "prompt": "In a Brownian motion smoke-cell experiment, what particles do you actually see, and what does this prove?",
-      "answer": "You see larger microscopic smoke particles (NOT air molecules, which are far too small to see).<br>Their jerky motion proves that much smaller, lighter, fast-moving invisible air molecules bombard them randomly.",
-      "why": "Saying 'we see air molecules moving randomly' immediately loses the the exam mark."
+      "prompt": "In a Brownian motion smoke-cell experiment, which particles do you actually see under the microscope?",
+      "answer": "Larger microscopic smoke particles — NOT air molecules, which are far too small to see.",
+      "why": "Visible specks of smoke reflect light while air molecules remain invisible."
     },
     {
       "id": "phys_0625_2.1_trap_brownian_evidence",
@@ -2163,6 +2295,17 @@
       "why": "Air molecules are far too small to see; we observe larger smoke particles knocked about by lighter, fast-moving air molecules."
     },
     {
+      "id": "phys_0625_2.1_trap_brownian_evidence_b",
+      "variantId": "phys_0625_2.1_trap_brownian_evidence_b_v1",
+      "subject": "0625",
+      "subtopic": "2.1",
+      "type": "flashcard",
+      "prompt": "What does the jerky Brownian motion of visible smoke particles prove about air molecules?",
+      "answer": "It proves that invisible air molecules are much smaller, lighter, and moving rapidly and randomly.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.2_trap_heating_cooling_curve",
       "subject": "0625",
       "subtopic": "2.2",
@@ -2179,8 +2322,8 @@
       "variantId": "phys_0625_2.2_trap_heating_cooling_curve_v1",
       "type": "flashcard",
       "prompt": "On a cooling curve of a hot liquid, why is the curve steepest at the start and flatter later?",
-      "answer": "Rate of cooling is greater when the temperature difference between the liquid and the room is larger.<br>As the liquid nears room temperature, the temperature difference drops so the cooling rate (gradient) decreases.",
-      "why": "The exam regularly asks why the temperature drop in the first 60 s is greater than in the last 60 s."
+      "answer": "Rate of cooling increases with temperature difference from the room; as the liquid cools, this difference shrinks and cooling slows.",
+      "why": "The temperature drop in the first 60 s is always larger than in the last 60 s."
     },
     {
       "id": "phys_0625_2.2_trap_heating_cooling_curve",
@@ -2224,9 +2367,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_cooling_precautions_v1",
       "type": "flashcard",
-      "prompt": "What control variables must be kept constant In a cooling-rate investigation?",
+      "prompt": "What control variables must be kept constant in a cooling-rate investigation?",
       "answer": "Keep water volume (mass), initial starting temperature, beaker material/size, and room temperature constant for a fair test.",
-      "why": "The exam fair-test questions require identifying controlled variables like starting temperature and volume."
+      "why": "Controlling mass, starting temperature, beaker, and room temperature ensures a fair test."
     },
     {
       "id": "phys_0625_2.2_trap_cooling_precautions",
@@ -2252,7 +2395,7 @@
         "Volume of water and initial starting temperature"
       ],
       "answer": 3,
-      "why": "The exam fair-test questions require identifying controlled variables like starting temperature and volume."
+      "why": "A fair test controls variables such as water volume, starting temperature, and room temperature."
     },
     {
       "id": "phys_0625_2.2_trap_cooling_lid_stir",
@@ -2270,9 +2413,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.2_trap_cooling_lid_stir_v1",
       "type": "flashcard",
-      "prompt": "In a hot-water cooling experiment, why stir before readings and how does a lid cut heat loss?",
-      "answer": "Stirring ensures uniform water temperature throughout the beaker.<br>A lid reduces heat loss mainly by preventing convection currents and evaporation.",
-      "why": "A lid traps warm moist air above the water, strongly reducing heat loss by convection and evaporation."
+      "prompt": "In a hot-water cooling experiment, why should you stir the water before taking each temperature reading?",
+      "answer": "To ensure the water has a uniform temperature throughout the beaker.",
+      "why": "Prevents measuring only hotter surface water or cooler bottom water."
     },
     {
       "id": "phys_0625_2.2_trap_cooling_lid_stir",
@@ -2301,6 +2444,17 @@
       "why": "A lid traps warm moist air above the water, strongly reducing heat loss by convection and evaporation."
     },
     {
+      "id": "phys_0625_2.2_trap_cooling_lid_stir_b",
+      "variantId": "phys_0625_2.2_trap_cooling_lid_stir_b_v1",
+      "subject": "0625",
+      "subtopic": "2.2",
+      "type": "flashcard",
+      "prompt": "In a hot-water cooling experiment, how does placing a lid on the beaker reduce thermal energy loss?",
+      "answer": "It traps warm moist air above the water, strongly reducing heat loss by convection and evaporation.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "phys_0625_2.2_trap_bimetallic_strip",
       "subject": "0625",
       "subtopic": "2.2",
@@ -2317,8 +2471,8 @@
       "variantId": "phys_0625_2.2_trap_bimetallic_strip_v1",
       "type": "flashcard",
       "prompt": "When a bimetallic strip (e.g. brass bonded to iron) is heated, which way does it bend?",
-      "answer": "The metal that expands MORE (brass) becomes longer and forms the OUTSIDE of the curve.<br>So the strip bends TOWARDS the metal that expands LESS (iron).",
-      "why": "Students frequently reverse the bend direction by assuming the more-expanding metal curves inwards."
+      "answer": "The metal that expands more (brass) becomes longer on the outside, so the strip bends towards the metal that expands less (iron).",
+      "why": "The outer arc of a curve is longer than the inner arc."
     },
     {
       "id": "phys_0625_2.2_trap_bimetallic_strip",
@@ -2408,9 +2562,9 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_trap_convection_phrasing_v1",
       "type": "flashcard",
-      "prompt": "What phrasing earns ZERO marks in CIE convection questions, and what is the correct wording?",
-      "answer": "NEVER say 'heat rises' or 'individual particles become less dense'.<br>Say: the heated FLUID expands, becomes less dense, and rises.",
-      "why": "Mark schemes explicitly penalise 'heat rises' and 'particles become less dense'."
+      "prompt": "Why is saying \"heat rises\" inaccurate for convection, and what is the accurate physical explanation?",
+      "answer": "Heat is energy, not a fluid. The heated fluid expands, becomes less dense, and rises (individual particles do not change density).",
+      "why": "Density decreases because particle spacing increases across the heated region of fluid."
     },
     {
       "id": "phys_0625_2.3_trap_convection_phrasing",
@@ -2428,7 +2582,7 @@
       "imageOn": null,
       "variantId": "phys_0625_2.3_trap_convection_phrasing_v2",
       "type": "multiple-choice",
-      "prompt": "Which explanation of convection in air uses acceptable CIE 0625 mark-scheme wording?",
+      "prompt": "Which explanation accurately describes convection in heated air?",
       "options": [
         "Heated air expands, becomes less dense than cooler air, and rises",
         "Heat naturally rises to the ceiling",
@@ -2436,7 +2590,7 @@
         "Warm air loses mass when heated so it rises"
       ],
       "answer": 0,
-      "why": "Mark schemes explicitly penalise 'heat rises' and 'particles become less dense'."
+      "why": "The heated fluid expands, becomes less dense, and rises; heat itself is energy, not a rising substance."
     },
     {
       "id": "phys_0625_2.3_trap_metal_feels_colder",
@@ -2455,8 +2609,8 @@
       "variantId": "phys_0625_2.3_trap_metal_feels_colder_v1",
       "type": "flashcard",
       "prompt": "A metal block and a wooden block sit in the same room. Why does the metal feel colder when touched?",
-      "answer": "Both are at the EXACT SAME room temperature.<br>Metal is a much better thermal conductor (free electrons), so it conducts thermal energy away from your warmer hand much faster.",
-      "why": "Candidates often wrongly claim the metal block has a lower temperature than the wood."
+      "answer": "Both are at the same room temperature, but metal is a far better thermal conductor (free electrons) and conducts heat from your hand faster.",
+      "why": "Skin senses rate of heat transfer leaving the hand, not the object's temperature directly."
     },
     {
       "id": "phys_0625_2.3_trap_metal_feels_colder",
@@ -2501,8 +2655,8 @@
       "variantId": "phys_0625_2.3_trap_black_cools_faster_v1",
       "type": "flashcard",
       "prompt": "Two identical hot cans of water — one painted dull black, one shiny silver — cool in a room. Which cools faster and why?",
-      "answer": "The DULL BLACK can cools faster.<br>A dull black surface is both the best absorber AND the best emitter of infrared radiation (shiny silver is a poor emitter, keeping water hot longer).",
-      "why": "Students often think 'black holds heat in' because black absorbs sunlight well, forgetting that good absorbers are also good emitters."
+      "answer": "The dull black can cools faster, because dull black is the best emitter of infrared radiation (shiny silver is a poor emitter).",
+      "why": "Good absorbers of infrared radiation are also good emitters of infrared radiation."
     },
     {
       "id": "phys_0625_2.3_trap_black_cools_faster",

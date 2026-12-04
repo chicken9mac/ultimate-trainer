@@ -5,8 +5,8 @@
   "chapterTitle": "Chemical Energetics",
   "syllabusVersion": "2026-2028",
   "generatedAt": "2026-11-30",
-  "totalConcepts": 19,
-  "totalVariants": 38,
+  "totalConcepts": 25,
+  "totalVariants": 46,
   "cards": [
     {
       "id": "chem_0620_5.1_exo_def",
@@ -350,8 +350,8 @@
       "subject": "0620",
       "subtopic": "5.1",
       "type": "flashcard",
-      "prompt": "On an exothermic reaction pathway diagram, which way do the Ea and ΔH arrows point?",
-      "answer": "Ea arrow: upward from reactants to the peak.<br>ΔH arrow: downward from reactants to products.",
+      "prompt": "On an exothermic reaction pathway diagram, which way does the activation energy (Ea) arrow point?",
+      "answer": "Upward, from the reactants energy level to the peak of the curve.",
       "mastery": 0.18,
       "stability": 0.16,
       "difficulty": 0.5,
@@ -389,6 +389,17 @@
       "failures": 1,
       "repsSinceLast": 9,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_5.1_exo_diagram_arrows_b",
+      "variantId": "chem_0620_5.1_exo_diagram_arrows_b_v1",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "On an exothermic reaction pathway diagram, which way does the ΔH arrow point?",
+      "answer": "Downward, from the reactants energy level to the lower products energy level.",
       "image": null,
       "imageOn": null
     },
@@ -446,8 +457,8 @@
       "subject": "0620",
       "subtopic": "5.1",
       "type": "flashcard",
-      "prompt": "On an endothermic reaction pathway diagram, which way do the Ea and ΔH arrows point?",
-      "answer": "Ea arrow: upward from reactants to the peak.<br>ΔH arrow: upward from reactants to products.",
+      "prompt": "On an endothermic reaction pathway diagram, which way does the ΔH arrow point?",
+      "answer": "Upward, from the reactants energy level to the higher products energy level.",
       "mastery": 0.18,
       "stability": 0.16,
       "difficulty": 0.5,
@@ -489,13 +500,24 @@
       "imageOn": null
     },
     {
+      "id": "chem_0620_5.1_endo_diagram_arrows_b",
+      "variantId": "chem_0620_5.1_endo_diagram_arrows_b_v1",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "On an endothermic reaction pathway diagram, which way does the activation energy (Ea) arrow point?",
+      "answer": "Upward, from the reactants energy level to the peak of the curve.",
+      "image": null,
+      "imageOn": null
+    },
+    {
       "id": "chem_0620_5.1_bond_break_make",
       "variantId": "chem_0620_5.1_bond_break_make_v1",
       "subject": "0620",
       "subtopic": "5.1",
       "type": "flashcard",
-      "prompt": "Is bond breaking endothermic or exothermic? What about bond making?",
-      "answer": "Bond breaking is endothermic (absorbs energy).<br>Bond making is exothermic (releases energy).",
+      "prompt": "Is bond breaking endothermic or exothermic?",
+      "answer": "Endothermic — energy must be absorbed to break chemical bonds.",
       "mastery": 0.18,
       "stability": 0.16,
       "difficulty": 0.5,
@@ -533,6 +555,17 @@
       "failures": 1,
       "repsSinceLast": 9,
       "lastRating": 3,
+      "image": null,
+      "imageOn": null
+    },
+    {
+      "id": "chem_0620_5.1_bond_break_make_b",
+      "variantId": "chem_0620_5.1_bond_break_make_b_v1",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "Is bond making endothermic or exothermic?",
+      "answer": "Exothermic — energy is released when new chemical bonds form.",
       "image": null,
       "imageOn": null
     },
@@ -793,8 +826,8 @@
       "variantId": "chem_0620_5.1_trap_catalyst_pathway_diagram_v1",
       "type": "flashcard",
       "prompt": "How does adding a catalyst change a reaction pathway diagram?",
-      "answer": "Lowers the activation energy (Ea) peak only.<br>Reactant level, product level, and ΔH remain completely UNCHANGED.",
-      "why": "Students often wrongly shift the product energy line or ΔH arrow when sketching a catalysed pathway."
+      "answer": "It lowers the activation energy (Ea) peak only; reactant level, product level, and ΔH stay unchanged.",
+      "why": "A catalyst provides an alternative pathway with lower Ea without altering initial or final energy."
     },
     {
       "id": "chem_0620_5.1_trap_catalyst_pathway_diagram",
@@ -840,7 +873,7 @@
       "type": "flashcard",
       "prompt": "For H₂ + Br₂ → 2HBr, ΔH = −103 kJ/mol, H−H = 436, Br−Br = 193. Find the H−Br bond energy.",
       "answer": "Σbroken = 436 + 193 = 629.<br>ΔH = broken − formed → −103 = 629 − 2(H−Br).<br>2(H−Br) = 732 → H−Br = 366 kJ/mol.",
-      "why": "Reverse bond-energy algebra with a negative ΔH is one of the highest-error mark schemes."
+      "why": "Substitute the negative sign of ΔH into ΔH = Σ(bonds broken) − Σ(bonds formed) before solving."
     },
     {
       "id": "chem_0620_5.1_trap_reverse_bond_energy",
@@ -884,9 +917,9 @@
       "imageOn": null,
       "variantId": "chem_0620_5.1_trap_double_bond_counting_v1",
       "type": "flashcard",
-      "prompt": "List the exact bonds broken and formed in C₂H₄ + H₂ → C₂H₆.",
-      "answer": "Broken: 1 C=C, 4 C−H, 1 H−H (or just 1 C=C + 1 H−H).<br>Formed: 1 C−C, 6 C−H (or just 1 C−C + 2 C−H).",
-      "why": "Note the distinction between that C₂H₄ has 4 C−H bonds + 1 C=C (NOT 2 C−C bonds) and CO₂ has 2 C=O bonds."
+      "prompt": "Which bonds are broken in C₂H₄ + H₂ → C₂H₆?",
+      "answer": "1 C=C bond, 4 C−H bonds, and 1 H−H bond (or net: 1 C=C and 1 H−H).",
+      "why": "C₂H₄ contains one C=C double bond (not two C−C single bonds) plus four C−H bonds."
     },
     {
       "id": "chem_0620_5.1_trap_double_bond_counting",
@@ -913,6 +946,17 @@
       ],
       "answer": 1,
       "why": "Each CO₂ (O=C=O) has 2 C=O bonds (2×2 = 4) and each H₂O (H−O−H) has 2 O−H bonds (2×2 = 4)."
+    },
+    {
+      "id": "chem_0620_5.1_trap_double_bond_counting_b",
+      "variantId": "chem_0620_5.1_trap_double_bond_counting_b_v1",
+      "subject": "0620",
+      "subtopic": "5.1",
+      "type": "flashcard",
+      "prompt": "Which bonds are formed in C₂H₄ + H₂ → C₂H₆?",
+      "answer": "1 C−C bond and 6 C−H bonds (or net: 1 C−C and 2 C−H).",
+      "image": null,
+      "imageOn": null
     },
     {
       "id": "chem_0620_5.1_exo_examples",

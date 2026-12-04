@@ -590,7 +590,7 @@
       "subject": "0610",
       "subtopic": "1.2",
       "type": "flashcard",
-      "prompt": "What is a dichotomous key and how is it used?",
+      "prompt": "What is a dichotomous key?",
       "answer": "A series of paired, contrasting statements based on observable features used step-by-step to identify an organism.",
       "mastery": 0.55,
       "stability": 0.42,
@@ -1359,7 +1359,7 @@
       "subject": "0610",
       "subtopic": "1.3",
       "type": "flashcard",
-      "prompt": "List the four main groups of arthropods in the 0610 syllabus.",
+      "prompt": "List the four main groups of arthropods.",
       "answer": "Myriapods, insects, arachnids, and crustaceans.",
       "mastery": 0.38,
       "stability": 0.28,
@@ -1753,9 +1753,9 @@
       "imageOn": null,
       "variantId": "bio_0610_1.1_trap_excretion_vs_egestion_v1",
       "type": "flashcard",
-      "prompt": "Distinguish between excretion and egestion.",
-      "answer": "Excretion removes metabolic waste products (e.g. CO2, urea) and excess substances; egestion removes undigested food (faeces) that was never absorbed into body cells.",
-      "why": "Mark schemes repeatedly penalise calling faeces removal 'excretion' — faeces are undigested, not metabolic waste."
+      "prompt": "How does excretion differ from egestion?",
+      "answer": "Excretion removes metabolic waste (CO₂, urea) and excess substances; egestion removes undigested faeces never absorbed by cells.",
+      "why": "Faeces have never entered body cells or metabolism, so their removal is egestion, not excretion."
     },
     {
       "id": "bio_0610_1.1_trap_excretion_vs_egestion",
@@ -1801,7 +1801,7 @@
       "type": "flashcard",
       "prompt": "How do binomial names show which two species are most closely related?",
       "answer": "Species sharing the same FIRST name (genus) are most closely related, even if others share the second word.",
-      "why": "The exam often gives traps like Felis catus vs Panthera leo vs Panthera tigris — shared genus determines close relatedness."
+      "why": "For example, Panthera leo and Panthera tigris share the genus Panthera and are more closely related than Felis catus."
     },
     {
       "id": "bio_0610_1.2_trap_binomial_closely_related",
@@ -1847,7 +1847,7 @@
       "type": "flashcard",
       "prompt": "How must a binomial scientific name be formatted in print and handwriting?",
       "answer": "Capitalised Genus followed by lowercase species; italicised in print (e.g. Homo sapiens) or underlined when handwritten.",
-      "why": "The exam often gives traps like Felis catus vs Panthera leo vs Panthera tigris — shared genus determines close relatedness."
+      "why": "Binomial naming gives every species one internationally agreed two-part scientific name."
     },
     {
       "id": "bio_0610_1.2_trap_binomial_closely_related_p2",
@@ -1891,9 +1891,9 @@
       "imageOn": null,
       "variantId": "bio_0610_1.2_trap_infertile_hybrid_v1",
       "type": "flashcard",
-      "prompt": "A horse and a donkey can mate to produce a mule, which is infertile. Why are horses and donkeys different species?",
-      "answer": "Members of the same species must reproduce to produce FERTILE offspring; because mules are infertile, horses and donkeys are separate species.",
-      "why": "past papers tests whether candidates remember the key word 'fertile' in the CIE species definition."
+      "prompt": "A horse and a donkey can mate to produce an infertile mule. Why are horses and donkeys different species?",
+      "answer": "Members of the same species must reproduce to produce FERTILE offspring; because mules are infertile, they are separate species.",
+      "why": "Fertile offspring is the essential condition in the biological definition of a species."
     },
     {
       "id": "bio_0610_1.2_trap_infertile_hybrid",
@@ -1939,7 +1939,7 @@
       "type": "flashcard",
       "prompt": "Compare cell walls across plants, fungi, bacteria (prokaryotes), and animals.",
       "answer": "Plants: cellulose cell wall. Fungi & bacteria: non-cellulose cell walls. Animals: no cell wall.",
-      "why": "The exam classification tables frequently test that bacterial/fungal cell walls are NOT made of cellulose."
+      "why": "Only plant cell walls are made of cellulose; bacterial and fungal cell walls have different compositions."
     },
     {
       "id": "bio_0610_1.3_trap_cell_walls_and_viruses",
@@ -1984,8 +1984,8 @@
       "variantId": "bio_0610_1.3_trap_cell_walls_and_viruses_p2_v1",
       "type": "flashcard",
       "prompt": "Why are viruses excluded from the five kingdoms of living organisms?",
-      "answer": "Viruses are non-cellular (only a protein coat and genetic material) and cannot carry out life processes such as respiration, growth, or reproduction without a host cell.",
-      "why": "The exam classification tables frequently test that bacterial/fungal cell walls are NOT made of cellulose."
+      "answer": "Viruses are non-cellular (protein coat + genetic material) and cannot carry out respiration, growth, or reproduction without a host.",
+      "why": "Outside a host cell, viruses show none of the characteristics of living organisms."
     },
     {
       "id": "bio_0610_1.3_trap_cell_walls_and_viruses_p2",

@@ -6,7 +6,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What were Hitler's three main foreign policy aims in Mein Kampf and his speeches?",
-    "answer": "(1) Abolish the Treaty of Versailles; (2) unite all German speakers (incl. Austria) into Greater Germany and gain Lebensraum ('living space') in Eastern Europe; (3) destroy Communism ('expulsion of the Marxist poison').",
+    "answer": "1) Abolish Versailles; 2) unite German speakers and win Lebensraum ('living space') in Eastern Europe; 3) destroy Communism.",
     "why": ""
   },
   {
@@ -16,7 +16,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What secret rearmament targets did Hitler set immediately after becoming Chancellor in 1933?",
-    "answer": "He instructed his military commanders to treble the army from 100,000 to 300,000 men and to build 1,000 warplanes for a new air force (Luftwaffe) in defiance of the Treaty of Versailles.",
+    "answer": "Treble the army from 100,000 to 300,000 men and build 1,000 warplanes for a secret air force (Luftwaffe).",
     "why": ""
   },
   {
@@ -26,7 +26,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What happened in the Saar Basin on 13th January 1935?",
-    "answer": "In the League-supervised plebiscite required 15 years after the Treaty of Versailles, over 90% of voters in the Saar voted to reunite with Germany, giving Hitler a major propaganda boost and his valuable coalfields.",
+    "answer": "In the League plebiscite, over 90% of Saar voters chose to reunite with Germany — a propaganda boost plus vital coalfields.",
     "why": ""
   },
   {
@@ -46,7 +46,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What agreement did Britain sign with Germany in June 1935 that undermined both the Treaty of Versailles and the Stresa Front?",
-    "answer": "The Anglo-German Naval Agreement (18th June 1935), which allowed Germany to build its navy up to 35% (roughly one-third) of the tonnage of the British Royal Navy (and 45% in submarines).",
+    "answer": "The Anglo-German Naval Agreement (June 1935), letting Germany build a navy up to 35% of the Royal Navy (and 45% in submarines).",
     "why": ""
   },
   {
@@ -55,8 +55,8 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "When did Hitler remilitarise the Rhineland, and what international crisis distracted the world's attention at the time?",
-    "answer": "7th March 1936, while the world's attention was focused on Mussolini's conquest of Abyssinia.",
+    "prompt": "When did Hitler remilitarise the Rhineland, and what crisis distracted Britain and France?",
+    "answer": "7 March 1936, while Britain and France were distracted by Mussolini's invasion of Abyssinia.",
     "why": ""
   },
   {
@@ -66,7 +66,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why was the remilitarisation of the Rhineland in March 1936 an enormous gamble for Hitler?",
-    "answer": "Despite early rearmament, the German army was still far weaker than the French army; if France had marched in, Germany could not have defended itself and Hitler would have been forced to withdraw in humiliation.",
+    "answer": "Germany's army was still far weaker than France's; French resistance would have forced a humiliating German retreat.",
     "why": ""
   },
   {
@@ -96,7 +96,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What anti-communist alliances did Germany sign in 1936 and 1937?",
-    "answer": "The Anti-Comintern Pact with Japan in November 1936 (aimed against the Communist International and the USSR), which Italy joined in November 1937 to form the Rome-Berlin-Tokyo Axis alliance.",
+    "answer": "The Anti-Comintern Pact with Japan (Nov 1936), joined by Italy in Nov 1937 to form the Rome–Berlin–Tokyo Axis.",
     "why": ""
   },
   {
@@ -165,8 +165,16 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "Who attended the Munich Conference (29–30 September 1938), who was excluded, and what was agreed?",
-    "answer": "Britain, France, Germany, and Italy attended (excluding Czechoslovakia and the USSR). Chamberlain and Daladier gave Hitler the whole Sudetenland for a promise of no further demands ('peace for our time').",
+    "prompt": "Which powers attended the Munich Conference (Sept 1938), and who was excluded?",
+    "answer": "Britain, France, Germany, and Italy attended; Czechoslovakia and the USSR were excluded.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq3_q143_12_p3_b",
+    "subtopic": "KQ3",
+    "type": "flashcard",
+    "prompt": "What was agreed at the Munich Conference (29–30 Sept 1938)?",
+    "answer": "Chamberlain and Daladier gave Hitler the Sudetenland in return for his promise of no further territorial demands.",
     "why": ""
   },
   {
@@ -175,8 +183,8 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "When did Hitler invade the rest of Czechoslovakia, and why was it fundamentally different from earlier moves?",
-    "answer": "15th March 1939; there were no ethnic Germans to unify and no Versailles grievance—it was naked aggression for Lebensraum, proving Hitler's promises were worthless.",
+    "prompt": "Why was Hitler's invasion of the rest of Czechoslovakia (15 March 1939) a turning point?",
+    "answer": "No ethnic Germans or Versailles grievance existed — it was naked aggression for Lebensraum, proving Hitler's promises were worthless.",
     "why": ""
   },
   {
@@ -236,7 +244,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What domestic and economic arguments were made FOR Appeasement in the 1930s?",
-    "answer": "(1) Many Britons felt Versailles was too harsh; (2) the Great Depression meant Britain and France could not afford war; (3) memories of WWI horrors made war an absolute last resort.",
+    "answer": "1) Many Britons felt Versailles was too harsh; 2) the Depression drained budgets; 3) memories of WWI horrors made war a last resort.",
     "why": ""
   },
   {
@@ -246,7 +254,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What strategic and military arguments were made FOR Appeasement in the 1930s?",
-    "answer": "(1) The USA was isolationist and the British Empire was reluctant to fight; (2) Britain's armed forces were unready and needed time to rearm; (3) Nazi Germany was viewed as a buffer against Soviet Communism.",
+    "answer": "1) USA was isolationist; 2) Britain needed time to rearm; 3) Nazi Germany was viewed as a buffer against Soviet Communism.",
     "why": ""
   },
   {
@@ -296,7 +304,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What was the Non-Intervention Committee set up during the Spanish Civil War (1936)?",
-    "answer": "Created by Britain and France and signed by 27 countries (including Germany, Italy, and the USSR) to ban foreign weapons and troops from Spain so the conflict would not escalate into a European war.",
+    "answer": "An Anglo-French body signed by 27 states banning foreign arms/troops in Spain to stop escalation (ignored by Germany, Italy, USSR).",
     "why": ""
   },
   {
@@ -365,8 +373,16 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "What happened at Guernica on 26 April 1937, and how did it affect Britain and France?",
-    "answer": "Germany's Condor Legion carpet-bombed the Basque town, killing hundreds of civilians and testing terror-bombing—horrifying British and French public opinion and deepening fear of air war, which reinforced Appeasement.",
+    "prompt": "What happened at Guernica on 26 April 1937?",
+    "answer": "Germany's Condor Legion carpet-bombed the Basque town, killing hundreds of civilians and testing terror-bombing.",
+    "why": ""
+  },
+  {
+    "id": "hist_0470_kq3_q151_20_p2_b",
+    "subtopic": "KQ3",
+    "type": "flashcard",
+    "prompt": "How did the bombing of Guernica (1937) affect British and French policy?",
+    "answer": "Public horror at civilian air raids deepened fear of modern aerial warfare, reinforcing Appeasement.",
     "why": ""
   },
   {
@@ -436,7 +452,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "How did Hitler expand Germany's armed forces between 1933 and 1935?",
-    "answer": "From Versailles caps (100,000 soldiers, 6 battleships, 0 planes), he announced conscription and a 500,000-man army target in 1935, plus the Anglo-German Naval Agreement allowing 35% of the Royal Navy.",
+    "answer": "Reintroduced conscription (500,000-man army target) and Luftwaffe in 1935, plus the Naval Agreement allowing 35% of Britain's navy.",
     "why": ""
   },
   {
@@ -455,8 +471,8 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "How many German troops entered the Rhineland in March 1936, and why did Hitler call those 48 hours his most nerve-wracking?",
-    "answer": "Over 32,000 troops marched in with strict orders to retreat if the larger French army resisted—French action would have humiliated and possibly toppled Hitler.",
+    "prompt": "Why did Hitler call the 48 hours after entering the Rhineland (March 1936) his most nerve-wracking?",
+    "answer": "His 32,000 troops had orders to retreat if France resisted, which would have humiliated and possibly toppled him.",
     "why": ""
   },
   {
@@ -476,7 +492,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why did Mussolini NOT stop Hitler's Anschluss with Austria in March 1938?",
-    "answer": "Following joint intervention in Spain, the 1936 Rome-Berlin Axis, and the 1937 Anti-Comintern Pact, Mussolini told Chancellor Kurt Schuschnigg that Italy would no longer defend Austria.",
+    "answer": "After joint intervention in Spain, the 1936 Rome–Berlin Axis, and 1937 Anti-Comintern Pact, Mussolini refused to defend Austria.",
     "why": ""
   },
   {
@@ -486,7 +502,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "How did Hitler force Austrian Chancellor Kurt Schuschnigg to resign in Feb–Mar 1938?",
-    "answer": "In Feb 1938 Hitler bullied Schuschnigg into making Nazi Arthur Seyss-Inquart Interior Minister; when Schuschnigg called a snap independence plebiscite in March, Hitler threatened invasion, forcing his resignation.",
+    "answer": "Forced Nazi Seyss-Inquart in as Interior Minister (Feb 1938), then threatened invasion when Schuschnigg called an independence plebiscite.",
     "why": ""
   },
   {
@@ -526,7 +542,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why did Hitler invade the rest of Czechoslovakia in March 1939 after forcing President Emil Hácha to surrender?",
-    "answer": "(1) First step toward Lebensraum in Eastern Europe; (2) seizing Czech coal, iron, gold reserves, and the Škoda Works armaments complex; (3) removing a potential hostile flank in Central Europe.",
+    "answer": "1) First step toward Eastern Lebensraum; 2) seizing Czech coal, iron, gold, and Škoda arms works; 3) removing a hostile flank.",
     "why": ""
   },
   {
@@ -576,7 +592,7 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why was Hitler shocked when Britain and France declared war over Poland in September 1939?",
-    "answer": "After they backed down over rearmament, the Rhineland, Spain, Austria, the Sudetenland, and Prague, Hitler believed they were bluffing over Poland once the Nazi-Soviet Pact neutralised the USSR.",
+    "answer": "After Britain and France backed down six times (rearmament to Prague), Hitler thought they were bluffing once the Nazi–Soviet Pact was signed.",
     "why": ""
   },
   {
@@ -586,8 +602,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why did Adolf Hitler sign a Ten-Year Non-Aggression Pact with Poland in January 1934?",
-    "answer": "To reassure Britain and France that his intentions were peaceful while Germany was still too weak to fight, to undermine France's eastern alliance with Poland, and to buy time to rearm—before tearing it up in April 1939.",
-    "why": "Shows Hitler's tactical deception early in his rule, contradicting claims he wanted war immediately."
+    "answer": "To appear peaceful while Germany was weak, undermine France's Polish alliance, and buy time to rearm (before tearing it up in 1939).",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_german_polish_pact_1934",
@@ -612,8 +628,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "How did Hitler use the May 1935 Franco-Soviet Pact of Mutual Assistance to justify remilitarising the Rhineland in March 1936?",
-    "answer": "Hitler claimed the alliance between France and the USSR broke the spirit of the 1925 Locarno Treaty and encircled Germany on two fronts, giving him a propaganda pretext that entering the Rhineland was purely 'self-defence'.",
-    "why": "Crucial 6-mark detail on *how* Hitler justified the Rhineland gamble and won sympathy in Britain."
+    "answer": "Claimed the France–USSR pact broke Locarno and encircled Germany on two fronts, framing the Rhineland move as 'self-defence'.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_franco_soviet_pact_1935",
@@ -637,9 +653,9 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "What was the Hossbach Memorandum (Nov 1937), and why does it matter in WWII causation essays?",
-    "answer": "Colonel Friedrich Hossbach's notes of a secret meeting where Hitler told generals to prepare to seize Austria and Czechoslovakia for Lebensraum by 1943–45—evidence he planned aggression rather than merely reacting.",
-    "why": "High-level 10-mark evidence weighing whether Hitler followed a deliberate timetable for war or was an opportunist."
+    "prompt": "What was the Hossbach Memorandum (Nov 1937)?",
+    "answer": "Notes of a secret meeting where Hitler told generals to prepare to seize Austria and Czechoslovakia for Lebensraum by 1943–45.",
+    "why": "Used as evidence that Hitler planned expansion deliberately rather than merely improvising."
   },
   {
     "id": "hist_0470_kq3_hossbach_memorandum_1937",
@@ -664,8 +680,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "How did foreign intervention in the Spanish Civil War (1936–39) accelerate World War II?",
-    "answer": "Fighting side by side for Franco cemented the Rome-Berlin Axis, while Anglo-French non-intervention convinced Hitler that Britain and France were too weak to confront Fascist aggression.",
-    "why": "Links Spain directly to the collapse of peace by 1939."
+    "answer": "Fighting together for Franco cemented the Rome–Berlin Axis, while Western non-intervention convinced Hitler Britain and France were weak.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_spain_italy_ussr_roles",
@@ -690,8 +706,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "What military support did Italy and the USSR send to the Spanish Civil War (1936–39)?",
-    "answer": "Mussolini sent ~70,000 Italian ground troops, tanks, and aircraft to Franco (far more manpower than Germany), while Stalin sent tanks, aircraft, and advisers to the Republicans.",
-    "why": "Balances Germany's Condor Legion with Italy's huge ground commitment and Soviet aid to the Republic."
+    "answer": "Mussolini sent ~70,000 Italian troops, tanks, and planes to Franco; Stalin sent tanks, aircraft, and advisers to the Republicans.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_spain_italy_ussr_roles_p2",
@@ -768,8 +784,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why was excluding the USSR from the September 1938 Munich Conference a catastrophic turning point?",
-    "answer": "Despite Soviet mutual defence treaties with Czechoslovakia and France, Chamberlain and Daladier excluded Stalin—convincing him the West wanted to steer Hitler eastward and pushing him toward the 1939 Nazi-Soviet Pact.",
-    "why": "Bridges Munich (1938) directly to the Nazi-Soviet Pact (1939)—a favourite 6-mark/10-mark causal chain."
+    "answer": "Excluding Stalin despite Soviet defence treaties convinced him the West wanted Hitler to attack east, pushing him to the Nazi–Soviet Pact.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_munich_ussr_exclusion_trap",
@@ -819,9 +835,9 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "What was the British Guarantee of Poland (31 March 1939), and what was its strategic flaw?",
-    "answer": "Issued after Hitler seized Prague (15 Mar 1939), Britain and France formally guaranteed Polish independence—ending Appeasement—but geographically could not aid Poland directly without the USSR.",
-    "why": "Key spring-1939 milestone showing both the end of Appeasement and why Soviet cooperation was crucial."
+    "prompt": "What was the British Guarantee of Poland (31 March 1939), and its main strategic flaw?",
+    "answer": "Britain and France pledged to defend Poland (ending Appeasement), but could not reach Poland militarily without Soviet cooperation.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_polish_guarantee_pact_of_steel_p2",
@@ -845,9 +861,9 @@
     "subject": "0470",
     "subtopic": "KQ3",
     "type": "flashcard",
-    "prompt": "What territorial demands did Hitler make on Poland in 1939, and why did Poland refuse?",
-    "answer": "Return of the Free City of Danzig (95% German) and an extraterritorial road/railway across the Polish Corridor to East Prussia. Having seen Czechoslovakia dismembered after Munich, Poland refused.",
-    "why": "Pinpoints the exact flashpoint between Prague (March 1939) and the German invasion of Poland (1 September 1939)."
+    "prompt": "What territorial demands did Hitler make on Poland in 1939?",
+    "answer": "Return of the Free City of Danzig and an extraterritorial road/railway across the Polish Corridor to East Prussia.",
+    "why": "Having seen Czechoslovakia carved up after Munich, Poland refused."
   },
   {
     "id": "hist_0470_kq3_danzig_polish_corridor_1939",
@@ -872,8 +888,8 @@
     "subtopic": "KQ3",
     "type": "flashcard",
     "prompt": "Why did Adolf Hitler—a fanatical anti-Communist—sign the Nazi-Soviet Pact with Stalin in August 1939?",
-    "answer": "(1) To avoid a disastrous two-front war (as in WWI) when invading Poland; (2) to gamble that Britain and France would abandon Poland once the USSR was neutralised; (3) to secure Soviet oil, grain, and raw materials against any British naval blockade.",
-    "why": "Mirror of Stalin's motives: 0470 the exam(b)/(c) frequently asks who benefited more from the Pact, Hitler or Stalin."
+    "answer": "1) Avoid a two-front war when invading Poland; 2) hope Britain/France would back down; 3) secure Soviet oil and grain against blockade.",
+    "why": ""
   },
   {
     "id": "hist_0470_kq3_hitler_motives_nazi_soviet_pact",

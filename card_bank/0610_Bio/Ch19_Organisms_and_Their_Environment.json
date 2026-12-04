@@ -5,9 +5,19 @@
     "subject": "0610",
     "subtopic": "19.1",
     "type": "flashcard",
-    "prompt": "What is the principal source of energy input to biological systems, and how does energy flow through an ecosystem?",
-    "answer": "The Sun is the principal source of energy input to biological systems.\nEnergy flows linearly (non-cyclically): light energy is trapped as chemical energy by producers via photosynthesis, transferred along food chains, and eventually lost to the environment as heat.",
-    "why": "Core CIE 19.1 distinction: matter (carbon/nitrogen) cycles, whereas energy flows one-way and is never recycled."
+    "prompt": "What is the principal source of energy input to biological systems?",
+    "answer": "The Sun, whose light energy is captured by producers via photosynthesis as chemical energy.",
+    "why": "Almost all food chains begin with producers converting solar light energy into chemical energy."
+  },
+  {
+    "id": "bio_0610_19.1_sun_principal_energy_source_b",
+    "variantId": "bio_0610_19.1_sun_principal_energy_source_b_v1",
+    "subject": "0610",
+    "subtopic": "19.1",
+    "type": "flashcard",
+    "prompt": "How does energy flow through an ecosystem?",
+    "answer": "Non-cyclically (one-way): chemical energy passes along food chains and is eventually lost to the environment as heat.",
+    "why": "Matter (carbon, nitrogen) is recycled, whereas energy flows one-way and is never recycled."
   },
   {
     "id": "bio_0610_19.1_sun_principal_energy_source",
@@ -31,9 +41,39 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Define producer, consumer, decomposer, and trophic level in exact CIE 0610 wording.",
-    "answer": "Producer: an organism that makes its own organic nutrients, usually using energy from sunlight through photosynthesis.\nConsumer: an organism that gets its energy by feeding on other organisms.\nDecomposer: an organism that gets its energy from dead or waste organic material.\nTrophic level: the position of an organism in a food chain, food web, or ecological pyramid.",
-    "why": "Verbatim CIE 0610 19.2 definitions frequently tested for 1–2 marks each."
+    "prompt": "Define a producer.",
+    "answer": "An organism that makes its own organic nutrients, usually using energy from sunlight through photosynthesis.",
+    "why": "Green plants and algae form the first trophic level in most food chains."
+  },
+  {
+    "id": "bio_0610_19.2_food_chain_web_trophic_defs_b",
+    "variantId": "bio_0610_19.2_food_chain_web_trophic_defs_b_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Define a consumer.",
+    "answer": "An organism that gets its energy by feeding on other organisms.",
+    "why": "Consumers are classified as primary, secondary, tertiary, or quaternary by their feeding position."
+  },
+  {
+    "id": "bio_0610_19.2_food_chain_web_trophic_defs_c",
+    "variantId": "bio_0610_19.2_food_chain_web_trophic_defs_c_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Define a decomposer.",
+    "answer": "An organism that gets its energy from dead or waste organic material.",
+    "why": "Bacteria and fungi act as decomposers, recycling mineral ions back into the soil."
+  },
+  {
+    "id": "bio_0610_19.2_food_chain_web_trophic_defs_d",
+    "variantId": "bio_0610_19.2_food_chain_web_trophic_defs_d_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Define a trophic level.",
+    "answer": "The position of an organism in a food chain, food web, or ecological pyramid.",
+    "why": "Producers occupy trophic level 1, primary consumers level 2, secondary consumers level 3, and so on."
   },
   {
     "id": "bio_0610_19.2_food_chain_web_trophic_defs",
@@ -57,9 +97,29 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Define herbivore and carnivore, and state what the arrows in a food chain or food web represent.",
-    "answer": "Herbivore: an animal that gets its energy by eating plants.\nCarnivore: an animal that gets its energy by eating other animals.\nArrows represent the DIRECTION OF ENERGY TRANSFER from one organism to the next (never 'is eaten by' or 'eats').",
-    "why": "Writing 'shows what eats what' loses the mark; always write 'direction of energy transfer'."
+    "prompt": "Define a herbivore.",
+    "answer": "An animal that gets its energy by eating plants.",
+    "why": "Herbivores are primary consumers at the second trophic level."
+  },
+  {
+    "id": "bio_0610_19.2_herbivore_carnivore_arrows_b",
+    "variantId": "bio_0610_19.2_herbivore_carnivore_arrows_b_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Define a carnivore.",
+    "answer": "An animal that gets its energy by eating other animals.",
+    "why": "Carnivores occupy secondary, tertiary, or higher consumer trophic levels."
+  },
+  {
+    "id": "bio_0610_19.2_herbivore_carnivore_arrows_c",
+    "variantId": "bio_0610_19.2_herbivore_carnivore_arrows_c_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "What do the arrows in a food chain or food web represent?",
+    "answer": "The direction of energy transfer from one organism to the next.",
+    "why": "Always state 'direction of energy transfer' rather than 'eats' or 'is eaten by'."
   },
   {
     "id": "bio_0610_19.2_herbivore_carnivore_arrows",
@@ -83,9 +143,9 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why energy transfer between trophic levels is inefficient (~90% lost, only ~10% passed on).",
-    "answer": "About 90% of energy is lost at each trophic level through:\n1) Respiration (lost as heat/thermal energy) and movement/maintaining body temperature.\n2) Undigested food lost as faeces (egestion) and metabolic waste (excretion).\n3) Uneaten parts of organisms (e.g. roots, bones, fur).",
-    "why": "High-frequency 3-mark mark schemes—give specific biological mechanisms (respiration/heat, faeces, uneaten parts)."
+    "prompt": "State three main ways ~90% of energy is lost between consecutive trophic levels.",
+    "answer": "1. Respiration (lost as heat) and movement. 2. Undigested food in faeces and metabolic waste. 3. Uneaten parts (bones, roots, fur).",
+    "why": "Only ~10% of energy is converted into new biomass available to the next trophic level."
   },
   {
     "id": "bio_0610_19.2_energy_loss_90_percent",
@@ -109,9 +169,9 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why food chains usually have fewer than five trophic levels.",
-    "answer": "Because ~90% of energy is lost to the environment at every trophic level (through respiration/heat, faeces, and uneaten parts).\nAfter four transfers, too little energy remains to support a viable population of organisms at a fifth or higher trophic level.",
-    "why": "Directly links 90% energy loss to the short length of real food chains."
+    "prompt": "Why do food chains usually have fewer than five trophic levels?",
+    "answer": "~90% of energy is lost at each trophic level (as heat, waste, uneaten parts), leaving too little energy to support a 5th level.",
+    "why": "After four transfers, remaining energy cannot sustain a viable population of top predators."
   },
   {
     "id": "bio_0610_19.2_fewer_than_five_trophic_levels",
@@ -135,9 +195,9 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain why there is a greater efficiency in supplying green plants as human food compared to feeding crop plants to livestock and then eating the livestock.",
-    "answer": "Eating crop plants directly creates a shorter food chain (2 trophic levels instead of 3).\nThis avoids the ~90% energy loss that occurs inside livestock via animal respiration (heat), movement, and waste (faeces/urine), so the same land area can feed far more humans.",
-    "why": "Exact CIE 19.2 Supplement objective—mention shorter food chain / fewer trophic levels / less energy lost via livestock respiration."
+    "prompt": "Why is it more energy-efficient for humans to eat crop plants directly than to eat livestock fed on crops?",
+    "answer": "It creates a shorter food chain (2 levels vs 3), avoiding ~90% energy loss in livestock via respiration, movement, and waste.",
+    "why": "The same area of farmland yields far more human food energy when crops are eaten directly."
   },
   {
     "id": "bio_0610_19.2_human_efficiency_eating_plants",
@@ -161,9 +221,19 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "What is a pyramid of numbers, and why can it be inverted or non-pyramid shaped?",
-    "answer": "A pyramid of numbers shows the number of individual organisms at each trophic level (producers at the bottom).\nIt ignores organism SIZE: e.g. 1 huge oak tree (narrow base) can feed thousands of caterpillars (wide bar), or 1 fox can host hundreds of parasitic fleas (inverted top).",
-    "why": "Recognise a tiny bottom bar as '1 large tree' and a wide top bar as 'many tiny parasites'."
+    "prompt": "What does a pyramid of numbers represent?",
+    "answer": "The number of individual organisms at each trophic level of a food chain (producers at the base).",
+    "why": "Bar width represents the count of individuals, regardless of how big or small each organism is."
+  },
+  {
+    "id": "bio_0610_19.2_pyramid_of_numbers_limitations_b",
+    "variantId": "bio_0610_19.2_pyramid_of_numbers_limitations_b_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Why can a pyramid of numbers be inverted or non-pyramid shaped?",
+    "answer": "It ignores organism size: e.g. 1 huge oak tree supports thousands of caterpillars, or 1 fox hosts hundreds of fleas.",
+    "why": "A single very large producer creates a narrow base, while tiny parasites create a wide top bar."
   },
   {
     "id": "bio_0610_19.2_pyramid_of_numbers_limitations",
@@ -187,9 +257,19 @@
     "subject": "0610",
     "subtopic": "19.2",
     "type": "flashcard",
-    "prompt": "Explain the advantages of using a pyramid of biomass and a pyramid of energy over a pyramid of numbers.",
-    "answer": "Pyramid of biomass shows total dry mass at each trophic level (accounts for organism size, usually pyramid-shaped, though rarely inverted in rapidly reproducing phytoplankton).\nPyramid of energy shows energy transferred per unit area per year — it is ALWAYS pyramid-shaped because energy is lost at every trophic level.",
-    "why": "CIE 19.2 Supplement specifically highlights why a pyramid of energy is the most accurate representation (never inverted!)."
+    "prompt": "Why is a pyramid of biomass usually more accurate than a pyramid of numbers?",
+    "answer": "It plots total dry mass at each trophic level, accounting for organism size (so 1 oak tree has a wide base).",
+    "why": "Occasionally inverted in oceans where fast-reproducing phytoplankton have low standing mass."
+  },
+  {
+    "id": "bio_0610_19.2_pyramid_of_biomass_vs_energy_b",
+    "variantId": "bio_0610_19.2_pyramid_of_biomass_vs_energy_b_v1",
+    "subject": "0610",
+    "subtopic": "19.2",
+    "type": "flashcard",
+    "prompt": "Why is a pyramid of energy ALWAYS pyramid-shaped?",
+    "answer": "It shows energy transferred per unit area per year, and energy is always lost (~90%) at every trophic level.",
+    "why": "Because energy can never increase moving up trophic levels, an energy pyramid can never be inverted."
   },
   {
     "id": "bio_0610_19.2_pyramid_of_biomass_vs_energy",
@@ -213,9 +293,29 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe the six key processes in the carbon cycle.",
-    "answer": "Removes CO₂ from air: 1) Photosynthesis (plants convert CO₂ to organic compounds).\nTransfers carbon: 2) Feeding (along food chains); 3) Decomposition (by fungi/bacteria); 4) Fossilisation (dead organisms under pressure/no oxygen form fossil fuels).\nReturns CO₂ to air: 5) Respiration (plants, animals, decomposers); 6) Combustion (burning fossil fuels/wood).",
-    "why": "Only ONE biological process removes CO₂ from the atmosphere: photosynthesis."
+    "prompt": "Which biological process removes carbon dioxide from the atmosphere in the carbon cycle?",
+    "answer": "Photosynthesis: green plants and algae absorb CO₂ and convert it into organic carbon compounds.",
+    "why": "Photosynthesis is the only biological process that removes CO₂ from the air."
+  },
+  {
+    "id": "bio_0610_19.3_carbon_cycle_processes_b",
+    "variantId": "bio_0610_19.3_carbon_cycle_processes_b_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "Which three carbon-cycle processes transfer carbon between organisms or into fossil fuels?",
+    "answer": "Feeding (along food chains), decomposition (by bacteria/fungi), and fossilisation (forming coal, oil, gas).",
+    "why": "Fossilisation occurs when dead organisms are buried under pressure with no oxygen."
+  },
+  {
+    "id": "bio_0610_19.3_carbon_cycle_processes_c",
+    "variantId": "bio_0610_19.3_carbon_cycle_processes_c_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "Which two processes return carbon dioxide to the atmosphere in the carbon cycle?",
+    "answer": "Respiration (by plants, animals, and decomposers) and combustion (burning fossil fuels or wood).",
+    "why": "Both processes oxidise carbon compounds, releasing CO₂ gas back into the air."
   },
   {
     "id": "bio_0610_19.3_carbon_cycle_processes",
@@ -239,9 +339,9 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "By which exact biological process do decomposers return carbon from dead organisms to the atmosphere as CO₂?",
-    "answer": "By RESPIRATION (aerobic respiration of bacteria and fungi breaking down organic compounds in dead matter and releasing CO₂).",
-    "why": "Mark schemes detail: saying 'decomposition releases CO₂' without naming RESPIRATION often loses the mark!"
+    "prompt": "By which exact biological process do decomposers return carbon from dead matter to the air as CO₂?",
+    "answer": "By aerobic respiration of decomposer bacteria and fungi breaking down organic compounds.",
+    "why": "Always name respiration specifically—decomposition breaks matter down, and respiration releases CO₂."
   },
   {
     "id": "bio_0610_19.3_carbon_cycle_decomposers_trap",
@@ -265,9 +365,29 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Explain nitrogen fixation in the nitrogen cycle, naming the two natural ways it happens.",
-    "answer": "Nitrogen fixation converts unreactive atmospheric nitrogen gas (N₂) into nitrogen-containing ions (ammonium/nitrates) usable by plants.\nOccurs via: 1) Nitrogen-fixing bacteria (living in root nodules of leguminous plants like peas/clover, or free-living in soil); 2) Lightning (high energy combines N₂ and O₂ into nitrogen oxides → nitrates in rain).",
-    "why": "Do NOT confuse nitrogen-fixing bacteria (N₂ → ammonium/nitrates) with denitrifying bacteria (nitrates → N₂)!"
+    "prompt": "What is nitrogen fixation in the nitrogen cycle?",
+    "answer": "Converting unreactive atmospheric nitrogen gas (N₂) into nitrogen-containing ions (ammonium or nitrates) usable by plants.",
+    "why": "Plants cannot absorb N₂ gas directly and rely on fixed nitrogen ions from the soil."
+  },
+  {
+    "id": "bio_0610_19.3_nitrogen_fixation_b",
+    "variantId": "bio_0610_19.3_nitrogen_fixation_b_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "Where are nitrogen-fixing bacteria found in ecosystems?",
+    "answer": "In root nodules of leguminous plants (peas, clover, beans) or free-living in soil, where they convert N₂ into ammonium/nitrates.",
+    "why": "Legumes supply carbohydrates to root-nodule bacteria in exchange for fixed nitrogen."
+  },
+  {
+    "id": "bio_0610_19.3_nitrogen_fixation_c",
+    "variantId": "bio_0610_19.3_nitrogen_fixation_c_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "How does lightning contribute to nitrogen fixation?",
+    "answer": "High electrical energy combines N₂ and O₂ in air into nitrogen oxides, which dissolve in rain to form soil nitrates.",
+    "why": "Lightning provides the high activation energy needed to break the strong N≡N triple bond."
   },
   {
     "id": "bio_0610_19.3_nitrogen_fixation",
@@ -291,9 +411,9 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "What is the role of decomposers in the nitrogen cycle (including deamination)?",
-    "answer": "Decomposers (bacteria and fungi) break down proteins in dead plants/animals and urea in animal waste.\nThrough decomposition and deamination of amino acids, they release ammonium ions (NH₄⁺) into the soil.",
-    "why": "Decomposers produce AMMONIUM IONS (NH₄⁺), NOT nitrates or N₂ gas directly."
+    "prompt": "What is the role of decomposers in the nitrogen cycle?",
+    "answer": "Bacteria and fungi break down proteins in dead organisms and urea in waste, deaminating amino acids to release ammonium ions (NH₄⁺).",
+    "why": "Decomposers produce ammonium ions (NH₄⁺), which nitrifying bacteria later oxidise to nitrates."
   },
   {
     "id": "bio_0610_19.3_decomposition_deamination_ammonification",
@@ -317,9 +437,19 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe nitrification in the nitrogen cycle, naming the bacteria and the soil condition they require.",
-    "answer": "Nitrifying bacteria convert ammonium ions (NH₄⁺) in the soil into nitrites and then into nitrate ions (NO₃⁻).\nThis is an oxidation process, so nitrifying bacteria require well-aerated (oxygen-rich / aerobic) soil.",
-    "why": "Ploughing soil increases aeration → boosts nitrifying bacteria (more NO₃⁻) and suppresses anaerobic denitrifying bacteria."
+    "prompt": "What chemical conversion do nitrifying bacteria carry out in soil?",
+    "answer": "They convert soil ammonium ions (NH₄⁺) into nitrites and then into nitrate ions (NO₃⁻).",
+    "why": "Plants readily absorb nitrate ions (NO₃⁻) through their roots to make amino acids."
+  },
+  {
+    "id": "bio_0610_19.3_nitrification_b",
+    "variantId": "bio_0610_19.3_nitrification_b_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "Why do nitrifying bacteria require well-aerated soil?",
+    "answer": "Nitrification is an aerobic oxidation process, so nitrifying bacteria need oxygen in soil air spaces.",
+    "why": "Ploughing and draining soil adds oxygen, boosting nitrifying bacteria and nitrate availability."
   },
   {
     "id": "bio_0610_19.3_nitrification",
@@ -343,9 +473,19 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "Describe denitrification, stating the bacteria involved, the soil conditions that favour it, and its effect on crops.",
-    "answer": "Denitrifying bacteria convert soil nitrate ions (NO₃⁻) back into atmospheric nitrogen gas (N₂).\nThey thrive in waterlogged, anaerobic (oxygen-poor) soils and REDUCE soil fertility by removing nitrates needed by crops.",
-    "why": "The exam favourite: draining/ploughing waterlogged fields adds O₂ and stops anaerobic denitrifying bacteria."
+    "prompt": "What chemical conversion do denitrifying bacteria carry out in soil?",
+    "answer": "They convert soil nitrate ions (NO₃⁻) back into atmospheric nitrogen gas (N₂).",
+    "why": "Denitrification reverses nitrogen fixation and lowers the nitrate content of soil."
+  },
+  {
+    "id": "bio_0610_19.3_denitrification_b",
+    "variantId": "bio_0610_19.3_denitrification_b_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "In which soil conditions do denitrifying bacteria thrive, reducing soil fertility?",
+    "answer": "Waterlogged, anaerobic (oxygen-poor) soils, where they deplete nitrates needed by crop plants.",
+    "why": "Draining and ploughing waterlogged fields adds oxygen and suppresses anaerobic denitrifiers."
   },
   {
     "id": "bio_0610_19.3_denitrification",
@@ -369,9 +509,19 @@
     "subject": "0610",
     "subtopic": "19.3",
     "type": "flashcard",
-    "prompt": "How do plants take up nitrate ions from soil and what do they use them to make?",
-    "answer": "Plants absorb nitrate ions (NO₃⁻) through root hair cells by active transport (against a concentration gradient, using energy from respiration).\nThey combine nitrates with carbohydrates to synthesise amino acids and proteins for growth.",
-    "why": "Links Ch3 active transport, Ch6 plant nutrition, and Ch19 nitrogen cycle cleanly."
+    "prompt": "How do plants absorb nitrate ions from the soil?",
+    "answer": "Through root hair cells by active transport (against a concentration gradient, using energy from respiration).",
+    "why": "Soil nitrate concentration is usually lower than inside root hair cells."
+  },
+  {
+    "id": "bio_0610_19.3_plant_assimilation_nitrates_b",
+    "variantId": "bio_0610_19.3_plant_assimilation_nitrates_b_v1",
+    "subject": "0610",
+    "subtopic": "19.3",
+    "type": "flashcard",
+    "prompt": "What do plants use absorbed nitrate ions to make?",
+    "answer": "They combine nitrates with carbohydrates to synthesise amino acids and proteins for growth.",
+    "why": "Without sufficient nitrates, protein synthesis slows and plant growth becomes stunted."
   },
   {
     "id": "bio_0610_19.3_plant_assimilation_nitrates",
@@ -395,9 +545,29 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Define population, community, and ecosystem in exact CIE 0610 wording.",
-    "answer": "Population: a group of organisms of ONE SPECIES living in the same area, at the same time.\nCommunity: all of the populations of DIFFERENT SPECIES in an ecosystem.\nEcosystem: a unit containing the community of organisms and their ENVIRONMENT, interacting together.",
-    "why": "Population = ONE species + same area + same time; Ecosystem MUST include 'environment'."
+    "prompt": "Define a population.",
+    "answer": "A group of organisms of one species living in the same area, at the same time.",
+    "why": "All three criteria matter: one species, same area, and same time."
+  },
+  {
+    "id": "bio_0610_19.4_population_community_ecosystem_defs_b",
+    "variantId": "bio_0610_19.4_population_community_ecosystem_defs_b_v1",
+    "subject": "0610",
+    "subtopic": "19.4",
+    "type": "flashcard",
+    "prompt": "Define a community.",
+    "answer": "All of the populations of different species in an ecosystem.",
+    "why": "A community includes all living (biotic) populations interacting in an area."
+  },
+  {
+    "id": "bio_0610_19.4_population_community_ecosystem_defs_c",
+    "variantId": "bio_0610_19.4_population_community_ecosystem_defs_c_v1",
+    "subject": "0610",
+    "subtopic": "19.4",
+    "type": "flashcard",
+    "prompt": "Define an ecosystem.",
+    "answer": "A unit containing the community of organisms and their environment, interacting together.",
+    "why": "Unlike a community, an ecosystem includes both living organisms and their non-living environment."
   },
   {
     "id": "bio_0610_19.4_population_community_ecosystem_defs",
@@ -421,9 +591,9 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "State the four main factors affecting the rate of population growth of an organism.",
-    "answer": "1) Food supply (availability of nutrients).\n2) Competition (for food, space, light, mates).\n3) Predation.\n4) Disease.",
-    "why": "Exact four CIE 19.4 syllabus factors—memorise all four for list/explain questions."
+    "prompt": "State the four main factors affecting the rate of population growth.",
+    "answer": "1. Food supply. 2. Competition (for food, space, light, mates). 3. Predation. 4. Disease.",
+    "why": "These limiting factors control how quickly a population can grow and its maximum size."
   },
   {
     "id": "bio_0610_19.4_factors_affecting_population_growth",
@@ -447,9 +617,19 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Describe and explain the lag phase and exponential (log) phase of a sigmoid population growth curve.",
-    "answer": "Lag phase: slow initial increase in numbers as organisms adapt/acclimatise to the new environment, synthesise enzymes, and only a few individuals are reproducing.\nExponential (log) phase: rapid increase in population size because food/space are abundant, limiting factors are absent, and birth rate is much greater than death rate.",
-    "why": "Always state the relative comparison of birth rate vs death rate for full Supplement marks!"
+    "prompt": "Explain the lag phase of a sigmoid population growth curve.",
+    "answer": "Slow initial growth as organisms adapt to the new environment, synthesise enzymes, and only a few individuals reproduce.",
+    "why": "Birth rate is only slightly greater than death rate at the start."
+  },
+  {
+    "id": "bio_0610_19.4_sigmoid_lag_and_log_phases_b",
+    "variantId": "bio_0610_19.4_sigmoid_lag_and_log_phases_b_v1",
+    "subject": "0610",
+    "subtopic": "19.4",
+    "type": "flashcard",
+    "prompt": "Explain the exponential (log) phase of a sigmoid population growth curve.",
+    "answer": "Rapid population growth because food and space are abundant, limiting factors are absent, and birth rate far exceeds death rate.",
+    "why": "With plenty of resources, each generation reproduces rapidly without restriction."
   },
   {
     "id": "bio_0610_19.4_sigmoid_lag_and_log_phases",
@@ -474,8 +654,8 @@
     "subtopic": "19.4",
     "type": "flashcard",
     "prompt": "Explain what happens during the stationary phase of a sigmoid population growth curve.",
-    "answer": "The population size levels off (remains constant) because limiting factors—such as food/nutrient shortage, competition, predation, disease, or waste build-up—cause the BIRTH RATE to EQUAL the DEATH RATE.",
-    "why": "NEVER write 'organisms stop reproducing'—write 'birth rate equals death rate' due to limiting factors!"
+    "answer": "Population size levels off because limiting factors (food shortage, predation, disease, waste) make birth rate EQUAL death rate.",
+    "why": "Organisms still reproduce—growth stops because deaths balance births."
   },
   {
     "id": "bio_0610_19.4_sigmoid_stationary_phase",
@@ -499,9 +679,9 @@
     "subject": "0610",
     "subtopic": "19.4",
     "type": "flashcard",
-    "prompt": "Explain why a population enters the death phase at the end of a sigmoid growth curve in a closed environment.",
-    "answer": "The population size falls because DEATH RATE EXCEEDS BIRTH RATE.\nCaused by exhaustion of food/nutrients and accumulation of toxic metabolic waste products (e.g. ethanol/CO₂ in yeast) or severe disease.",
-    "why": "Remember all 4 sigmoid phases in order: Lag → Exponential (log) → Stationary → Death."
+    "prompt": "Explain why a population enters the death phase in a closed environment.",
+    "answer": "Population falls because death rate exceeds birth rate due to exhausted nutrients and build-up of toxic metabolic waste.",
+    "why": "In order, the four sigmoid phases are: Lag → Exponential (log) → Stationary → Death."
   },
   {
     "id": "bio_0610_19.4_sigmoid_death_phase",
